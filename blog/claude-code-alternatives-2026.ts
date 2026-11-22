@@ -22,7 +22,7 @@ const post: BlogPost = {
   seoTitle: 'Claude Code Alternatives 2026: Terminal AI Agents Ranked',
   metaDescription: '7 terminal AI coding agents ranked against Claude Code: pricing, open-source status, and Terminal-Bench scores for Codex CLI, OpenCode, Aider, and more.',
   datePublished: '2026-07-09',
-  dateModified: '2026-10-15',
+  dateModified: '2026-11-22',
   author: 'Navneet Arya',
   category: 'Coding',
   readTime: '12 min read',
@@ -239,6 +239,9 @@ const post: BlogPost = {
 <p>Switching terminal agents used to mean rebuilding your setup from scratch. Custom prompts, project instructions, and workflow automations were locked to whichever tool you started with. That has changed for two specific pieces of configuration.</p>
 <p><strong>SKILL.md</strong> is a reusable-workflow format built around a project-level instructions file. It's now recognized as an open standard across Claude Code, OpenCode, Codex CLI, and Antigravity CLI. A skill file written for one tool generally works unmodified in another.</p>
 <p>Model Context Protocol (MCP) servers are the second piece that travels well. Claude Code, Codex CLI, Cursor CLI, Gemini-family tools, and OpenCode all implement MCP. A server you have already configured for documentation lookup, a database connection, or a design tool typically needs only a config-file entry change. It rarely needs a rebuild when you switch agents.</p>
+<p>Finding servers and skills worth reusing is a separate job. Public directories such as <a href="https://hol.org/plugins" target="_blank" rel="noopener noreferrer">HOL Plugins</a> list plugins and MCP servers for Claude Code, Codex, Cursor and other runtimes, with a trust score and install commands for each.</p>
+<p>HOL says its score comes from a static scan and is not a safety guarantee, so read the source before you install anything. Our <a href="/blog/what-is-mcp-model-context-protocol-2026/">MCP guide</a> explains how the score works and what it cannot show.</p>
+<p style="font-size:12px;color:var(--text-muted,#888);">Disclosure: HOL contacted AI Nexus and asked to be included. No payment or affiliate link is involved.</p>
 <p>What does not transfer cleanly is each vendor's own project-instructions file. Claude Code's <code>CLAUDE.md</code>, Codex's <code>AGENTS.md</code>, and Cursor's <code>copilot-instructions.md</code>-style files are similar in spirit but not interchangeable. Budget time to port that specific file by hand when you switch.</p>
 
 <h2>Which Claude Code Alternative Should You Actually Use?</h2>
@@ -271,7 +274,7 @@ const post: BlogPost = {
 
 <p><strong>Related reading:</strong> <a href="/blog/cursor-ai-review-2026/">Cursor AI Review 2026</a>.</p>
 `.trim(),
-  wordCount: 2390,
+  wordCount: 2481,
   proscons: {
     pros: [
       'Every major AI lab now ships a free or near-free terminal agent, so testing several costs nothing but time',

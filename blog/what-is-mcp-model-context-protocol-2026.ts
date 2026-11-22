@@ -15,7 +15,7 @@ const post: BlogPost = {
   metaDescription: 'MCP (Model Context Protocol) is Anthropic\'s open standard connecting AI models to external tools. See 2026 adoption and which platforms support it.',
   quickAnswer: 'MCP (Model Context Protocol) is an open standard Anthropic introduced in November 2024 that lets AI models connect to external tools and data through one shared interface instead of a custom connector per model-tool pair. By mid-2026 it is supported by Claude, ChatGPT, Cursor, Windsurf, VS Code, n8n, Zapier, and over 10,000 community-built servers.',
   datePublished: '2026-06-18',
-  dateModified: '2026-10-15',
+  dateModified: '2026-11-22',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '9 min read',
@@ -241,10 +241,32 @@ const post: BlogPost = {
 <p><strong>Related reading:</strong> <a href="/blog/how-to-beat-ats-resume-screening-2026/">How to Beat ATS Resume Screening in 2026 (What Actually Works)</a>.</p>
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:16px;">How we research: every figure in this post comes from official vendor docs, published pricing pages and public review sites. We did not do hands-on lab testing. Read our <a href="/methodology/">editorial methodology</a> to see how tools are selected, compared and re-checked.</p>
   
+<h2>Where to Find and Vet MCP Servers</h2>
+<p>Finding an MCP server is easy. Judging whether it is safe to connect is harder. Directories help with the first job and only partly with the second.</p>
+<p>One option is <a href="https://hol.org/plugins" target="_blank" rel="noopener noreferrer">HOL Plugins</a>, a public directory of plugins and MCP servers for AI coding agents. It lists plugins for Claude Code, Codex, Cursor and other runtimes. Each listing shows a trust score and install commands. Listing a public repository is free.</p>
+<h3>How the HOL trust score works</h3>
+<p>Per HOL's published <a href="https://hol.org/plugins/trust-score" target="_blank" rel="noopener noreferrer">methodology</a>, the score runs from 0 to 100 and comes from a static scan of the plugin source. Security carries 40%, provenance 20%, installability 15%, MCP server setup 10%, publisher identity 10% and maintenance 5%.</p>
+<p>HOL states that a scan is not a safety guarantee. The scan reads files and manifests. It does not run the plugin or test it for exploits.</p>
+<img src="/images/blog/what-is-mcp-model-context-protocol-2026/hol-trust-score-weights.svg" alt="Bar chart of the HOL plugin Trust Score weights: Security 40%, Provenance 20%, Installability 15%, MCP server setup 10%, Publisher 10%, Maintenance 5%" width="640" height="320" loading="lazy" style="width:100%;height:auto;max-width:640px;margin:8px 0 24px;border-radius:12px;" />
+<h3>What the score cannot tell you</h3>
+<p>The maintenance factor is scored from files in the repository, such as a README, a SECURITY.md and a license. Check the project's recent commits yourself.</p>
+<p>A high score also does not mean people use the plugin. On the catalog page checked on November 22, 2026, several new listings with zero GitHub stars showed scores in the 90s.</p>
+<p>The default order combines the trust score with a capped boost from community upvotes. Sponsored placements are pinned above that list and labeled. Sorting by trust shows scanner order alone.</p>
+<p>HOL also makes HOL Guard, a security app for coding agents, and promotes it inside the directory. Treat the directory as a comparison aid, not a referee.</p>
+<h3>A short pre-install checklist</h3>
+<ul style="margin:12px 0 12px 24px;line-height:2;">
+  <li>Open the source repository and check the last commit date and the README.</li>
+  <li>Look at what the server can read or change, including files, network access and secrets.</li>
+  <li>Prefer a vendor-built server for a tool you already trust over an anonymous one.</li>
+  <li>Connect with least privilege and remove servers you no longer use.</li>
+</ul>
+<p>Terminal agents that share MCP servers are compared in <a href="/blog/claude-code-alternatives-2026/">Claude Code Alternatives 2026</a>.</p>
+<p style="font-size:12px;color:var(--text-muted,#888);margin-top:16px;">Disclosure: HOL contacted AI Nexus and asked to be included. No payment, sponsored placement or affiliate link is involved. This section reflects HOL's published pages as of November 22, 2026.</p>
+
 <h2>Decision checklist</h2>
 <p>Use the workflow, budget, and risk checks above before choosing a plan.</p>
 `.trim(),
-  wordCount: 2559,
+  wordCount: 2930,
   proscons: {
     pros: [
       'Open specification — anyone can build an MCP server or client with no licensing fee or partnership requirement from Anthropic',
@@ -264,6 +286,7 @@ const post: BlogPost = {
     { url: 'https://www.anthropic.com/news/model-context-protocol', label: 'Anthropic — Introducing the Model Context Protocol' },
     { url: 'https://cursor.com', label: 'Cursor — AI-Native Code Editor' },
     { url: 'https://n8n.io/', label: 'n8n — Workflow Automation with MCP Support' },
+    { url: 'https://hol.org/plugins/trust-score', label: 'HOL — Plugin Trust Score Methodology' },
   ],
 };
 
