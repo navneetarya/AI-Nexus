@@ -1,6 +1,6 @@
 # AI Nexus — Full Content Export
 # https://ainexustools.online
-# Generated: 2026-11-22
+# Generated: 2026-11-26
 # Author: Navneet Arya
 # Purpose: Machine-readable flat-text for AI crawler ingestion (llms-full.txt standard)
 # All tool reviews are independently researched. Affiliate links disclosed on every page.
@@ -1865,12 +1865,12 @@ Relevance AI, Lindy, and Gumloop all build AI agents, but they solve different p
 MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Cursor, Windsurf, VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest…
 
 ---
-# SECTION: PRICING TRACKER (14 tools, snapshot 2026-10-23)
+# SECTION: PRICING TRACKER (14 tools, snapshot 2026-11-26)
 Page: https://ainexustools.online/pricing-tracker/
 Data: https://ainexustools.online/data/ai-tool-pricing.json
 Each price was checked against the vendor's own pricing page on the date shown. A missing value means "not verified", not "does not exist".
 
-## Descript pricing (verified 2026-10-22)
+## Descript pricing (verified 2026-11-20)
 Free plan available. Cheapest paid plan: $16/month billed annually.
 Plans: Free: $0, 60 media minutes/month, 100 AI credits (one-time) | Hobbyist: $16/month billed annually, 10 media hours/month, 400 AI credits/month | Creator: $24/month billed annually, 30 media hours/month, 800 AI credits/month | Business: $50/month billed annually, 40 media hours/month, 1,500 AI credits/month | Enterprise: custom pricing
 Source: https://www.descript.com/pricing
@@ -1910,7 +1910,7 @@ No free plan, 14-day trial. Cheapest paid plan: $29/month billed monthly or $25/
 Plans: Starter: $29/month billed monthly, $25/month billed annually, 200 video minutes/month (2,400/year on annual billing) | Professional: $59/month billed monthly, $35/month billed annually, 600 video minutes/month (7,200/year on annual billing) | Team: $199/month billed monthly, $119/month billed annually, 1,800 video minutes/month (21,600/year on annual billing) | Enterprise: custom pricing
 Source: https://pictory.ai/pricing
 
-## Podcastle (now Async) pricing (verified 2026-10-22)
+## Podcastle (now Async) pricing (verified 2026-11-20)
 Free plan available. Cheapest paid plan: $19.99/month billed monthly or $11.99/month billed annually.
 Plans: Free: $0, 10 AI credits (one-time) | Essentials: $19.99/month billed monthly, $11.99/month billed annually, 450 AI credits/month | Pro: $39.99/month billed monthly, $23.99/month billed annually, 1,200 AI credits/month | Teams: $84.99/month billed monthly, $49.99/month billed annually, 3,000 AI credits/month | Business: custom pricing
 Source: https://async.com/pricing

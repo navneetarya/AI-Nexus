@@ -2137,8 +2137,8 @@ export const TOOLS: Tool[] = [
     reviewType: 'research-based',
     indiaPricing: {
       free: 'Free (GPT-5.3, 10 messages/5hr, ads in some regions)',
-      paid: 'Go ~₹399/month · Plus ~₹1,750/month',
-      note: 'ChatGPT Go launched in India first (August 2025) at a discounted local price before its $8/month global rollout in January 2026. International or Indian card both accepted; UPI not yet supported for subscriptions.',
+      paid: 'Go ₹399/month · Plus ₹1,999/month',
+      note: 'ChatGPT Go is ₹399/month in India and ChatGPT Plus is ₹1,999/month on the OpenAI India checkout. Confirm the current checkout total, taxes, payment method and Pro tier before subscribing.',
     },
     updateLog: [
       { date: 'June 2026', note: 'Tool entry created. Pricing verified across 6 tiers: Free $0, Go $8, Plus $20, Pro $100 (new April 2026), Pro $200, Business from $20/seat/month annual. GPT-5.5 confirmed as default flagship model since April 23, 2026.' },

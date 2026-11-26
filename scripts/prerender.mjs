@@ -3291,10 +3291,61 @@ const BLOG_POSTS = [
   // in lib/affiliate-links.ts) has no dedicated /tools/ page — this post is its monetization
   // surface. No mentionedTools: nothing here maps to a real /tools/<slug>/ page. ——
   {
+    slug: 'ai-credits-explained-2026',
+    title: 'AI Credits Explained 2026: Why Your Plan Runs Out',
+    seoTitle: 'AI Credits Explained: ElevenLabs, Murf, Lovable and Gamma',
+    metaDescription: 'AI credits explained with examples from ElevenLabs, Murf, Lovable and Gamma. Learn what credits measure, where limits hide and how to budget.',
+    datePublished: '2026-11-26',
+    dateModified: '2026-11-26',
+    readTimeMinutes: 8,
+    ogImage: 'https://ainexustools.online/og/blog/ai-credits-explained-2026.webp',
+    category: 'Productivity',
+    quickAnswer: 'AI credits are a vendor-defined usage allowance. ElevenLabs counts characters or generation credits, Murf meters voice-generation usage, Lovable uses credits for app-building actions, and Gamma uses AI credits for generation. A plan runs out when the allowance is consumed by the task, model or output length.',
+    faqs: [
+      { q: 'What are AI credits?', a: 'AI credits are a vendor-defined usage allowance. Depending on the product, one credit may represent characters, seconds, generations, model calls, edits or a larger unit such as a presentation.' },
+      { q: 'Why do AI credits run out faster than expected?', a: 'Longer inputs, higher-quality models, retries and regenerated sections can each consume additional allowance.' },
+    ],
+    content: '<h2 id="why-credits">Why vendors use credits</h2><p>AI generation has variable cost. A short edit, a voiceover and a full presentation do not consume the same compute.</p><h2 id="four-tools">How four tools use credits</h2><p>ElevenLabs, Murf, Lovable and Gamma each define their allowance differently. Read the vendor plan rules before comparing headline credit totals.</p><h2 id="budget">A practical credit budget</h2><ol><li>List your monthly outputs.</li><li>Find the vendor definition of one credit.</li><li>Reserve room for revisions.</li><li>Check reset, rollover and overage terms.</li></ol>',
+  },
+  {
+    slug: 'chatgpt-go-plus-pro-india-2026',
+    title: 'ChatGPT Go vs Plus vs Pro in India 2026: INR Prices and Fit',
+    seoTitle: 'ChatGPT Go vs Plus vs Pro in India (2026)',
+    metaDescription: 'ChatGPT Go, Plus and Pro in India compared by INR price, plan fit and payment caveats. Check OpenAI checkout before subscribing.',
+    datePublished: '2026-11-26',
+    dateModified: '2026-11-26',
+    readTimeMinutes: 7,
+    ogImage: 'https://ainexustools.online/og/blog/chatgpt-go-plus-pro-india-2026.webp',
+    category: 'Productivity',
+    quickAnswer: 'For most Indian users, ChatGPT Go is the budget choice at ₹399/month and ChatGPT Plus is the sensible upgrade at ₹1,999/month. Go suits everyday drafting and uploads; Plus is for heavier reasoning and research. Pro is a high-usage tier, so confirm its current INR price, limits, taxes and payment terms in OpenAI checkout.',
+    faqs: [
+      { q: 'How much is ChatGPT Go in India?', a: 'The current India checkout price referenced by this guide is ₹399 per month. Confirm the price, taxes and renewal terms in OpenAI checkout.' },
+      { q: 'How much is ChatGPT Plus in India?', a: 'The current India checkout price referenced by this guide is ₹1,999 per month. Verify the checkout total before paying.' },
+    ],
+    content: '<h2 id="quick-verdict">Quick verdict</h2><table><thead><tr><th>Plan</th><th>India price referenced here</th><th>Best fit</th></tr></thead><tbody><tr><td>Go</td><td>₹399/month</td><td>Budget users</td></tr><tr><td>Plus</td><td>₹1,999/month</td><td>Professionals</td></tr><tr><td>Pro</td><td>Confirm in checkout</td><td>Heavy users</td></tr></tbody></table><p>Open the official pricing page while signed in and verify the final INR total, taxes, payment methods and renewal terms.</p>',
+  },
+  {
+    slug: 'ai-black-friday-deals-2026',
+    title: 'AI Black Friday Deals 2026: Verified Discounts and No-Deal Checks',
+    seoTitle: 'AI Black Friday Deals 2026: Verified Deals Only',
+    metaDescription: 'AI Black Friday deals for 2026, checked November 26. ElevenLabs is confirmed; other tools are listed only when a vendor page confirms an offer.',
+    datePublished: '2026-11-26',
+    dateModified: '2026-11-26',
+    readTimeMinutes: 6,
+    ogImage: 'https://ainexustools.online/og/blog/ai-black-friday-deals-2026.webp',
+    category: 'Productivity',
+    quickAnswer: 'The confirmed AI Black Friday 2026 deal in this guide is ElevenLabs: up to 55% off Creator and Pro annual plans through December 1, 2026. Creator is $99 for the first year instead of $220, and Pro is $445.50 instead of $990. Prices renew at the regular rate after the promotional year. Check the vendor page before checkout.',
+    faqs: [
+      { q: 'What AI Black Friday deal is confirmed for 2026?', a: 'ElevenLabs confirms up to 55% off Creator and Pro annual plans through December 1, 2026. Creator is $99 for the first year instead of $220, and Pro is $445.50 instead of $990.' },
+      { q: 'Are there confirmed Black Friday deals for every AI tool?', a: 'No. A tool is included only when its own website publishes a current offer that can be checked. A third-party roundup or old coupon is not enough to label a deal confirmed.' },
+    ],
+    content: '<h2 id="confirmed-deal">Confirmed deal: ElevenLabs</h2><p>ElevenLabs confirms up to <strong>55% off Creator and Pro annual plans through December 1, 2026</strong>. The offer covers the first year, not every renewal.</p><table><thead><tr><th>Plan</th><th>Promotional price</th><th>Normal annual price</th></tr></thead><tbody><tr><td>Creator annual</td><td>$99 first year</td><td>$220</td></tr><tr><td>Pro annual</td><td>$445.50 first year</td><td>$990</td></tr></tbody></table><h2 id="how-we-verify">How this page verifies deals</h2><p>We require a current vendor-owned promotion or pricing page, a stated end date, and enough detail to explain the discount and renewal terms.</p><h2 id="before-you-buy">Before you buy</h2><ol><li>Confirm the offer is visible for your account.</li><li>Compare the first-year price with the regular renewal price.</li><li>Check eligibility and billing terms before payment.</li></ol>',
+  },
+  {
     slug: 'best-ai-tool-lifetime-deals-appsumo-2026',
-    title: 'Best AI Tool Lifetime Deals on AppSumo in 2026 — How to Actually Save Money',
-    seoTitle: 'Are AppSumo AI Lifetime Deals Worth It in 2026?',
-    metaDescription: 'How AppSumo lifetime deals for AI tools actually work in 2026, what to check before buying, and a category-by-category guide to which deals are worth it.',
+    title: 'AppSumo AI Deals 2026 — How to Find Lifetime Deals Worth Buying',
+    seoTitle: 'AppSumo Deals 2026: Which AI Lifetime Deals Are Worth It?',
+    metaDescription: 'AppSumo AI deals in 2026: how to vet lifetime software deals, compare the real saving, and avoid vendor shutdown risk before you buy.',
     datePublished: '2026-09-26',
     dateModified: '2026-09-26',
     readTimeMinutes: 8,
@@ -5510,9 +5561,9 @@ const BLOG_POSTS = [
   // Affiliate: Fireflies.ai (20% recurring commission)
   {
     slug: 'best-ai-meeting-tools-2026',
-    title: 'Best AI Meeting Tools 2026 — Ranked & Compared',
-    seoTitle: 'Best AI Meeting Tools 2026: Fireflies vs Otter vs Fathom',
-    metaDescription: 'Best AI meeting tools 2026: Fireflies.ai, Otter.ai, and Fathom compared for auto-transcription, action items, summaries, and pricing. Independent verdict.',
+    title: 'Best AI Meeting Summarizers 2026 — Ranked & Compared',
+    seoTitle: 'Best AI Meeting Summarizer 2026: Fireflies vs Otter vs Fathom',
+    metaDescription: 'The best AI meeting summarizers in 2026, compared on transcripts, action items, integrations, free limits and pricing. Independent research.',
     datePublished: '2026-06-09',
     dateModified: '2026-06-09',
     readTimeMinutes: 9,
@@ -6116,7 +6167,7 @@ const RELATED_LINKS = {
   ],
   // ── Productivity & meetings ───────────────────────────────────────────────
   'fireflies': [
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026'],
     ['/blog/best-ai-tools-for-freelancers-2026/', 'Best AI Tools for Freelancers'],
     ['/blog/best-ai-tools-for-startups-2026/', 'Best AI Tools for Startups 2026'],
   ],
@@ -6324,7 +6375,7 @@ const BLOG_RELATED_LINKS = {
   // —— Sep 20: Best AI Transcription Software 2026 — links back to the meeting-tools comparison,
   // the voice-dictation post (adjacent audio-to-text intent), and Transkriptor's own tool page ——
   'best-ai-transcription-software-2026': [
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026'],
     ['/blog/best-ai-voice-dictation-tools-2026/', 'Best AI Voice Dictation Tools 2026'],
     ['/tools/transkriptor/', 'Transkriptor Review'],
     ['/tools/notta/', 'Notta Review'],
@@ -6541,7 +6592,7 @@ const BLOG_RELATED_LINKS = {
   'best-ai-voice-dictation-tools-2026': [
     ['/best-ai-writing-tools/', 'Best AI Writing Tools — Category'],
     ['/blog/ai-tools-for-solopreneurs-2026/', 'AI for Solopreneurs: The Complete Tool Stack'],
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026 — Ranked & Compared'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026 — Ranked & Compared'],
   ],
 
   // ── Day 16 (Jul 13): AI Contract Analysis Tools 2026 — links to freelancer/SMB cluster ──
@@ -6733,7 +6784,7 @@ const BLOG_RELATED_LINKS = {
     ['/blog/best-ai-agents-for-small-business-2026/', 'Best AI Agents for Small Business 2026'],
     ['/blog/best-ai-tools-for-startups-2026/', 'Best AI Tools for Startups 2026'],
     ['/blog/fastest-growing-ai-startups-2026/', 'Fastest Growing AI Startups 2026'],
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026'],
   ],
   // Back-link from fastest-growing-ai-startups to recruitment post (Day 8 cross-link)
   'fastest-growing-ai-startups-2026': [
@@ -6748,7 +6799,7 @@ const BLOG_RELATED_LINKS = {
   'ai-tools-cost-roi-calculator-2026': [
     ['/blog/ai-api-pricing-comparison-2026/', 'AI API Pricing Comparison 2026'],
     ['/blog/best-ai-writing-tools-2026/', 'Best AI Writing Tools 2026'],
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026'],
     ['/blog/n8n-vs-make-vs-zapier-2026/', 'n8n vs Make vs Zapier 2026'],
     ['/blog/best-no-code-ai-automation-tools-2026/', 'Best No-Code AI Automation Tools 2026'],
     ['/blog/best-ai-agents-for-small-business-2026/', 'Best AI Agents for Small Business 2026'],
@@ -6797,7 +6848,7 @@ const BLOG_RELATED_LINKS = {
     ['/blog/perplexity-ai-review-2026/', 'Perplexity AI Review 2026'],
     ['/blog/best-ai-tools-for-social-media-2026/', 'Best AI Tools for Social Media 2026'],
     ['/blog/best-ai-agents-customer-service-2026/', 'Best AI Agents for Customer Service 2026'],
-    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Tools 2026'],
+    ['/blog/best-ai-meeting-tools-2026/', 'Best AI Meeting Summarizers 2026'],
     ['/blog/n8n-vs-make-vs-zapier-2026/', 'n8n vs Make vs Zapier 2026'],
     ['/blog/best-ai-tools-for-freelancers-2026/', 'Best AI Tools for Freelancers 2026'],
     ['/blog/ai-tools-cost-roi-calculator-2026/', 'AI Tools ROI Calculator 2026'],

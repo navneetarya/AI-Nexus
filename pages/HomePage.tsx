@@ -155,6 +155,9 @@ const STRONGEST_BLOG_SLUGS: { slug: string; kicker: string; icon: any }[] = [
 // "Start here" quick paths by use-case — routes a first-time visitor straight to
 // the strongest entry point for their specific need instead of the full catalog.
 const USE_CASE_PATHS: { label: string; to: string; icon: any }[] = [
+  { label: 'Pick a tool',             to: '/tools',                                                icon: Search },
+  { label: 'Compare prices',         to: '/pricing-tracker',                                       icon: BarChart2 },
+  { label: 'AI tools in India',      to: '/best-ai-tools-in-india',                              icon: Linkedin },
   { label: 'Writing & editing',        to: '/tools/grammarly/',                                       icon: PenLine },
   { label: 'Faceless YouTube',          to: '/blog/best-ai-voice-for-faceless-youtube-channels/',      icon: VideoIcon },
   { label: 'AI music generation',       to: '/blog/best-ai-music-generator-tools-2026/',                icon: Mic },

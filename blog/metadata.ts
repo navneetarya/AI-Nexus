@@ -21,6 +21,45 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS_META: BlogPostMeta[] = [
   {
+    "slug": "ai-credits-explained-2026",
+    "title": "AI Credits Explained 2026: Why Your Plan Runs Out",
+    "seoTitle": "AI Credits Explained: ElevenLabs, Murf, Lovable and Gamma",
+    "metaDescription": "AI credits explained with examples from ElevenLabs, Murf, Lovable and Gamma. Learn what credits measure, where limits hide and how to budget.",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "author": "Navneet Arya",
+    "category": "Productivity",
+    "readTime": "8 min read",
+    "ogImage": "https://ainexustools.online/og/blog/ai-credits-explained-2026.webp",
+    "excerpt": "Credits are not a universal unit. Voice characters, generated media, app-builder actions and presentation outputs can all consume them differently, so compare the allowance and unit cost—not just the subscription price."
+  },
+  {
+    "slug": "chatgpt-go-plus-pro-india-2026",
+    "title": "ChatGPT Go vs Plus vs Pro in India 2026: INR Prices and Fit",
+    "seoTitle": "ChatGPT Go vs Plus vs Pro in India (2026)",
+    "metaDescription": "ChatGPT Go, Plus and Pro in India compared by INR price, plan fit and payment caveats. Check OpenAI checkout before subscribing.",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "author": "Navneet Arya",
+    "category": "Productivity",
+    "readTime": "7 min read",
+    "ogImage": "https://ainexustools.online/og/blog/chatgpt-go-plus-pro-india-2026.webp",
+    "excerpt": "ChatGPT Go is the low-cost India tier at ₹399/month, while Plus is ₹1,999/month on the current India checkout. Pro is for heavy users and should be confirmed directly at checkout because its tiers and limits change."
+  },
+  {
+    "slug": "ai-black-friday-deals-2026",
+    "title": "AI Black Friday Deals 2026: Verified Discounts and No-Deal Checks",
+    "seoTitle": "AI Black Friday Deals 2026: Verified Deals Only",
+    "metaDescription": "AI Black Friday deals for 2026, checked November 26. ElevenLabs is confirmed; other tools are listed only when a vendor page confirms an offer.",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "author": "Navneet Arya",
+    "category": "Productivity",
+    "readTime": "6 min read",
+    "ogImage": "https://ainexustools.online/og/blog/ai-black-friday-deals-2026.webp",
+    "excerpt": "A short, evidence-first list of AI Black Friday deals. ElevenLabs is confirmed on its own promotion page; we do not turn third-party roundup claims into offers."
+  },
+  {
     "slug": "do-you-need-a-paid-ssl-certificate-2026",
     "title": "Do You Need a Paid SSL Certificate? (Free vs Paid, 2026)",
     "seoTitle": "Free vs Paid SSL Certificate: Do You Need One? (2026)",
@@ -126,9 +165,9 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     "slug": "best-ai-tool-lifetime-deals-appsumo-2026",
-    "title": "Best AI Tool Lifetime Deals on AppSumo in 2026 — How to Actually Save Money",
-    "seoTitle": "Are AppSumo AI Lifetime Deals Worth It in 2026?",
-    "metaDescription": "How AppSumo lifetime deals for AI tools actually work in 2026, what to check before buying, and a category-by-category guide to which deals are worth it.",
+    "title": "AppSumo AI Deals 2026 — How to Find Lifetime Deals Worth Buying",
+    "seoTitle": "AppSumo Deals 2026: Which AI Lifetime Deals Are Worth It?",
+    "metaDescription": "AppSumo AI deals in 2026: how to vet lifetime software deals, compare the real saving, and avoid vendor shutdown risk before you buy.",
     "datePublished": "2026-09-26",
     "dateModified": "2026-11-20",
     "author": "Navneet Arya",
@@ -776,9 +815,9 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     "slug": "best-ai-meeting-tools-2026",
-    "title": "Best AI Meeting Tools 2026 — Ranked & Compared",
-    "seoTitle": "Best AI Meeting Tools 2026: Fireflies vs Otter vs Fathom",
-    "metaDescription": "Fireflies.ai, Otter.ai & Fathom — best AI meeting tools 2026. Auto-transcription, action items, summaries & pricing. Independent research.",
+    "title": "Best AI Meeting Summarizers 2026 — Ranked & Compared",
+    "seoTitle": "Best AI Meeting Summarizer 2026: Fireflies vs Otter vs Fathom",
+    "metaDescription": "The best AI meeting summarizers in 2026, compared on transcripts, action items, integrations, free limits and pricing. Independent research.",
     "datePublished": "2026-06-09",
     "dateModified": "2026-10-14",
     "author": "Navneet Arya",

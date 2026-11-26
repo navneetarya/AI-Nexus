@@ -1,4 +1,4 @@
-name: Monthly Pricing Snapshot
+name: Weekly Pricing Snapshot
 
 # C8 (Nov 2026): freezes the CURRENT verified facts in lib/vendor-facts.data.json into a
 # dated snapshot (data/pricing/snapshots/<YYYY-MM-DD>.json + data/pricing/latest.json),
@@ -21,8 +21,9 @@ name: Monthly Pricing Snapshot
 
 on:
   schedule:
-    # 06:00 UTC on the 1st of every month.
-    - cron: '0 6 1 * *'
+    # 06:00 UTC every Monday. This freezes verified facts; it does not
+    # replace human verification against vendor pricing pages.
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:

@@ -213,8 +213,8 @@ const post: BlogPost = {
 <p>It's a place to think through pricing decisions, draft a client proposal, or debug an awkward email. It's also useful for a second opinion on positioning before you publish anything. Claude AI and ChatGPT are the two realistic options in 2026. The honest answer: both are strong enough that the choice rarely matters as much as people assume.</p>
 <p>Claude tends to produce stronger long-form writing and more careful reasoning on nuanced business questions. That's useful for proposals, policy drafting, and content that needs a consistent voice. ChatGPT has the broader plugin and integration ecosystem, plus Sora video generation built into the same subscription. That matters more if you're already producing video content.</p>
 <p>Free tiers on both are really usable for occasional drafting and research, though daily message limits apply. Claude Pro and ChatGPT Plus both sit at $20/month for much higher usage caps.</p>
-<p><strong>India pricing note:</strong> Claude Pro is about ₹1,750/month (₹1,490/month billed annually) via international card, with no UPI support. ChatGPT has a notable India-specific advantage: <strong>ChatGPT Go</strong>, a discounted local tier, launched in India first at about ₹399/month, ahead of its global $8/month rollout.</p>
-<p>That makes it the most affordable entry point into a frontier AI assistant currently available to Indian solopreneurs. ChatGPT Plus runs about ₹1,750/month for full capability.</p>
+<p><strong>India pricing note:</strong> Claude Pro is about ₹1,750/month (₹1,490/month billed annually) via international card, with no UPI support. ChatGPT has a notable India-specific advantage: <strong>ChatGPT Go</strong> is ₹399/month, while ChatGPT Plus is ₹1,999/month on OpenAI's India checkout. Check the checkout total, taxes and payment method before subscribing because these terms can change.</p>
+<p>Go is the lower-cost entry point; Plus is the more capable paid tier for heavier research and reasoning workflows. Do not treat either INR figure as permanent—recheck OpenAI's official pricing and checkout before budgeting.</p>
 <p><strong>Best for:</strong> Every solopreneur, as the first tool in the stack. Use it to draft, plan, and reason. Then hand structured execution to the specialised tools below, rather than trying to make a chat window do a project manager's job.</p>
 <div style="margin:14px 0 24px;">
   <a href="https://claude.ai" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit Claude →</a>
@@ -395,7 +395,7 @@ const post: BlogPost = {
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Claude Pro</td>
-      <td style="padding:10px 14px;">~₹1,750/month</td>
+      <td style="padding:10px 14px;">₹1,999/month</td>
       <td style="padding:10px 14px;">International card required — no UPI</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">

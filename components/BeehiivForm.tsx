@@ -9,7 +9,7 @@
  * ───────────────────────────────────────────────────────────────────────────
  */
 
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Mail, CheckCircle, Loader2 } from 'lucide-react';
 import { SITE_CONFIG } from '../site-config';
 
@@ -38,16 +38,35 @@ function trackNewsletterSignup(source: SignupSource): void {
   });
 }
 
+function trackSignupFormEvent(eventName: 'form_start' | 'form_submit', source: SignupSource): void {
+  if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
+  const path = window.location.pathname;
+  window.gtag('event', eventName, {
+    signup_source: source,
+    page_path: path,
+    ...(path.startsWith('/blog/') ? { post_slug: path.replace(/^\/blog\//, '').replace(/\/+$/, '') } : {}),
+  });
+}
+
 function useSubscribeForm(source: SignupSource) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [state, setState] = useState<SubmitState>('idle');
   const [errorMsg, setErrorMsg] = useState('');
+  const started = useRef(false);
+
+  function handleStart(): void {
+    if (started.current) return;
+    started.current = true;
+    trackSignupFormEvent('form_start', source);
+  }
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!email.trim()) return;
 
+    handleStart();
+    trackSignupFormEvent('form_submit', source);
     setState('loading');
     setErrorMsg('');
 
@@ -73,7 +92,7 @@ function useSubscribeForm(source: SignupSource) {
     }
   }
 
-  return { name, setName, email, setEmail, state, errorMsg, handleSubmit };
+  return { name, setName, email, setEmail, state, errorMsg, handleSubmit, handleStart };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -81,7 +100,7 @@ function useSubscribeForm(source: SignupSource) {
 // ─────────────────────────────────────────────────────────────────────────────
 
 function FormFields({
-  name, setName, email, setEmail, state, errorMsg, handleSubmit,
+  name, setName, email, setEmail, state, errorMsg, handleSubmit, handleStart,
 }: ReturnType<typeof useSubscribeForm>) {
 
   const inputStyle: React.CSSProperties = {
@@ -125,7 +144,7 @@ function FormFields({
   }
 
   return (
-    <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+    <form onSubmit={handleSubmit} onFocusCapture={handleStart} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
       {/* Name row */}
       <div>
         <label style={labelStyle}>Name <span style={{ color: 'var(--mut2)', fontWeight: 400, textTransform: 'none', fontSize: 11 }}>(optional)</span></label>
@@ -276,6 +295,7 @@ export function StickyNewsletterBar() {
         ) : (
           <form
             onSubmit={formState.handleSubmit}
+            onFocusCapture={formState.handleStart}
             style={{ display: 'flex', gap: 8 }}
           >
             <input

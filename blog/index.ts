@@ -281,8 +281,14 @@ import post107 from './ai-voice-commercial-use-by-plan-2026';
 // Nov 20 — Do You Need a Paid SSL Certificate? 2026 — free vs paid, DV/OV/EV and wildcard cost guide;
 // shortens and links with the SSLs.com section in domain-renewal-prices-compared-2026
 import post108 from './do-you-need-a-paid-ssl-certificate-2026';
+import post109 from './ai-black-friday-deals-2026';
+import post110 from './chatgpt-go-plus-pro-india-2026';
+import post111 from './ai-credits-explained-2026';
 
 export const BLOG_POSTS: BlogPost[] = [
+  post111, // Nov 26 — usage-credit explainer
+  post110, // Nov 26 — ChatGPT India plan comparison
+  post109, // Nov 26 — vendor-confirmed AI Black Friday deals
   post108, // Nov 20 — Do You Need a Paid SSL Certificate? 2026 — pinned first for freshness
   post107, // Nov 20 — Cheapest AI Voice Plan That Allows Commercial Use 2026 — pinned first for freshness
   post106, // Oct 14 — Best AI Photo Retouching Tools 2026 (Retouch4me, YouCam, PhotoRoom, Topaz Photo AI, Remini)
