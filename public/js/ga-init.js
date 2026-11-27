@@ -155,12 +155,12 @@ var scriptEl = document.createElement('script');
 scriptEl.src = 'https://www.googletagmanager.com/gtag/js?id=G-9M7R4GGEEK';
 scriptEl.async = true;
 scriptEl.onload = function () {
+  // Note: no `custom_map` here. That's Universal Analytics syntax for mapping
+  // numbered dimension slots and does nothing in GA4 — GA4 custom dimensions
+  // are registered in Admin > Custom definitions from the event parameter name
+  // itself (e.g. `page_type`, `tool_name`), not via a config-time mapping.
   window.gtag('config', 'G-9M7R4GGEEK', {
     send_page_view: false,
-    custom_map: {
-      dimension1: 'page_type',
-      dimension2: 'tool_name',
-    },
   });
 };
 document.head.appendChild(scriptEl);

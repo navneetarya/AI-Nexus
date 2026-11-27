@@ -7,6 +7,9 @@ import type { BlogPost } from './types';
 type BlogPostModule = { default: BlogPost };
 
 const BLOG_POST_LOADERS: Record<string, () => Promise<BlogPostModule>> = {
+  'ai-voice-generator-api-pricing-compared-2026': () => import('./ai-voice-generator-api-pricing-compared-2026'),
+  'best-text-to-speech-apps-for-studying-accessibility-2026': () => import('./best-text-to-speech-apps-for-studying-accessibility-2026'),
+  'best-ai-voice-generators-for-audiobooks-2026': () => import('./best-ai-voice-generators-for-audiobooks-2026'),
   'ai-credits-explained-2026': () => import('./ai-credits-explained-2026'),
   'chatgpt-go-plus-pro-india-2026': () => import('./chatgpt-go-plus-pro-india-2026'),
   'ai-black-friday-deals-2026': () => import('./ai-black-friday-deals-2026'),

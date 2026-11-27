@@ -284,8 +284,23 @@ import post108 from './do-you-need-a-paid-ssl-certificate-2026';
 import post109 from './ai-black-friday-deals-2026';
 import post110 from './chatgpt-go-plus-pro-india-2026';
 import post111 from './ai-credits-explained-2026';
+// Nov 27 — GA audit follow-up, Audio/TTS cluster expansion (1 of 3): Best AI Voice Generators
+// for Audiobooks — ElevenLabs vs Murf AI vs Speechify; includes the ACX/Audible AI-narration
+// prohibition finding (only Spotify/Kobo/Google Play/Findaway permit disclosed AI narration)
+import post112 from './best-ai-voice-generators-for-audiobooks-2026';
+// Nov 27 — GA audit follow-up, Audio/TTS cluster expansion (2 of 3): Best Text-to-Speech Apps
+// for Studying/Accessibility — Speechify vs NaturalReader vs ElevenReader (Murf excluded after
+// research showed it is not part of this competitive set)
+import post113 from './best-text-to-speech-apps-for-studying-accessibility-2026';
+// Nov 27 — GA audit follow-up, Audio/TTS cluster expansion (3 of 3): AI Voice Generator API
+// Pricing Compared — ElevenLabs API vs Murf (Falcon) API vs Play.ht, for developers integrating
+// TTS into their own product (distinct audience from the consumer pricing posts in this cluster)
+import post114 from './ai-voice-generator-api-pricing-compared-2026';
 
 export const BLOG_POSTS: BlogPost[] = [
+  post114, // Nov 27 — AI Voice Generator API Pricing Compared 2026 — pinned first for freshness
+  post113, // Nov 27 — Best Text-to-Speech Apps for Studying & Accessibility 2026 — pinned first for freshness
+  post112, // Nov 27 — Best AI Voice Generators for Audiobooks 2026 — pinned first for freshness
   post111, // Nov 26 — usage-credit explainer
   post110, // Nov 26 — ChatGPT India plan comparison
   post109, // Nov 26 — vendor-confirmed AI Black Friday deals

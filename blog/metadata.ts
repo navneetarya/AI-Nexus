@@ -21,6 +21,45 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS_META: BlogPostMeta[] = [
   {
+    "slug": "ai-voice-generator-api-pricing-compared-2026",
+    "title": "AI Voice Generator API Pricing Compared 2026 — ElevenLabs vs Murf vs Play.ht",
+    "seoTitle": "TTS API Pricing Compared 2026: ElevenLabs vs Murf vs Play.ht",
+    "metaDescription": "ElevenLabs, Murf, and Play.ht text-to-speech API pricing compared for developers in 2026 — real per-character and per-minute costs, not consumer app subscription tiers.",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "author": "Navneet Arya",
+    "category": "Coding",
+    "readTime": "9 min read",
+    "ogImage": "https://ainexustools.online/og/blog/ai-voice-generator-api-pricing-compared-2026.webp",
+    "excerpt": "Integrating text-to-speech into your own product is priced completely differently than subscribing to a voiceover app as a user. ElevenLabs, Murf, and Play.ht API costs compared on a per-character and per-minute basis, for developers deciding where to build."
+  },
+  {
+    "slug": "best-text-to-speech-apps-for-studying-accessibility-2026",
+    "title": "Best AI Text-to-Speech Apps for Studying & Accessibility 2026 — Speechify vs NaturalReader vs ElevenReader",
+    "seoTitle": "Best Text-to-Speech App for Studying & Dyslexia 2026",
+    "metaDescription": "Speechify, NaturalReader, and ElevenReader compared for studying, dyslexia, and ADHD reading support in 2026 — pricing, OCR scanning, playback speed, and which one actually fits your workflow.",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "author": "Navneet Arya",
+    "category": "Audio",
+    "readTime": "9 min read",
+    "ogImage": "https://ainexustools.online/og/blog/best-text-to-speech-apps-for-studying-accessibility-2026.webp",
+    "excerpt": "Listening to your own textbooks, PDFs and articles read aloud is a different job than generating a voiceover for other people to hear. Speechify, NaturalReader, and ElevenReader compared on what actually matters for studying and reading support in 2026."
+  },
+  {
+    "slug": "best-ai-voice-generators-for-audiobooks-2026",
+    "title": "Best AI Voice Generators for Audiobooks 2026 — ElevenLabs vs Murf AI vs Speechify",
+    "seoTitle": "Best AI Voice Generator for Audiobooks 2026 (Platform Rules Explained)",
+    "metaDescription": "The best AI voice generators for narrating a full audiobook in 2026, compared on tone consistency across chapters, per-hour cost, and which distribution platforms actually allow AI narration.",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "author": "Navneet Arya",
+    "category": "Audio",
+    "readTime": "10 min read",
+    "ogImage": "https://ainexustools.online/og/blog/best-ai-voice-generators-for-audiobooks-2026.webp",
+    "excerpt": "Narrating a full audiobook with AI is a different job than a 60-second video voiceover — it needs hours of consistent tone, and most distribution platforms have their own rules about whether AI narration is even allowed. Here is what actually works in 2026, and where it is not allowed at all."
+  },
+  {
     "slug": "ai-credits-explained-2026",
     "title": "AI Credits Explained 2026: Why Your Plan Runs Out",
     "seoTitle": "AI Credits Explained: ElevenLabs, Murf, Lovable and Gamma",
