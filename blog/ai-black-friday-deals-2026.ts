@@ -7,7 +7,7 @@ const post: BlogPost = {
   seoTitle: 'AI Black Friday Deals 2026: Verified Deals Only',
   metaDescription: 'AI Black Friday deals for 2026, checked November 26. ElevenLabs is confirmed; other tools are listed only when a vendor page confirms an offer.',
   datePublished: '2026-11-26',
-  dateModified: '2026-11-26',
+  dateModified: '2026-12-01',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '6 min read',
@@ -45,6 +45,10 @@ const post: BlogPost = {
   ],
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Checked November 26, 2026. Prices and eligibility can change; confirm the vendor page at checkout. Affiliate disclosure: AI Nexus may earn a commission if you subscribe through a marked link.</p>
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Deal window closing</strong>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">ElevenLabs' own promotion page states this offer runs <strong>through December 1, 2026</strong>. If you're reading this after that date and the promotional price no longer shows on checkout, the deal has expired and the annual plans return to their regular $220 (Creator) / $990 (Pro) price \u2014 do not rely on this page alone once the stated end date has passed.</p>
+</div>
 <h2 id="confirmed-deal">Confirmed deal: ElevenLabs</h2>
 <p>ElevenLabs' own Black Friday promotion confirms up to <strong>55% off Creator and Pro annual plans through December 1, 2026</strong>. The offer covers the first year, not every renewal.</p>
 <table><thead><tr><th>Plan</th><th>Promotional price</th><th>Normal annual price</th><th>Terms</th></tr></thead><tbody>

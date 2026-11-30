@@ -6,7 +6,7 @@ const post: BlogPost = {
   seoTitle: 'ChatGPT Go vs Plus vs Pro in India (2026)',
   metaDescription: 'ChatGPT Go, Plus and Pro in India compared by INR price, plan fit and payment caveats. Check OpenAI checkout before subscribing.',
   datePublished: '2026-11-26',
-  dateModified: '2026-11-26',
+  dateModified: '2026-12-01',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '7 min read',
@@ -23,13 +23,19 @@ const post: BlogPost = {
     { q: 'How much is ChatGPT Plus in India?', a: 'The current India checkout price referenced by this guide is ₹1,999 per month. OpenAI can change regional pricing and billing terms, so verify the checkout total before paying.' },
     { q: 'Is ChatGPT Pro worth it in India?', a: 'Pro is worth considering only for users who consistently need higher usage limits or the highest-access tier. Because Pro pricing and tier structure can change, compare the current checkout price with your actual Plus usage before upgrading.' },
     { q: 'Does ChatGPT support UPI in India?', a: 'Payment methods and eligibility can vary by plan and checkout flow. Check current OpenAI India billing documentation and the payment methods shown in your own checkout rather than assuming UPI applies to every tier.' },
+    { q: 'What happens when my free year of ChatGPT Go ends in India?', a: "OpenAI's India promotion gave a free 12-month ChatGPT Go year to users who signed up starting November 4, 2025 (new claims closed January 21, 2026). Per OpenAI's own Help Center, each free year ends on the date shown in your subscription; if renewal is on, it continues as a paid monthly subscription at the standard ₹399/month. Cancel at least 24 hours before your renewal date if you don't want to continue \u2014 check your own account for your exact renewal date." },
   ],
   outboundCitations: [
     { url: 'https://chatgpt.com/pricing', label: 'OpenAI — ChatGPT pricing' },
     { url: 'https://help.openai.com/en/articles/10421635-chatgpt-supported-countries', label: 'OpenAI Help — supported countries' },
+    { url: 'https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers', label: 'OpenAI Help — ChatGPT Go India trial renewals and continuation offers' },
   ],
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Pricing checked November 26, 2026. OpenAI changes regional checkout prices and payment eligibility; verify the final amount in your account before subscribing.</p>
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">If you claimed the free ChatGPT Go year</strong>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">OpenAI gave India sign-ups a free 12-month ChatGPT Go year starting November 4, 2025 (new claims closed January 21, 2026). Per OpenAI's own Help Center, each free year ends on the date shown in your own subscription, and if renewal is turned on it continues as a <strong>paid monthly subscription at the standard ₹399/month</strong>. If you don't want to continue, cancel at least 24 hours before your renewal date through the same provider you subscribed with. The first of these free years started lapsing into paid renewals around November 4, 2026 \u2014 check your own account's renewal date rather than assuming it matches anyone else's.</p>
+</div>
 <h2 id="quick-verdict">Quick verdict</h2>
 <table><thead><tr><th>Plan</th><th>India price referenced here</th><th>Best fit</th></tr></thead><tbody>
 <tr><td>Go</td><td>₹399/month</td><td>Budget users who need more than Free</td></tr>

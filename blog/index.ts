@@ -296,8 +296,30 @@ import post113 from './best-text-to-speech-apps-for-studying-accessibility-2026'
 // Pricing Compared — ElevenLabs API vs Murf (Falcon) API vs Play.ht, for developers integrating
 // TTS into their own product (distinct audience from the consumer pricing posts in this cluster)
 import post114 from './ai-voice-generator-api-pricing-compared-2026';
+// Nov 30 — GA audit follow-up: frontier-model refresh. Supersedes the stale
+// gpt-5-5-vs-claude-opus-4-8-vs-grok-4-2026 post (5 model generations behind) with the Nov 2026
+// GPT-6.2 / Claude Fable 5.2 & Mythos 5.2 / Gemini 4 Carbon-Hydrogen-Neon releases, verified
+// directly against each vendor's own announcement + pricing pages.
+import post115 from './gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026';
+// Dec 1 — first edition of a dated monthly "AI plan & price changes" series: gpt-5/o3 API
+// shutdown (Dec 11), Gemini 4 Carbon/Argon price doubling (Dec 1), ChatGPT/Codex usage merge,
+// Google Jules wind-down (Dec 31) — all verified against each vendor's own page.
+import post116 from './ai-plan-price-changes-december-2026';
+// Dec 1 — affiliate-gap fill from the Nov 2026 strategic review: Notta/Transkriptor/Fireflies all
+// carry live affiliate links in constants.ts but had no tool-vs-tool decision post. Angled on
+// verified Hindi-English ("Hinglish") bilingual-meeting support, checked against each vendor's
+// own help-center/developer docs.
+import post117 from './notta-vs-transkriptor-vs-fireflies-2026';
+// Dec 10 — affiliate-gap fill from the Nov 2026 strategic review: AI video free-tier credits
+// compared (PixVerse vs InVideo AI vs Renderforest), reusing only already-verified figures from
+// each tool's individual review to avoid conflicting third-party credit-cost claims.
+import post118 from './ai-video-free-tier-credits-compared-2026';
 
 export const BLOG_POSTS: BlogPost[] = [
+  post118, // Dec 10 — AI Video Free Tiers Compared — pinned first for freshness
+  post117, // Dec 1 — Notta vs Transkriptor vs Fireflies — pinned first for freshness
+  post116, // Dec 1 — AI Plan & Price Changes, December 2026 — pinned first for freshness
+  post115, // Nov 30 — GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 — pinned first for freshness
   post114, // Nov 27 — AI Voice Generator API Pricing Compared 2026 — pinned first for freshness
   post113, // Nov 27 — Best Text-to-Speech Apps for Studying & Accessibility 2026 — pinned first for freshness
   post112, // Nov 27 — Best AI Voice Generators for Audiobooks 2026 — pinned first for freshness

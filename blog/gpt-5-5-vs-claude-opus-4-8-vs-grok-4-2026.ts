@@ -11,7 +11,7 @@ const post: BlogPost = {
   seoTitle: 'GPT-5.5 vs Claude Opus 4.8 vs Grok 4 (2026)',
   metaDescription: 'GPT-5.5, Claude Opus 4.8, and Grok 4 compared on writing, coding, reasoning, and price. Honest breakdown of which AI wins in June 2026.',
   datePublished: '2026-06-05',
-  dateModified: '2026-10-20',
+  dateModified: '2026-11-30',
   author: 'Navneet Arya',
   category: 'AI Chatbots',
   readTime: '10 min read',
@@ -48,6 +48,10 @@ const post: BlogPost = {
   ],
 
   content: `
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Updated November 30, 2026</strong>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">All three models below have been superseded. OpenAI shipped GPT-6.2, Anthropic shipped Claude Fable 5.2 and Mythos 5.2, and xAI has since released newer Grok generations. This post is kept live for historical reference \u2014 for current plans and pricing, see our <a href="/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/" style="color:#b45309;font-weight:700;">GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 comparison</a>.</p>
+</div>
 <p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>Prices are US list prices, re-checked in October 2026 against independent pricing trackers that read the OpenAI, Anthropic and xAI plan pages (July to October 2026). Per Anthropic's pricing page, Claude Pro is $17/month if billed yearly.</em></p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Key Finding</strong>

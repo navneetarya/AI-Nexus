@@ -16,7 +16,7 @@ const post: BlogPost = {
   seoTitle: 'Google Gemini AI Review 2026: Better Than ChatGPT for Writing?',
   metaDescription: 'Google Gemini 3.1 Pro reviewed for writing in 2026 — compared against ChatGPT on blog posts, email copy, and Docs integration. See the verdict.',
   datePublished: '2026-05-13',
-  dateModified: '2026-08-22',
+  dateModified: '2026-11-30',
   author: 'Navneet Arya',
   category: 'Writing',
   readTime: '10 min read',
@@ -86,6 +86,10 @@ const post: BlogPost = {
   wordCount: 1667,
 
   content: `
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Updated November 30, 2026</strong>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Google has since released Gemini 4 (Hydrogen, Neon, and Carbon) and restructured its plans into Google AI Plus/Pro/Ultra, replacing the Gemini 3.1 Pro / Google One AI Premium structure described below. For current plan pricing and which tier includes which model, see our <a href="/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/" style="color:#b45309;font-weight:700;">GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 comparison</a>. This review is kept live for the Workspace-integration and writing-quality analysis, which remains directionally relevant.</p>
+</div>
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <h2>Is Gemini Better Than ChatGPT for Writing in 2026?</h2>
 <p>For most writing tasks, ChatGPT (GPT-5.5) still produces more consistently polished prose than Gemini 3.1 Pro. Gemini pulls ahead specifically for anyone who writes inside Google Docs and Gmail, or needs research baked directly into the output. Neither model wins every category outright — the right pick depends on which ecosystem the rest of your work already lives in.</p>

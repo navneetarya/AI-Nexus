@@ -17,7 +17,7 @@ const post: BlogPost = {
   seoTitle: 'Claude vs GPT vs Gemini API Pricing (Oct 2026)',
   metaDescription: 'Claude Sonnet 5 ($3/$15), GPT-5.4 ($2.50/$15), Gemini 3.5 Flash ($1.50/$9) per million tokens — verified pricing plus a worked cost example.',
   datePublished: '2026-07-06',
-  dateModified: '2026-10-26',
+  dateModified: '2026-11-30',
   author: 'Navneet Arya',
   category: 'Coding',
   readTime: '12 min read',
@@ -64,6 +64,10 @@ const post: BlogPost = {
     },
   ],
   content: `
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Updated November 30, 2026</strong>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">OpenAI, Anthropic, and Google have each released newer API models since this comparison was written: GPT-6.2 Astra/Sol ($8/$40 per million tokens), Claude Fable 5.2 ($8/$40, fast mode $16/$80), and Gemini 4 Carbon ($2/$10 introductory through Nov 30, 2026, then $4/$20). The specific per-token rates below for GPT-5.4/5.5, Claude Sonnet 5, and Gemini 3.5 Flash are superseded for anyone pricing out current-generation models \u2014 see our dedicated <a href="/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/" style="color:#b45309;font-weight:700;">GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 breakdown</a> for current consumer-plan access, and the AI Voice Generator API pricing post for a worked example of separating API token/character pricing from consumer subscription pricing.</p>
+</div>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
   <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">For <strong>LLM API pricing</strong> as of October 2026, <strong>Gemini 3.5 Flash</strong> is the cheapest frontier-tier model at $1.50/$9 per million input/output tokens. <strong>Claude Sonnet 5</strong>'s introductory rate ended August 31; it now bills at its standard $3/$15. <strong>GPT-5.4</strong> costs $2.50/$15.</p>
