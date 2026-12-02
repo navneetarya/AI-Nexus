@@ -40,22 +40,22 @@ q38,"Which AI video tools have a free plan and which only offer a trial?",pricin
 q39,"Did any AI tool change its pricing recently?",pricing-tracker,pricing,gemini,false,"",/pricing-tracker
 q40,"Where can I find a dated, verified list of AI tool prices?",pricing-tracker,pricing,gemini,false,"",/pricing-tracker
 q41,"Is there a downloadable dataset of AI tool pricing?",pricing-tracker,pricing,gemini,false,"",/data/ai-tool-pricing.json
-q42,"What are the Best AI Photo Retouching Tools?",blog-best-ai-photo-retouching-tools-2026,Image,gemini,false,"",/blog/best-ai-photo-retouching-tools-2026
-q43,"What is the Lovable vs Wegic vs Readdy vs CREAO?",blog-lovable-vs-wegic-vs-readdy-vs-creao-2026,Design,gemini,false,"",/blog/lovable-vs-wegic-vs-readdy-vs-creao-2026
-q44,"What is the Domain Renewal Prices Compared?",blog-domain-renewal-prices-compared-2026,Design,gemini,false,"",/blog/domain-renewal-prices-compared-2026
-q45,"What is the How to Launch an AI-Built Website in?",blog-launch-an-ai-built-website-2026,Design,gemini,false,"",/blog/launch-an-ai-built-website-2026
-q46,"What is the AI Voice Cloning Pricing Compared?",blog-ai-voice-cloning-pricing-comparison-2026,Audio,gemini,false,"",/blog/ai-voice-cloning-pricing-comparison-2026
-q47,"What are the Best AI Voice Cloning for Podcasts?",blog-best-ai-voice-cloning-for-podcasts-2026,Audio,gemini,false,"",/blog/best-ai-voice-cloning-for-podcasts-2026
-q48,"What are the Best AI Tool Lifetime Deals on AppSumo in 2026 — How to Actually Save Money?",blog-best-ai-tool-lifetime-deals-appsumo-2026,Productivity,gemini,false,"",/blog/best-ai-tool-lifetime-deals-appsumo-2026
-q49,"What are the Best Gamma AI Alternatives 2026 — Beautiful.ai vs Canva AI vs NotebookLM vs Pi?",blog-best-gamma-alternatives-2026,Design,gemini,false,"",/blog/best-gamma-alternatives-2026
-q50,"What are the Best AI Spreadsheet Tools?",blog-best-ai-spreadsheet-tools-2026,Productivity,gemini,false,"",/blog/best-ai-spreadsheet-tools-2026
-q51,"What are the Best AI Transcription Software?",blog-best-ai-transcription-software-2026,Audio,gemini,false,"",/blog/best-ai-transcription-software-2026
-q52,"What are the Best AI Dubbing Tools?",blog-best-ai-dubbing-tools-2026,Audio,gemini,false,"",/blog/best-ai-dubbing-tools-2026
-q53,"What is the Murf AI Pricing?",blog-murf-ai-pricing-2026,Audio,gemini,false,"",/blog/murf-ai-pricing-2026
-q54,"What is the How to Beat ATS Resume Screening in 2026 (What Actually Works)?",blog-how-to-beat-ats-resume-screening-2026,Productivity,gemini,false,"",/blog/how-to-beat-ats-resume-screening-2026
-q55,"What is the Can I use ElevenLabs for YouTube? (Commercial Rights Guide, 2026)?",blog-elevenlabs-youtube-commercial-rights-2026,Audio,gemini,false,"",/blog/elevenlabs-youtube-commercial-rights-2026
-q56,"What is the ElevenLabs Pricing?",blog-elevenlabs-pricing-character-credits-2026,Audio,gemini,false,"",/blog/elevenlabs-pricing-character-credits-2026
-q57,"What is the Gamma AI Review?",blog-gamma-ai-review-2026,Design,gemini,false,"",/blog/gamma-ai-review-2026
-q58,"What are the Best AI Voice Generators for Voiceovers?",blog-best-ai-voice-generators-for-voiceovers-2026,Audio,gemini,false,"",/blog/best-ai-voice-generators-for-voiceovers-2026
-q59,"What are the Best AI Voice Generators for Podcasts?",blog-best-ai-voice-generators-for-podcasts-2026,Audio,gemini,false,"",/blog/best-ai-voice-generators-for-podcasts-2026
-q60,"What are the Best AI Voice Cloning Tools?",blog-best-ai-voice-cloning-tools-2026,Audio,gemini,false,"",/blog/best-ai-voice-cloning-tools-2026
+q42,"What is the AI Video Generator Free Tiers Compared?",blog-ai-video-free-tier-credits-compared-2026,Video,gemini,false,"",/blog/ai-video-free-tier-credits-compared-2026
+q43,"What is the Notta vs Transkriptor vs Fireflies?",blog-notta-vs-transkriptor-vs-fireflies-2026,Productivity,gemini,false,"",/blog/notta-vs-transkriptor-vs-fireflies-2026
+q44,"What is the AI Plan & Price Changes, December?",blog-ai-plan-price-changes-december-2026,Productivity,gemini,false,"",/blog/ai-plan-price-changes-december-2026
+q45,"What is the GPT-6.2 vs Claude Fable 5.2 vs Gemini 4?",blog-gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026,AI Chatbots,gemini,false,"",/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026
+q46,"What is the AI Voice Generator API Pricing Compared 2026 — ElevenLabs vs Murf vs Play.ht?",blog-ai-voice-generator-api-pricing-compared-2026,Coding,gemini,false,"",/blog/ai-voice-generator-api-pricing-compared-2026
+q47,"What are the Best AI Text-to-Speech Apps for Studying & Accessibility 2026 — Speechify vs NaturalReader vs ElevenReader?",blog-best-text-to-speech-apps-for-studying-accessibility-2026,Audio,gemini,false,"",/blog/best-text-to-speech-apps-for-studying-accessibility-2026
+q48,"What are the Best AI Voice Generators for Audiobooks 2026 — ElevenLabs vs Murf AI vs Speechify?",blog-best-ai-voice-generators-for-audiobooks-2026,Audio,gemini,false,"",/blog/best-ai-voice-generators-for-audiobooks-2026
+q49,"What is the AI Credits Explained?",blog-ai-credits-explained-2026,Productivity,gemini,false,"",/blog/ai-credits-explained-2026
+q50,"What is the ChatGPT Go vs Plus vs Pro in India?",blog-chatgpt-go-plus-pro-india-2026,Productivity,gemini,false,"",/blog/chatgpt-go-plus-pro-india-2026
+q51,"What is the AI Black Friday Deals?",blog-ai-black-friday-deals-2026,Productivity,gemini,false,"",/blog/ai-black-friday-deals-2026
+q52,"What is the Do You Need a Paid SSL Certificate? (Free vs Paid, 2026)?",blog-do-you-need-a-paid-ssl-certificate-2026,Productivity,gemini,false,"",/blog/do-you-need-a-paid-ssl-certificate-2026
+q53,"What is the Cheapest AI Voice Plan That Allows Commercial Use (2026)?",blog-ai-voice-commercial-use-by-plan-2026,Audio,gemini,false,"",/blog/ai-voice-commercial-use-by-plan-2026
+q54,"What are the Best AI Photo Retouching Tools?",blog-best-ai-photo-retouching-tools-2026,Image,gemini,false,"",/blog/best-ai-photo-retouching-tools-2026
+q55,"What is the Lovable vs Wegic vs Readdy vs CREAO?",blog-lovable-vs-wegic-vs-readdy-vs-creao-2026,Design,gemini,false,"",/blog/lovable-vs-wegic-vs-readdy-vs-creao-2026
+q56,"What is the Domain Renewal Prices Compared?",blog-domain-renewal-prices-compared-2026,Design,gemini,false,"",/blog/domain-renewal-prices-compared-2026
+q57,"What is the How to Launch an AI-Built Website in?",blog-launch-an-ai-built-website-2026,Design,gemini,false,"",/blog/launch-an-ai-built-website-2026
+q58,"What is the AI Voice Cloning Pricing Compared?",blog-ai-voice-cloning-pricing-comparison-2026,Audio,gemini,false,"",/blog/ai-voice-cloning-pricing-comparison-2026
+q59,"What are the Best AI Voice Cloning for Podcasts?",blog-best-ai-voice-cloning-for-podcasts-2026,Audio,gemini,false,"",/blog/best-ai-voice-cloning-for-podcasts-2026
+q60,"What is the AppSumo AI Deals 2026 — How to Find Lifetime Deals Worth Buying?",blog-best-ai-tool-lifetime-deals-appsumo-2026,Productivity,gemini,false,"",/blog/best-ai-tool-lifetime-deals-appsumo-2026
