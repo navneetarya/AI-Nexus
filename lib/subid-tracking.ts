@@ -138,7 +138,16 @@ export function getSubIdParam(url: string): string {
  *  `https://gamma.app?via=ainexus&sid=...`, while
  *  `https://invideo.sjv.io/k42zM3` becomes
  *  `https://invideo.sjv.io/k42zM3?subId1=...`). */
+// Hosts whose programs do not document a Sub ID parameter. Appending `sid` there is unverified, so the
+// link is left exactly as issued. WebTwizz (direct program, `?atp=` code): re-check in the partner
+// dashboard, and remove it from this list only once a sub-ID parameter is confirmed.
+const NO_SUBID_HOSTS = ['webtwizz.com'];
+
 export function appendSubId(url: string, clientId: string): string {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (NO_SUBID_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) return url;
+  } catch { /* fall through to the default behaviour */ }
   const param = getSubIdParam(url);
   // Idempotent: the click handler rewrites the anchor's href in place, so a second click on the
   // same link used to append the Sub ID twice. If it is already there, leave the URL alone.
@@ -158,7 +167,7 @@ export type LinkType = 'affiliate' | 'plain';
 /** Query params that mark a link as a referral/affiliate link. Best-effort heuristic. */
 const AFFILIATE_QUERY_PARAMS = [
   'via', 'ref', 'pc', 'fpr', 'aff', 'affid', 'aff_id', 'affiliate', 'affiliateid',
-  'referral', 'referrer', 'utm_source',
+  'referral', 'referrer', 'utm_source', 'atp',
 ];
 
 /**

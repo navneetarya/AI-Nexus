@@ -1,13 +1,13 @@
 # AI Nexus — Full Content Export
 # https://ainexustools.online
-# Generated: 2026-11-30
+# Generated: 2026-12-04
 # Author: Navneet Arya
 # Purpose: Machine-readable flat-text for AI crawler ingestion (llms-full.txt standard)
 # All tool reviews are independently researched. Affiliate links disclosed on every page.
 
 ---
 
-# SECTION: TOOL REVIEWS (68 tools)
+# SECTION: TOOL REVIEWS (69 tools)
 
 ---
 ## TOOL REVIEW: Grammarly
@@ -1100,6 +1100,27 @@ Free: $0, 250 credits/month. Starter: $25/month ($15/month on yearly billing), 2
 
 ### Reviewer's Honest Take
 Generation, a visual editor, hosting, forms and a lead-capture agent come under one plan. Documentation lists 25 credits per generation or edit, so the free 250 credits cover about 10 actions. No independent review base was found, so this rests on the vendor's own pages.
+
+---
+## TOOL REVIEW: WebTwizz
+**Rating:** 3.8/5 | **Category:** AI App Builder | **Coverage:** research-based
+**URL:** https://ainexustools.online/tools/webtwizz
+**Reviewed by:** Navneet Arya | ainexustools.online
+
+### Is WebTwizz Worth It? — Quick Verdict
+A sensible option for a small business that needs a site with booking, sign-ins or payments from the first prompt, and wants to edit by clicking. Spend the free credits on one real page, watch how fast they go, then price Standard against your expected traffic. Choose Lovable if you prefer a chat-first workflow, or a simpler builder if you only need pages.
+
+### Who Should Use WebTwizz
+Small business owners, founders and agencies who want a site that does things from the first prompt, such as taking bookings or payments, rather than only showing pages. It also suits anyone who wants to edit by clicking instead of writing prompts, and who may want a phone app on the same backend later.
+
+### Who Should NOT Use WebTwizz
+Anyone who needs to import an existing project, take payments through a processor other than Stripe, or keep a fixed monthly cost. Credits and metered usage make spend variable. Also skip it if you only need a simple brochure site, where a simpler builder is enough.
+
+### WebTwizz Pricing 2026
+Starter: free, 100 credits to start then 10 a day up to 50 a month. Standard: $25/month ($21/month yearly), 1,500 credits, custom domain, code export. Pro: $50/month ($42/month yearly), 4,500 credits. Verify on webtwizz.com/pricing.
+
+### Reviewer's Honest Take
+Booking, sign-ins, a database and Stripe payments come from the first prompt, with a visual editor on top. Paid plans draw traffic and database overage from credits. No independent review base was found, so this rests on the vendor's own documentation.
 
 ---
 ## TOOL REVIEW: GitMind

@@ -17,6 +17,8 @@
 // ── 2026-10-14 revision ── Linked Lovable (AFFILIATE_LINKS['lovable']) and CREAO (AFFILIATE_LINKS['creao-ai']) in the Wegic section,
 //   and added internal links to the new /tools/readdy/ and /tools/wordtosite/ pages.
 
+// ── 2026-12-04 revision ── Added WebTwizz (AFFILIATE_LINKS['webtwizz']) as section 10, a pricing bullet and a verdict line.
+
 import { BlogPost } from './types';
 import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 import { getLaunchKitHtml } from '../lib/launch-kit';
@@ -191,6 +193,16 @@ const post: BlogPost = {
   <a href="${AFFILIATE_LINKS['alf-website-studio']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Alf Website Studio →</a>
 </div>
 
+<h3>10. WebTwizz: AI builder for sites that take bookings and payments</h3>
+<p><a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">WebTwizz</a> sits between a website builder and an app builder. From one prompt it generates a site with sign-ins, a database and Stripe payments. You then change it by clicking on the page, and paid plans add a code editor, code export and GitHub sync.</p>
+<p>That makes it a fit for a salon, tutor or studio that needs online booking, not just a brochure page. The same project can also become an iPhone and Android app, with store builds on paid plans.</p>
+<p>The free Starter plan gives 100 credits, then 10 a day up to 50 a month, with one site on a webtwizz.app address. Standard is $25 a month, or $21 billed yearly, and adds a custom domain and code export. Pro is $50 a month, or $42 billed yearly.</p>
+<p>Budget by usage, because on paid plans traffic and database use past the plan allowance are paid from credits. Payments run through your own Stripe account. WebTwizz also says it cannot import an existing project, and we found no independent review base, so treat the feature list as the vendor's own description.</p>
+<p>Readers can use code AINEXUS20 for 20% off the first three months, or the first year on a yearly plan. See the <a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">full WebTwizz review</a> for the credit limits.</p>
+<div style="text-align:center;margin:20px 0">
+  <a href="${AFFILIATE_LINKS['webtwizz']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try WebTwizz Free →</a>
+</div>
+
 <h3>A simple, non-AI alternative: SITE123</h3>
 <p>Not everyone needs AI generation. <a href="/tools/site123/" style="color:var(--a1);font-weight:600;">SITE123</a> is a plain drag-and-drop website builder that suits a first personal or small-business site. You pick a layout, add your content, and publish.</p>
 <p>The free plan runs on a SITE123 subdomain with 250MB of storage and bandwidth. Premium is $5.80/month (checked on SITE123's own pricing page) and includes a domain free for the first year, 3GB storage and bandwidth, and removal of the SITE123 tag. All premium plans carry a 14-day money-back guarantee.</p>
@@ -245,6 +257,7 @@ const post: BlogPost = {
   <li><strong>Durable:</strong> $0 Free (no domain) → $22/month Launch → up to $85/month for higher tiers</li>
   <li><strong>Hostinger:</strong> ~$2.99/month promo → renews ~$10.99/month</li>
   <li><strong>10Web:</strong> $10/month single site → $24-60/month agency plans</li>
+  <li><strong>WebTwizz:</strong> $0 Starter → $25/month Standard ($21 billed yearly) → $50/month Pro ($42 billed yearly)</li>
 </ul>
 <p>None of these prices include a <a href="${AFFILIATE_LINKS['spaceship']}" target="_blank" rel="sponsored nofollow noopener noreferrer">custom domain</a> or a matching <a href="${AFFILIATE_LINKS['spaceship-email']}" target="_blank" rel="sponsored nofollow noopener noreferrer">business email</a> address if you don't already have one — those are usually a separate purchase from a registrar like Spaceship, worth budgeting for alongside whichever builder you pick.</p>
 
@@ -267,6 +280,7 @@ const post: BlogPost = {
   <li><strong>Choose Hostinger</strong> if budget is the deciding factor, and calendar-remind yourself before the promo period ends.</li>
   <li><strong>Choose 10Web</strong> if WordPress compatibility is a hard requirement, not a nice-to-have.</li>
   <li><strong>Choose Wegic</strong> if you'd rather describe your site in a chat than touch an editor at all, and don't need e-commerce or pixel-level control.</li>
+  <li><strong>Choose WebTwizz</strong> if the site needs booking, sign-ins or payments from day one and you want to edit by clicking. Check credit use on the free plan before you commit.</li>
   <li><strong>Choose SITE123</strong> if you don't need AI at all and just want a simple drag-and-drop site with a free first-year domain on paid plans.</li>
 </ol>
 <p>Editorial verdict based on every pricing page directly: Wix earns "best overall" honestly. But Hostinger's renewal jump from under $3 to nearly $11 a month is the one trap in this category that a headline price alone won't warn you about.</p>

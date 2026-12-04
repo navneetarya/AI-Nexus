@@ -67,6 +67,13 @@ const PATTERNS = [
     re: /https?:\/\/(?:try\.elevenlabs\.io|get\.murf\.ai)\/[a-z0-9]{10,}[^\s'"`)<]*/gi,
   },
   {
+    // Dec 2026: WebTwizz is a direct program (partners.webtwizz.com) whose links carry ?atp=<code>.
+    // The link lives only in constants.ts; plain webtwizz.com URLs without atp are fine.
+    name: 'WebTwizz affiliate link (?atp=)',
+    blocking: true,
+    re: /https?:\/\/(?:www\.)?webtwizz\.com\/[^\s'"`)<]*[?&]atp=[^\s'"`)<]*/gi,
+  },
+  {
     name: 'referral query param (?via=)',
     blocking: false,
     re: /https?:\/\/[^\s'"`)<]*[?&]via=[^\s'"`)<]*/gi,

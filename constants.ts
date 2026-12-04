@@ -2914,6 +2914,44 @@ export const TOOLS: Tool[] = [
     ],
     reviewType: 'research-based',
   },
+  {
+    id: 'c10', slug: 'webtwizz',
+    name: 'WebTwizz', tagline: 'AI app builder for sites that take bookings and payments, with a visual editor and optional phone apps',
+    description: 'WebTwizz is an AI app builder. You describe a site or app, and it generates the pages with a built-in database, sign-ins and payments through your own Stripe account. You then refine it by clicking on the page, in a code editor or with the AI. Paid plans add a custom domain, code export and GitHub sync, and the same project can become a native iPhone and Android app.',
+    category: Category.CODING, affiliateLink: 'https://webtwizz.com/?atp=luFsMx&utm_source=webtwizz&utm_medium=affiliate', // direct program (partners.webtwizz.com): 30% of each payment for 12 months, 90-day cookie. Reader code AINEXUS20. Not Impact or PartnerStack, so no sub-ID is appended (lib/subid-tracking.ts).
+    iconName: 'Layout', color: '#0ea5e9', accentColor: '#0284c7',
+    userBadge: 'Free plan ✓', pricing: 'Free (100 credits to start) + from $21/month billed yearly', bestFor: 'Small businesses and founders who want a site with booking, sign-ins and payments, and may want a phone app later',
+    ctaText: 'Try WebTwizz Free',
+    features: ['AI generation of sites and web apps from a plain-language prompt', 'Visual editor for text, styles and layout, alongside the AI and a code editor', 'Built-in database, sign-ins, file uploads and scheduled jobs (WebTwizz Cloud)', 'Payments through your own Stripe account', 'Native iPhone and Android app in the same project, with store builds on paid plans', 'Custom domain, code export and GitHub sync on Standard and Pro'],
+    pros: [
+      'Booking, sign-ins, a database and Stripe payments come from the first prompt instead of being separate add-ons',
+      'A visual editor lets you change spacing, colours and copy by clicking, and WebTwizz says hand edits in it use no credits',
+      'The same project can become an iPhone and Android app, with install links and store builds on paid plans',
+      'Standard and Pro include code export and GitHub sync, which gives you an exit path',
+      'The free plan needs no card, and every plan allows unlimited team members',
+    ],
+    cons: [
+      'Credits are metered: on paid plans, traffic and database use past the plan allowance are paid from credits, so monthly spend can vary',
+      'The free plan is small (100 credits to start, then 10 a day up to 50 a month), shows a WebTwizz badge and has no custom domain',
+      'Only Stripe is documented for payments; WebTwizz\'s own Lovable comparison says Lovable added Razorpay and PayPal connectors, which matters for India-based sellers',
+      'WebTwizz says it cannot import an existing project',
+      'We found no independent review base, so most feature claims come from the vendor',
+    ],
+    notForYou: 'Anyone who needs to import an existing project, take payments through a processor other than Stripe, or keep a fixed monthly cost: credits and metered usage make spend variable. Also skip it if you only need a simple brochure site, where a simpler builder is enough.',
+    lastTestedISO: '2026-12-04',
+    researchSources: {
+      lastVerified: '2026-12-04',
+    },
+    pricingBreakdown: [
+      { tier: 'Starter', price: 'Free', highlight: '100 credits to start, then 10 a day up to 50 a month · 1 site on a webtwizz.app address · WebTwizz badge · no custom domain · 2 databases' },
+      { tier: 'Standard', price: '$25/month ($21/month billed yearly, $250/year)', highlight: '1,500 credits a month (a 3,000-credit option is available) · custom domain · unlimited sites · no badge · code editor, code export and GitHub sync · 10 databases' },
+      { tier: 'Pro', price: '$50/month ($42/month billed yearly, $500/year)', highlight: '4,500 credits a month (up to 9,000) · 30 databases · 500 GB of traffic · priority support' },
+    ],
+    updateLog: [
+      { date: 'December 2026', note: 'Page created from WebTwizz\'s pricing page, affiliate terms and comparison pages, checked on 4 December 2026. No first-hand testing is claimed. Some third-party listings still show 30 free daily credits, which is out of date.' },
+    ],
+    reviewType: 'research-based',
+  },
   // GitMind — added Oct 2026, mirrors the matching entry in scripts/prerender.mjs TOOLS.
   {
     id: 'p15', slug: 'gitmind',
@@ -4236,6 +4274,13 @@ Object.assign(TOOL_FAQS, {
     { q: 'Does Readdy include hosting?', a: 'Paid plans include publishing with hosting and custom domain support, with a limited number of live sites per plan. Extra live sites on Starter and Pro cost $10 a month each.' },
     { q: 'Readdy or Lovable?', a: 'Choose Readdy for a website with a visual editor, forms and lead capture. Choose Lovable when the project needs user accounts or a database. See our four-way comparison with Wegic and CREAO for the credit limits side by side.' },
   ],
+  webtwizz: [
+    { q: 'Is WebTwizz free?', a: 'Yes, there is a free Starter plan with no card needed. It gives 100 credits to start, then 10 a day up to 50 a month, and publishes one site on a webtwizz.app address with a WebTwizz badge. A custom domain, unlimited sites and code export need Standard at $25 a month, or $21 a month billed yearly.' },
+    { q: 'How much does WebTwizz cost?', a: 'Standard is $25 a month, or $21 a month billed yearly, with 1,500 credits a month. Pro is $50 a month, or $42 a month billed yearly, with 4,500 credits. WebTwizz\'s comparison page also lists a 9,000-credit option at $100 a month. Credits drive the real cost, because on paid plans traffic and database use past the plan allowance are paid from credits.' },
+    { q: 'What can WebTwizz build?', a: 'Websites and web apps with a built-in database, sign-ins, file uploads and payments through your own Stripe account. It can also build a native iPhone and Android app in the same project. WebTwizz says it only builds new projects and does not import existing ones.' },
+    { q: 'Is there a WebTwizz discount code?', a: 'Yes. Use code AINEXUS20 at checkout for 20% off your first three months, or your first year on a yearly plan, according to WebTwizz\'s partner terms. AI Nexus earns a commission if you subscribe through our link.' },
+    { q: 'WebTwizz or Lovable?', a: 'Both generate apps from prompts with a database, sign-ins and Stripe payments. WebTwizz adds a visual editor and native phone apps. According to WebTwizz\'s own comparison, Lovable is more chat-first, lists more payment connectors and offers two-way Git sync on its free plan. Choose WebTwizz for click-to-edit design or a phone app, and Lovable for a chat-first workflow.' },
+  ],
   gitmind: [
     { q: 'Is GitMind free?', a: 'Yes. The free Basic plan allows up to 10 mind maps or whiteboards with no watermark and regular-format export. Paid plans lift the map limit and add HD export and priority support.' },
     { q: 'How much does GitMind cost?', a: 'Monthly billing is $9 a month and annual billing is $4.08 a month, billed annually, according to GitMind\'s pricing page. GitMind says no lifetime plan is offered. Confirm current prices at checkout.' },
@@ -4267,6 +4312,7 @@ Object.assign(TOOL_FAQS, {
 });
 Object.assign(TOOL_KEYWORDS, {
   readdy: ['readdy review', 'readdy pricing', 'readdy free plan', 'readdy ai website builder', 'readdy alternatives', 'no-code ai website builder'],
+  webtwizz: ['webtwizz review', 'webtwizz pricing', 'webtwizz discount code', 'webtwizz vs lovable', 'webtwizz alternatives', 'ai app builder with stripe payments'],
   gitmind: ['gitmind review', 'gitmind pricing', 'gitmind free plan', 'gitmind ai mind map', 'gitmind alternatives', 'ai mind map generator'],
   retouch4me: ['retouch4me review', 'retouch4me pricing', 'retouch4me plugins', 'retouch4me free', 'ai skin retouching photoshop', 'retouch4me alternatives'],
   wordtosite: ['wordtosite review', 'wordtosite pricing', 'wordtosite free plan', 'ai wordpress site builder', 'wordtosite alternatives', 'ai website builder for agencies'],

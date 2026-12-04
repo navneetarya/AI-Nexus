@@ -70,7 +70,7 @@ AFFILIATE_LINK_RE = re.compile(r"affiliateLink:\s*'([^']+)'")
 
 # URL patterns that indicate a genuine, commission-tracked affiliate link.
 TRACKING_MARKERS = [
-    r"[?&](via|ref|fpr|pc)=",   # query-param tracking codes
+    r"[?&](via|ref|fpr|pc|atp)=",   # query-param tracking codes (atp = WebTwizz)
     r"/refer/",                  # path-based referral codes
     # impact.com tracking domains. Keep in sync with the blocking pattern in
     # scripts/check-affiliate-links.mjs (sjv.io, pxf.io, ojrq.net, 7eer.net, evyy.net,
