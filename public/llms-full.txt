@@ -1886,7 +1886,7 @@ Relevance AI, Lindy, and Gumloop all build AI agents, but they solve different p
 MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Cursor, Windsurf, VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest…
 
 ---
-# SECTION: PRICING TRACKER (14 tools, snapshot 2026-11-26)
+# SECTION: PRICING TRACKER (14 tools, snapshot 2026-11-30)
 Page: https://ainexustools.online/pricing-tracker/
 Data: https://ainexustools.online/data/ai-tool-pricing.json
 Each price was checked against the vendor's own pricing page on the date shown. A missing value means "not verified", not "does not exist".
