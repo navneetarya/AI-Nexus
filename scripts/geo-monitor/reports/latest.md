@@ -1,10 +1,10 @@
-# AI Nexus GEO Report — 2026-11-15
+# AI Nexus GEO Report — 2026-12-02
 
 ## Technical GEO score: 93/100
 
 - Site-wide (robots.txt / sitemap / llms.txt): **79/100**
-- Sampled pages average (15 pages checked): **95/100**
-- Sitemap URL count: 247
+- Sampled pages average (15 pages checked): **94/100**
+- Sitemap URL count: 259
 
 ### Top technical issues to fix
 
@@ -75,25 +75,25 @@ Tested against: **gemini**
 | Did any AI tool change its pricing recently? | — | 0/1 | — | `/pricing-tracker` | Very High |
 | Where can I find a dated, verified list of AI tool prices? | — | 0/1 | — | `/pricing-tracker` | Very High |
 | Is there a downloadable dataset of AI tool pricing? | — | 0/1 | — | `/data/ai-tool-pricing.json` | Very High |
+| What is the AI Video Generator Free Tiers Compared? | — | 0/1 | — | `/blog/ai-video-free-tier-credits-compared-2026` | Very High |
+| What is the Notta vs Transkriptor vs Fireflies? | — | 0/1 | — | `/blog/notta-vs-transkriptor-vs-fireflies-2026` | Very High |
+| What is the AI Plan & Price Changes, December? | — | 0/1 | — | `/blog/ai-plan-price-changes-december-2026` | Very High |
+| What is the GPT-6.2 vs Claude Fable 5.2 vs Gemini 4? | — | 0/1 | — | `/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026` | Very High |
+| What is the AI Voice Generator API Pricing Compared 2026 — ElevenLabs vs Murf vs Play.ht? | — | 0/1 | — | `/blog/ai-voice-generator-api-pricing-compared-2026` | Very High |
+| What are the Best AI Text-to-Speech Apps for Studying & Accessibility 2026 — Speechify vs NaturalReader vs ElevenReader? | — | 0/1 | — | `/blog/best-text-to-speech-apps-for-studying-accessibility-2026` | Very High |
+| What are the Best AI Voice Generators for Audiobooks 2026 — ElevenLabs vs Murf AI vs Speechify? | — | 0/1 | — | `/blog/best-ai-voice-generators-for-audiobooks-2026` | Very High |
+| What is the AI Credits Explained? | — | 0/1 | — | `/blog/ai-credits-explained-2026` | Very High |
+| What is the ChatGPT Go vs Plus vs Pro in India? | — | 0/1 | — | `/blog/chatgpt-go-plus-pro-india-2026` | Very High |
+| What is the AI Black Friday Deals? | — | 0/1 | — | `/blog/ai-black-friday-deals-2026` | Very High |
+| What is the Do You Need a Paid SSL Certificate? (Free vs Paid, 2026)? | — | 0/1 | — | `/blog/do-you-need-a-paid-ssl-certificate-2026` | Very High |
+| What is the Cheapest AI Voice Plan That Allows Commercial Use (2026)? | — | 0/1 | — | `/blog/ai-voice-commercial-use-by-plan-2026` | Very High |
 | What are the Best AI Photo Retouching Tools? | — | 0/1 | — | `/blog/best-ai-photo-retouching-tools-2026` | Very High |
 | What is the Lovable vs Wegic vs Readdy vs CREAO? | — | 0/1 | — | `/blog/lovable-vs-wegic-vs-readdy-vs-creao-2026` | Very High |
 | What is the Domain Renewal Prices Compared? | — | 0/1 | — | `/blog/domain-renewal-prices-compared-2026` | Very High |
 | What is the How to Launch an AI-Built Website in? | — | 0/1 | — | `/blog/launch-an-ai-built-website-2026` | Very High |
 | What is the AI Voice Cloning Pricing Compared? | — | 0/1 | — | `/blog/ai-voice-cloning-pricing-comparison-2026` | Very High |
 | What are the Best AI Voice Cloning for Podcasts? | — | 0/1 | — | `/blog/best-ai-voice-cloning-for-podcasts-2026` | Very High |
-| What are the Best AI Tool Lifetime Deals on AppSumo in 2026 — How to Actually Save Money? | — | 0/1 | — | `/blog/best-ai-tool-lifetime-deals-appsumo-2026` | Very High |
-| What are the Best Gamma AI Alternatives 2026 — Beautiful.ai vs Canva AI vs NotebookLM vs Pi? | — | 0/1 | — | `/blog/best-gamma-alternatives-2026` | Very High |
-| What are the Best AI Spreadsheet Tools? | — | 0/1 | — | `/blog/best-ai-spreadsheet-tools-2026` | Very High |
-| What are the Best AI Transcription Software? | — | 0/1 | — | `/blog/best-ai-transcription-software-2026` | Very High |
-| What are the Best AI Dubbing Tools? | — | 0/1 | — | `/blog/best-ai-dubbing-tools-2026` | Very High |
-| What is the Murf AI Pricing? | — | 0/1 | — | `/blog/murf-ai-pricing-2026` | Very High |
-| What is the How to Beat ATS Resume Screening in 2026 (What Actually Works)? | — | 0/1 | — | `/blog/how-to-beat-ats-resume-screening-2026` | Very High |
-| What is the Can I use ElevenLabs for YouTube? (Commercial Rights Guide, 2026)? | — | 0/1 | — | `/blog/elevenlabs-youtube-commercial-rights-2026` | Very High |
-| What is the ElevenLabs Pricing? | — | 0/1 | — | `/blog/elevenlabs-pricing-character-credits-2026` | Very High |
-| What is the Gamma AI Review? | — | 0/1 | — | `/blog/gamma-ai-review-2026` | Very High |
-| What are the Best AI Voice Generators for Voiceovers? | — | 0/1 | — | `/blog/best-ai-voice-generators-for-voiceovers-2026` | Very High |
-| What are the Best AI Voice Generators for Podcasts? | — | 0/1 | — | `/blog/best-ai-voice-generators-for-podcasts-2026` | Very High |
-| What are the Best AI Voice Cloning Tools? | — | 0/1 | — | `/blog/best-ai-voice-cloning-tools-2026` | Very High |
+| What is the AppSumo AI Deals 2026 — How to Find Lifetime Deals Worth Buying? | — | 0/1 | — | `/blog/best-ai-tool-lifetime-deals-appsumo-2026` | Very High |
 
 ## Recommended next actions
 
