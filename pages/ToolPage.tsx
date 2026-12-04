@@ -1796,6 +1796,8 @@ const TOOL_COMPARE_MAP: Record<string, string[]> = {
   'creao-ai':    ['creao-ai-vs-flowith'],
   flowith:       ['creao-ai-vs-flowith'],
   wegic:         ['wegic-vs-alf-website-studio'],
+  webtwizz:      ['webtwizz-vs-lovable'],
+  lovable:       ['webtwizz-vs-lovable'],
   'alf-website-studio': ['wegic-vs-alf-website-studio'],
   fireflies:     ['fireflies-vs-transkriptor'],
   transkriptor:  ['fireflies-vs-transkriptor', 'notta-vs-transkriptor'],

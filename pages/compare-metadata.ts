@@ -55,6 +55,15 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
     "winnerName": "Wegic"
   },
   {
+    "slug": "webtwizz-vs-lovable",
+    "title": "WebTwizz vs Lovable (2026): Which AI App Builder Fits a Small Business?",
+    "seoTitle": "WebTwizz vs Lovable 2026: Pricing & Features Compared",
+    "metaDescription": "WebTwizz vs Lovable compared for 2026: pricing, credits, visual editing, phone apps, payments and code access. Which AI app builder fits a small business?",
+    "keyword": "webtwizz vs lovable",
+    "publishDate": "December 2026",
+    "winnerName": "WebTwizz"
+  },
+  {
     "slug": "rytr-vs-writesonic",
     "title": "Rytr vs Writesonic (2026): Which AI Writing Tool Is Actually Worth It?",
     "seoTitle": "Rytr vs Writesonic (2026): Pick the Right One",

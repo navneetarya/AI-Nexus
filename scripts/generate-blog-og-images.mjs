@@ -119,7 +119,25 @@ function wrapText(text, maxChars = 36) {
 }
 
 // ── Determine category label ──────────────────────────────────────────────────
+// Dec 2026: the keyword guesser below mislabels posts whose titles contain words like "credits" or
+// "deals". Add a slug here to pin its pill label instead of editing the keyword rules.
+const LABEL_OVERRIDES = {
+  'ai-credits-explained-2026': 'AI Pricing',
+  'ai-plan-price-changes-december-2026': 'AI Pricing',
+  'ai-black-friday-deals-2026': 'AI Deals',
+  'do-you-need-a-paid-ssl-certificate-2026': 'Web Hosting',
+  'ai-video-free-tier-credits-compared-2026': 'AI Video',
+  'ai-voice-generator-api-pricing-compared-2026': 'Audio & Podcast',
+  'best-text-to-speech-apps-for-studying-accessibility-2026': 'Audio & Podcast',
+  'best-ai-voice-generators-for-audiobooks-2026': 'Audio & Podcast',
+  'ai-voice-commercial-use-by-plan-2026': 'Audio & Podcast',
+  'notta-vs-transkriptor-vs-fireflies-2026': 'AI Transcription',
+  'gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026': 'AI Comparison',
+  'chatgpt-go-plus-pro-india-2026': 'AI Tools India',
+};
+
 function categoryLabel(slug, title) {
+  if (LABEL_OVERRIDES[slug]) return LABEL_OVERRIDES[slug];
   const t = (slug + title).toLowerCase();
   if (t.includes('transcription') || t.includes('transkriptor'))              return 'AI Transcription';
   if (t.includes('spreadsheet') || t.includes('excel'))                       return 'Productivity';

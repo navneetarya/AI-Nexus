@@ -2208,6 +2208,103 @@ The simple test: if you can picture ever wanting to move your site to a differen
     ],
   },
 
+  // ── webtwizz-vs-lovable ─────────────────────────────────────────────────────────────
+  // Both tools have dedicated tool pages (constants.ts: 'webtwizz', 'lovable'). Links go through AFFILIATE_LINKS[...].
+  // Figures come from WebTwizz's pricing and comparison pages and from Lovable's pricing page and docs, checked 2026-12-04.
+  // No first-hand testing is claimed. toolSlugs is left unset on purpose: WebTwizz is not in lib/vendor-facts.data.json yet.
+  {
+    slug: 'webtwizz-vs-lovable',
+    title: 'WebTwizz vs Lovable (2026): Which AI App Builder Fits a Small Business?',
+    seoTitle: 'WebTwizz vs Lovable 2026: Pricing & Features Compared',
+    metaDescription: 'WebTwizz vs Lovable compared for 2026: pricing, credits, visual editing, phone apps, payments and code access. Which AI app builder fits a small business?',
+    keyword: 'webtwizz vs lovable',
+    publishDate: 'December 2026',
+    lastUpdated: '2026-12-04',
+    quickAnswer: 'Choose WebTwizz if you want to edit by clicking and may want a phone app later. Choose Lovable if you prefer a chat-first builder with a longer public track record, more payment options and Git sync. Both start free, and the entry paid plan is $25 a month ($21 billed yearly) on each. WebTwizz\'s claims are mostly vendor-sourced.',
+    intro: `WebTwizz and Lovable both turn a prompt into a working app with a database, sign-ins and Stripe payments. The difference is how you steer the result afterwards. WebTwizz adds a visual editor and native phone apps. Lovable is built around chat and has the longer public track record.
+
+This comparison rests on each vendor's pricing page and documentation, checked on 4 December 2026. No first-hand testing is claimed. We found no independent review base for WebTwizz, so its feature claims come from WebTwizz itself. Where a claim about Lovable comes from WebTwizz's own comparison page, we say so.`,
+    sections: [
+      {
+        heading: 'The core difference: click-to-edit and phone apps vs chat-first building',
+        content: `WebTwizz gives you three ways to change a generated site: the AI, a visual editor where you click on the page, and a code editor on paid plans. WebTwizz says edits you make by hand in the visual editor use no credits, which matters when a project collects many small design fixes.
+
+The same WebTwizz project can also become a native iPhone and Android app, with install links and store builds on paid plans. WebTwizz presents click-to-edit design and native apps as its edge over Lovable.
+
+Lovable is chat-first. You describe a change, and credits are spent on the work. Pro adds a Code mode for editing code directly. Check Lovable's current documentation for its own visual-edit and mobile options before you decide, because those features move quickly.`,
+      },
+      {
+        heading: 'WebTwizz: what you get and where it falls short',
+        content: `**What you get:** a prompt-to-app builder with a built-in database, sign-ins, file uploads and payments through your own Stripe account. Standard adds a custom domain, unlimited sites, no WebTwizz badge, code export and GitHub sync.
+
+**Pricing:** Starter is free, with 100 credits to start and then 10 a day, capped at 50 a month. Standard is $25 a month, or $21 billed yearly, with 1,500 credits. Pro is $50 a month, or $42 billed yearly, with 4,500 credits. WebTwizz's comparison page lists a 9,000-credit option at $100 a month.
+
+**Where it falls short:** on paid plans, traffic and database use past the plan allowance are paid from credits, so spend can vary. Only Stripe is documented for payments. WebTwizz says it cannot import an existing project. And there is no independent review base, so the feature list is the vendor's own description.`,
+      },
+      {
+        heading: 'Lovable: what you get and where it falls short',
+        content: `**What you get:** a chat-first app builder. Free, Pro and Business plans include five daily build credits, which reset each day and do not roll over, plus a daily chat allowance. Every plan supports unlimited users, because Lovable charges for credits rather than seats.
+
+**Pricing:** Free is $0. Pro is $25 a month, or $21 billed yearly, with 100 credits, and scales in credit tiers up to 10,000 credits at $2,250 a month. Business is $50 a month, or $42 billed yearly, and adds SSO and restricted projects for the same 100 credits. Pro adds custom domains, badge removal and Code mode.
+
+**Where it falls short:** credits are the cost driver. In Default Mode a message costs credits based on task complexity, and the same credit balance also covers cloud and AI features inside your deployed app. That makes a monthly bill harder to forecast. Note that Lovable's plans and credit rules changed during 2026, so read its pricing page again before you buy.`,
+      },
+      {
+        heading: 'Pricing and credits: why $25 is not the same $25',
+        content: `On paper the entry paid plans match: $25 a month, or $21 billed yearly, on both. The credits are not comparable. WebTwizz's Standard plan lists 1,500 credits, and Lovable's Pro plan lists 100. They are different units with different costs per action, so you cannot compare them one for one.
+
+The practical test is to build the same small page on both free plans and watch how fast the allowance drops. WebTwizz's free plan gives 100 credits to start and then 10 a day. Lovable's free plan gives five daily build credits.
+
+Budget for usage on both. WebTwizz paid plans draw traffic and database overage from credits, and Lovable credits also pay for running your app's cloud and AI features.`,
+      },
+      {
+        heading: 'Payments, code access and track record',
+        content: `**Payments:** WebTwizz documents Stripe only. According to WebTwizz's own comparison page, Lovable supports Stripe and Paddle on Pro and above, and added more connectors, including Razorpay and PayPal, in November 2026. If you sell from India, confirm Razorpay support in Lovable's current docs, because it is the biggest practical gap.
+
+**Code access:** WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists GitHub sync, and Pro adds Code mode. Neither locks you in the way a closed website builder does.
+
+**Track record:** Lovable wins. It has a large public review base and many independent pricing guides. WebTwizz has launch listings and its own blog, so treat its strengths as claims to verify on the free plan.`,
+      },
+    ],
+    verdict: `For a small business that wants a site with booking or payments, a visual editor and the option of a phone app later, WebTwizz is the better fit on paper. Test that claim on the free plan before you pay, because the evidence for it is mostly WebTwizz's own.
+
+Choose Lovable if you prefer to work by chat, need a payment connector other than Stripe, such as Razorpay, or want the safer choice with the longer public track record.
+
+The simple test: if you can picture editing spacing and copy by clicking, start with WebTwizz. If you would rather describe every change in words and want more payment options, start with Lovable. Both have a free plan, so build one real page on each before you choose.`,
+    comparisonTable: [
+      { name: 'WebTwizz', price: 'Free; Standard $25/mo ($21 billed yearly)', priceUSD: 'Free plan ✓', freeplan: true, aiContent: 'Site and app generation + visual editor', platforms: 'Web, plus iOS and Android apps', bestFor: 'Editing by clicking; phone app later', ourPick: true },
+      { name: 'Lovable', price: 'Free; Pro $25/mo ($21 billed yearly)', priceUSD: 'Free plan ✓', freeplan: true, aiContent: 'Chat-built apps + Code mode on Pro', platforms: 'Web', bestFor: 'Chat-first building; more payment options', ourPick: false },
+    ],
+    winnerSlug: 'webtwizz',
+    winnerName: 'WebTwizz',
+    winnerAffiliateLink: AFFILIATE_LINKS['webtwizz'],
+    winnerAffiliateText: 'Try WebTwizz free',
+    pricing: {
+      tools: [
+        { name: 'WebTwizz', free: true, startingPrice: '$0 (100 credits to start)', paidFrom: '$25/mo ($21/mo billed yearly)', bestPlanFor: 'Small business sites with booking, sign-ins and payments', affiliateLink: AFFILIATE_LINKS['webtwizz'] },
+        { name: 'Lovable', free: true, startingPrice: '$0 (5 daily build credits)', paidFrom: '$25/mo ($21/mo billed yearly)', bestPlanFor: 'Chat-first apps and prototypes', affiliateLink: AFFILIATE_LINKS['lovable'] },
+      ],
+    },
+    faqs: [
+      { q: 'Is WebTwizz better than Lovable?', a: 'For a small business site that needs a visual editor and may need a phone app later, WebTwizz is the better fit on paper. Lovable is the safer default if you prefer a chat-first workflow, need payment connectors beyond Stripe, or want a longer public track record. WebTwizz\'s claims are mostly vendor-sourced, so test its free plan first.' },
+      { q: 'Which is cheaper, WebTwizz or Lovable?', a: 'The entry paid plans match at $25 a month, or $21 billed yearly. Credits differ: WebTwizz Standard lists 1,500 and Lovable Pro lists 100, and they are different units. Lovable scales to 10,000 credits at $2,250 a month. WebTwizz Pro is $50 a month, with a 9,000-credit option at $100 a month per WebTwizz.' },
+      { q: 'Do WebTwizz and Lovable have free plans?', a: 'Yes, both do. WebTwizz Starter gives 100 credits to start, then 10 a day up to 50 a month, with one site and a WebTwizz badge. Lovable Free gives five daily build credits plus a daily chat allowance, and those credits do not roll over.' },
+      { q: 'Can I export my code from WebTwizz or Lovable?', a: 'WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists GitHub sync, and Pro adds Code mode for editing code inside Lovable. Check each vendor\'s docs for what the export includes before you build something you plan to move.' },
+      { q: 'Is there a WebTwizz discount code?', a: 'Yes. Use code AINEXUS20 at checkout for 20% off your first three months, or your first year on a yearly plan, according to WebTwizz\'s partner terms. AI Nexus earns a commission if you subscribe through our link.' },
+    ],
+    featureRows: [
+      { feature: 'Free plan', toolA: '100 credits, then 10 a day (50/mo cap)', toolB: '5 daily build credits + chat allowance', winner: 'tie' },
+      { feature: 'Entry paid price', toolA: '$25/mo ($21 billed yearly)', toolB: '$25/mo ($21 billed yearly)', winner: 'tie' },
+      { feature: 'Credits on entry plan', toolA: '1,500/mo (different unit)', toolB: '100/mo + 5 free daily build credits', winner: 'tie' },
+      { feature: 'Editing', toolA: 'Visual editor + AI + code editor', toolB: 'Chat-first; Code mode on Pro', winner: 'A' },
+      { feature: 'Phone apps', toolA: 'Native iOS and Android on paid plans', toolB: 'Not documented as a built-in feature', winner: 'A' },
+      { feature: 'Payments', toolA: 'Stripe', toolB: 'Stripe, Paddle and more (per WebTwizz)', winner: 'B' },
+      { feature: 'Code access', toolA: 'Export + GitHub sync on Standard+', toolB: 'GitHub sync; Code mode on Pro', winner: 'tie' },
+      { feature: 'Public track record', toolA: 'No independent reviews found', toolB: 'Large public review base', winner: 'B' },
+      { feature: 'Best for', toolA: 'Click-to-edit, phone app later', toolB: 'Chat-first, more payment options', winner: 'tie' },
+    ],
+  },
+
   // ── invideo-vs-pictory ────────────────────────────────────────────────────
   {
     slug: 'invideo-vs-pictory',
