@@ -2211,9 +2211,10 @@ The simple test: if you can picture ever wanting to move your site to a differen
   // ── webtwizz-vs-lovable ─────────────────────────────────────────────────────────────
   // Both tools have dedicated tool pages (constants.ts: 'webtwizz', 'lovable'). Links go through AFFILIATE_LINKS[...].
   // Figures come from WebTwizz's pricing and comparison pages and from Lovable's pricing page and docs, checked 2026-12-04.
-  // No first-hand testing is claimed. toolSlugs is left unset on purpose: WebTwizz is not in lib/vendor-facts.data.json yet.
+  // No first-hand testing is claimed. toolSlugs switches on the at-a-glance card; both tools are in lib/vendor-facts.data.json.
   {
     slug: 'webtwizz-vs-lovable',
+    toolSlugs: ['webtwizz', 'lovable'],
     title: 'WebTwizz vs Lovable (2026): Which AI App Builder Fits a Small Business?',
     seoTitle: 'WebTwizz vs Lovable 2026: Pricing & Features Compared',
     metaDescription: 'WebTwizz vs Lovable compared for 2026: pricing, credits, visual editing, phone apps, payments and code access. Which AI app builder fits a small business?',
@@ -2231,7 +2232,7 @@ This comparison rests on each vendor's pricing page and documentation, checked o
 
 The same WebTwizz project can also become a native iPhone and Android app, with install links and store builds on paid plans. WebTwizz presents click-to-edit design and native apps as its edge over Lovable.
 
-Lovable is chat-first. You describe a change, and credits are spent on the work. Pro adds a Code mode for editing code directly. Check Lovable's current documentation for its own visual-edit and mobile options before you decide, because those features move quickly.`,
+Lovable is chat-first. You describe a change, and credits are spent on the work. Pro adds code editing and download. Check Lovable's current documentation for its own visual-edit and mobile options before you decide, because those features move quickly.`,
       },
       {
         heading: 'WebTwizz: what you get and where it falls short',
@@ -2243,17 +2244,17 @@ Lovable is chat-first. You describe a change, and credits are spent on the work.
       },
       {
         heading: 'Lovable: what you get and where it falls short',
-        content: `**What you get:** a chat-first app builder. Free, Pro and Business plans include five daily build credits, which reset each day and do not roll over, plus a daily chat allowance. Every plan supports unlimited users, because Lovable charges for credits rather than seats.
+        content: `**What you get:** a chat-first app builder. Free, Pro and Business plans include five daily build credits, which reset each day and do not roll over, plus a daily chat allowance. On Free the daily credits stop at 30 a month. Paid plans can roll over their monthly credits. Every plan supports unlimited users, because Lovable charges for credits rather than seats.
 
-**Pricing:** Free is $0. Pro is $25 a month, or $21 billed yearly, with 100 credits, and scales in credit tiers up to 10,000 credits at $2,250 a month. Business is $50 a month, or $42 billed yearly, and adds SSO and restricted projects for the same 100 credits. Pro adds custom domains, badge removal and Code mode.
+**Pricing:** Free is $0. Pro is $25 a month, or $21 billed yearly, with 100 credits, and scales in credit tiers up to 10,000 credits at $2,250 a month. Business is $50 a month, or $42 billed yearly, and adds SSO, role-based access and priority support for the same 100 credits. Pro adds custom domains, badge removal, code editing and download.
 
-**Where it falls short:** credits are the cost driver. In Default Mode a message costs credits based on task complexity, and the same credit balance also covers cloud and AI features inside your deployed app. That makes a monthly bill harder to forecast. Note that Lovable's plans and credit rules changed during 2026, so read its pricing page again before you buy.`,
+**Where it falls short:** credits are the cost driver. In Default Mode a message costs credits based on task complexity, and cloud and AI use inside your deployed app has its own monthly grant before general credits are spent. That makes a monthly bill harder to forecast. Note that Lovable's plans and credit rules changed during 2026, so read its pricing page again before you buy.`,
       },
       {
         heading: 'Pricing and credits: why $25 is not the same $25',
         content: `On paper the entry paid plans match: $25 a month, or $21 billed yearly, on both. The credits are not comparable. WebTwizz's Standard plan lists 1,500 credits, and Lovable's Pro plan lists 100. They are different units with different costs per action, so you cannot compare them one for one.
 
-The practical test is to build the same small page on both free plans and watch how fast the allowance drops. WebTwizz's free plan gives 100 credits to start and then 10 a day. Lovable's free plan gives five daily build credits.
+The practical test is to build the same small page on both free plans and watch how fast the allowance drops. WebTwizz's free plan gives 100 credits to start and then 10 a day. Lovable's free plan gives five daily build credits, capped at 30 a month.
 
 Budget for usage on both. WebTwizz paid plans draw traffic and database overage from credits, and Lovable credits also pay for running your app's cloud and AI features.`,
       },
@@ -2261,7 +2262,7 @@ Budget for usage on both. WebTwizz paid plans draw traffic and database overage 
         heading: 'Payments, code access and track record',
         content: `**Payments:** WebTwizz documents Stripe only. According to WebTwizz's own comparison page, Lovable supports Stripe and Paddle on Pro and above, and added more connectors, including Razorpay and PayPal, in November 2026. If you sell from India, confirm Razorpay support in Lovable's current docs, because it is the biggest practical gap.
 
-**Code access:** WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists GitHub sync, and Pro adds Code mode. Neither locks you in the way a closed website builder does.
+**Code access:** WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists Git sync (GitHub, GitLab and Bitbucket) on every plan, and Pro adds code editing and download. Neither locks you in the way a closed website builder does, though Lovable's free plan has Git sync and WebTwizz's does not.
 
 **Track record:** Lovable wins. It has a large public review base and many independent pricing guides. WebTwizz has launch listings and its own blog, so treat its strengths as claims to verify on the free plan.`,
       },
@@ -2273,7 +2274,7 @@ Choose Lovable if you prefer to work by chat, need a payment connector other tha
 The simple test: if you can picture editing spacing and copy by clicking, start with WebTwizz. If you would rather describe every change in words and want more payment options, start with Lovable. Both have a free plan, so build one real page on each before you choose.`,
     comparisonTable: [
       { name: 'WebTwizz', price: 'Free; Standard $25/mo ($21 billed yearly)', priceUSD: 'Free plan ✓', freeplan: true, aiContent: 'Site and app generation + visual editor', platforms: 'Web, plus iOS and Android apps', bestFor: 'Editing by clicking; phone app later', ourPick: true },
-      { name: 'Lovable', price: 'Free; Pro $25/mo ($21 billed yearly)', priceUSD: 'Free plan ✓', freeplan: true, aiContent: 'Chat-built apps + Code mode on Pro', platforms: 'Web', bestFor: 'Chat-first building; more payment options', ourPick: false },
+      { name: 'Lovable', price: 'Free; Pro $25/mo ($21 billed yearly)', priceUSD: 'Free plan ✓', freeplan: true, aiContent: 'Chat-built apps + code editing on Pro', platforms: 'Web', bestFor: 'Chat-first building; more payment options', ourPick: false },
     ],
     winnerSlug: 'webtwizz',
     winnerName: 'WebTwizz',
@@ -2282,24 +2283,24 @@ The simple test: if you can picture editing spacing and copy by clicking, start 
     pricing: {
       tools: [
         { name: 'WebTwizz', free: true, startingPrice: '$0 (100 credits to start)', paidFrom: '$25/mo ($21/mo billed yearly)', bestPlanFor: 'Small business sites with booking, sign-ins and payments', affiliateLink: AFFILIATE_LINKS['webtwizz'] },
-        { name: 'Lovable', free: true, startingPrice: '$0 (5 daily build credits)', paidFrom: '$25/mo ($21/mo billed yearly)', bestPlanFor: 'Chat-first apps and prototypes', affiliateLink: AFFILIATE_LINKS['lovable'] },
+        { name: 'Lovable', free: true, startingPrice: '$0 (5 build credits a day)', paidFrom: '$25/mo ($21/mo billed yearly)', bestPlanFor: 'Chat-first apps and prototypes', affiliateLink: AFFILIATE_LINKS['lovable'] },
       ],
     },
     faqs: [
       { q: 'Is WebTwizz better than Lovable?', a: 'For a small business site that needs a visual editor and may need a phone app later, WebTwizz is the better fit on paper. Lovable is the safer default if you prefer a chat-first workflow, need payment connectors beyond Stripe, or want a longer public track record. WebTwizz\'s claims are mostly vendor-sourced, so test its free plan first.' },
       { q: 'Which is cheaper, WebTwizz or Lovable?', a: 'The entry paid plans match at $25 a month, or $21 billed yearly. Credits differ: WebTwizz Standard lists 1,500 and Lovable Pro lists 100, and they are different units. Lovable scales to 10,000 credits at $2,250 a month. WebTwizz Pro is $50 a month, with a 9,000-credit option at $100 a month per WebTwizz.' },
-      { q: 'Do WebTwizz and Lovable have free plans?', a: 'Yes, both do. WebTwizz Starter gives 100 credits to start, then 10 a day up to 50 a month, with one site and a WebTwizz badge. Lovable Free gives five daily build credits plus a daily chat allowance, and those credits do not roll over.' },
-      { q: 'Can I export my code from WebTwizz or Lovable?', a: 'WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists GitHub sync, and Pro adds Code mode for editing code inside Lovable. Check each vendor\'s docs for what the export includes before you build something you plan to move.' },
+      { q: 'Do WebTwizz and Lovable have free plans?', a: 'Yes, both do. WebTwizz Starter gives 100 credits to start, then 10 a day up to 50 a month, with one site and a WebTwizz badge. Lovable Free gives five daily build credits, capped at 30 a month, plus a daily chat allowance, and those credits do not roll over.' },
+      { q: 'Can I export my code from WebTwizz or Lovable?', a: 'WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists Git sync on every plan, and Pro adds code editing and download. Check each vendor\'s docs for what the export includes before you build something you plan to move.' },
       { q: 'Is there a WebTwizz discount code?', a: 'Yes. Use code AINEXUS20 at checkout for 20% off your first three months, or your first year on a yearly plan, according to WebTwizz\'s partner terms. AI Nexus earns a commission if you subscribe through our link.' },
     ],
     featureRows: [
-      { feature: 'Free plan', toolA: '100 credits, then 10 a day (50/mo cap)', toolB: '5 daily build credits + chat allowance', winner: 'tie' },
+      { feature: 'Free plan', toolA: '100 credits, then 10 a day (50/mo cap)', toolB: '5 build credits a day (30/mo cap) + chat allowance', winner: 'tie' },
       { feature: 'Entry paid price', toolA: '$25/mo ($21 billed yearly)', toolB: '$25/mo ($21 billed yearly)', winner: 'tie' },
-      { feature: 'Credits on entry plan', toolA: '1,500/mo (different unit)', toolB: '100/mo + 5 free daily build credits', winner: 'tie' },
-      { feature: 'Editing', toolA: 'Visual editor + AI + code editor', toolB: 'Chat-first; Code mode on Pro', winner: 'A' },
+      { feature: 'Credits on entry plan', toolA: '1,500/mo (different unit)', toolB: '100/mo + 5 free daily build credits, with rollovers', winner: 'tie' },
+      { feature: 'Editing', toolA: 'Visual editor + AI + code editor', toolB: 'Chat-first; code editing on Pro', winner: 'A' },
       { feature: 'Phone apps', toolA: 'Native iOS and Android on paid plans', toolB: 'Not documented as a built-in feature', winner: 'A' },
       { feature: 'Payments', toolA: 'Stripe', toolB: 'Stripe, Paddle and more (per WebTwizz)', winner: 'B' },
-      { feature: 'Code access', toolA: 'Export + GitHub sync on Standard+', toolB: 'GitHub sync; Code mode on Pro', winner: 'tie' },
+      { feature: 'Code access', toolA: 'Export + GitHub sync on Standard+', toolB: 'Git sync on every plan; code editing and download on Pro', winner: 'tie' },
       { feature: 'Public track record', toolA: 'No independent reviews found', toolB: 'Large public review base', winner: 'B' },
       { feature: 'Best for', toolA: 'Click-to-edit, phone app later', toolB: 'Chat-first, more payment options', winner: 'tie' },
     ],
@@ -3080,9 +3081,9 @@ The short answer: Lovable is the strongest choice for non-developers who want a 
 
 **Task manager example:** A task manager with email/password login, a dashboard showing tasks with due dates and priority flags, and the ability to mark tasks complete is well within reach in a handful of prompts, with working Supabase Auth included. This is the kind of app that takes a solo developer two to three days from scratch.
 
-**Where Lovable falls short:** The free plan's five messages per day limit becomes a real constraint during iteration. Complex UI customisations often require three to four messages to get exactly right. The architecture is tightly coupled to Supabase — moving to a different backend requires a developer. And generated code at scale needs a developer review before going to production with real users.
+**Where Lovable falls short:** The free plan's five daily build credits, capped at 30 a month, become a real constraint during iteration. Complex UI customisations often require three to four messages to get exactly right. The architecture is tightly coupled to Supabase — moving to a different backend requires a developer. And generated code at scale needs a developer review before going to production with real users.
 
-**Free plan:** 5 messages/day (enough to build and test a simple app). **Paid:** $25/month (substantially higher message limits). **Affiliate:** 30% recurring commission.
+**Free plan:** 5 build credits a day, capped at 30 a month (enough to build and test a simple app). **Paid:** from $25/month ($21 billed yearly) for 100 credits. **Affiliate:** 30% recurring commission.
 
 **Who Lovable is for:** Non-developers, solopreneurs, founders validating an MVP, and designers who want a working prototype — anyone who wants to skip writing code entirely.`,
       },
@@ -3148,7 +3149,7 @@ v0: Beautiful dashboard UI components. No data layer. Copy and wire yourself.
       },
       {
         heading: 'Pricing and free plans compared — which gives the most for zero cost',
-        content: `**Lovable free plan:** 5 messages per day. Each message can generate or significantly change a section of your app. Enough to build a simple app over several days if you plan prompts carefully. Paid: $25/month, which provides substantially higher limits — roughly 100+ messages per month depending on plan tier.
+        content: `**Lovable free plan:** 5 build credits a day, capped at 30 a month, plus a daily chat allowance. Each build action spends credits based on task complexity. Enough to build a simple app over several days if you plan prompts carefully. Paid: Pro is $25/month ($21 billed yearly) for 100 credits, and scales in tiers up to 10,000 credits.
 
 **Bolt.new free plan:** Token-limited access. The token bucket resets daily. Enough for several small projects or one medium-sized application before hitting limits. Paid: $20/month for higher token allocations.
 
@@ -3169,7 +3170,7 @@ Bolt paid ($20/month) + Supabase Pro ($25/month) + deployment (Netlify/Vercel fr
 v0 paid ($20/month) + your existing Next.js project + backend of choice = v0 only covers UI; everything else is on you.`,
       },
     ],
-    verdict: `For non-developers, solopreneurs, and founders who want a working application without writing code: Lovable is the clear winner. The Supabase integration means you genuinely get a functional full-stack app — real database, real authentication, real deployment — from a text description. The $25/month paid plan is reasonable for what it delivers. Start with the free plan (5 messages/day) to validate whether your app concept works, then upgrade if you are shipping it to real users.
+    verdict: `For non-developers, solopreneurs, and founders who want a working application without writing code: Lovable is the clear winner. The Supabase integration means you genuinely get a functional full-stack app — real database, real authentication, real deployment — from a text description. The $25/month paid plan is reasonable for what it delivers. Start with the free plan (5 daily build credits) to validate whether your app concept works, then upgrade if you are shipping it to real users.
 
 For JavaScript developers who want AI-assisted coding with full framework flexibility and transparent, editable generated code: Bolt.new is the better choice. The ability to see, edit, and export every file it generates makes it more useful for professional development workflows. At $20/month, it is the most affordable option for developers who are comfortable handling their own backend setup.
 
@@ -3196,10 +3197,10 @@ The bottom line: most "which one Should I use?" questions come down to one quest
       { q: 'Is Lovable better than Bolt.new for non-developers?', a: 'Yes — significantly. Lovable\'s automatic Supabase integration means non-developers get a working database, authentication, and deployment without any configuration. Bolt.new generates excellent frontend code but requires manual backend setup, which is a real barrier for anyone who does not write code. For building a functional app with zero coding knowledge, Lovable is the correct choice in 2026.' },
       { q: 'What is v0 by Vercel and how is it different from Lovable?', a: 'v0 is a UI component generator — it turns text descriptions into styled React/Tailwind components for developers to use inside existing projects. Lovable is a full application builder that creates a working app with a database, authentication, and live URL. v0 produces a UI component you integrate yourself; Lovable produces a deployed application you can share immediately. They are not alternatives to each other — they serve different parts of the development workflow.' },
       { q: 'Can vibe coding tools build production-ready applications?', a: 'For apps with moderate complexity and traffic — yes. Lovable and Bolt.new can produce working, deployed applications that handle real users. An independently verified lead capture tool built with Lovable processed 40+ real form submissions without issues. For high-traffic applications, apps handling sensitive financial or medical data, or products requiring complex business logic, generated code needs developer review, testing, and hardening before production deployment.' },
-      { q: 'Which vibe coding tool has the best free plan?', a: 'For non-developers: Lovable\'s free plan (5 messages/day) delivers the most functional output — you get a real database, authentication, and deployment at no cost. For JavaScript developers: Bolt.new\'s token-based free tier provides broader framework access and code visibility. For developers who only need UI components: v0\'s 200 free credits cover roughly 25–40 component generations, which is genuinely useful runway before needing a paid plan.' },
+      { q: 'Which vibe coding tool has the best free plan?', a: 'For non-developers: Lovable\'s free plan (5 daily build credits) delivers the most functional output — you get a real database, authentication, and deployment at no cost. For JavaScript developers: Bolt.new\'s token-based free tier provides broader framework access and code visibility. For developers who only need UI components: v0\'s 200 free credits cover roughly 25–40 component generations, which is genuinely useful runway before needing a paid plan.' },
     ],
     featureRows: [
-      { feature: 'Free plan',           toolA: 'Yes (5 msgs/day)',             toolB: 'Yes (token-limited)',          winner: 'A' },
+      { feature: 'Free plan',           toolA: 'Yes (5 credits/day)',             toolB: 'Yes (token-limited)',          winner: 'A' },
       { feature: 'Paid pricing',         toolA: '$25/mo',                       toolB: '$20/mo',                       winner: 'B' },
       { feature: 'Backend / database',   toolA: 'Auto (Supabase — zero config)', toolB: 'Manual setup required',       winner: 'A' },
       { feature: 'Authentication',       toolA: 'Built-in (Supabase Auth)',      toolB: 'Manual setup required',       winner: 'A' },

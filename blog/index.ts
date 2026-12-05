@@ -314,8 +314,10 @@ import post117 from './notta-vs-transkriptor-vs-fireflies-2026';
 // compared (PixVerse vs InVideo AI vs Renderforest), reusing only already-verified figures from
 // each tool's individual review to avoid conflicting third-party credit-cost claims.
 import post118 from './ai-video-free-tier-credits-compared-2026';
+import post119 from './build-booking-website-with-ai-2026';
 
 export const BLOG_POSTS: BlogPost[] = [
+  post119, // Dec 4 — Build a Booking Website With AI — pinned first for freshness
   post118, // Dec 10 — AI Video Free Tiers Compared — pinned first for freshness
   post117, // Dec 1 — Notta vs Transkriptor vs Fireflies — pinned first for freshness
   post116, // Dec 1 — AI Plan & Price Changes, December 2026 — pinned first for freshness

@@ -121,6 +121,7 @@ jobs:
           # The sync check below will fail the build with a reminder if a
           # post is added to blog/ without a matching entry here.
           BLOG_SLUGS=(
+            build-booking-website-with-ai-2026
             ai-credits-explained-2026
             chatgpt-go-plus-pro-india-2026
             ai-black-friday-deals-2026

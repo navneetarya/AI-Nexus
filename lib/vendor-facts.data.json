@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedISO": "2026-10-23",
+  "updatedISO": "2026-12-04",
   "rules": {
     "bestForMaxWords": 12,
     "skipIfMaxWords": 15,
@@ -1475,6 +1475,188 @@
         "skipIf": "You need precise layout control or a serious online store"
       },
       "indiaNote": "Wegic accepts credit and debit cards, Google Pay and Amazon Pay. American Express is not accepted for INR payments.",
+      "sources": []
+    },
+    {
+      "slug": "webtwizz",
+      "name": "WebTwizz",
+      "status": "verified",
+      "pricingPageUrl": "https://webtwizz.com/pricing",
+      "verifiedISO": "2026-12-04",
+      "currency": "USD",
+      "freeAccess": "free-plan",
+      "trial": null,
+      "plans": [
+        {
+          "id": "starter",
+          "name": "Starter",
+          "isFree": true,
+          "priceMonthly": 0,
+          "priceMonthlyBilledAnnually": null,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 50,
+            "unit": "credits",
+            "period": "month",
+            "label": "100 credits to start, then 10 a day (50/month cap)"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "One site on a webtwizz.app address",
+            "WebTwizz badge",
+            "2 databases"
+          ],
+          "notes": "No card needed. No custom domain on this plan."
+        },
+        {
+          "id": "standard",
+          "name": "Standard",
+          "isFree": false,
+          "priceMonthly": 25,
+          "priceMonthlyBilledAnnually": 21,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 1500,
+            "unit": "credits",
+            "period": "month",
+            "label": "1,500 credits/month"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "Custom domain and unlimited sites",
+            "Code editor, code export and GitHub sync",
+            "No WebTwizz badge"
+          ],
+          "notes": "$250 per year on annual billing. A 3,000-credit option is also offered. On paid plans, traffic and database use past the allowance are paid from credits."
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "isFree": false,
+          "priceMonthly": 50,
+          "priceMonthlyBilledAnnually": 42,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 4500,
+            "unit": "credits",
+            "period": "month",
+            "label": "4,500 credits/month"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "30 databases and 500 GB of traffic",
+            "Priority support"
+          ],
+          "notes": "$500 per year on annual billing. Options up to 9,000 credits are offered."
+        }
+      ],
+      "card": {
+        "bestFor": "Small businesses wanting booking, sign-ins and payments in one site",
+        "skipIf": "You need to import a project or use a payment processor besides Stripe"
+      },
+      "indiaNote": null,
+      "sources": []
+    },
+    {
+      "slug": "lovable",
+      "name": "Lovable",
+      "status": "verified",
+      "pricingPageUrl": "https://lovable.dev/pricing",
+      "verifiedISO": "2026-12-04",
+      "currency": "USD",
+      "freeAccess": "free-plan",
+      "trial": null,
+      "plans": [
+        {
+          "id": "free",
+          "name": "Free",
+          "isFree": true,
+          "priceMonthly": 0,
+          "priceMonthlyBilledAnnually": null,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 30,
+            "unit": "credits",
+            "period": "month",
+            "label": "5 build credits/day (30/month cap)"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "Git sync on every plan",
+            "Unlimited workspace members",
+            "Daily chat allowance"
+          ],
+          "notes": "No card needed. Custom domains, code editing and download are paid features."
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "isFree": false,
+          "priceMonthly": 25,
+          "priceMonthlyBilledAnnually": 21,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 100,
+            "unit": "credits",
+            "period": "month",
+            "label": "100 credits/month, scaling to 10,000"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "Custom domains and badge removal",
+            "Code editing and download",
+            "Credit rollovers and top-ups"
+          ],
+          "notes": "Credit tiers scale up to 10,000 credits a month at higher prices. Cloud and AI use in a deployed app has its own monthly grant."
+        },
+        {
+          "id": "business",
+          "name": "Business",
+          "isFree": false,
+          "priceMonthly": 50,
+          "priceMonthlyBilledAnnually": 42,
+          "oneTimePrice": null,
+          "customPricing": false,
+          "allowance": {
+            "amount": 100,
+            "unit": "credits",
+            "period": "month",
+            "label": "100 credits/month, scaling to 10,000"
+          },
+          "commercialUse": null,
+          "highlights": [
+            "SSO and role-based access",
+            "Security center",
+            "Priority support"
+          ],
+          "notes": "Same credit tiers as Pro at a higher base price."
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "isFree": false,
+          "priceMonthly": null,
+          "priceMonthlyBilledAnnually": null,
+          "oneTimePrice": null,
+          "customPricing": true,
+          "allowance": null,
+          "commercialUse": null,
+          "highlights": [
+            "Custom pricing and contract terms"
+          ],
+          "notes": "Contact sales."
+        }
+      ],
+      "card": {
+        "bestFor": "Chat-first builders who want a large community and Git sync",
+        "skipIf": "You want a visual editor or native phone apps from the same project"
+      },
+      "indiaNote": null,
       "sources": []
     }
   ]

@@ -14,7 +14,7 @@ const post: BlogPost = {
   seoTitle: 'Lovable vs Wegic vs Readdy vs CREAO (2026)',
   metaDescription: 'Lovable, Wegic, Readdy and CREAO compared on what each builds, current plan prices, credit limits and who each suits. Pricing checked October 2026.',
   datePublished: '2026-10-09',
-  dateModified: '2026-10-14',
+  dateModified: '2026-12-04',
   author: 'Navneet Arya',
   category: 'Design',
   readTime: '9 min read',
@@ -139,6 +139,10 @@ const post: BlogPost = {
 <p>Alf Website Studio is Spaceship's chat-based site builder, and it sits closest to Wegic. You brief Alf the way you would brief a web developer, it drafts the copy, branding and images, and you refine by chat or in a visual editor. Our <a href="/tools/alf-website-studio/" style="color:var(--a1);font-weight:600;">Alf review</a> has the detail.</p>
 <p>Spaceship lists a 30-day free trial and then $5 a month, with hosting, domain connection and an SSL certificate handled automatically. The trade-offs are no code export, selling limited to Stripe payment links (added May 2026), and a requirement to use Spaceship nameservers if your domain is registered elsewhere. See <a href="/compare/wegic-vs-alf-website-studio/" style="color:var(--a1);font-weight:600;">Wegic vs Alf Website Studio</a> for the lock-in comparison.</p>
 <div style="margin:14px 0 24px;"><a href="${AFFILIATE_LINKS['alf-website-studio']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Alf Website Studio</a></div>
+<h3>Also worth knowing: WebTwizz, for sites that take bookings</h3>
+<p>WebTwizz is closest to Lovable in what it builds, and it adds a visual editor and native iPhone and Android apps, according to its own pages. The free plan gives 100 credits to start and then 10 a day, and Standard is $25 a month, or $21 billed yearly. We found no independent review base for it, so treat its feature list as the vendor's own description.</p>
+<p>Our <a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">WebTwizz review</a> has the detail, and <a href="/compare/webtwizz-vs-lovable/" style="color:var(--a1);font-weight:600;">WebTwizz vs Lovable</a> compares the two side by side.</p>
+<div style="margin:14px 0 24px;"><a href="${AFFILIATE_LINKS['webtwizz']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try WebTwizz Free</a></div>
 
 <h2>What the free plans give you</h2>
 <p>Free plans are enough to judge the workflow. They are rarely enough to ship a finished project.</p>

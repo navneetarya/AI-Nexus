@@ -6,7 +6,7 @@ const post: BlogPost = {
   seoTitle: 'AI Credits Explained: ElevenLabs, Murf, Lovable and Gamma',
   metaDescription: 'AI credits explained with examples from ElevenLabs, Murf, Lovable and Gamma. Learn what credits measure, where limits hide and how to budget.',
   datePublished: '2026-11-26',
-  dateModified: '2026-11-26',
+  dateModified: '2026-12-04',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '8 min read',
@@ -27,17 +27,19 @@ const post: BlogPost = {
     { url: 'https://elevenlabs.io/pricing', label: 'ElevenLabs — pricing and credits' },
     { url: 'https://murf.ai/pricing', label: 'Murf AI — official pricing' },
     { url: 'https://lovable.dev/pricing', label: 'Lovable — official pricing' },
+    { url: 'https://docs.lovable.dev/introduction/subscription-plans', label: 'Lovable docs — plans and credits' },
+    { url: 'https://webtwizz.com/pricing', label: 'WebTwizz — official pricing' },
     { url: 'https://gamma.app/pricing', label: 'Gamma — official pricing' },
   ],
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">This is a measurement guide, not a promise of fixed allowances. Credit rules and model costs change; use the linked vendor page for the current terms.</p>
 <h2 id="why-credits">Why vendors use credits</h2>
 <p>AI generation has variable cost. A short text edit, a ten-minute voiceover and a full presentation do not consume the same compute. Credits let vendors meter those jobs without pretending every request has the same cost.</p>
-<h2 id="four-tools">How four tools use the idea</h2>
+<h2 id="four-tools">How five tools use the idea</h2>
 <h3>ElevenLabs</h3><p>Voice generation is commonly tied to characters or credits, so the length of the script and the chosen features determine how quickly the allowance falls. Budget by finished minutes or characters, not by the number of projects.</p>
 <h3>Murf AI</h3><p>Murf plans distinguish the amount of voice-generation usage from the subscription itself. Check whether the plan measures projects, minutes, characters or another allowance before comparing it with a voice competitor.</p>
-<h3>Lovable</h3><p>Lovable credits are tied to app-building work rather than a finished audio minute. Prompts, iterations and larger changes can make a single project consume credits at a different rate from a simple edit.</p>
-<h3>Gamma</h3><p>Gamma uses AI credits for generated presentation work. A plan with a larger monthly allowance may be better for repeated deck generation, but confirm how regeneration and different output types are counted.</p>
+<h3>Lovable</h3><p>Lovable credits are tied to app-building work rather than a finished audio minute. Prompts, iterations and larger changes can make a single project consume credits at a different rate from a simple edit.</p><p>Lovable's docs give the free plan 5 daily build credits, capped at 30 a month. Pro starts at 100 credits for $25 a month ($21 billed yearly) and scales in tiers up to 10,000 credits. Cloud and AI use inside a deployed app has its own monthly grant before general credits are spent, so the build allowance is not the only meter.</p>
+<h3>Gamma</h3><p>Gamma uses AI credits for generated presentation work. A plan with a larger monthly allowance may be better for repeated deck generation, but confirm how regeneration and different output types are counted.</p><h3>WebTwizz</h3><p>WebTwizz shows how credits can cover more than building. Its free plan gives 100 credits to start, then 10 a day up to 50 a month. On paid plans, traffic and database use past the plan allowance are paid from credits, so a busy site can drain the allowance. WebTwizz also says hand edits in its visual editor use no credits. Read its <a href="/tools/webtwizz/">review</a> and the current pricing page before you budget.</p>
 <h2 id="budget">A practical credit budget</h2>
 <ol><li>Write down one month of real outputs: minutes, pages, decks or edits.</li><li>Find the vendor definition of one credit and whether retries count.</li><li>Reserve 20–30% for revisions instead of budgeting to the exact limit.</li><li>Check reset date, rollover, overage price and commercial rights.</li></ol>
 <p>The best value is the plan that covers your normal workflow without forcing you to buy a second subscription mid-month—not necessarily the plan with the largest headline credit number.</p>

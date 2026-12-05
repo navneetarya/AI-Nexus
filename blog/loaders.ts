@@ -7,6 +7,7 @@ import type { BlogPost } from './types';
 type BlogPostModule = { default: BlogPost };
 
 const BLOG_POST_LOADERS: Record<string, () => Promise<BlogPostModule>> = {
+  'build-booking-website-with-ai-2026': () => import('./build-booking-website-with-ai-2026'),
   'ai-video-free-tier-credits-compared-2026': () => import('./ai-video-free-tier-credits-compared-2026'),
   'notta-vs-transkriptor-vs-fireflies-2026': () => import('./notta-vs-transkriptor-vs-fireflies-2026'),
   'ai-plan-price-changes-december-2026': () => import('./ai-plan-price-changes-december-2026'),

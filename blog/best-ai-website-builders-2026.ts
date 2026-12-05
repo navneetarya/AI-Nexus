@@ -25,11 +25,11 @@ import { getLaunchKitHtml } from '../lib/launch-kit';
 
 const post: BlogPost = {
   slug: 'best-ai-website-builders-2026',
-    title: 'Best AI Website Builders 2026: 7 Tools Compared by Use Case',
-    seoTitle: 'Best AI Website Builder 2026: 7 Tools Compared',
-    metaDescription: 'Wix, Framer, Durable, Hostinger, 10Web, Readdy, and WordToSite compared by use case, pricing, and the type of site each builder can deliver.',
+    title: 'Best AI Website Builders 2026: 10 Tools Compared by Use Case',
+    seoTitle: 'Best AI Website Builder 2026: 10 Tools Compared',
+    metaDescription: 'Wix, Framer, Durable, Hostinger, 10Web, Readdy, WordToSite, WebTwizz and more compared by use case, pricing and the site each builder can deliver.',
   datePublished: '2026-08-08',
-  dateModified: '2026-10-14',
+  dateModified: '2026-12-04',
   author: 'Navneet Arya',
   category: 'Design',
   readTime: '12 min read',
@@ -51,8 +51,8 @@ const post: BlogPost = {
 
 <p>Durable builds a basic local-business site in about 30 seconds. 10Web is the best pick if your site specifically needs to run on WordPress. And if you'd rather skip the editor entirely, <a href="/tools/wegic/" style="color:var(--a1);font-weight:600;">Wegic</a> builds a site by chatting with it instead.</p>
 
-<h2>Best ai website builders 2026: 5 tools compared</h2>
-<p>All five tools below were checked against their own pricing pages, G2, and Trustpilot as of early August 2026.</p>
+<h2>Best ai website builders 2026: 10 tools compared</h2>
+<p>The five core tools in the table below were checked against their own pricing pages, G2, and Trustpilot as of early August 2026. Wegic, Readdy, WordToSite, Alf Website Studio and WebTwizz were added in later updates and are covered in the sections that follow.</p>
 
 <div style="overflow-x:auto;margin:28px 0">
   <table style="width:100%;border-collapse:collapse;font-size:14px">
@@ -112,7 +112,7 @@ const post: BlogPost = {
   </table>
 </div>
 
-<h2>The 6 tools compared in depth</h2>
+<h2>The 10 tools compared in depth</h2>
 
 <h3>1. Wix: best all-around AI website builder</h3>
 <p>Wix earns the "best overall" label for one simple reason: it doesn't force a trade-off. You get AI site generation, a mature visual editor, e-commerce, booking tools, and a large app store, all in one platform.</p>
@@ -232,8 +232,8 @@ const post: BlogPost = {
 <p>One 2025 industry review found over 22% of ADA lawsuits targeted sites that already had a basic overlay installed, so the widget alone didn't prevent the claim.</p>
 <p>If accessibility matters for your business, and legally, it likely does, budget for a proper audit against WCAG 2.1 AA after your AI builder generates the first draft. Don't treat an overlay as a substitute for one.</p>
 
-<h2>How we compared these five tools</h2>
-<p>Ranking five AI website builders fairly means using the same process for each one. Here's exactly how this guide reached its verdicts.</p>
+<h2>How we compared the five core tools</h2>
+<p>Ranking AI website builders fairly means using the same process for each one. Here's how this guide reached its verdicts for the five core tools. Wegic, Readdy, WordToSite, Alf Website Studio and WebTwizz were researched separately from their own pricing pages and documentation, and each section says what could and could not be verified.</p>
 <ol style="margin:8px 0 24px;padding-left:22px;line-height:1.9;">
   <li><strong>Checked each tool's own pricing page directly</strong> in early August 2026, not a third-party aggregator that might be showing an old number.</li>
   <li><strong>Cross-referenced Trustpilot and G2 ratings for every tool</strong>, flagging any case where the two scores meaningfully disagree (Framer's split is the clearest example here).</li>
