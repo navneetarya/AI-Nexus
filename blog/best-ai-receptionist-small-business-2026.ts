@@ -19,7 +19,7 @@ const post: BlogPost = {
   seoTitle: 'Best AI Receptionist for Small Business 2026',
   metaDescription: 'AIRA, Smith.ai, Rosie, Dialzara & Goodcall compared on real pricing and small-business fit — verified July 2026, includes hidden overage costs.',
   datePublished: '2026-08-01',
-  dateModified: '2026-09-29',
+  dateModified: '2026-12-06',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '11 min read',
@@ -225,6 +225,7 @@ const post: BlogPost = {
 <p>Yes, and the price-to-feature math has genuinely improved this year. AIRA is the clearest starting point for most small businesses. It offers full features on every tier and bilingual support at no surcharge. It also has the lowest full-featured entry price in this comparison, at $24.95/month.</p>
 <p>Smith.ai is the right upgrade if a missed nuance on a call is expensive for your business. Legal and medical intake are the clearest cases.</p>
 <p>Rosie is purpose-built for trades. But budget for its $149/month Scale tier if you actually need live appointment booking rather than a texted link. Dialzara remains the cheapest way to test the category at all. Goodcall's per-customer billing suits predictable-volume, multi-location operations best.</p>
+<p>If most of your bookings arrive through a website rather than the phone, a booking site may help more than a receptionist. Our guide to <a href="/blog/build-booking-website-with-ai-2026/" style="color:var(--a1);font-weight:600;">building a booking website with AI</a> compares the options.</p>
 <p>Editorial verdict based on the pricing pages: the tool you pick matters less than reading the overage terms. Do that before you sign up. Rosie's minute pool and Goodcall's per-customer cap both look generous on the pricing page.</p>
 <p>Both get tight faster than the marketing copy implies. That happens once a business actually gets the call volume these tools are supposed to capture.</p>
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:16px;">How we researched “Best AI Receptionist for Small Business in 2026 (Pricing & Feature Comparison)”: every figure comes from official vendor documentation, published pricing pages and public review sites, not from hands-on lab testing (see our <a href="/methodology/">editorial methodology</a>).</p>
