@@ -24,6 +24,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { buildSync } from 'esbuild';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUTPUT_PATH = resolve(__dirname, '../public/llms-full.txt');
@@ -328,7 +329,7 @@ const TOOL_REVIEWS = [
     whoIsItFor: 'Startup founders, consultants, marketers, students, and anyone who regularly needs to make presentations and wants to save time on design.',
     whoShouldSkip: 'Large enterprise teams with strict brand guidelines where pixel-perfect brand compliance is required.',
     pricing: 'Free: 400 one-time AI credits (Gamma branding). Plus $8/month (no branding, 1,000 AI credits a month). Pro $15/month (4,000 AI credits a month, detailed analytics, custom domains).',
-    myTake: "In documented testing, Gamma was given the prompt: 'Create a 10-slide deck on AI tools for small businesses.' In 90 seconds it returned a fully designed, visually consistent presentation with headers, body copy, icons, and a colour scheme, needing only light content edits. The time saving compared to building slides from scratch in PowerPoint is enormous.",
+    myTake: "Gamma turns a short prompt into a designed slide deck with headers, body copy, icons and a colour scheme, which can save time compared with building slides from scratch. Expect to edit the content before you present.",
   },
   {
     slug: 'beautiful-ai',
@@ -420,8 +421,8 @@ const TOOL_REVIEWS = [
     verdict: 'The best vibe coding platform for building full-stack apps from natural language prompts. Lovable generates React + Supabase applications that are instantly deployed — no code required. The fastest path from idea to live app in 2026.',
     whoIsItFor: 'Non-developers, solopreneurs, product managers, and startup founders who want to build and deploy real web applications without writing code.',
     whoShouldSkip: 'Professional developers who need precise control over every line of code. Lovable generates opinionated React/Supabase stacks — custom tech stacks require a traditional codebase.',
-    pricing: 'Free: 5 projects (limited messages). Starter $25/month (unlimited projects, 500 AI messages). Pro $50/month (1,000 messages, priority support).',
-    myTake: "Lovable is genuinely impressive for a non-developer. In documented testing, a simple task management app with user authentication was described in one prompt, and Lovable returned a deployed React + Supabase application with a working login, database, and CRUD operations in about 4 minutes. The GitHub export means you're never locked in — you own the code.",
+    pricing: 'Free: 5 build credits a day, capped at 30 a month, with Git sync. Pro: $25/month ($21 billed yearly) for 100 credits, scaling to 10,000, with custom domains and code editing. Business: $50/month ($42 billed yearly). Checked 4 December 2026 against lovable.dev/pricing and docs.lovable.dev.',
+    myTake: "Lovable is a strong fit for non-developers who want a working React and Supabase app from a chat prompt. Git sync is listed on every plan and Pro adds code editing and download, so you are not locked in. Credits are spent by task complexity, so try a real project on the free plan before you pay.",
   },
   {
     slug: 'windsurf',
@@ -461,7 +462,7 @@ const TOOL_REVIEWS = [
     whoIsItFor: 'Small teams and solo operators who want AI-assisted task management, meeting notes, and project planning in a single tool.',
     whoShouldSkip: 'Large enterprises needing complex role-based permissions, audit logs, and enterprise security compliance.',
     pricing: 'Free: unlimited tasks, 5 workspaces. Starter $8/month (10 workspaces, AI chat 1,000 messages). Pro $16/month (unlimited AI). Business $40/month.',
-    myTake: "Taskade's AI agent feature is genuinely novel — you can assign tasks to an AI agent that will research, draft content, and update tasks autonomously. In documented testing with the prompt 'Research the top 5 AI writing tools and create a comparison table', it returned a usable comparison in 4 minutes. The 30% recurring affiliate commission makes it one of the best tools to promote.",
+    myTake: "Taskade's AI agent feature is relatively novel: you can assign tasks to an AI agent that researches, drafts content and updates tasks. Check how credits are used on a real project before you rely on it.",
   },
   {
     slug: 'perplexity',
@@ -1072,6 +1073,76 @@ const BLOG_POSTS = [
   { title: 'What is MCP (Model Context Protocol)? The AI Integration Standard Explained', url: 'https://ainexustools.online/blog/what-is-mcp-model-context-protocol-2026', summary: 'MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Cursor, Windsurf, VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest…' },
 ];
 
+// Dec 2026: BLOG_POSTS above is hand-kept and had fallen behind (13 posts were missing, so AI crawlers reading
+// llms-full.txt never saw them). Any post listed in blog/metadata.ts that is not in the hand-kept list is
+// now added automatically, using its own excerpt. Hand-written summaries above still win when present.
+const metaPath = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'blog', 'metadata.ts');
+const metaSrc = readFileSync(metaPath, 'utf8');
+const metaStart = metaSrc.indexOf('= [', metaSrc.indexOf('BLOG_POSTS_META')) + 2;
+const metaEnd = metaSrc.indexOf('\n];', metaStart);
+const metaPosts = JSON.parse(metaSrc.slice(metaStart, metaEnd + 2).replace(/,\s*\]$/, ']'));
+const knownSlugs = new Set(BLOG_POSTS.map((p) => (p.url.match(/\/blog\/([a-z0-9-]+)/) || [])[1]));
+const autoPosts = metaPosts
+  .filter((p) => !knownSlugs.has(p.slug))
+  .map((p) => ({
+    title: p.title,
+    url: `https://ainexustools.online/blog/${p.slug}`,
+    summary: p.excerpt || p.metaDescription,
+  }));
+const ALL_BLOG_POSTS = [...BLOG_POSTS, ...autoPosts];
+
+// Dec 2026: TOOL_REVIEWS above is also hand-kept, and 13 tools (Bolt, v0, Zapier, n8n, Make, Lindy and others)
+// were missing from llms-full.txt. Any tool in constants.ts that has no hand-written entry is now added from
+// its own TOOL_CONTENT block in pages/ToolPage.tsx, which holds the verdict, audience, pricing and review text.
+// Hand-written entries above still win when present. A tool whose block cannot be read is skipped, not fatal.
+const ROOT_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const flat = (s, max) => {
+  const t = String(s || '').replace(/\*\*/g, '').replace(/\s*\n+\s*/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '));
+  return (end > max * 0.5 ? cut.slice(0, end + 1) : cut.trimEnd() + '...');
+};
+function autoToolReviews(existing) {
+  try {
+    const built = buildSync({ entryPoints: [resolve(ROOT_DIR, 'constants.ts')], bundle: true, format: 'cjs', platform: 'node', write: false, logLevel: 'silent' });
+    const mod = { exports: {} };
+    new Function('module', 'exports', built.outputFiles[0].text)(mod, mod.exports);
+    const page = readFileSync(resolve(ROOT_DIR, 'pages', 'ToolPage.tsx'), 'utf8');
+    const known = new Set(existing.map((t) => (t.url.match(/\/tools\/([a-z0-9-]+)/) || [])[1]));
+    const out = [];
+    for (const tool of mod.exports.TOOLS) {
+      if (known.has(tool.slug)) continue;
+      const start = page.search(new RegExp(`^  (?:${tool.slug}|'${tool.slug}'): \\{\\n`, 'm'));
+      if (start < 0) continue;
+      const open = page.indexOf('{', start);
+      const close = page.indexOf('\n  },\n', open);
+      if (close < 0) continue;
+      let c;
+      try { c = new Function(`return (${page.slice(open, close + 4)})`)(); } catch { continue; }
+      if (!c.verdict || !c.whoIsItFor || !c.whoShouldSkip) continue;
+      out.push({
+        slug: tool.slug,
+        name: tool.name,
+        url: `https://ainexustools.online/tools/${tool.slug}`,
+        rating: c.rating ? `${c.rating}/5` : 'not rated',
+        category: tool.category,
+        testedFor: tool.reviewType || 'research-based',
+        verdict: flat(c.verdict, 700),
+        whoIsItFor: flat(c.whoIsItFor, 500),
+        whoShouldSkip: flat(c.whoShouldSkip, 500),
+        pricing: flat(c.pricingSection || tool.pricing, 600),
+        myTake: flat(c.myTake, 800),
+      });
+    }
+    return out;
+  } catch (err) {
+    console.warn('  (auto tool reviews skipped: ' + err.message + ')');
+    return [];
+  }
+}
+const ALL_TOOL_REVIEWS = [...TOOL_REVIEWS, ...autoToolReviews(TOOL_REVIEWS)];
+
 // ─── Pricing tracker section (Phase 4, task 4.6) ──────────────────────────────
 // Reads data/pricing/latest.json. Only verified values are printed; null is omitted, never
 // turned into "free" or "no". Returns [] if the snapshot is missing so the export still builds.
@@ -1147,10 +1218,10 @@ function generateLlmsFullTxt() {
   lines.push(``);
 
   // ── Tool Reviews ──
-  lines.push(`# SECTION: TOOL REVIEWS (${TOOL_REVIEWS.length} tools)`);
+  lines.push(`# SECTION: TOOL REVIEWS (${ALL_TOOL_REVIEWS.length} tools)`);
   lines.push(``);
 
-  for (const tool of TOOL_REVIEWS) {
+  for (const tool of ALL_TOOL_REVIEWS) {
     lines.push(`---`);
     lines.push(`## TOOL REVIEW: ${tool.name}`);
     lines.push(`**Rating:** ${tool.rating} | **Category:** ${tool.category} | **Coverage:** ${tool.testedFor}`);
@@ -1176,10 +1247,10 @@ function generateLlmsFullTxt() {
 
   // ── Blog Posts ──
   lines.push(`---`);
-  lines.push(`# SECTION: GUIDES & BLOG POSTS (${BLOG_POSTS.length} articles)`);
+  lines.push(`# SECTION: GUIDES & BLOG POSTS (${ALL_BLOG_POSTS.length} articles)`);
   lines.push(``);
 
-  for (const post of BLOG_POSTS) {
+  for (const post of ALL_BLOG_POSTS) {
     lines.push(`## ${post.title}`);
     lines.push(`**URL:** ${post.url}`);
     lines.push(post.summary);
@@ -1217,7 +1288,7 @@ try {
   console.log(`✅  llms-full.txt generated`);
   console.log(`    Path : ${OUTPUT_PATH}`);
   console.log(`    Size : ${sizeKB} KB${Number(sizeKB) > 300 ? ' — exceeds the ~300KB review ceiling, consider trimming' : ''}`);
-  console.log(`    Tools: ${TOOL_REVIEWS.length} | Posts: ${BLOG_POSTS.length}`);
+  console.log(`    Tools: ${ALL_TOOL_REVIEWS.length} | Posts: ${ALL_BLOG_POSTS.length}`);
 } catch (err) {
   console.error('❌  Failed to generate llms-full.txt:', err.message);
   process.exit(1);
