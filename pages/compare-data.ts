@@ -2224,7 +2224,7 @@ The simple test: if you can picture ever wanting to move your site to a differen
     quickAnswer: 'Choose WebTwizz if you want to edit by clicking and may want a phone app later. Choose Lovable if you prefer a chat-first builder with a longer public track record, more payment options and Git sync. Both start free, and the entry paid plan is $25 a month ($21 billed yearly) on each. WebTwizz\'s claims are mostly vendor-sourced.',
     intro: `WebTwizz and Lovable both turn a prompt into a working app with a database, sign-ins and Stripe payments. The difference is how you steer the result afterwards. WebTwizz adds a visual editor and native phone apps. Lovable is built around chat and has the longer public track record.
 
-This comparison rests on each vendor's pricing page and documentation, checked on 4 December 2026. No first-hand testing is claimed. We found no independent review base for WebTwizz, so its feature claims come from WebTwizz itself. Where a claim about Lovable comes from WebTwizz's own comparison page, we say so.`,
+This comparison rests on each vendor's pricing page and documentation, checked on 4 December 2026. No first-hand testing is claimed, and WebTwizz gave AI Nexus a free Pro account, which does not change what we write. We found no independent review base for WebTwizz, so its feature claims come from WebTwizz itself. Where a claim about Lovable comes from WebTwizz's own comparison page, we say so.`,
     sections: [
       {
         heading: 'The core difference: click-to-edit and phone apps vs chat-first building',
@@ -2256,7 +2256,7 @@ Lovable is chat-first. You describe a change, and credits are spent on the work.
 
 The practical test is to build the same small page on both free plans and watch how fast the allowance drops. WebTwizz's free plan gives 100 credits to start and then 10 a day. Lovable's free plan gives five daily build credits, capped at 30 a month.
 
-Budget for usage on both. WebTwizz paid plans draw traffic and database overage from credits, and Lovable credits also pay for running your app's cloud and AI features.`,
+WebTwizz reports that a first build usually costs 10 to 27 credits and a later chat change 1 to 6, while clicking to edit text costs nothing. Budget for usage on both. WebTwizz paid plans charge 30 credits per GB of traffic past 100 GB (Standard) or 500 GB (Pro), plus database overage, and Lovable credits also pay for running your app's cloud and AI features.`,
       },
       {
         heading: 'Payments, code access and track record',
@@ -2291,7 +2291,7 @@ The simple test: if you can picture editing spacing and copy by clicking, start 
       { q: 'Which is cheaper, WebTwizz or Lovable?', a: 'The entry paid plans match at $25 a month, or $21 billed yearly. Credits differ: WebTwizz Standard lists 1,500 and Lovable Pro lists 100, and they are different units. Lovable scales to 10,000 credits at $2,250 a month. WebTwizz Pro is $50 a month, with a 9,000-credit option at $100 a month per WebTwizz.' },
       { q: 'Do WebTwizz and Lovable have free plans?', a: 'Yes, both do. WebTwizz Starter gives 100 credits to start, then 10 a day up to 50 a month, with one site and a WebTwizz badge. Lovable Free gives five daily build credits, capped at 30 a month, plus a daily chat allowance, and those credits do not roll over.' },
       { q: 'Can I export my code from WebTwizz or Lovable?', a: 'WebTwizz includes code export and GitHub sync on Standard and Pro. Lovable lists Git sync on every plan, and Pro adds code editing and download. Check each vendor\'s docs for what the export includes before you build something you plan to move.' },
-      { q: 'Is there a WebTwizz discount code?', a: 'Yes. Use code AINEXUS20 at checkout for 20% off your first three months, or your first year on a yearly plan, according to WebTwizz\'s partner terms. AI Nexus earns a commission if you subscribe through our link.' },
+      { q: 'Is there a WebTwizz discount code?', a: 'Yes. According to WebTwizz, arriving through the AI Nexus link applies AINEXUS20 automatically at checkout, and you can also type it in yourself. It gives 20% off the first three months of a monthly plan, or off the first payment of a yearly plan. AI Nexus earns a commission if you subscribe through our link or code.' },
     ],
     featureRows: [
       { feature: 'Free plan', toolA: '100 credits, then 10 a day (50/mo cap)', toolB: '5 build credits a day (30/mo cap) + chat allowance', winner: 'tie' },

@@ -66,7 +66,7 @@ const post: BlogPost = {
     { url: 'https://lovable.dev/pricing', label: 'Lovable: official pricing' },
   ],
   content: `
-<p style="font-size:12px;opacity:.75;margin:0 0 20px;">This guide is research-based and does not claim first-hand testing. Plan prices come from each vendor's own pages, checked on 4 December 2026. Some links are affiliate links, which means AI Nexus may earn a commission if you subscribe. See our <a href="/disclosure/">disclosure</a>.</p>
+<p style="font-size:12px;opacity:.75;margin:0 0 20px;">This guide is research-based and does not claim first-hand testing. Plan prices come from each vendor's own pages, checked on 4 December 2026. WebTwizz gave AI Nexus a free Pro account, and some links are affiliate links, which means AI Nexus may earn a commission if you subscribe. See our <a href="/disclosure/">disclosure</a>.</p>
 
 <h2 id="what-a-booking-site-needs">What a booking website actually needs</h2>
 <p>A booking website is more than a page with a contact form. A customer should be able to choose a service, see free times, pay a deposit or the full price, and get a confirmation. You should be able to see and change the bookings afterwards.</p>
@@ -114,7 +114,7 @@ const post: BlogPost = {
 <div style="text-align:center;margin:20px 0">
   <a href="${AFFILIATE_LINKS['webtwizz']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try WebTwizz Free →</a>
 </div>
-<p>Readers can use code AINEXUS20 for 20% off the first three months, or the first year on a yearly plan. Read the <a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">full WebTwizz review</a> for the credit limits.</p>
+<p>According to WebTwizz, arriving through our link applies code AINEXUS20 automatically at checkout, and you can also type it in. It gives 20% off the first three months of a monthly plan, or off the first payment of a yearly plan. Read the <a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">full WebTwizz review</a> for the credit limits.</p>
 
 <h2 id="lovable">Lovable: chat-first, with more payment options</h2>
 <h3>What you get</h3>

@@ -2919,7 +2919,7 @@ export const TOOLS: Tool[] = [
     id: 'c10', slug: 'webtwizz',
     name: 'WebTwizz', tagline: 'AI app builder for sites that take bookings and payments, with a visual editor and optional phone apps',
     description: 'WebTwizz is an AI app builder. You describe a site or app, and it generates the pages with a built-in database, sign-ins and payments through your own Stripe account. You then refine it by clicking on the page, in a code editor or with the AI. Paid plans add a custom domain, code export and GitHub sync, and the same project can become a native iPhone and Android app.',
-    category: Category.CODING, affiliateLink: 'https://webtwizz.com/?atp=luFsMx&utm_source=webtwizz&utm_medium=affiliate', // direct program (partners.webtwizz.com): 30% of each payment for 12 months, 90-day cookie. Reader code AINEXUS20. Not Impact or PartnerStack, so no sub-ID is appended (lib/subid-tracking.ts).
+    category: Category.CODING, affiliateLink: 'https://webtwizz.com/?atp=luFsMx&utm_source=webtwizz&utm_medium=affiliate', // direct program (partners.webtwizz.com): 30% of each payment for 12 months, 90-day cookie. Reader code AINEXUS20 (applied automatically through the link; credited to us when typed at checkout, per WebTwizz, Dec 2026). Not Impact or PartnerStack: lib/subid-tracking.ts sends the page as sub1.
     iconName: 'Layout', color: '#0ea5e9', accentColor: '#0284c7',
     userBadge: 'Free plan ✓', pricing: 'Free (100 credits to start) + from $21/month billed yearly', bestFor: 'Small businesses and founders who want a site with booking, sign-ins and payments, and may want a phone app later',
     ctaText: 'Try WebTwizz Free',
@@ -2932,7 +2932,7 @@ export const TOOLS: Tool[] = [
       'The free plan needs no card, and every plan allows unlimited team members',
     ],
     cons: [
-      'Credits are metered: on paid plans, traffic and database use past the plan allowance are paid from credits, so monthly spend can vary',
+      'Credits are metered: on paid plans, traffic past the included 100 GB (Standard) or 500 GB (Pro) and database use past the allowance are paid from credits, so monthly spend can vary',
       'The free plan is small (100 credits to start, then 10 a day up to 50 a month), shows a WebTwizz badge and has no custom domain',
       'Only Stripe is documented for payments; WebTwizz\'s own Lovable comparison says Lovable added Razorpay and PayPal connectors, which matters for India-based sellers',
       'WebTwizz says it cannot import an existing project',
@@ -2945,7 +2945,7 @@ export const TOOLS: Tool[] = [
     },
     pricingBreakdown: [
       { tier: 'Starter', price: 'Free', highlight: '100 credits to start, then 10 a day up to 50 a month · 1 site on a webtwizz.app address · WebTwizz badge · no custom domain · 2 databases' },
-      { tier: 'Standard', price: '$25/month ($21/month billed yearly, $250/year)', highlight: '1,500 credits a month (a 3,000-credit option is available) · custom domain · unlimited sites · no badge · code editor, code export and GitHub sync · 10 databases' },
+      { tier: 'Standard', price: '$25/month ($21/month billed yearly, $250/year)', highlight: '1,500 credits a month (a 3,000-credit option is available) · custom domain · unlimited sites · no badge · code editor, code export and GitHub sync · 100 GB of traffic · 10 databases' },
       { tier: 'Pro', price: '$50/month ($42/month billed yearly, $500/year)', highlight: '4,500 credits a month (up to 9,000) · 30 databases · 500 GB of traffic · priority support' },
     ],
     updateLog: [
@@ -4279,7 +4279,9 @@ Object.assign(TOOL_FAQS, {
     { q: 'Is WebTwizz free?', a: 'Yes, there is a free Starter plan with no card needed. It gives 100 credits to start, then 10 a day up to 50 a month, and publishes one site on a webtwizz.app address with a WebTwizz badge. A custom domain, unlimited sites and code export need Standard at $25 a month, or $21 a month billed yearly.' },
     { q: 'How much does WebTwizz cost?', a: 'Standard is $25 a month, or $21 a month billed yearly, with 1,500 credits a month. Pro is $50 a month, or $42 a month billed yearly, with 4,500 credits. WebTwizz\'s comparison page also lists a 9,000-credit option at $100 a month. Credits drive the real cost, because on paid plans traffic and database use past the plan allowance are paid from credits.' },
     { q: 'What can WebTwizz build?', a: 'Websites and web apps with a built-in database, sign-ins, file uploads and payments through your own Stripe account. It can also build a native iPhone and Android app in the same project. WebTwizz says it only builds new projects and does not import existing ones.' },
-    { q: 'Is there a WebTwizz discount code?', a: 'Yes. Use code AINEXUS20 at checkout for 20% off your first three months, or your first year on a yearly plan, according to WebTwizz\'s partner terms. AI Nexus earns a commission if you subscribe through our link.' },
+    { q: 'How many credits does a WebTwizz build use?', a: 'WebTwizz has no fixed price list, because each charge follows how much AI work a request takes. Its own figures for the last 30 days are 10 to 27 credits for a first build request and usually 1 to 6 for a later change asked in chat, with 90% under 17. WebTwizz says clicking on the page to change text or swap photos costs nothing, while generating a new image with AI uses credits.' },
+    { q: 'What happens if my WebTwizz site gets a lot of traffic?', a: 'According to WebTwizz, Standard includes 100 GB of hosting traffic a month and Pro includes 500 GB. Past that, traffic costs 30 credits per GB, capped at 750 credits a month, after which sites pause until the 1st. Database use past the plan allowance is charged in credits at cost, and a database that reaches its storage limit (5 GB on Standard, 20 GB on Pro) turns read-only instead of charging.' },
+    { q: 'Is there a WebTwizz discount code?', a: 'Yes. According to WebTwizz, arriving through the AI Nexus link applies AINEXUS20 automatically at checkout, and you can also type it in yourself. It gives 20% off the first three months of a monthly plan, or off the first payment of a yearly plan. AI Nexus earns a commission if you subscribe through our link or code.' },
     { q: 'WebTwizz or Lovable?', a: 'Both generate apps from prompts with a database, sign-ins and Stripe payments. WebTwizz adds a visual editor and native phone apps. According to WebTwizz\'s own comparison, Lovable is more chat-first, lists more payment connectors and offers two-way Git sync on its free plan. Choose WebTwizz for click-to-edit design or a phone app, and Lovable for a chat-first workflow.' },
   ],
   gitmind: [
