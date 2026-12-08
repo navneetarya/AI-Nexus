@@ -310,7 +310,7 @@ import post116 from './ai-plan-price-changes-december-2026';
 // verified Hindi-English ("Hinglish") bilingual-meeting support, checked against each vendor's
 // own help-center/developer docs.
 import post117 from './notta-vs-transkriptor-vs-fireflies-2026';
-// Dec 10 — affiliate-gap fill from the Nov 2026 strategic review: AI video free-tier credits
+// Dec 8 — affiliate-gap fill from the Nov 2026 strategic review: AI video free-tier credits
 // compared (PixVerse vs InVideo AI vs Renderforest), reusing only already-verified figures from
 // each tool's individual review to avoid conflicting third-party credit-cost claims.
 import post118 from './ai-video-free-tier-credits-compared-2026';
@@ -323,7 +323,7 @@ import post120 from './gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026';
 export const BLOG_POSTS: BlogPost[] = [
   post120, // Dec 8 — Gemini 4 Live vs ElevenLabs vs OpenAI Realtime: Voice-Agent Cost — pinned first for freshness
   post119, // Dec 4 — Build a Booking Website With AI — pinned first for freshness
-  post118, // Dec 10 — AI Video Free Tiers Compared — pinned first for freshness
+  post118, // Dec 8 — AI Video Free Tiers Compared — pinned first for freshness
   post117, // Dec 1 — Notta vs Transkriptor vs Fireflies — pinned first for freshness
   post116, // Dec 1 — AI Plan & Price Changes, December 2026 — pinned first for freshness
   post115, // Nov 30 — GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 — pinned first for freshness

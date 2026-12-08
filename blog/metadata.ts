@@ -51,8 +51,8 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "title": "AI Video Generator Free Tiers Compared 2026: PixVerse vs InVideo vs Renderforest",
     "seoTitle": "AI Video Free Tiers Compared: PixVerse vs InVideo vs Renderforest",
     "metaDescription": "What you actually get for free from PixVerse, InVideo AI, and Renderforest in 2026 — credits, resolution caps, watermarks, and length limits, verified against each vendor’s own pricing page.",
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
     "author": "Navneet Arya",
     "category": "Video",
     "readTime": "8 min read",
@@ -75,15 +75,15 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   {
     "slug": "ai-plan-price-changes-december-2026",
     "title": "AI Plan & Price Changes, December 2026: What’s Shutting Down, Merging, or Getting More Expensive",
-    "seoTitle": "AI Plan & Price Changes — December 2026",
-    "metaDescription": "Dated, sourced list of what changes in December 2026 for ChatGPT, Claude, and Gemini subscribers: the gpt-5/o3 API shutdown, Gemini 4 Carbon price doubling, ChatGPT/Codex usage limits merging, and Google Jules winding down.",
+    "seoTitle": "AI Plan & Price Changes, December 2026: Shutdowns, Limits",
+    "metaDescription": "What changes in December 2026 for AI subscribers: gpt-5/o3 shutdown (Dec 11), Gemini 4 Carbon price doubling, shared ChatGPT/Codex limits, Jules, dots on Plus.",
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-01",
+    "dateModified": "2026-12-08",
     "author": "Navneet Arya",
     "category": "Productivity",
     "readTime": "9 min read",
     "ogImage": "https://ainexustools.online/og-compare.webp",
-    "excerpt": "December 2026 brings four confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, and Google’s Jules coding agent winds down by December 31. Here is what each one means for your account, sourced directly from each vendor."
+    "excerpt": "December 2026 brings five confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, Google’s Jules coding agent winds down by December 31, and ChatGPT dots arrive on Plus with temporary extra usage. Here is what each one means for your account, sourced directly from each vendor."
   },
   {
     "slug": "gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026",

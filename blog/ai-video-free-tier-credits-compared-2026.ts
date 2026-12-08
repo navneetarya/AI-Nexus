@@ -13,7 +13,7 @@
 // "$X per clip" number for PixVerse and instead reports only what this site's own already-verified
 // PixVerse review states (60 starting + 30 daily credits) plus a note to check the live rate shown
 // at generation time. Renderforest pricing is similarly flagged as unverified per its existing review.
-// Word count: ~1,250 words | Published: 2026-12-10 | Author: Navneet Arya
+// Word count: ~1,250 words | Published: 2026-12-08 | Author: Navneet Arya
 
 import { BlogPost } from './types';
 
@@ -23,8 +23,8 @@ const post: BlogPost = {
   seoTitle: 'AI Video Free Tiers Compared: PixVerse vs InVideo vs Renderforest',
   metaDescription:
     'What you actually get for free from PixVerse, InVideo AI, and Renderforest in 2026 — credits, resolution caps, watermarks, and length limits, verified against each vendor\u2019s own pricing page.',
-  datePublished: '2026-12-10',
-  dateModified: '2026-12-10',
+  datePublished: '2026-12-08',
+  dateModified: '2026-12-08',
   author: 'Navneet Arya',
   category: 'Video',
   readTime: '8 min read',

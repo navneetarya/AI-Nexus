@@ -15,29 +15,39 @@
 // platform.openai.com/docs/deprecations (gpt-5, o3 family shutdown Dec 11, 2026),
 // openai.com help center + TechRepublic reporting (ChatGPT/Codex shared usage limits),
 // jules.google/docs/changelog/ (wind-down by Dec 31, 2026; sessions must finish by Nov 11, 2026)
-// Word count: ~1,450 words | Published: 2026-12-01 | Author: Navneet Arya
+// Update 2026-12-08: added section 5 (ChatGPT dots reach Plus, Dec 2) and FAQ, checked against OpenAI's own
+// announcement https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ . Sections 1-4 were last verified Nov 30.
+// Word count: ~1,750 words | Published: 2026-12-01 | Modified: 2026-12-08 | Author: Navneet Arya
 
 import { BlogPost } from './types';
 
 const post: BlogPost = {
   slug: 'ai-plan-price-changes-december-2026',
   title: 'AI Plan & Price Changes, December 2026: What\u2019s Shutting Down, Merging, or Getting More Expensive',
-  seoTitle: 'AI Plan & Price Changes \u2014 December 2026',
+  seoTitle: 'AI Plan & Price Changes, December 2026: Shutdowns, Limits',
   metaDescription:
-    'Dated, sourced list of what changes in December 2026 for ChatGPT, Claude, and Gemini subscribers: the gpt-5/o3 API shutdown, Gemini 4 Carbon price doubling, ChatGPT/Codex usage limits merging, and Google Jules winding down.',
+    'What changes in December 2026 for AI subscribers: gpt-5/o3 shutdown (Dec 11), Gemini 4 Carbon price doubling, shared ChatGPT/Codex limits, Jules, dots on Plus.',
   datePublished: '2026-12-01',
-  dateModified: '2026-12-01',
+  dateModified: '2026-12-08',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '9 min read',
   ogImage: 'https://ainexustools.online/og-compare.webp',
   excerpt:
-    'December 2026 brings four confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, and Google\u2019s Jules coding agent winds down by December 31. Here is what each one means for your account, sourced directly from each vendor.',
+    'December 2026 brings five confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, Google\u2019s Jules coding agent winds down by December 31, and ChatGPT dots arrive on Plus with temporary extra usage. Here is what each one means for your account, sourced directly from each vendor.',
   quickAnswer:
-    'Four confirmed December 2026 changes: (1) OpenAI shuts down API access to gpt-5, o3, and related older models on December 11, 2026 \u2014 any app still calling them needs to migrate to a current model before that date. (2) Google\u2019s introductory Gemini 4 Carbon and Argon API pricing ($2/$10 per 1M input/output tokens) ends November 30; from December 1 it doubles to $4/$20. (3) OpenAI is merging ChatGPT and Codex into one shared usage allowance for Plus/Pro/Business subscribers, so heavy Codex use now draws down your ChatGPT message limit too. (4) Google is winding down its Jules autonomous coding agent, with sessions required to finish by November 11, 2026 and the product retiring by December 31, 2026.',
+    'Five confirmed December 2026 changes: OpenAI retires gpt-5/o3 API access on December 11; Gemini 4 Carbon/Argon API prices double to $4/$20 per 1M tokens; ChatGPT and Codex share one usage allowance; Google\u2019s Jules winds down by December 31; and ChatGPT dots reach Plus with temporary extra usage and no published limits.',
   myTake:
     "Navneet's take: none of these four changes are rumors or scraped from a roundup \u2014 I checked OpenAI's own deprecations page, Google's own Gemini 4 Carbon announcement, and Jules's own changelog before writing this. The one that will actually surprise people is the ChatGPT/Codex usage merge: if you've been treating Codex as a separate free-feeling tool bolted onto your ChatGPT Plus plan, it isn't anymore \u2014 check your usage page before you hit a wall mid-task. If you're on Jules for coding automation, this is also your actual deadline to export whatever you need and move to an alternative, not a soft warning.",
   faqs: [
+    {
+      q: 'Do ChatGPT dots cost extra on the Plus plan?',
+      a: 'No separate fee is listed. OpenAI\u2019s December 2 announcement says dots are included with ChatGPT Plus, Pro, and Business plans with temporarily extended usage. OpenAI has not published the size of that extra allowance or an end date, and it says that if a dot starts a task in Codex or ChatGPT Work, that work counts toward your plan\u2019s usage allowance as usual. Treat the extra usage as a promotion that can tighten later.',
+    },
+    {
+      q: 'When does ChatGPT Enterprise billing for dots start?',
+      a: 'OpenAI says Enterprise teams can try dots at no additional charge through January 13, 2027, with billing beginning on January 14, 2027. Dots are turned on by default in Enterprise workspaces, so admins who want to evaluate controls before billing starts have until that date to decide how to deploy them.',
+    },
     {
       q: 'What models is OpenAI shutting down on December 11, 2026?',
       a: 'According to OpenAI\u2019s own deprecations page, the gpt-5 and o3 model families (including earlier dated snapshots in those families) lose API access on December 11, 2026. Any application, integration, or custom GPT still calling these model IDs directly needs to migrate to a current model (such as gpt-5.4, gpt-5.5, or gpt-6.2) before that date or requests will start failing.',
@@ -69,7 +79,7 @@ const post: BlogPost = {
       'Separates developer/API-facing changes (pricing, model shutdowns) from consumer-facing changes (usage limits, product retirement) so you can tell which one actually affects your account',
     ],
     cons: [
-      'This is a point-in-time snapshot as of December 1, 2026 \u2014 vendors can and do revise shutdown dates and pricing after announcing them, so confirm against the vendor\u2019s own page before a hard deadline',
+      'Sections 1\u20134 are a snapshot as of December 1, 2026 and section 5 as of December 8, 2026 \u2014 vendors can and do revise shutdown dates and pricing after announcing them, so confirm against the vendor\u2019s own page before a hard deadline',
       'Exact usage-limit numbers for the ChatGPT/Codex merge vary by plan tier and were not independently re-verified against every plan page for this post',
     ],
   },
@@ -77,13 +87,33 @@ const post: BlogPost = {
     { url: 'https://platform.openai.com/docs/deprecations', label: 'OpenAI \u2014 Deprecations (model shutdown dates)' },
     { url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/', label: 'Google \u2014 Gemini 4 Carbon is now available' },
     { url: 'https://jules.google/docs/changelog/', label: 'Google \u2014 Jules changelog (wind-down notice)' },
+    { url: 'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/', label: 'OpenAI \u2014 Bringing dots to more people in ChatGPT (Dec 2, 2026)' },
   ],
 
   content: `
-<p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>First edition of a dated monthly series tracking confirmed AI subscription and API changes. Checked directly against each vendor\u2019s own page as of November 30, 2026. Dates and prices can change after a vendor announces them \u2014 confirm against the source link before a hard deadline.</em></p>
+<p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>First edition of a dated monthly series tracking confirmed AI subscription and API changes. Sections 1\u20134 were checked directly against each vendor\u2019s own page as of November 30, 2026; section 5 was added and checked against OpenAI\u2019s own announcement on December 8, 2026. Dates and prices can change after a vendor announces them \u2014 confirm against the source link before a hard deadline.</em></p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Four confirmed December 2026 changes: OpenAI retires gpt-5/o3 API access on Dec 11; Gemini 4 Carbon/Argon API pricing doubles to $4/$20 per 1M tokens from Dec 1; ChatGPT and Codex start sharing one usage allowance; Google\u2019s Jules coding agent winds down by Dec 31.</p>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Five confirmed December 2026 changes: OpenAI retires gpt-5/o3 API access on Dec 11; Gemini 4 Carbon/Argon API pricing doubles to $4/$20 per 1M tokens from Dec 1; ChatGPT and Codex start sharing one usage allowance; Google\u2019s Jules coding agent winds down by Dec 31; and ChatGPT dots reach Plus with temporary extra usage and no published limits.</p>
+</div>
+
+<div style="overflow-x:auto;margin:24px 0;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+  <thead>
+    <tr style="background:rgba(13,148,136,.1);">
+      <th style="padding:10px 14px;text-align:left;border-bottom:2px solid rgba(13,148,136,.2);">Change</th>
+      <th style="padding:10px 14px;text-align:left;border-bottom:2px solid rgba(13,148,136,.2);">Date</th>
+      <th style="padding:10px 14px;text-align:left;border-bottom:2px solid rgba(13,148,136,.2);">Who it affects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.05);"><td style="padding:10px 14px;">OpenAI retires gpt-5 and o3 API access</td><td style="padding:10px 14px;">Dec 11</td><td style="padding:10px 14px;">Developers calling those model IDs</td></tr>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);"><td style="padding:10px 14px;">Gemini 4 Carbon/Argon API price doubles to $4 / $20 per 1M tokens</td><td style="padding:10px 14px;">Dec 1</td><td style="padding:10px 14px;">API builders on Google AI Studio or Vertex AI</td></tr>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.05);"><td style="padding:10px 14px;">ChatGPT and Codex share one usage allowance</td><td style="padding:10px 14px;">December</td><td style="padding:10px 14px;">Plus, Pro, and Business subscribers</td></tr>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);"><td style="padding:10px 14px;">Google Jules coding agent winds down</td><td style="padding:10px 14px;">Dec 31</td><td style="padding:10px 14px;">Anyone using Jules</td></tr>
+    <tr style="background:rgba(13,148,136,.05);"><td style="padding:10px 14px;">ChatGPT dots on Plus, with temporary extra usage; Enterprise billing from Jan 14</td><td style="padding:10px 14px;">Dec 2</td><td style="padding:10px 14px;">Plus, Pro, Business, and Enterprise</td></tr>
+  </tbody>
+</table>
 </div>
 
 <h2>Why This Post Exists</h2>
@@ -104,14 +134,28 @@ const post: BlogPost = {
 <h2>4. Google\u2019s Jules Coding Agent Winds Down \u2014 December 31, 2026</h2>
 <p>Per Jules\u2019s own changelog, Google is retiring its autonomous coding agent. Running sessions must be finished by <strong>November 11, 2026</strong>, and the product itself winds down by <strong>December 31, 2026</strong>. If any part of your workflow depends on Jules \u2014 scheduled tasks, CI integrations, or ongoing coding sessions \u2014 December 2026 is the deadline to migrate to an alternative agent (see our <a href="/blog/best-ai-coding-agents-2026/">best AI coding agents comparison</a> for current options) rather than assuming the product will still be available into the new year.</p>
 
+<h2>5. ChatGPT Dots Reach Plus \u2014 December 2, 2026 (Added December 8)</h2>
+<p>On December 2, OpenAI said it is bringing dots, its always-on personal assistants, to ChatGPT Plus worldwide. Dots are now available on Plus, Pro, Business Standard, and Business Premium plans, and are turned on by default in ChatGPT Enterprise workspaces. Until now a personal dot effectively meant the Pro plan.</p>
+<p>The pricing detail that matters: per OpenAI, dots are included with Plus, Pro, and Business plans <strong>with temporarily extended usage</strong>. The announcement gives no figures for that extra allowance and no end date, so plan for it to tighten. If a dot starts or manages a task in Codex or ChatGPT Work, such as analyzing files on your computer, that work counts toward your plan\u2019s usage allowance as usual, which ties directly into the shared ChatGPT/Codex pool in item 3. For which plan gets which model, see our <a href="/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/">GPT-6.2 vs Claude vs Gemini 4 comparison</a>, and for Indian pricing on the same plans, the <a href="/blog/chatgpt-go-plus-pro-india-2026/">ChatGPT Go, Plus and Pro India guide</a>.</p>
+<p><strong>Enterprise has a hard date.</strong> Teams can try dots at no additional charge through <strong>January 13, 2027</strong>, and billing begins on <strong>January 14, 2027</strong>. OpenAI\u2019s announcement does not state the price that applies from that date, so admins should confirm it before the trial ends. Also worth knowing: ChatGPT Wallet purchases by a dot are available to Plus and Pro users in the U.S. only, and you approve every purchase.</p>
+
+<h2>Your Checklist Before December 11</h2>
+<ol>
+  <li>Search your code and integrations for <code>gpt-5</code>, <code>gpt-5-mini</code>, and <code>o3</code> model IDs, and swap in a current model.</li>
+  <li>Re-run your cost estimate for any Gemini 4 Carbon or Argon call at the $4 / $20 per 1M token rate.</li>
+  <li>Open your ChatGPT usage page to see how much Codex and dot-started tasks use of your allowance.</li>
+  <li>Export anything you need from Jules before it winds down on December 31.</li>
+</ol>
+
 <h2>What This Means If You're Just a Subscriber, Not a Developer</h2>
-<p>If you only use the ChatGPT, Claude, or Gemini consumer apps and don\u2019t call any of these APIs directly, items 1 and 2 above don\u2019t change your bill \u2014 they\u2019re developer-facing. Item 3 (the ChatGPT/Codex usage merge) matters if you use Codex through your ChatGPT subscription. Item 4 (Jules) only matters if you\u2019ve been using Google\u2019s coding agent specifically. For a plain-English explainer of what "credits," tokens, and message limits actually mean across these plans, see our <a href="/blog/ai-credits-explained-2026/">AI credits explained</a> guide.</p>
+<p>If you only use the ChatGPT, Claude, or Gemini consumer apps and don\u2019t call any of these APIs directly, items 1 and 2 above don\u2019t change your bill \u2014 they\u2019re developer-facing. Item 3 (the ChatGPT/Codex usage merge) matters if you use Codex through your ChatGPT subscription. Item 4 (Jules) only matters if you\u2019ve been using Google\u2019s coding agent specifically. Item 5 (dots) matters if you pay for Plus, Pro, or Business: watch your usage page, because dot-started Codex and Work tasks draw from the same allowance. For a plain-English explainer of what "credits," tokens, and message limits actually mean across these plans, see our <a href="/blog/ai-credits-explained-2026/">AI credits explained</a> guide.</p>
 
 <h2>Sources</h2>
 <ul style="line-height:1.8;">
   <li>OpenAI \u2014 <a href="https://platform.openai.com/docs/deprecations" target="_blank" rel="noopener noreferrer">Deprecations</a> (gpt-5/o3 shutdown date)</li>
   <li>Google \u2014 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener noreferrer">Gemini 4 Carbon is now available</a> (API pricing change)</li>
   <li>Google \u2014 <a href="https://jules.google/docs/changelog/" target="_blank" rel="noopener noreferrer">Jules changelog</a> (wind-down notice)</li>
+  <li>OpenAI \u2014 <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">Bringing dots to more people in ChatGPT</a> (dots on Plus, usage, Enterprise billing dates)</li>
 </ul>
 
 <p style="font-size:13px;opacity:.75;margin-top:32px;">Spotted a change we missed, or a date that\u2019s since moved? <a href="/contact/">Let us know</a> and we\u2019ll verify and update this series.</p>

@@ -2176,7 +2176,7 @@ All three of these AI meeting notetakers are reviewed individually on this site,
 
 ## AI Plan & Price Changes, December 2026: What’s Shutting Down, Merging, or Getting More Expensive
 **URL:** https://ainexustools.online/blog/ai-plan-price-changes-december-2026
-December 2026 brings four confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, and Google’s Jules coding agent winds down by December 31. Here is what each one means for your account, sourced directly from each vendor.
+December 2026 brings five confirmed changes for AI subscribers and developers: OpenAI retires the gpt-5 and o3 model families on December 11, Gemini 4 Carbon and Argon API prices double after November 30, ChatGPT and Codex start sharing one usage allowance, Google’s Jules coding agent winds down by December 31, and ChatGPT dots arrive on Plus with temporary extra usage. Here is what each one means for your account, sourced directly from each vendor.
 
 ## GPT-6.2 vs Claude Fable 5.2 vs Gemini 4: Which AI Plan to Pay For (December 2026)
 **URL:** https://ainexustools.online/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026
@@ -2215,7 +2215,7 @@ A free Let’s Encrypt certificate gives identical encryption to a $500 one. Her
 Free AI voice plans almost always ban monetized use. Here is exactly which paid plan unlocks commercial rights, on which tool, and which one does it cheapest — using only terms each vendor states explicitly.
 
 ---
-# SECTION: PRICING TRACKER (16 tools, snapshot 2026-12-04)
+# SECTION: PRICING TRACKER (16 tools, snapshot 2026-12-07)
 Page: https://ainexustools.online/pricing-tracker/
 Data: https://ainexustools.online/data/ai-tool-pricing.json
 Each price was checked against the vendor's own pricing page on the date shown. A missing value means "not verified", not "does not exist".

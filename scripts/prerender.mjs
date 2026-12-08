@@ -3217,14 +3217,14 @@ const BLOG_POSTS = [
       { q: 'How do I estimate my monthly voice-agent bill?', a: 'Multiply your expected call minutes by a per-minute figure built from the vendor’s own pricing page. For Gemini 4 Live use $0.005 plus $0.018 times the share of each minute your agent speaks. For ElevenLabs Realtime use $0.08 per connected minute plus token charges from a test session. For OpenAI, run a test call and divide the audio-token charge by the minutes. Then add telephony, tool calls, and backend costs, which every platform bills separately.' },
     ],
   },
-  // —— Dec 10: AI Video Free Tiers Compared — PixVerse vs InVideo vs Renderforest ——
+  // —— Dec 8: AI Video Free Tiers Compared — PixVerse vs InVideo vs Renderforest ——
   {
     slug: 'ai-video-free-tier-credits-compared-2026',
     title: 'AI Video Generator Free Tiers Compared 2026: PixVerse vs InVideo vs Renderforest',
     seoTitle: 'AI Video Free Tiers Compared: PixVerse vs InVideo vs Renderforest',
     metaDescription: 'What you actually get for free from PixVerse, InVideo AI, and Renderforest in 2026 — credits, resolution caps, watermarks, and length limits, verified against each vendor\u2019s own pricing page.',
-    datePublished: '2026-12-10',
-    dateModified: '2026-12-10',
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
     readTimeMinutes: 8,
     ogImage: 'https://ainexustools.online/og-compare.webp',
     category: 'Video',
@@ -3266,10 +3266,10 @@ const BLOG_POSTS = [
   {
     slug: 'ai-plan-price-changes-december-2026',
     title: 'AI Plan & Price Changes, December 2026: What\u2019s Shutting Down, Merging, or Getting More Expensive',
-    seoTitle: 'AI Plan & Price Changes \u2014 December 2026',
-    metaDescription: 'Dated, sourced list of what changes in December 2026 for ChatGPT, Claude, and Gemini subscribers: the gpt-5/o3 API shutdown, Gemini 4 Carbon price doubling, ChatGPT/Codex usage limits merging, and Google Jules winding down.',
+    seoTitle: 'AI Plan & Price Changes, December 2026: Shutdowns, Limits',
+    metaDescription: 'What changes in December 2026 for AI subscribers: gpt-5/o3 shutdown (Dec 11), Gemini 4 Carbon price doubling, shared ChatGPT/Codex limits, Jules, dots on Plus.',
     datePublished: '2026-12-01',
-    dateModified: '2026-12-01',
+    dateModified: '2026-12-08',
     readTimeMinutes: 9,
     ogImage: 'https://ainexustools.online/og-compare.webp',
     category: 'Productivity',
@@ -8198,8 +8198,9 @@ for (const post of BLOG_POSTS) {
     ? `${authorBylineHtml}${quickAnswerHtml}${quickCtaHtml}<div data-speakable="summary" class="post-excerpt" style="font-size:1rem;line-height:1.6;color:#333;margin-bottom:20px">${esc(post.metaDescription)}</div>${blogTocHtml}${blogContent}${faqHtml}${blogRelatedHtml}`
     : `${authorBylineHtml}${quickAnswerHtml}${quickCtaHtml}<p data-speakable="summary" class="post-excerpt" style="font-size:1rem;line-height:1.6;color:#333">${esc(post.metaDescription)}</p>${faqHtml}${blogRelatedHtml}`;
 
+  // Match the client (App.tsx updateMeta): seoTitle is the <title>; full title stays the H1 / schema headline.
   let html = buildPage(template, {
-    title: `${post.title} | AI Nexus`,
+    title: `${post.seoTitle ?? post.title} | AI Nexus`,
     description: post.metaDescription,
     canonical,
     schemas,
