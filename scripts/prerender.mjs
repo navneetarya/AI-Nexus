@@ -3193,6 +3193,30 @@ function faqSchema(faqs) {
 // IMPORTANT: Every entry here must match the slug and metadata in blog/*.ts
 // When adding new blog posts, add them here AND in blog/index.ts
 const BLOG_POSTS = [
+  // —— Dec 8: Gemini 4 Live vs ElevenLabs Realtime vs OpenAI Realtime — voice-agent cost per minute ——
+  {
+    slug: 'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026',
+    title: 'Gemini 4 Live vs ElevenLabs vs OpenAI: Voice Agent Cost 2026',
+    seoTitle: 'Gemini 4 Live vs ElevenLabs vs OpenAI Voice Cost 2026',
+    metaDescription: 'Gemini 4 Live vs ElevenLabs Realtime vs OpenAI gpt-realtime-2.1: official voice-agent prices per minute and per token, what each bill omits, and which to pick.',
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+    readTimeMinutes: 9,
+    ogImage: 'https://ainexustools.online/og/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026.webp',
+    category: 'Coding',
+    mentionedTools: ['elevenlabs'],
+    quickAnswer: 'Gemini 4 Live has the lowest published live voice-agent audio price in December 2026: $0.005 per minute in plus $0.018 out, at most $0.023 per minute. ElevenLabs Realtime charges $0.08 per connected minute plus tokens. OpenAI’s gpt-realtime-2.1 bills per token with no per-minute figure. Gemini 4 Live is still in developer preview.',
+    faqs: [
+      { q: 'Is Gemini 4 Live really cheaper than ElevenLabs Realtime?', a: 'On published list prices, yes. Google’s model page lists audio at $0.005 per minute of input and $0.018 per minute of output, which is at most $0.023 per minute if both sides stream audio for the whole minute. ElevenLabs’ API pricing page lists Realtime v1 Mini and Max at $0.08 per minute of connected audio plus input and output token charges. By this site’s arithmetic that is roughly 3.5 times higher at Gemini’s ceiling, and more when the agent speaks for less than the full minute. The comparison covers the audio layer only: telephony, tool calls, search grounding, and your own LLM or backend costs are extra on every platform.' },
+      { q: 'How much does OpenAI’s gpt-realtime-2.1 cost per minute?', a: 'OpenAI’s model page prices gpt-realtime-2.1 per token, not per minute: $32 per 1M audio input tokens, $64 per 1M audio output tokens, and $0.40 per 1M cached input tokens, with text at $4 input and $24 output. The pages checked for this post do not publish a per-minute conversion for the realtime model, so measure a real test call in your usage dashboard before budgeting. gpt-realtime-2.1 mini is cheaper at $10 / $20 per 1M audio tokens.' },
+      { q: 'Is Gemini 4 Live production-ready?', a: 'Google’s launch post describes developer access in Google AI Studio and the Gemini Live API as a preview, with enterprise availability through Gemini for business listed as coming soon. Preview models can change pricing, limits, or behavior before general availability, so run a pilot and keep a fallback provider for live traffic until Google announces general availability.' },
+      { q: 'Does ElevenLabs Realtime price include the LLM?', a: 'The Realtime models are billed as connected audio at $0.08 per minute plus token usage: Mini at $0.20 per 1M input and $6.00 per 1M output tokens, Max at $1.80 and $9.00. ElevenLabs describes each Realtime model as a complete voice agent covering speech recognition, turn-taking, the language model, and voice generation, so you are not adding a separate LLM bill the way you would with a cascaded setup. One third-party analysis estimated roughly $0.084 per minute all-in for Mini and $0.102 for Max at typical usage; treat that as an estimate, not a vendor price.' },
+      { q: 'Can I clone a custom voice on Gemini 4 Live?', a: 'Yes, with conditions. Google says custom voice replication is available to Tier 3 projects in the Gemini API and is backed by verbal consent verification and safety guardrails. Gemini 4 Live also offers more than 2,000 preset voices, but Google’s documentation states that designed voices are not supported.' },
+      { q: 'What does Gemini 4 Live Translate cost compared with OpenAI’s translation model?', a: 'Google’s model page for Gemini 4 Live Translate gives an effective price of about $0.0368 per minute of combined input and output audio (25 audio tokens per second billed at $3.50 input and $21.00 output per 1M tokens). OpenAI lists GPT-Realtime-Translate at $0.034 per minute on its pricing page. The two are close on price, so the choice comes down to language coverage and how each performs on your language pairs.' },
+      { q: 'What is Gemini 4 Live?', a: 'Gemini 4 Live (model code gemini-4-live) is Google’s real-time audio model on the Gemini Live API, launched December 2, 2026. It runs fast voice conversations by default and adds deeper reasoning when you set a thinking level, with more than 2,000 preset voices, custom voice replication for Tier 3 projects, and proactive video. Google lists developer access in Google AI Studio and the Gemini Live API as a preview.' },
+      { q: 'How do I estimate my monthly voice-agent bill?', a: 'Multiply your expected call minutes by a per-minute figure built from the vendor’s own pricing page. For Gemini 4 Live use $0.005 plus $0.018 times the share of each minute your agent speaks. For ElevenLabs Realtime use $0.08 per connected minute plus token charges from a test session. For OpenAI, run a test call and divide the audio-token charge by the minutes. Then add telephony, tool calls, and backend costs, which every platform bills separately.' },
+    ],
+  },
   // —— Dec 10: AI Video Free Tiers Compared — PixVerse vs InVideo vs Renderforest ——
   {
     slug: 'ai-video-free-tier-credits-compared-2026',
@@ -3290,7 +3314,7 @@ const BLOG_POSTS = [
     seoTitle: 'TTS API Pricing Compared 2026: ElevenLabs vs Murf vs Play.ht',
     metaDescription: 'ElevenLabs, Murf, and Play.ht text-to-speech API pricing compared for developers in 2026 — real per-character and per-minute costs, not consumer app subscription tiers.',
     datePublished: '2026-11-27',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-08',
     readTimeMinutes: 9,
     ogImage: 'https://ainexustools.online/og/blog/ai-voice-generator-api-pricing-compared-2026.webp',
     category: 'Coding',
@@ -6475,6 +6499,18 @@ const ANSWER_BLOCKS = JSON.parse(fs.readFileSync(path.join(ROOT, 'blog', 'answer
 }
 
 const BLOG_RELATED_LINKS = {
+  // Dec 8: voice-agent pricing post links the TTS API comparison, the ElevenLabs tool page and consumer pricing post,
+  // the LLM API pricing guide, and the December plan-changes series; the TTS API post links back to it.
+  'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026': [
+    ['/blog/ai-voice-generator-api-pricing-compared-2026/', 'AI Voice Generator API Pricing Compared 2026'],
+    ['/tools/elevenlabs/', 'ElevenLabs Review 2026'],
+    ['/blog/elevenlabs-pricing-character-credits-2026/', 'ElevenLabs Pricing & Credits 2026'],
+    ['/blog/llm-api-pricing-comparison-2026/', 'LLM API Pricing Comparison 2026'],
+  ],
+  'ai-voice-generator-api-pricing-compared-2026': [
+    ['/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026/', 'Gemini 4 Live vs ElevenLabs vs OpenAI: Voice-Agent Cost'],
+    ['/blog/elevenlabs-pricing-character-credits-2026/', 'ElevenLabs Pricing & Credits 2026'],
+  ],
   // Dec 4: booking-site guide links the WebTwizz and Lovable pages and their comparison.
   'build-booking-website-with-ai-2026': [
     ['/tools/webtwizz/', 'WebTwizz Review 2026'],

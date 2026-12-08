@@ -1,6 +1,6 @@
 # AI Nexus — Full Content Export
 # https://ainexustools.online
-# Generated: 2026-12-07
+# Generated: 2026-12-08
 # Author: Navneet Arya
 # Purpose: Machine-readable flat-text for AI crawler ingestion (llms-full.txt standard)
 # All tool reviews are independently researched. Affiliate links disclosed on every page.
@@ -1732,7 +1732,7 @@ Nano Banana Pro pricing (verified July 2026): - Free: ~2–3 images/day, visible
 The headline claim — 94–96% text rendering accuracy versus roughly 71–78% for Midjourney and DALL-E 3 — holds up across independent benchmark write-ups, and it's a genuinely useful differentiator for anyone making packaging, signage, or infographics where legible text actually matters. The conversational, edit-don't-reroll workflow is also a real practical advantage: you fix what's wrong instead of regenerating from scratch. Where it gets confusing is pricing. There's no single "Nano Banana Pro subscription" — you're buying into Google AI Plus, Pro, or Ultra, each with different daily quotas and different watermark rules, and reviewers consistently flag this bundling as harder to shop for than a normal SaaS price page.
 
 ---
-# SECTION: GUIDES & BLOG POSTS (119 articles)
+# SECTION: GUIDES & BLOG POSTS (120 articles)
 
 ## Best AI Receptionist for Small Business in 2026 (Pricing & Feature Comparison)
 **URL:** https://ainexustools.online/blog/best-ai-receptionist-small-business-2026
@@ -2157,6 +2157,10 @@ Relevance AI, Lindy, and Gumloop all build AI agents, but they solve different p
 ## What is MCP (Model Context Protocol)? The AI Integration Standard Explained
 **URL:** https://ainexustools.online/blog/what-is-mcp-model-context-protocol-2026
 MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Cursor, Windsurf, VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest…
+
+## Gemini 4 Live vs ElevenLabs vs OpenAI: Voice Agent Cost 2026
+**URL:** https://ainexustools.online/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026
+Google launched Gemini 4 Live on December 2 at $0.005 per minute of audio in and $0.018 per minute out. ElevenLabs Realtime charges $0.08 per connected minute plus tokens, and OpenAI bills gpt-realtime-2.1 per audio token. Here is what a live voice-agent minute actually costs on each, and what the headline numbers leave out.
 
 ## Build a Booking Website With AI in 2026: What It Costs and What to Check
 **URL:** https://ainexustools.online/blog/build-booking-website-with-ai-2026

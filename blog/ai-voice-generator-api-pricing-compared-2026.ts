@@ -54,7 +54,7 @@ const post: BlogPost = {
     },
     {
       q: 'Which TTS API is best for real-time/conversational use (voice agents)?',
-      a: "Murf's Falcon model is explicitly built and marketed for this: real-time and conversational use cases with Murf quoting under 100ms time-to-first-audio, which matters for a voice agent that needs to respond without an audible lag. ElevenLabs also supports production-scale conversational agents on its Pro plan and above, generally positioned as the higher-fidelity, higher-cost option for the same real-time use case.",
+      a: "Murf's Falcon model is explicitly built and marketed for this: real-time and conversational use cases with Murf quoting under 100ms time-to-first-audio, which matters for a voice agent that needs to respond without an audible lag. ElevenLabs also supports production-scale conversational agents on its Pro plan and above, generally positioned as the higher-fidelity, higher-cost option for the same real-time use case. If you want a single speech-to-speech model for a live agent rather than a text-to-speech API, Google\u2019s Gemini 4 Live (launched December 2, 2026, developer preview) lists the lowest audio price at $0.005 per minute in and $0.018 per minute out \u2014 see our voice-agent cost comparison for how it stacks up against ElevenLabs Realtime and OpenAI.",
     },
   ],
   proscons: {

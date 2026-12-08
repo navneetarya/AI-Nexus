@@ -315,8 +315,13 @@ import post117 from './notta-vs-transkriptor-vs-fireflies-2026';
 // each tool's individual review to avoid conflicting third-party credit-cost claims.
 import post118 from './ai-video-free-tier-credits-compared-2026';
 import post119 from './build-booking-website-with-ai-2026';
+// Dec 8 — Gemini 4 Live (launched Dec 2) vs ElevenLabs Realtime vs OpenAI gpt-realtime-2.1: live voice-agent
+// cost per minute, read from each vendor's own pricing page. Extends the TTS API pricing post into voice-agent
+// unit economics; ElevenLabs is the only affiliate-linked vendor.
+import post120 from './gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026';
 
 export const BLOG_POSTS: BlogPost[] = [
+  post120, // Dec 8 — Gemini 4 Live vs ElevenLabs vs OpenAI Realtime: Voice-Agent Cost — pinned first for freshness
   post119, // Dec 4 — Build a Booking Website With AI — pinned first for freshness
   post118, // Dec 10 — AI Video Free Tiers Compared — pinned first for freshness
   post117, // Dec 1 — Notta vs Transkriptor vs Fireflies — pinned first for freshness

@@ -128,6 +128,7 @@ const LABEL_OVERRIDES = {
   'do-you-need-a-paid-ssl-certificate-2026': 'Web Hosting',
   'ai-video-free-tier-credits-compared-2026': 'AI Video',
   'ai-voice-generator-api-pricing-compared-2026': 'Audio & Podcast',
+  'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026': 'Audio & Podcast',
   'best-text-to-speech-apps-for-studying-accessibility-2026': 'Audio & Podcast',
   'best-ai-voice-generators-for-audiobooks-2026': 'Audio & Podcast',
   'ai-voice-commercial-use-by-plan-2026': 'Audio & Podcast',

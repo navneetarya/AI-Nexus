@@ -189,6 +189,7 @@ jobs:
             elevenlabs-pricing-character-credits-2026 elevenlabs-youtube-commercial-rights-2026
             ai-voice-generator-api-pricing-compared-2026 best-ai-voice-generators-for-audiobooks-2026 best-text-to-speech-apps-for-studying-accessibility-2026
             gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026 ai-plan-price-changes-december-2026 notta-vs-transkriptor-vs-fireflies-2026 ai-video-free-tier-credits-compared-2026
+            gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026
           )
 
           # Sync check — fails if blog post files were added/removed without

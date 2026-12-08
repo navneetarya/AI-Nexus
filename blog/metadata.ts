@@ -21,6 +21,19 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS_META: BlogPostMeta[] = [
   {
+    "slug": "gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026",
+    "title": "Gemini 4 Live vs ElevenLabs vs OpenAI: Voice Agent Cost 2026",
+    "seoTitle": "Gemini 4 Live vs ElevenLabs vs OpenAI Voice Cost 2026",
+    "metaDescription": "Gemini 4 Live vs ElevenLabs Realtime vs OpenAI gpt-realtime-2.1: official voice-agent prices per minute and per token, what each bill omits, and which to pick.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": "Navneet Arya",
+    "category": "Coding",
+    "readTime": "9 min read",
+    "ogImage": "https://ainexustools.online/og/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026.webp",
+    "excerpt": "Google launched Gemini 4 Live on December 2 at $0.005 per minute of audio in and $0.018 per minute out. ElevenLabs Realtime charges $0.08 per connected minute plus tokens, and OpenAI bills gpt-realtime-2.1 per audio token. Here is what a live voice-agent minute actually costs on each, and what the headline numbers leave out."
+  },
+  {
     "slug": "build-booking-website-with-ai-2026",
     "title": "Build a Booking Website With AI in 2026: What It Costs and What to Check",
     "seoTitle": "AI Booking Website Builder 2026: Costs and Checks",
