@@ -7,8 +7,8 @@
 // Angle: fills the content gap flagged in the Nov 2026 strategic review — Notta (2 mentions),
 // Transkriptor (6), Fireflies (7) had no single tool-vs-tool decision post despite all three being
 // affiliate partners already reviewed individually in constants.ts.
-// Revenue note: all three tools carry live affiliate links in constants.ts — this post links to
-// each tool's existing review page (/tools/<slug>/) rather than duplicating affiliate links inline.
+// Revenue note: all three tools carry live affiliate links in constants.ts. CTAs here use
+// AFFILIATE_LINKS[slug] (never hardcoded URLs); text links go to each tool's review page (/tools/<slug>/).
 // Language-support claims verified directly against each vendor's own help-center page (Nov 2026):
 // support.notta.ai (58 languages; Bilingual Transcription & Translation, 26 languages incl. Hindi),
 // guide.fireflies.ai (100+ languages; Multi-Language Mode beta, 60+ languages incl. Hindi),
@@ -18,15 +18,16 @@
 // Word count: ~1,500 words | Published: 2026-12-01 | Author: Navneet Arya
 
 import { BlogPost } from './types';
+import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 const post: BlogPost = {
   slug: 'notta-vs-transkriptor-vs-fireflies-2026',
   title: 'Notta vs Transkriptor vs Fireflies 2026: Best AI Notetaker for Hindi-English Meetings',
   seoTitle: 'Notta vs Transkriptor vs Fireflies (2026)',
   metaDescription:
-    'Notta, Transkriptor, and Fireflies compared on language support, mixed Hindi-English ("Hinglish") meeting handling, free-plan limits, and pricing — verified against each vendor\u2019s own help center.',
+    'Notta, Transkriptor, and Fireflies compared on Hindi-English (Hinglish) meeting support, free plans, and pricing, checked against vendor help centers.',
   datePublished: '2026-12-01',
-  dateModified: '2026-12-01',
+  dateModified: '2026-12-09',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '10 min read',
@@ -34,7 +35,7 @@ const post: BlogPost = {
   excerpt:
     'All three of these AI meeting notetakers are reviewed individually on this site, but if you run mixed Hindi-English meetings, the decision between them comes down to one specific feature most "100+ languages" marketing pages don\u2019t mention: does the tool separate and translate two languages spoken in the same conversation, or just transcribe whichever one it detects first?',
   quickAnswer:
-    'For mixed Hindi-English ("Hinglish") meetings specifically: Notta is the only one of the three with a named, dedicated feature for it \u2014 "Bilingual Transcription & Translation," supporting 26 language pairs including Hindi, which separates each speaker\u2019s language and adds a translation. Fireflies has a beta "Multi-Language Mode" covering 60+ languages (including Hindi) that auto-detects code-switching within one meeting, but without Notta\u2019s named per-speaker translation output. Transkriptor lists Hindi as a supported language and can record Zoom/Teams/Meet calls, but no dedicated bilingual or code-switching detection feature is advertised on its own site \u2014 treat that as unconfirmed, not necessarily absent, and test a short sample recording before committing to a plan for this specific use case.',
+    'For mixed Hindi-English (Hinglish) meetings, Notta is the only one of the three with a named, dedicated feature: Bilingual Transcription & Translation, covering 26 language pairs including Hindi. Fireflies has a beta Multi-Language Mode that detects code-switching in 60+ languages. Transkriptor supports Hindi but advertises no bilingual feature. Test a short sample recording before paying.',
   myTake:
     "Navneet's take: \"100+ languages supported\" is the single most overused claim in this category and it tells you almost nothing about whether a tool handles a meeting where people switch between Hindi and English mid-sentence, which is normal for most Indian offices. Only Notta names and documents a feature built for that specific case. That doesn't make it the better tool overall \u2014 Transkriptor's language breadth and Fireflies' CRM integrations are real advantages elsewhere \u2014 but if Hinglish meeting handling is your actual requirement, verify it with your own short test recording before paying for a year upfront.",
   faqs: [
@@ -61,6 +62,14 @@ const post: BlogPost = {
     {
       q: 'Are there any billing or refund concerns to know about?',
       a: 'Notta has several Trustpilot reviews reporting being charged for an annual plan after a free trial ended, with difficulty getting a refund \u2014 these are reported user experiences, not independently verified by this site. Read the billing terms before starting any trial with any of the three tools, and set a calendar reminder before a trial period ends.',
+    },
+    {
+      q: 'Does Fireflies translate each speaker\u2019s language like Notta does?',
+      a: 'No. Fireflies\u2019 beta Multi-Language Mode transcribes what was said in whichever language it was said in, including mid-sentence switches. It does not offer Notta\u2019s named per-speaker translation output, so a parallel translation for each speaker is not part of it.',
+    },
+    {
+      q: 'Should I test a tool before paying for an annual plan?',
+      a: 'Yes. Record a short clip that deliberately mixes Hindi and English and run it through the tool during its free plan or trial. Notta\u2019s free plan caps every recording at 3 minutes, and Transkriptor\u2019s free tier is a limited trial. Set a calendar reminder before any trial period ends.',
     },
   ],
   proscons: {
@@ -89,8 +98,11 @@ const post: BlogPost = {
 
 <h2>Why "100+ Languages Supported" Isn't the Right Question</h2>
 <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Two people in a meeting speaking different languages, represented abstractly" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
-<p>Every AI meeting notetaker advertises a large language count \u2014 Transkriptor and Fireflies both list 100+. That number answers "can it transcribe a meeting spoken entirely in Hindi?" It does not answer the more common real-world case for Indian offices: a meeting where people switch between Hindi and English mid-sentence, sometimes mid-word. That requires a specific capability \u2014 detecting two languages in the same audio stream and handling the switch \u2014 that not every tool with a high language count actually has.</p>
-<p>We already review <a href="/tools/notta/">Notta</a>, <a href="/tools/transkriptor/">Transkriptor</a>, and <a href="/tools/fireflies/">Fireflies</a> individually on this site. This post exists to answer the specific decision a reader with mixed-language meetings is actually trying to make, rather than repeating each tool\u2019s general feature list.</p>
+<p>Every AI meeting notetaker advertises a large language count. Transkriptor and Fireflies both list 100+. That number answers "can it transcribe a meeting spoken entirely in Hindi?"</p>
+<p>It does not answer the more common case for Indian offices. People switch between Hindi and English mid-sentence, sometimes mid-word. Handling that needs a specific capability: detecting two languages in the same audio stream and handling the switch. Not every tool with a high language count actually has it.</p>
+<p>We already review <a href="/tools/notta/">Notta</a>, <a href="/tools/transkriptor/">Transkriptor</a>, and <a href="/tools/fireflies/">Fireflies</a> individually on this site. This post answers the specific decision a reader with mixed-language meetings is trying to make. It does not repeat each tool\u2019s general feature list.</p>
+<p style="font-size:12px;opacity:.75;margin:0 0 12px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
+<p><a href="${AFFILIATE_LINKS['notta']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Notta Free \u2192</a> <a href="${AFFILIATE_LINKS['fireflies']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Fireflies Free \u2192</a></p>
 
 <h2>Comparison Table</h2>
 <div style="overflow-x:auto;margin:24px 0;">
@@ -105,14 +117,23 @@ const post: BlogPost = {
 </div>
 
 <h2>Notta: Built for the Mixed-Language Case</h2>
-<p>Notta\u2019s <a href="https://support.notta.ai/hc/en-us/articles/23437010425755-Bilingual-transcription-translation-Web" target="_blank" rel="noopener noreferrer">Bilingual Transcription & Translation feature</a>, per its own help center, supports 26 language pairs including Hindi. It automatically detects and separates two selected languages in a mixed conversation, generating a transcript for each speaker with an optional translation into the other language \u2014 for example, in a Hindi-English meeting, Hindi speech transcribes as Hindi with an English translation, and vice versa. This is the clearest, most explicitly documented fit for an Indian office running genuinely bilingual meetings, among the three tools compared here.</p>
-<p>The tradeoff: Notta\u2019s free plan caps every recording at 3 minutes, which makes it unusable for evaluating this feature on an actual meeting without paying first. Test with a short, deliberately mixed-language clip during any trial period before committing to an annual plan.</p>
+<p>Notta\u2019s <a href="https://support.notta.ai/hc/en-us/articles/23437010425755-Bilingual-transcription-translation-Web" target="_blank" rel="noopener noreferrer">Bilingual Transcription & Translation feature</a>, per its own help center, supports 26 language pairs including Hindi.</p>
+<p>It automatically detects and separates two selected languages in a mixed conversation. It generates a transcript for each speaker, with an optional translation into the other language. In a Hindi-English meeting, Hindi speech transcribes as Hindi with an English translation, and vice versa.</p>
+<p>Among the three tools compared here, this is the clearest, most explicitly documented fit for an Indian office running genuinely bilingual meetings.</p>
+<p>The tradeoff: Notta\u2019s free plan caps every recording at 3 minutes. That makes it unusable for evaluating this feature on an actual meeting without paying first. Test with a short, deliberately mixed-language clip during any trial period before committing to an annual plan.</p>
+<p><a href="${AFFILIATE_LINKS['notta']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Notta Free \u2192</a></p>
 
 <h2>Fireflies: Broad Language Coverage, Beta Code-Switch Detection</h2>
-<p>Fireflies\u2019 own documentation lists Hindi among its 100+ supported transcription languages and its display-language options, and its <a href="https://guide.fireflies.ai/articles/2585231364-transcribe-fireflies-meetings-in-multiple-languages-with-multi-language-mode-beta" target="_blank" rel="noopener noreferrer">Multi-Language Mode (beta)</a> can detect and transcribe up to 60+ languages spoken within a single meeting, including when speakers switch mid-sentence. It stops short of Notta\u2019s named per-speaker translation output \u2014 it transcribes what was said in whichever language it was said in, rather than producing a parallel translation for each speaker. For teams that need the meeting record translated, not just transcribed in-language, that\u2019s a meaningful gap; for teams that just need an accurate mixed-language transcript plus Fireflies\u2019 CRM integrations and action-item extraction, it may not matter.</p>
+<p>Fireflies\u2019 own documentation lists Hindi among its 100+ supported transcription languages and its display-language options. Its <a href="https://guide.fireflies.ai/articles/2585231364-transcribe-fireflies-meetings-in-multiple-languages-with-multi-language-mode-beta" target="_blank" rel="noopener noreferrer">Multi-Language Mode (beta)</a> can detect and transcribe up to 60+ languages spoken within a single meeting. That includes cases where speakers switch mid-sentence.</p>
+<p>It stops short of Notta\u2019s named per-speaker translation output. It transcribes what was said in whichever language it was said in. It does not produce a parallel translation for each speaker.</p>
+<p>For teams that need the meeting record translated, not just transcribed in-language, that\u2019s a meaningful gap. For teams that just need an accurate mixed-language transcript plus Fireflies\u2019 CRM integrations and action-item extraction, it may not matter.</p>
+<p><a href="${AFFILIATE_LINKS['fireflies']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Fireflies Free \u2192</a></p>
 
 <h2>Transkriptor: Strong Language Breadth, Unconfirmed on This Specific Feature</h2>
-<p>Transkriptor lists Hindi (<code>hi-IN</code>) in its own developer documentation and, per its product FAQ, can record and transcribe live Zoom, Teams, and Google Meet calls alongside uploaded files. We did not find a dedicated bilingual or code-switching detection feature advertised on Transkriptor\u2019s own site as of November 2026 \u2014 that\u2019s an absence-of-evidence finding, not confirmation the tool cannot handle mixed-language audio at all. If this specific capability matters to your decision, test a short Hindi-English recording during Transkriptor\u2019s trial before relying on it for real meetings.</p>
+<p>Transkriptor lists Hindi (<code>hi-IN</code>) in its own developer documentation. Per its product FAQ, it can record and transcribe live Zoom, Teams, and Google Meet calls alongside uploaded files.</p>
+<p>We did not find a dedicated bilingual or code-switching detection feature advertised on Transkriptor\u2019s own site as of November 2026. That\u2019s an absence-of-evidence finding. It is not confirmation that the tool cannot handle mixed-language audio at all.</p>
+<p>If this capability matters to your decision, test a short Hindi-English recording during Transkriptor\u2019s trial before relying on it for real meetings.</p>
+<p><a href="${AFFILIATE_LINKS['transkriptor']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Transkriptor Trial \u2192</a></p>
 
 <h2>Which Should You Actually Pick?</h2>
 <ul style="line-height:1.8;">
@@ -120,6 +141,16 @@ const post: BlogPost = {
   <li><strong>Want the most usable free plan and don\u2019t need dedicated bilingual translation output:</strong> Fireflies, whose free tier and CRM integrations are the strongest of the three, with Multi-Language Mode as a reasonable (if beta) fallback for mixed-language audio.</li>
   <li><strong>Need the broadest raw language count for mostly single-language meetings in varied languages:</strong> Transkriptor, provided you don\u2019t specifically need bilingual code-switch detection \u2014 test that case yourself if it matters.</li>
 </ul>
+<div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:14px 18px;border-radius:8px;margin:20px 0;">
+  <strong style="color:#0D9488;">\ud83d\udca1 Pro tip: test before you pay</strong>
+  <p style="margin:6px 0 0;">Follow these steps before committing to an annual plan with any of the three tools.</p>
+  <ol style="line-height:1.8;margin:8px 0 0;">
+    <li>Record a short clip that deliberately mixes Hindi and English.</li>
+    <li>Run it through each tool during its free plan or trial.</li>
+    <li>Check whether the transcript handles the language switch the way you need.</li>
+    <li>Read the billing terms and set a calendar reminder before the trial period ends.</li>
+  </ol>
+</div>
 <p>For the full individual breakdown of pricing tiers, pros/cons, and real-world use cases for each tool, see our <a href="/tools/notta/">Notta review</a>, <a href="/tools/transkriptor/">Transkriptor review</a>, and <a href="/tools/fireflies/">Fireflies review</a>, or our broader <a href="/blog/best-ai-meeting-tools-2026/">best AI meeting tools comparison</a>.</p>
 `,
 };

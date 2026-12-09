@@ -5,8 +5,8 @@
 // each free tier actually lets you make before paying anything, not a marketing headline number.
 // Angle: fills the video-cluster content gap flagged in the Nov 2026 strategic review (4 video posts
 // vs. 22 audio posts) with a pure research/comparison angle requiring no hands-on testing.
-// Revenue note: all three carry live affiliate links in constants.ts; this post links to each tool's
-// existing review page rather than duplicating affiliate links inline.
+// Revenue note: all three carry live affiliate links in constants.ts. CTAs here use AFFILIATE_LINKS[slug]
+// (never hardcoded URLs); text links go to each tool's review page.
 // IMPORTANT: PixVerse's own web app documents per-clip credit costs inconsistently across
 // third-party trackers as of Nov 2026 (one source: 90 signup credits / 7 cr-s at 540p; another:
 // 60 signup credits / 25 cr for a 5s 360p clip) — this post deliberately does NOT state a single
@@ -16,15 +16,16 @@
 // Word count: ~1,250 words | Published: 2026-12-08 | Author: Navneet Arya
 
 import { BlogPost } from './types';
+import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 const post: BlogPost = {
   slug: 'ai-video-free-tier-credits-compared-2026',
   title: 'AI Video Generator Free Tiers Compared 2026: PixVerse vs InVideo vs Renderforest',
-  seoTitle: 'AI Video Free Tiers Compared: PixVerse vs InVideo vs Renderforest',
+  seoTitle: 'AI Video Free Tiers 2026: PixVerse vs InVideo vs Renderforest',
   metaDescription:
-    'What you actually get for free from PixVerse, InVideo AI, and Renderforest in 2026 — credits, resolution caps, watermarks, and length limits, verified against each vendor\u2019s own pricing page.',
+    'What PixVerse, InVideo AI, and Renderforest give you for free in 2026: credits, resolution caps, watermarks, and length limits, checked against vendor pricing pages.',
   datePublished: '2026-12-08',
-  dateModified: '2026-12-08',
+  dateModified: '2026-12-09',
   author: 'Navneet Arya',
   category: 'Video',
   readTime: '8 min read',
@@ -32,7 +33,7 @@ const post: BlogPost = {
   excerpt:
     'PixVerse, InVideo AI, and Renderforest all advertise a free plan, but "free" means three different things: a daily credit allowance, unlimited watermarked exports, or a storage cap. Here is what each one actually lets you make before you pay, with no estimated numbers filled in where the vendor\u2019s own pricing doesn\u2019t give one.',
   quickAnswer:
-    'PixVerse\u2019s free plan gives 60 starting credits plus 30 credits that refresh daily (unused daily credits expire at day\u2019s end), capped at 540p with a watermark and PixVerse\u2019s own models only \u2014 the only one of the three with a recurring daily allowance rather than a one-time or storage-based limit. InVideo AI\u2019s free plan allows unlimited video creation but every export is watermarked and capped at a lower resolution; removing that requires a paid plan starting at $20/month. Renderforest\u2019s free plan is storage-based: 300MB of storage, unlimited 360p exports, videos capped at 1 minute, and a watermark on every export. None of the three let you ship a watermark-free, full-resolution video without paying.',
+    'PixVerse gives 60 starting credits plus 30 daily credits, capped at 540p with a watermark. InVideo AI allows unlimited videos, but every export is watermarked and lower-resolution. Renderforest offers 300MB of storage and unlimited 360p exports up to 1 minute, also watermarked. None of the three lets you ship a watermark-free, full-resolution video without paying.',
   myTake:
     "Navneet's take: the free-tier structure tells you more about who a tool wants as a customer than the marketing page does. PixVerse's daily-refreshing credits reward someone testing little and often \u2014 a few short clips a day, every day \u2014 while InVideo's unlimited-but-watermarked model is built for someone who wants to see a finished, full-length video before paying to remove the watermark. Renderforest's storage cap is the odd one out: it penalizes volume rather than resolution, which matters if you're testing more than a couple of short clips. None of this is a ranking \u2014 it's a fit question, and the fit depends on whether you're testing one polished video or many quick ones.",
   faqs: [
@@ -55,6 +56,18 @@ const post: BlogPost = {
     {
       q: 'What does it cost to remove the watermark on each tool?',
       a: 'InVideo AI\u2019s paid plans start at $20/month and remove the watermark along with unlocking 1080p export. PixVerse\u2019s Standard plan is $10/month ($8/month billed yearly) for 1,200 credits every 30 days, 720p output, and no watermark. Renderforest\u2019s paid pricing is inconsistently reported across third-party listings (for example GetApp and G2 show different monthly figures for the same tier) and was not independently confirmed against Renderforest\u2019s own live pricing page at review time \u2014 check the current price at checkout before subscribing.',
+    },
+    {
+      q: 'Which free plan is the most restrictive?',
+      a: 'Renderforest\u2019s free plan is the most storage-constrained of the three, with 300MB of total storage and a 360p ceiling. That works against testing more than a couple of short clips.',
+    },
+    {
+      q: 'What resolution and models does PixVerse\u2019s free plan allow?',
+      a: 'PixVerse\u2019s free plan is capped at 540p, adds a watermark, and works on PixVerse\u2019s own models only. It includes 60 one-time starting credits plus 30 credits that refresh daily.',
+    },
+    {
+      q: 'Is Renderforest\u2019s logo maker watermarked on the free plan?',
+      a: 'Yes. Every Renderforest export on the free plan carries a watermark, whether it is a video or a logo.',
     },
   ],
   proscons: {
@@ -82,7 +95,10 @@ const post: BlogPost = {
 
 <h2>Three Different Ideas of "Free"</h2>
 <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Video editing timeline with a free trial watermark overlay, representing AI video free tiers" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
-<p>"Free plan available" means something different at each of these three tools. One gives you a recurring daily credit allowance. One gives you unlimited video creation but caps quality. One gives you a fixed storage budget. None of this is better or worse in the abstract \u2014 it matters only in relation to what you\u2019re actually testing before paying.</p>
+<p>"Free plan available" means something different at each of these three tools. One gives you a recurring daily credit allowance. One gives you unlimited video creation but caps quality. One gives you a fixed storage budget.</p>
+<p>None of this is better or worse in the abstract. It matters only in relation to what you\u2019re actually testing before paying.</p>
+<p style="font-size:12px;opacity:.75;margin:0 0 12px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
+<p><a href="${AFFILIATE_LINKS['pixverse']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try PixVerse Free \u2192</a> <a href="${AFFILIATE_LINKS['invideo']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try InVideo AI Free \u2192</a></p>
 
 <h2>Comparison Table</h2>
 <div style="overflow-x:auto;margin:24px 0;">
@@ -97,13 +113,21 @@ const post: BlogPost = {
 </div>
 
 <h2>PixVerse: Best for Testing Many Short Clips Over Time</h2>
-<p>PixVerse\u2019s free plan is structured around a recurring daily credit allowance rather than a one-time cap: 60 starting credits plus 30 credits that refresh every day, usable on PixVerse\u2019s own models at up to 540p with a watermark. Because the daily credits expire unused rather than accumulating, this plan rewards generating something small every day over trying to save up credits for one larger project. It\u2019s a reasonable fit for testing short, stylized clips \u2014 social hooks, B-roll, product teasers \u2014 over several days before deciding whether to upgrade. Exactly how many finished clips a given day\u2019s credits buy varies by resolution and whether audio is included; check the live credit cost shown on the generation screen rather than relying on a single fixed number, since published third-party estimates for this figure are inconsistent.</p>
+<p>PixVerse\u2019s free plan is built around a recurring daily credit allowance rather than a one-time cap. You get 60 starting credits plus 30 credits that refresh every day. They work on PixVerse\u2019s own models at up to 540p with a watermark.</p>
+<p>Because the daily credits expire unused rather than accumulating, this plan rewards generating something small every day. It does not reward saving up credits for one larger project. It\u2019s a reasonable fit for testing short, stylized clips over several days before deciding whether to upgrade. Social hooks, B-roll, and product teasers all fit.</p>
+<p>How many finished clips a given day\u2019s credits buy varies by resolution and whether audio is included. Check the live credit cost shown on the generation screen rather than relying on a single fixed number. Published third-party estimates for this figure are inconsistent.</p>
 
 <h2>InVideo AI: Best for Testing One Finished, Longer Video</h2>
-<p>InVideo AI takes the opposite approach: no cap on how many videos you create, but every export is watermarked and limited to a lower resolution than paid plans. This suits someone who wants to see a complete video \u2014 script, voiceover, stock footage, and captions all assembled \u2014 before paying to remove the watermark and unlock 1080p export at $20/month and above. If your test is "can this tool produce a usable finished video from one prompt," rather than "how many short clips can I generate," InVideo\u2019s structure fits better than PixVerse\u2019s credit model.</p>
+<p>InVideo AI takes the opposite approach. There is no cap on how many videos you create. But every export is watermarked and limited to a lower resolution than paid plans.</p>
+<p>This suits someone who wants to see a complete video before paying to remove the watermark. That means script, voiceover, stock footage, and captions all assembled. Removing the watermark and unlocking 1080p export costs $20/month and above.</p>
+<p>If your test is "can this tool produce a usable finished video from one prompt," InVideo\u2019s structure fits better than PixVerse\u2019s credit model. If your test is "how many short clips can I generate," PixVerse fits better.</p>
+<p><a href="${AFFILIATE_LINKS['invideo']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try InVideo AI Free \u2192</a></p>
 
 <h2>Renderforest: Storage-Capped, Lowest Resolution Ceiling on Free</h2>
-<p>Renderforest\u2019s free plan is the most storage-constrained of the three: 300MB total storage, unlimited exports at 360p, each capped at up to 1 minute, with a watermark on every export (and the same watermark-on-free-tier rule applies to its bundled logo maker). In practice, the 300MB ceiling \u2014 not a fixed clip count \u2014 is what limits how much you can test for free. Renderforest\u2019s own paid pricing is not independently confirmed here: third-party listings disagree on the exact monthly figures for its paid tiers, so confirm the current price directly on Renderforest\u2019s own pricing page before subscribing, rather than trusting a number from this or any other comparison article.</p>
+<p>Renderforest\u2019s free plan is the most storage-constrained of the three. It gives you 300MB total storage and unlimited exports at 360p, each capped at up to 1 minute. Every export carries a watermark. The same rule applies to its bundled logo maker.</p>
+<p>In practice, the 300MB ceiling limits how much you can test for free, not a fixed clip count.</p>
+<p>Renderforest\u2019s own paid pricing is not independently confirmed here. Third-party listings disagree on the exact monthly figures for its paid tiers. Confirm the current price directly on Renderforest\u2019s own pricing page before subscribing, rather than trusting a number from this or any other comparison article.</p>
+<p><a href="${AFFILIATE_LINKS['renderforest']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Renderforest Free \u2192</a></p>
 
 <h2>Which Should You Test First?</h2>
 <ul style="line-height:1.8;">
@@ -111,6 +135,15 @@ const post: BlogPost = {
   <li><strong>Testing one complete, longer explainer or narrated video:</strong> InVideo AI\u2019s unlimited-but-watermarked free plan lets you see the whole finished product before paying to unlock full resolution.</li>
   <li><strong>Testing a logo and a short video from the same account:</strong> Renderforest bundles both in one free plan, but its 300MB storage cap and 360p ceiling make it the tightest of the three for anyone testing more than a couple of clips.</li>
 </ul>
+<div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:14px 18px;border-radius:8px;margin:20px 0;">
+  <strong style="color:#0D9488;">\ud83d\udca1 How to run a fair free-tier test</strong>
+  <ol style="line-height:1.8;margin:8px 0 0;">
+    <li>Decide what you are testing: one complete video, or many short clips.</li>
+    <li>Pick the tool whose free structure matches that test, using the list above.</li>
+    <li>Check the live credit cost on PixVerse\u2019s generation screen before relying on any clip count.</li>
+    <li>Confirm current caps and prices on each vendor\u2019s own pricing page before subscribing.</li>
+  </ol>
+</div>
 <p>For the full individual pricing tiers, pros/cons, and real-world use cases, see our <a href="/tools/pixverse/">PixVerse review</a>, <a href="/tools/invideo/">InVideo AI review</a>, and <a href="/tools/renderforest/">Renderforest review</a>, or our broader <a href="/blog/best-ai-video-generators-2026/">best AI video generators comparison</a>.</p>
 `,
 };
