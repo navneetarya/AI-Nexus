@@ -1,0 +1,10 @@
+name = "ainexus-go"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "ainexustools.online/go/*", zone_name = "ainexustools.online" }]
+
+# Click logging is off until Analytics Engine is enabled on the account
+# (Cloudflare dashboard > Storage & databases > Analytics Engine). Then uncomment and redeploy.
+# [[analytics_engine_datasets]]
+# binding = "CLICKS"
+# dataset = "affiliate_clicks"

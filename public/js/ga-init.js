@@ -16,7 +16,7 @@ window.gtag('js', new Date());
 //      in blog prose, so it's intentionally left off this list.
 //   2. getmunch.ai was misspelled here — the real tool is getmunch.com.
 var affiliateDomains = [
-  'get.murf.ai', 'try.elevenlabs.io', 'elevenlabs.io',
+  'get.murf.ai', 'try.elevenlabs.io',
   'rytr.me', 'podcastle.ai', 'ocoya.com', 'taskade.com',
   'writesonic.com', 'quillbot.com', 'frase.io', 'jasper.ai',
   'invideo.sjv.io', 'pictory.ai', 'opus.pro', 'descript.com',
@@ -80,6 +80,12 @@ function bindAffiliateClickTracking() {
     var matched = affiliateDomains.find(function (domain) {
       return href.indexOf(domain) !== -1;
     });
+    // Plain pages on the PartnerStack hosts (e.g. get.murf.ai/pricing) are not referral links;
+    // only an ID path (get.murf.ai/<id>) counts as an affiliate click.
+    if ((matched === 'get.murf.ai' || matched === 'try.elevenlabs.io') &&
+        !/^https?:\/\/[^/]+\/[a-z0-9]{10,}\/?(?:[?#]|$)/i.test(href)) {
+      matched = undefined;
+    }
 
     // GENERIC CATCH-ALL: fire outbound_click for every external link,
     // affiliate or not. This is what closes the audit-script "untracked

@@ -89,9 +89,18 @@ const PARTNERSTACK_HOSTS = ['try.elevenlabs.io', 'get.murf.ai', 'partnerlinks.io
 
 export type AffiliateNetwork = 'impact' | 'partnerstack' | 'direct';
 
+/** Own-domain redirect (`/go/<slug>`, served by go-worker/) that forwards to a PartnerStack link. */
+const GO_HOSTS = ['ainexustools.online', 'www.ainexustools.online'];
+
+function isGoLink(u: URL): boolean {
+  return GO_HOSTS.includes(u.hostname.toLowerCase()) && /^\/go\/[^/]+/.test(u.pathname);
+}
+
 export function getAffiliateNetwork(url: string): AffiliateNetwork {
   try {
-    const host = new URL(url).hostname.toLowerCase();
+    const parsed = new URL(url);
+    if (isGoLink(parsed)) return 'partnerstack';
+    const host = parsed.hostname.toLowerCase();
     if (IMPACT_TRACKING_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`))) return 'impact';
     if (
       PARTNERSTACK_HOSTS.includes(host) ||
@@ -113,6 +122,7 @@ export function getAffiliateNetwork(url: string): AffiliateNetwork {
 export function deriveToolName(url: string): string {
   try {
     const u = new URL(url);
+    if (isGoLink(u)) return u.pathname.split('/')[2].toLowerCase();
     const utm = u.searchParams.get('utm_source');
     if (utm) return utm.toLowerCase();
     return u.hostname.replace(/^(www|try|get|app)\./, '').split('.')[0] || 'unknown';
@@ -127,10 +137,17 @@ export function getSubIdParam(url: string): string {
     const isImpact = IMPACT_TRACKING_DOMAINS.some(
       (d) => host === d || host.endsWith(`.${d}`)
     );
-    return isImpact ? 'subId1' : 'sid';
+    if (isImpact) return 'subId1';
+    // PartnerStack documents sid1, sid2, sid3 (support.partnerstack.com article 360044949774); plain `sid` is not documented.
+    return getAffiliateNetwork(url) === 'partnerstack' ? 'sid1' : 'sid';
   } catch {
     return 'sid';
   }
+}
+
+function setQueryParam(url: string, param: string, value: string): string {
+  if (new RegExp(`[?&]${param}=`).test(url)) return url;
+  return `${url}${url.includes('?') ? '&' : '?'}${param}=${encodeURIComponent(value)}`;
 }
 
 /** Appends the network-correct Sub ID param to a URL, respecting any existing
@@ -143,17 +160,18 @@ export function getSubIdParam(url: string): string {
 // dashboard, and remove it from this list only once a sub-ID parameter is confirmed.
 const NO_SUBID_HOSTS = ['webtwizz.com'];
 
-export function appendSubId(url: string, clientId: string): string {
+export function appendSubId(url: string, clientId: string, postSlug?: string): string {
   try {
     const host = new URL(url).hostname.toLowerCase();
     if (NO_SUBID_HOSTS.some((h) => host === h || host.endsWith(`.${h}`))) return url;
   } catch { /* fall through to the default behaviour */ }
-  const param = getSubIdParam(url);
   // Idempotent: the click handler rewrites the anchor's href in place, so a second click on the
-  // same link used to append the Sub ID twice. If it is already there, leave the URL alone.
-  if (new RegExp(`[?&]${param}=`).test(url)) return url;
-  const separator = url.includes('?') ? '&' : '?';
-  return `${url}${separator}${param}=${encodeURIComponent(clientId)}`;
+  // same link must not append the Sub ID twice.
+  let out = setQueryParam(url, getSubIdParam(url), clientId);
+  if (postSlug && getAffiliateNetwork(url) === 'partnerstack') {
+    out = setQueryParam(out, 'sid2', postSlug);
+  }
+  return out;
 }
 
 // ── Click classification & position (T2/T3, Oct 2026) ───────────────────────
@@ -176,11 +194,32 @@ const AFFILIATE_QUERY_PARAMS = [
  * is `plain`. Override any single link in post HTML with data-link-type="affiliate" | "plain".
  * Classification only labels the GA4 event; it never changes the link or its rel attribute.
  */
+/** One GA4 tool_name per tool: ToolPage passes the display name ("Murf AI") while blog links
+ *  derive it from the URL ("murf"), which split one tool into two reporting rows. */
+const TOOL_NAME_ALIASES: Record<string, string> = { murf: 'murf', murfai: 'murf', elevenlabs: 'elevenlabs' };
+
+export function normalizeToolName(name: string): string {
+  const key = name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return TOOL_NAME_ALIASES[key] ?? name;
+}
+
+/** PartnerStack referral links have an ID path (get.murf.ai/<id>); plain pages such as
+ *  get.murf.ai/pricing are not referral links. */
+function isPartnerStackReferral(u: URL): boolean {
+  return isGoLink(u) || /^\/[a-z0-9]{10,}\/?$/i.test(u.pathname) || u.hostname.toLowerCase().endsWith('partnerstack.com');
+}
+
 export function classifyLinkType(link: HTMLAnchorElement): LinkType {
   const override = link.getAttribute('data-link-type');
   if (override === 'affiliate' || override === 'plain') return override;
   const url = link.href;
-  if (getAffiliateNetwork(url) !== 'direct') return 'affiliate';
+  const network = getAffiliateNetwork(url);
+  if (network === 'impact') return 'affiliate';
+  if (network === 'partnerstack') {
+    try {
+      if (isPartnerStackReferral(new URL(url))) return 'affiliate';
+    } catch { /* fall through */ }
+  }
   try {
     const u = new URL(url);
     for (const key of u.searchParams.keys()) {
@@ -228,6 +267,7 @@ export function isExternalLink(link: HTMLAnchorElement): boolean {
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return false;
     const strip = (h: string) => h.toLowerCase().replace(/^www\./, '');
     const host = strip(u.hostname);
+    if (isGoLink(u)) return true;
     if (OWN_HOSTS.includes(host)) return false;
     return host !== strip(window.location.hostname);
   } catch {
@@ -257,10 +297,11 @@ function applyTracking(link: HTMLAnchorElement, args: TrackArgs): void {
   // Classify BEFORE the href is rewritten with the Sub ID below.
   const linkType = classifyLinkType(link);
   const clientId = getGaClientId();
-  const finalUrl = clientId ? appendSubId(link.href, clientId) : link.href;
+  const finalUrl = clientId ? appendSubId(link.href, clientId, args.postSlug) : link.href;
   link.href = finalUrl;
-  const toolName =
-    args.toolName && args.toolName !== 'unknown' ? args.toolName : deriveToolName(finalUrl);
+  const toolName = normalizeToolName(
+    args.toolName && args.toolName !== 'unknown' ? args.toolName : deriveToolName(finalUrl)
+  );
   let linkDomain = 'unknown';
   try { linkDomain = new URL(finalUrl).hostname.toLowerCase(); } catch { /* leave 'unknown' */ }
   if (typeof window.gtag === 'function') {

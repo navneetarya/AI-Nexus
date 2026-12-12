@@ -4,8 +4,7 @@
 # ── Allow all crawlers by default ─────────────────────────────────────────────
 User-agent: *
 Allow: /
-
-
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -31,6 +30,7 @@ User-agent: Googlebot-Image
 User-agent: GoogleOther
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -45,6 +45,7 @@ Disallow: /
 User-agent: Bingbot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 Crawl-delay: 2
@@ -53,6 +54,7 @@ Crawl-delay: 2
 User-agent: YandexBot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 Crawl-delay: 3
@@ -63,6 +65,7 @@ User-agent: ChatGPT-User
 User-agent: OAI-SearchBot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -78,6 +81,7 @@ User-agent: Claude-SearchBot
 User-agent: Claude-User
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -95,6 +99,7 @@ User-agent: PerplexityBot
 User-agent: Perplexity-User
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -103,6 +108,7 @@ User-agent: meta-externalagent
 User-agent: FacebookBot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -110,6 +116,7 @@ Disallow: /*?search=
 User-agent: Applebot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 
@@ -131,6 +138,7 @@ User-agent: cohere-ai
 User-agent: DuckAssistBot
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /go/
 Disallow: /*?category=
 Disallow: /*?search=
 

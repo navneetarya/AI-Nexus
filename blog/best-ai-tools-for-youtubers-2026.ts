@@ -18,7 +18,7 @@ const post: BlogPost = {
   readTime: '9 min read',
   ogImage: 'https://ainexustools.online/og/blog/best-ai-tools-for-youtubers-2026.webp',
   excerpt: 'AI has made YouTube content creation dramatically faster in 2026. These tools handle scripting, editing, voiceover, thumbnails, and SEO optimisation — saving creators 5–10 hours per video.',
-  quickAnswer: 'The best AI tools for YouTubers in 2026: InVideo AI (from $9/month) for faceless video creation, Opus Clip (free–$15/month) for repurposing long videos into Shorts, Descript (Hobbyist, $16/month billed annually) for text-based editing, Murf AI ($22/month billed yearly) for voiceover, and VidIQ (free–$49/month) for SEO and channel analytics. A full stack runs $70–110/month and saves 8–12 hours per week.',
+  quickAnswer: 'The best AI tools for YouTubers in 2026: InVideo AI (from $9/month) for faceless video creation, Opus Clip (free–$15/month) for repurposing long videos into Shorts, Descript (Hobbyist, $16/month billed annually) for text-based editing, Murf AI ($19/month billed yearly) for voiceover, and VidIQ (free–$49/month) for SEO and channel analytics. A full stack runs $70–110/month and saves 8–12 hours per week.',
   myTake: 'This guide compares these tools against long-form and Shorts creator workflows, not just demo videos. The practical split is InVideo AI or Descript for production, plus one repurposing tool.',
   faqs: [
     {
@@ -39,7 +39,7 @@ const post: BlogPost = {
     },
     {
       q: 'How much does a full AI YouTube production stack cost?',
-      a: 'A complete stack of InVideo AI (from $9/month), Opus Clip ($15/month), Descript ($16/month billed annually), Murf AI ($22/month billed yearly), and VidIQ ($7.50–$49/month) runs $70–110/month for regular use. Most creators don\'t need every tool at once; a lighter stack of just InVideo AI or Descript, plus VidIQ, covers the essentials for under $30/month.',
+      a: 'A complete stack of InVideo AI (from $9/month), Opus Clip ($15/month), Descript ($16/month billed annually), Murf AI ($19/month billed yearly), and VidIQ ($7.50–$49/month) runs $70–110/month for regular use. Most creators don\'t need every tool at once; a lighter stack of just InVideo AI or Descript, plus VidIQ, covers the essentials for under $30/month.',
     },
     {
       q: 'Do I need Descript if I already use InVideo AI?',
@@ -85,7 +85,7 @@ const post: BlogPost = {
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">For faceless YouTube videos: <strong>InVideo AI (from $9/mo)</strong>. For repurposing long-form into Shorts: <strong>Opus Clip (free–$15/mo)</strong>. For video editing with transcripts: <strong><a href="/tools/descript/">Descript</a> (Hobbyist, $16/mo billed annually)</strong>. For AI voiceover: <strong><a href="/tools/murf-ai/">Murf AI</a> ($22/mo billed yearly)</strong>. For YouTube SEO: <strong><a href="/tools/vidiq/">VidIQ</a> (free–$49/mo)</strong>.</p>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">For faceless YouTube videos: <strong>InVideo AI (from $9/mo)</strong>. For repurposing long-form into Shorts: <strong>Opus Clip (free–$15/mo)</strong>. For video editing with transcripts: <strong><a href="/tools/descript/">Descript</a> (Hobbyist, $16/mo billed annually)</strong>. For AI voiceover: <strong><a href="/tools/murf-ai/">Murf AI</a> ($19/mo billed yearly)</strong>. For YouTube SEO: <strong><a href="/tools/vidiq/">VidIQ</a> (free–$49/mo)</strong>.</p>
 </div>
 <blockquote style="margin:0 0 24px;padding:14px 18px;border-left:3px solid #0D9488;font-style:italic;color:var(--txt);background:rgba(13,148,136,.04);border-radius:0 8px 8px 0;">
   This guide compares these tools against long-form and Shorts creator workflows, not just demo videos. Most solo creators don't need all five running at once from day one.

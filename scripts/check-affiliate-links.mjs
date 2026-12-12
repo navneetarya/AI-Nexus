@@ -43,7 +43,7 @@ const STRICT = process.argv.includes('--strict');
 const ALLOWED_FILES = new Set(['constants.ts', join('lib', 'affiliate-links.ts')]);
 
 const SKIP_DIRS = new Set([
-  'node_modules', 'dist', '.git', '.github', '__pycache__', 'public', 'docs', 'tests',
+  'node_modules', 'dist', '.git', '.github', '__pycache__', 'public', 'docs', 'tests', 'go-worker',
 ]);
 
 const SCAN_EXTENSIONS = ['.ts', '.tsx', '.mjs', '.js', '.jsx'];
@@ -65,6 +65,12 @@ const PATTERNS = [
     name: 'PartnerStack tracking link (try.elevenlabs.io / get.murf.ai)',
     blocking: true,
     re: /https?:\/\/(?:try\.elevenlabs\.io|get\.murf\.ai)\/[a-z0-9]{10,}[^\s'"`)<]*/gi,
+  },
+  {
+    // /go/ redirect links (go-worker/) are defined once in constants.ts.
+    name: 'own-domain affiliate redirect (/go/)',
+    blocking: true,
+    re: /https?:\/\/(?:www\.)?ainexustools\.online\/go\/[a-z0-9-]+[^\s'"`)<]*/gi,
   },
   {
     // Dec 2026: WebTwizz is a direct program (partners.webtwizz.com) whose links carry ?atp=<code>.

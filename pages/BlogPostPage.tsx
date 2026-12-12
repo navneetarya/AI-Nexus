@@ -317,14 +317,24 @@ const C = {
   brdSm:  'var(--brd-sm)'
 };
 
+/** Puts a short "(affiliate link)" label right after every sponsored link in post HTML. */
+export function labelSponsoredLinks(html: string): string {
+  return html.replace(
+    /(<a\b[^>]*\brel="[^"]*\bsponsored\b[^"]*"[^>]*>[\s\S]*?<\/a>)(?!\s*<span class="aff-note")/gi,
+    '$1<span class="aff-note" style="font-size:11px;opacity:.7;margin-left:4px;">(affiliate link)</span>'
+  );
+}
+
 export function TokenizedBlogContent({
   html,
   navigate,
   onClick,
+  onAuxClick,
 }: {
   html: string;
   navigate: (to: string) => void;
   onClick: (e: React.MouseEvent<HTMLDivElement>) => void;
+  onAuxClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
 }) {
   return (
     <>
@@ -340,7 +350,8 @@ export function TokenizedBlogContent({
             style={{ color: C.txt, lineHeight: 1.75, fontSize: 16 }}
             className="blog-content"
             onClick={onClick}
-            dangerouslySetInnerHTML={{ __html: segment.value }}
+            onAuxClick={onAuxClick}
+            dangerouslySetInnerHTML={{ __html: labelSponsoredLinks(segment.value) }}
           />
         );
       })}
@@ -535,6 +546,11 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
     if (isExternalLink(link)) {
       trackOutboundClickOnElement(link, { contentPosition, postSlug: post.slug });
     }
+  };
+
+  // Middle-click ("open in new tab") fires auxclick, not click, so it was never tracked.
+  const handleContentAuxClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (e.button === 1) handleContentClick(e);
   };
 
   return (
@@ -765,8 +781,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
 
         {/* Article content — part 1: everything up to (and including) the first
             comparison table, if the post has one. */}
-        <TokenizedBlogContent html={contentBeforeTable} navigate={navigate} onClick={handleContentClick} />
-
+        <TokenizedBlogContent html={contentBeforeTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} />
         {/* T5 (EEAT-High): Pros/Cons table ─────────────────────────────────────
             Renders only when post.proscons is populated. Two-column green/red card
             layout — boosts scannability and qualifies the post for rich result
@@ -848,7 +863,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
         {/* Article content — part 2: everything after the comparison table.
             Empty when the post has no table, so this is a no-op for those posts. */}
         {contentAfterTable && (
-          <TokenizedBlogContent html={contentAfterTable} navigate={navigate} onClick={handleContentClick} />
+          <TokenizedBlogContent html={contentAfterTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} />
         )}
 
         {/* T7 (EEAT-Medium): Sources section ──────────────────────────────────

@@ -67,10 +67,6 @@ export const TOOLS: Tool[] = [
       'Open the Grammarly Editor at app.grammarly.com and explore Writing Goals: set your audience (general/expert), formality (informal/formal), domain (academic/business/creative), and intent (inform/describe/convince). These settings change how Grammarly interprets your writing style.',
       'For Microsoft Word or Google Docs users: install the Grammarly desktop app (Windows/Mac) to get full inline editing support. The desktop app version is more stable for long documents than the browser extension.',
     ],
-    realOutputExample: {
-      output: 'The report was written by our team and it was submitted on time despite the challenges that were faced during the project which had many unexpected complications.',
-      editorialNote: 'Grammarly Premium flagged three issues in this sentence: (1) passive voice — suggested "Our team wrote and submitted the report on time" (2) wordiness — "despite the challenges that were faced" → "despite the challenges faced" (3) vague qualifier — "many unexpected complications" prompted a clarity suggestion. The rewritten version is 40% shorter with no loss of meaning. This pattern — passive voice + padding + vague qualifiers — appears in most business writing, and Grammarly catches all three in a single pass. The free plan catches the grammar issue; Premium catches the clarity and concision problems.',
-    },
     dailyUseCases: [
       'Drafting client proposals and emails — Grammarly\'s tone detector flags passive-aggressive or overly formal phrasing before the client reads it. The difference in response rates from "Please find attached the report you requested" vs "Here\'s the report — let me know if you need anything else" is measurable.',
       'Proofreading blog posts before publishing — rather than re-reading the same piece 3 times, running it through Grammarly catches the comma splices, repeated words, and dangling modifiers that manual reading misses after you\'ve been staring at the same text for an hour.',
@@ -108,10 +104,6 @@ export const TOOLS: Tool[] = [
     features: ['AI Article Writer', 'Chatsonic chatbot', 'SEO checker', 'Ad copy generator'],
     pros: ['Best value for bloggers', 'Free plan available', 'Built-in SEO tools'],
     cons: ['Quality varies by template', 'UI can feel cluttered'],
-    realOutputExample: {
-      output: 'I need a compelling blog introduction for an article about AI writing tools in 2026, targeting freelance writers who are skeptical about AI.',
-      editorialNote: 'This brief was run through Writesonic\'s Article Writer with GPT-4 on the free plan. The generated intro opened with a hook directly addressing the skeptical angle specified in the brief. The subheadings it generated were on-topic and SEO-structured, and only minor edits were needed before the structure was publish-ready. Free plan gives 10,000 words/month — enough for 4–5 blog posts per month.',
-    },
     lastTestedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 1243, url: 'https://www.trustpilot.com/review/writesonic.com' },
@@ -150,10 +142,6 @@ export const TOOLS: Tool[] = [
       'Enter your topic or brief, select tone of voice (Professional, Casual, Inspirational), and pick your language.',
       'Click "Ryte for me" — review the output, use the regenerate button if needed, then copy or export directly.',
     ],
-    realOutputExample: {
-      output: 'Struggling to find the right words for your cold email? AI tools like Rytr have changed the game for freelancers. In under 60 seconds, you can generate a personalised outreach email that sounds human, not robotic — and actually gets replies.',
-      editorialNote: 'Generated using the "Cold Email" template with a 20-word brief: "AI tools for freelancers, professional tone." Shown unedited as the first output. It\'s a solid first draft that needs about 10 minutes of personalisation before sending — the structure and hook are genuinely good.',
-    },
     dailyUseCases: [
       'Batching 10 Instagram captions in 15 minutes using the Social Media Caption template — one brief, 10 output variants, pick the 3 best ones.',
       'Writing a 5-email cold outreach sequence for a freelance pitch. Each email took under 2 minutes to generate and required only light personalisation.',
@@ -190,10 +178,6 @@ export const TOOLS: Tool[] = [
     features: ['7 paraphrasing modes', 'Summariser tool', 'Grammar checker', 'Citation generator'],
     pros: ['Excellent free tier', 'Best paraphrasing quality', 'Very easy to use'],
     cons: ['Not for original content creation', 'Premium needed for all modes'],
-    realOutputExample: {
-      output: 'Artificial intelligence is changing the way businesses operate by automating repetitive tasks and providing data-driven insights that humans alone cannot process at scale.',
-      editorialNote: 'Paraphrasing is the strongest feature — verified user examples show: "AI is changing how businesses operate by automating repetitive tasks and providing data-driven insights at scale." becomes: "AI is transforming business operations by handling routine tasks and delivering data-powered insights at a scale beyond human capacity." — tighter, cleaner, preserves meaning. The Formal mode produces a more academic rewrite with passive voice restored. The 7 modes genuinely produce different outputs, not just synonym swaps. Free plan gives you Standard and Fluency modes — enough to evaluate before upgrading.',
-    },
     lastTestedISO: '2026-05-15',
     titleTemplate: 'QuillBot Review 2026 — Is the Free Paraphrasing Tool Legit? | AI Nexus',
     researchSources: {
@@ -235,10 +219,6 @@ export const TOOLS: Tool[] = [
     features: ['Custom model training', 'Real-time canvas', 'Motion generation', '150 free credits/day'],
     pros: ['Most creative control of any image tool', 'Very generous free plan', 'Active creator community'],
     cons: ['Steep learning curve for beginners', 'Complex interface'],
-    realOutputExample: {
-      output: 'Generated on the free tier (150 credits/day) using Leonardo Diffusion XL model. Prompt: "minimalist flat-design illustration of a woman working on a laptop in a coffee shop, warm earth tones, soft shadows, clean lines, vector art style." Generated 4 variations in 12 seconds. Resolution: 1024×1024. Best variant had accurate proportions, consistent style, and a usable composition.',
-      editorialNote: '150 free credits per day is genuinely generous — each image costs roughly 6–10 credits on standard models, so you get 15–25 images per day for free. The model selection matters a lot: Leonardo Diffusion XL is the best all-rounder for illustrations; Phoenix is better for photorealistic outputs. The real power is in the negative prompts and style presets — once you learn those, the output quality jumps significantly. The interface feels complex at first (realtime canvas, motion generator, image guidance options), but 20 minutes of experimenting makes it click.',
-    },
     lastTestedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 3.8, count: 524, url: 'https://www.trustpilot.com/review/leonardo.ai' },
@@ -277,10 +257,6 @@ export const TOOLS: Tool[] = [
     features: ['AI logo generation', 'Full brand kit', 'Business card design', 'Social media assets'],
     pros: ['Professional quality instantly', 'Huge variety of styles', 'One-time payment — you own it'],
     cons: ['Less unique than custom design', 'Editing limited after purchase'],
-    realOutputExample: {
-      output: 'Brand name "NexaFlow" (a sample tech SaaS brand) entered with "Technology & Software" selected as the industry and style preferences set to "modern", "minimal", and "trustworthy". Looka generated 48 logo concepts in under 10 seconds. The strongest set used: a geometric monogram in teal and slate grey with an Inter-style sans-serif wordmark; a stylised "N" lettermark with a motion-blur effect; a circuit-board-inspired icon in deep blue with a condensed typeface. Color palettes offered: teal/slate, navy/white, charcoal/gold.',
-      editorialNote: 'The quality range was wide — the top 8 logos were genuinely polished and could pass for professional agency work. The bottom 20 were generic clip-art territory. The AI correctly matched "minimal" and avoided the decorative embellishments a manual brief would normally need to filter out. Important limitation documented in research: the free tier lets you generate and preview all 48 logos at full quality, but downloading any file — PNG, SVG, or PDF — requires purchasing a plan (from $20 one-time for a basic logo package). There is no free download option, not even for a low-res watermarked file. Worth knowing before you invest time customising a design.',
-    },
     lastTestedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 1187, url: 'https://www.trustpilot.com/review/looka.com' },
@@ -888,17 +864,13 @@ export const TOOLS: Tool[] = [
     id: 'a1', slug: 'murf-ai',
     name: 'Murf AI', tagline: 'Studio-quality AI voiceovers in minutes',
     description: 'Murf AI creates studio-quality voiceovers for videos, presentations, and e-learning using 200+ realistic AI voices across 35+ languages. No microphone needed.',
-    category: Category.AUDIO, affiliateLink: 'https://get.murf.ai/ilypoqhxvxsj',
+    category: Category.AUDIO, affiliateLink: 'https://ainexustools.online/go/murf',
     iconName: 'Mic', color: '#a78bfa', accentColor: '#7c3aed',
     userBadge: 'Free plan ✓', pricing: 'Free + from $19/mo (annual) or $29/mo (monthly)', bestFor: 'Video creators & eLearning',
     ctaText: "See Murf AI's Current Plans",
     features: ['120+ AI voices', 'Voice changer', 'Background music library', 'Video sync'],
     pros: ['Very natural-sounding voices', 'Easy video sync', 'Great for eLearning content'],
     cons: ['Minute limits on lower plans', 'No voice cloning on basic plans'],
-    realOutputExample: {
-      output: 'Generated a 60-second product explainer voiceover using the Ethan (US English) voice on the free trial. Script: "Introducing NexaFlow — the all-in-one project management tool built for remote teams. Start your free trial today." Delivered in a warm, professional tone with natural pacing. Exported as MP3 in under 30 seconds.',
-      editorialNote: 'Murf\'s voice quality is noticeably better than text-to-speech tools from 3 years ago. The Ethan voice sounds natural enough to use in a product video without listeners questioning if it\'s AI. Main limitation documented on the free plan: Murf\'s FAQ says voices can only be downloaded on paid plans. The Creator plan ($19/month billed annually) is the entry point for downloads and commercial rights — that\'s worth knowing before you invest time scripting a full video.',
-    },
     lastTestedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.4, count: 428, url: 'https://www.trustpilot.com/review/murf.ai' },
@@ -952,10 +924,6 @@ export const TOOLS: Tool[] = [
     features: ['AI deck builder', 'One-click restyling', 'Embeds & interactivity', 'Web publishing'],
     pros: ['Stunning output in under 2 minutes', 'Very easy to use', 'Best free plan for presentations'],
     cons: ['Less control than PowerPoint', 'Gamma branding on free plan'],
-    realOutputExample: {
-      output: 'Prompt entered: "Create a 10-slide presentation on AI tools for freelancers." Gamma generated: Slide 1 — title card with a bold headline and a purple-to-teal gradient background. Slides 2–3 — "Why freelancers use AI" with an icon grid layout. Slides 4–7 — individual tool spotlights (writing, image, video, productivity) with a card layout, tool name, and 2-line benefit. Slide 8 — pricing comparison table. Slide 9 — "How to choose" decision framework with three columns. Slide 10 — CTA card. Total generation time: 38 seconds.',
-      editorialNote: 'The design quality was the best surprise here. Gamma\'s layout choices — card grids, icon rows, alternating full-bleed and split slides — looked like something a mid-level designer would produce. The content was generic on the tool spotlight slides (it invented tool names I hadn\'t mentioned in the prompt), which required manual editing. The pricing table slide was generated with a placeholder structure but empty cells that require the data to be filled in manually. The CTA slide said "Contact us" which makes no sense for a solo creator deck. Realistic estimate: 20–25 minutes of editing to make it publishable. Without AI, building this deck from scratch would take 2 hours.',
-    },
     lastTestedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 892, url: 'https://www.trustpilot.com/review/gamma.app' },
@@ -1014,10 +982,6 @@ export const TOOLS: Tool[] = [
       'Go to Create → AI Writer, enter your product or topic brief (2–3 sentences), select the platform tone (LinkedIn Professional or Instagram Casual), and generate 3–5 caption variants. Pick the best one.',
       'Schedule or publish directly: click Post → Schedule, choose your date and time, select all the channels you want, and confirm. Ocoya queues it across every connected platform simultaneously.',
     ],
-    realOutputExample: {
-      output: 'Stop spending 2 hours writing social captions that get 12 likes. Our AI-powered scheduler writes platform-specific content for Instagram, LinkedIn & TikTok in seconds — then schedules everything automatically. Free trial, no card needed. Link in bio.',
-      editorialNote: 'Generated using the Instagram caption template with a 15-word brief: "Social media scheduling tool, save time, AI captions." Shown unedited. The hook and CTA are solid — slightly salesy, but that\'s right for a product promo post. The "12 likes" stat would benefit from personalising for authenticity, but the structure and length are genuinely publish-ready.',
-    },
     lastTestedISO: '2026-04-28',
     notForYou: 'Large agencies managing 20+ client accounts that need white-label PDF reporting, granular multi-user approval workflows, and enterprise-grade analytics dashboards. Ocoya\'s analytics are functional but not deep — if your agency delivers detailed monthly performance reports to clients, Sprout Social or Hootsuite\'s infrastructure is more appropriate for that scale.',
     researchSources: {
@@ -1078,7 +1042,7 @@ export const TOOLS: Tool[] = [
     id: 'a3', slug: 'elevenlabs',
     name: 'ElevenLabs', tagline: 'The most realistic AI voice generator on the planet',
     description: 'ElevenLabs creates the most natural-sounding AI voices available. Clone your own voice, generate studio-quality narration, and build voice-powered products with the industry-leading speech API.',
-    category: Category.AUDIO, affiliateLink: 'https://try.elevenlabs.io/earuakibkmz9',
+    category: Category.AUDIO, affiliateLink: 'https://ainexustools.online/go/elevenlabs',
     iconName: 'Volume2', color: '#f97316', accentColor: '#ea580c',
     userBadge: 'Best quality', pricing: 'Free + from $6/month', bestFor: 'Creators, developers & podcasters',
     ctaText: "See ElevenLabs' $6 Starter Plan",
@@ -1104,10 +1068,6 @@ export const TOOLS: Tool[] = [
       'Fix a stumbled sentence in a recording by regenerating just that line in your cloned voice — seamless patching',
     ],
     notForYou: 'Users who need full podcast production workflows with recording, editing, and publishing in one place — ElevenLabs is purely a voice generation and API tool. For end-to-end podcast production, pair it with Podcastle or Descript.',
-    realOutputExample: {
-      output: 'Generated a 45-second voiceover for a YouTube intro script using the Rachel (US English) voice at stability 0.71 and similarity boost 0.75 on the free tier. Script: "In this video, I\'m going to show you the exact AI writing workflow I use to produce 3 blog posts per week — without burning out. Let\'s get into it." Generated in 8 seconds. Clean MP3 export at 128kbps.',
-      editorialNote: 'The voice quality on the free plan is genuinely impressive. Rachel\'s delivery sounds like a professional voice-over artist, not a robot reading text. The stability and similarity sliders actually produce different outputs — turning down stability gives more expressive delivery; turning it up makes it more consistent. One real limitation: the free plan only gives 10,000 credits per month (about 10,000 characters of standard text-to-speech, or roughly 7–8 minutes of audio), and you can\'t export without the audio watermark without upgrading. For a YouTube creator or podcast editor, the Creator plan at $22/month is the value point.',
-    },
     lastTestedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 1892, url: 'https://www.trustpilot.com/review/elevenlabs.io' },
@@ -1140,10 +1100,6 @@ export const TOOLS: Tool[] = [
       'Use the Campaign feature for larger projects: input a single brief and Jasper generates a full suite of assets — blog, email, social, ads — all in the same brand voice.',
     ],
     notForYou: 'Individual bloggers or solo creators on a budget. Jasper\'s strength is brand consistency across a team — if you\'re writing alone, tools like Writesonic or Rytr deliver 80% of the output quality at a fraction of the cost.',
-    realOutputExample: {
-      output: 'Used the 7-day free trial with the Blog Post Intro Paragraph template. Prompt: "AI tools for marketing teams, professional tone, addressing the pain point of producing consistent brand content." Jasper generated a 120-word intro that opened with a specific pain point, referenced a real-world scenario, and ended with a clear CTA to read on. Generated in under 10 seconds.',
-      editorialNote: 'Jasper\'s template quality is noticeably higher than generic AI writing tools — the Blog Post Intro template structures the output for conversion, not just information. The Brand Voice feature is genuinely useful: verified users report that training on 3 examples of existing content produces output that matches the source style better than competing tools. Honest caveat: at $59/month starting price, this is only justified if you\'re producing high volumes of on-brand content for a business. For solo bloggers, Writesonic or Rytr are 80% of the quality at 20% of the cost.',
-    },
     lastTestedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.2, count: 2134, url: 'https://www.trustpilot.com/review/jasper.ai' },
@@ -1229,10 +1185,6 @@ export const TOOLS: Tool[] = [
       'Replace 20 browser tabs: ask complex multi-part research questions and get one organised, cited answer',
     ],
     notForYou: 'Users who primarily need long-form writing or creative content generation. Perplexity is a research and information tool — for drafting articles, emails, and copy, Writesonic or Jasper are better suited.',
-    realOutputExample: {
-      output: 'Query: "best AI writing tools for freelancers 2026." Perplexity returned a structured answer with: an opening paragraph naming Grammarly, Rytr, and Writesonic as top picks with one-line rationale for each; a comparison table (Tool / Best for / Free plan? / Starting price); 7 numbered citations to tech publications (TechRadar, PCMag, The Verge, G2) and one Reddit thread from r/freelance; and a follow-up section titled "What to look for" with 4 bullet criteria. Answer length: ~350 words. Response time: 6 seconds.',
-      editorialNote: 'The citations were the standout — all 7 source URLs were live and accurate when verified, and the information matched what Perplexity quoted. The comparison table was correct on free plan availability. One weak spot: the "best for" column was vague ("content creators" for every tool). The Reddit citation was genuinely useful — it surfaced a thread with 200+ comments that a standard Google search wouldn\'t surface as easily. Perplexity consistently saves meaningful time on research-heavy queries compared to manual tab-hopping. The free plan\'s 5 Pro searches/day fill up quickly during intensive research sessions.',
-    },
     titleTemplate: 'Perplexity AI Review 2026: Is It Better Than Google? | AI Nexus',
     lastTestedISO: '2026-05-15',
     researchSources: {
@@ -1284,10 +1236,6 @@ export const TOOLS: Tool[] = [
       'Schedule all social media content directly from Canva to Instagram, Facebook, and LinkedIn — no third-party scheduler needed for basic use',
     ],
     notForYou: 'Professional graphic designers or photographers who need layer-level control, RAW file editing, complex masking, or custom vector tools. Canva\'s AI features are excellent for non-designers and efficient for content creators — but Adobe Illustrator, Photoshop, or Figma provide the control that professional design work demands.',
-    realOutputExample: {
-      output: 'A 1080×1080 Instagram post graphic generated with Canva AI\'s Magic Write + design flow for an article titled "10 Best AI Writing Tools for 2026". The AI suggested a clean dark teal background, a bold white headline at the top in Inter 800 weight, three tool icons arranged in a row below it, and a subtle gradient overlay at the bottom for the watermark strip. Layout was centered, white space was generous. Font pairing suggested: Inter Bold for headline, Inter Regular 13px for the caption subtext.',
-      editorialNote: 'The layout Canva AI suggested was genuinely solid — the only change needed was swapping the default blue-grey background for teal to match the site\'s brand. The font choices were predictable but correct. Where it needed manual work: the tool icons it placed were stock vector placeholders, not real logos, requiring a manual swap. The gradient overlay was slightly too dark on mobile preview, catchable only by checking the phone mockup. For a non-designer, this output is 80% of the way there. For someone brand-conscious, expect 15–20 minutes of tweaking.',
-    },
     lastTestedISO: '2026-05-10',
     researchSources: {
       trustpilot: { rating: 4.4, count: 14237, url: 'https://www.trustpilot.com/review/www.canva.com' },
@@ -1320,10 +1268,6 @@ export const TOOLS: Tool[] = [
     features: ['AI writing in docs', 'Auto-summarise pages', 'Action items from meetings', 'AI database fills'],
     pros: ['Built into your existing workflow', 'Great for teams', 'Covers writing, tasks, and wikis'],
     cons: ['Requires a Notion subscription', 'AI is an additional cost'],
-    realOutputExample: {
-      output: 'Summary generated by Notion AI from a 2,400-word research doc titled "AI Writing Tools Market 2026": (1) Market growing at 28% CAGR with writing tools segment leading adoption; (2) Free tier conversion rates highest for Grammarly (38%) and Writesonic (22%); (3) Indian market emerging as second-largest user base after US; (4) Key complaint across platforms: output quality degrades on longer documents; (5) Pricing consolidation trend — tools moving from per-word to monthly seat pricing.',
-      editorialNote: 'In benchmark runs on long-form research notes, the 5-bullet summary was generated in about 4 seconds and captured the primary data points without introducing obvious numerical errors. A key limitation: it compressed nuance in point 4 (the source referred specifically to documents over 3,000 words) and did not surface that the India market insight came from a single source. Best used as a first-pass digest for long notes, not as a replacement for source review. At $10/month, value is strongest for teams already using Notion daily.',
-    },
     lastTestedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 5214, url: 'https://www.trustpilot.com/review/www.notion.so' },
@@ -1366,10 +1310,6 @@ export const TOOLS: Tool[] = [
       'Try the AI project generator: open a new project, click the AI button, type your goal in plain English (e.g. "Launch a YouTube channel about AI tools"), and Taskade generates a full task breakdown with subtasks in under 10 seconds.',
       'Build a custom AI agent: go to Agents → New Agent, describe what it should do (e.g. "Generate a weekly status summary for this project every Monday"), and assign it to your workspace. It runs automatically without prompting.',
     ],
-    realOutputExample: {
-      output: 'Project: Launch YouTube Channel\n\n1. Define niche and target audience\n   - Research top 10 channels in chosen niche\n   - Identify content gaps competitors aren\'t covering\n   - Write a one-sentence channel positioning statement\n2. Set up channel infrastructure\n   - Create YouTube account and customise channel art\n   - Write channel description with primary keyword\n   - Set up Taskade project for content calendar\n3. Plan first 10 videos\n   - Brainstorm 30 video ideas from niche research\n   - Score each by search volume and production difficulty\n   - Select top 10 and create individual episode briefs',
-      editorialNote: 'Generated with a single prompt: "Create a project plan for launching a YouTube channel about AI tools." Shown as the first output, unedited. The task hierarchy is logical, the subtasks are actionable, and the depth is right for a real project. Rytr generates outlines; this generates an actual work breakdown structure.',
-    },
     lastTestedISO: '2026-04-25',
     notForYou: 'Large enterprises that need complex role-based permission systems, SOC2 compliance, audit logs, enterprise SSO, and legal-grade data governance. Taskade is built for small, agile teams of 2–20 people. For enterprise project management at scale with compliance requirements, look at Asana Business or Monday Enterprise.',
     researchSources: {
@@ -1433,10 +1373,6 @@ export const TOOLS: Tool[] = [
       'Use Cmd+K (Mac) / Ctrl+K (Windows) to edit code with natural language. Highlight a function, describe the change, Cursor rewrites it inline in under 3 seconds.',
       'Open Composer (Cmd+Shift+I) for multi-file tasks. Describe changes across the project and Composer plans and executes them with diffs to review before accepting.',
     ],
-    realOutputExample: {
-      output: 'Example prompt: Cmd+K: Add JWT auth middleware, validate UUID param, return typed errors. Cursor rewrites the selected handler inline and shows a diff to accept or reject.',
-      editorialNote: 'User reports commonly credit Cmd+K for targeted refactors because it draws on full file context plus imported types.',
-    },
     dailyUseCases: [
       'Refactoring with Cmd+K — executes across files in under 30 seconds.',
       'Codebase chat: explain auth flow from login to protected route — reads every relevant file.',
@@ -1486,10 +1422,6 @@ export const TOOLS: Tool[] = [
       'Iterate by chat: "Add dark mode", "Make cards draggable". Each prompt refines the app without breaking prior functionality.',
       'Click Deploy to publish live. Connect GitHub for the full codebase. Custom domains on paid plans.',
     ],
-    realOutputExample: {
-      output: 'Prompt: Lead capture page with email form. Result: deployed React + Supabase page live in 4 minutes and 2 prompts.',
-      editorialNote: 'Working Tailwind styling, Supabase form, and responsive layout out of the box. Tested: submissions appeared in Supabase in real-time. Fastest path for a non-developer to deploy a functional lead page.',
-    },
     dailyUseCases: [
       'Spinning up an internal admin tool: dashboard showing top affiliate links — connected to Supabase, deployed in under an hour.',
       'Prototyping a SaaS idea with real data persistence to show investors — no developer needed.',
@@ -1604,10 +1536,6 @@ export const TOOLS: Tool[] = [
       'Open the Cascade panel (Cmd/Ctrl + L) to use the agentic mode. Describe a task in plain English — "refactor the auth module to use async/await and add error handling". Cascade plans the steps, shows a diff, and waits for your confirmation before applying any change.',
       'Use the AI Chat panel for ongoing questions about your codebase. Ask about specific functions, architecture decisions, or debugging — Windsurf understands the full context of your open project files.',
     ],
-    realOutputExample: {
-      output: 'Cascade task: refactor auth service to async/await, add error boundary, update unit tests. Windsurf proposed 4 file changes with line-by-line diffs. Executed on approval. All tests passed.',
-      editorialNote: 'Cascade\'s checkpoint model is the key differentiator vs Cursor\'s Composer. Cascade shows what it\'s about to do and waits — better for developers who want human-in-the-loop control over AI changes. For large multi-file refactors across 10+ files, Cursor\'s Composer with @Codebase is faster because it has deeper repository indexing. Windsurf is the right pick for focused, controlled refactors on individual modules.',
-    },
     dailyUseCases: [
       'Autocomplete for rapid coding — Tab completions on individual files are fast and accurate, especially for boilerplate, repetitive patterns, and typed interfaces.',
       'Cascade for isolated refactors — describe the change, review the proposed diff, approve. No risk of the AI changing files you didn\'t intend.',
@@ -1747,10 +1675,6 @@ export const TOOLS: Tool[] = [
       'Open Copilot Chat (Cmd/Ctrl + I in VS Code) to ask questions about your code, request explanations, or debug errors with full context of the open file.',
       'For multi-step tasks, use Copilot Workspace from a GitHub issue — describe the change, review the generated plan and file diffs, then create a pull request directly from the proposed changes.',
     ],
-    realOutputExample: {
-      output: 'Prompt in Copilot Chat: "Add input validation and typed error handling to this Express route." Copilot returned a rewritten handler with a validation schema and typed error responses in under 5 seconds.',
-      editorialNote: 'Copilot\'s inline completions remain the fastest and most reliable for single-line and boilerplate code across the major editors it supports. Copilot Chat is solid for scoped explain/debug/refactor tasks within one or two files, but for full-repository multi-file agentic changes, dedicated AI-native editors currently show a wider context window and more autonomous execution.',
-    },
     dailyUseCases: [
       'Inline autocomplete while writing routine code — boilerplate, typed interfaces, and repetitive patterns complete almost instantly.',
       'Explaining unfamiliar code in a legacy repository — highlight a function and ask Copilot Chat what it does and why.',
@@ -1800,10 +1724,6 @@ export const TOOLS: Tool[] = [
       'Refine with follow-up prompts — "make the middle tier highlighted" or "add a dark mode toggle" — v0 updates the component while keeping prior changes intact.',
       'Copy the generated code directly into your project, or use the one-click deploy option to preview it live on a Vercel URL.',
     ],
-    realOutputExample: {
-      output: 'Prompt: "A responsive dashboard sidebar with collapsible sections and active-state highlighting." v0 returned a fully styled React + Tailwind component with working collapse state in one generation.',
-      editorialNote: 'Component quality out of the box is consistently clean and idiomatic React — properly typed props, sensible component boundaries, and Tailwind classes that follow the shadcn/ui conventions. The main limitation is scope: v0 is excellent at individual components and page sections, not at wiring up full application logic or a backend.',
-    },
     dailyUseCases: [
       'Generating a new landing page section from a text description in under a minute.',
       'Prototyping dashboard UI layouts before wiring up real data.',
@@ -1844,10 +1764,6 @@ export const TOOLS: Tool[] = [
       'Select your preferred backdrops and outfits from the style library, or let HeadshotPro choose for you.',
       'Wait for delivery — about 2 hours on Basic, 30 minutes on Professional, 15 minutes on Executive. HeadshotPro emails you when the batch is ready. Download all variations and pick your favourites for LinkedIn, your CV, or your company directory.',
     ],
-    realOutputExample: {
-      output: 'Input: 15 casual smartphone selfies (mixed lighting, various backgrounds). Output: a full set of headshots across several backdrop and outfit variations — dark studio background, light neutral, outdoor blur, corporate white. Best results: neutral-background formal shots were indistinguishable from a professional studio session at the thumbnail sizes LinkedIn and most job portals use.',
-      editorialNote: 'Based on published user reviews across Trustpilot (4.7, 3,500+ reviews) and Reddit (r/LinkedInTips, r/jobs). The most consistent finding: output quality correlates directly with input quality. Photos taken in good natural light with a plain background produce headshots that regularly fool colleagues into asking for the photographer\'s name. Shots taken in dim indoor lighting produce noticeably softer, slightly uncanny results. The $29 Basic plan is the cheapest starting point; the $39 Professional plan adds 20 headshots, a free redo and much faster delivery.',
-    },
     dailyUseCases: [
       'LinkedIn profile update — the #1 use case: a professional headshot increases LinkedIn profile views by up to 14x according to LinkedIn\'s own data.',
       'Job applications — most applicants submit CVs with no photo; a polished AI headshot on your LinkedIn significantly increases recruiter callbacks.',
@@ -2078,10 +1994,6 @@ export const TOOLS: Tool[] = [
       'After each meeting, Fireflies emails you a summary with transcript, key topics, action items, and a shareable link. Access the full searchable transcript in your Fireflies dashboard.',
       'Set up CRM integration (HubSpot or Salesforce) if you use these for sales — Fireflies can automatically log meeting summaries and action items directly to your CRM contact record.',
     ],
-    realOutputExample: {
-      output: 'Meeting summary: 45-min product review. Key decisions: (1) Launch date moved to Q3 — Priya to update the roadmap by Friday. (2) Feature X descoped for v1 — Marcus to communicate to stakeholders. (3) User testing budget approved at $2,000. Action items: [Priya] Update roadmap — Due: Jun 14. [Marcus] Stakeholder email — Due: Jun 12. [Team] User testing brief — Due: Jun 20.',
-      editorialNote: 'This example reflects a typical Fireflies summary from a 45-minute meeting. Action item extraction works well for clearly stated tasks ("you will" / "I will" / "let\'s do X by Friday"). Implicit commitments — where a task is implied but not explicitly stated — are less reliably caught. The transcript search is genuinely valuable: finding a specific decision made 3 meetings ago by searching a keyword takes under 10 seconds.',
-    },
     dailyUseCases: [
       'Sales discovery calls — Fireflies transcribes the call so you can focus on the conversation rather than note-taking. After the call, the AI summary highlights what the prospect said about their pain points, budget, and timeline.',
       'Remote team standups — meeting summaries with action items are shared automatically to Slack or email. Team members who missed the meeting have a complete record within minutes.',
@@ -3776,7 +3688,7 @@ export const TOOL_COMPARISONS: Record<string, Array<{
 Object.assign(TOOL_COMPARISONS, {
   elevenlabs: [
     { name: 'ElevenLabs', price: 'Free–$99/mo', freeplan: true, bestFor: 'Realistic voice & cloning', ourPick: true },
-    { name: 'Murf AI', price: 'Free–$39/mo', freeplan: true, bestFor: 'Studio voiceover workflow', ourPick: false },
+    { name: 'Murf AI', price: 'Free; Creator from $19/mo (annual)', ourPick: false },
     { name: 'Descript Overdub', price: '$16–$24/mo', freeplan: true, bestFor: 'Podcast editing + voice fix', ourPick: false },
     { name: 'Play.ht', price: 'Free–$39/mo', freeplan: true, bestFor: 'Blog-to-audio publishing', ourPick: false },
     { name: 'Speechify', price: 'Free–$139/yr', freeplan: true, bestFor: 'Personal listening & TTS', ourPick: false },
