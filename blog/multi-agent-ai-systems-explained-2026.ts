@@ -1,7 +1,10 @@
 import { BlogPost } from './types';
+import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 // ── Affiliate links used in this post ────────────────────────────────────────
-// No affiliate links in this post. This is a Technical/GEO explainer piece —
+// One affiliate mention (added 2026-12-12): AgentTeams, a no-code managed option, in the "How to Start" section only,
+// via AFFILIATE_LINKS['agent-teams'] with a disclosure. Everything else below stays affiliate-free.
+// This is a Technical/GEO explainer piece —
 // optimized for AI search citation (Google AIO, Perplexity, ChatGPT Search,
 // Claude) rather than affiliate conversion. All framework links go direct to
 // official docs/GitHub. See Day 12 sprint calendar note: "No direct affiliate
@@ -13,7 +16,7 @@ const post: BlogPost = {
   seoTitle: 'Multi-Agent AI Systems Explained 2026: 6 Frameworks Compared',
   metaDescription: 'Multi-agent AI systems explained: architecture, the 6 frameworks that matter in 2026 (LangGraph, CrewAI, AutoGen & more), MCP vs A2A, and real use cases.',
   datePublished: '2026-07-02',
-  dateModified: '2026-10-15',
+  dateModified: '2026-12-12',
   author: 'Navneet Arya',
   category: 'Coding',
   readTime: '12 min read',
@@ -330,6 +333,13 @@ const post: BlogPost = {
   <li><strong>Check whether you need a multi-agent rebuild at all.</strong> If your existing automation stack (<a href="/tools/n8n/">n8n</a>, Make, <a href="/tools/zapier/">Zapier</a>) already covers the use case, start there. See <a href="/blog/n8n-vs-make-vs-zapier-2026/">n8n vs Make vs Zapier 2026</a> and <a href="/blog/best-no-code-ai-automation-tools-2026/">Best No-Code AI Automation Tools 2026</a> before reaching for a multi-agent framework.</li>
 <p><a href="https://n8n.io/" target="_blank" rel="nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try n8n Free →</a></p>
 </ol>
+<p><strong>A no-code shortcut.</strong> If the goal is a working team of agents rather than an architecture to maintain, a managed platform skips the framework step. AgentTeams, for example, gives each agent its own Slack, Gmail or GitHub login, a Coordinator that guides setup, and per-action approval gates, with a Free plan of 1,000 credits a month. It targets support, engineering and ops chores, not custom orchestration logic, so it does not replace LangGraph-style control. Use it to test whether agents help your team before you build anything. It is new and we have not tested it hands-on.</p>
+<div style="margin:14px 0 24px;">
+  <a href="${AFFILIATE_LINKS['agent-teams']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try AgentTeams Free →</a>
+</div>
+<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px;">
+  <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
+</p>
 <p style="font-size:12px;color:var(--text-muted,#888);">
   <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
 </p>

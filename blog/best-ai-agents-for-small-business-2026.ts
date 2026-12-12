@@ -6,6 +6,7 @@ import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 // Make.com       : AFFILIATE_LINKS['make']  ✅
 // Lindy.ai       : plain link (no confirmed program) — swap in a referral URL only after approval
 // n8n            : plain link (no confirmed program)
+// AgentTeams     : AFFILIATE_LINKS['agent-teams']  ✅ (referral ?via= link; pricing checked Dec 2026 via PowerfulAI.tools + launch press, not hands-on)
 // Zapier         : No affiliate — linked to main site only
 // Relevance AI / Lindy / Gumloop pricing re-checked 12 Oct 2026 (see relevance-ai-vs-lindy-vs-gumloop-2026.ts).
 
@@ -19,9 +20,10 @@ const post: BlogPost = {
     { url: 'https://relevanceai.com/pricing', label: 'Relevance AI pricing and plan details (official)' },
     { url: 'https://www.make.com/en/pricing', label: 'Make.com pricing tiers (official)' },
     { url: 'https://docs.n8n.io/', label: 'n8n documentation — self-hosting and workflow setup' },
+    { url: 'https://agentteams.com/blog/agentteams-launches-ai-agent-platform', label: 'AgentTeams — official launch announcement and pricing model' },
   ],
   datePublished: '2026-06-11',
-  dateModified: '2026-10-15',
+  dateModified: '2026-12-12',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '10 min read',
@@ -200,6 +202,19 @@ const post: BlogPost = {
   <a href="${AFFILIATE_LINKS['flowith']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Flowith Free →</a>
 </div>
 
+<h3>AgentTeams: AI Employees That Work Inside Slack, Gmail and Your Help Desk</h3>
+<p><strong>AgentTeams</strong> (agentteams.com) takes a different angle from the tools above. Instead of building a workflow, you hire an agent for a role. Each agent gets its own login in the apps your team already uses, such as Slack, Gmail, GitHub, Help Scout or Notion, and a built-in Coordinator walks you through the job description, rules and escalation steps.</p>
+<p>The part small teams tend to care about is control. You set approval gates per action, so a refund or a customer-facing reply can wait in an approval queue until a person signs off. Every action lands in an activity feed with an audit trail. A typical setup is a support agent that reads a new ticket, drafts a reply, flags the refund for approval, and posts a summary in Slack.</p>
+<p>Pricing is credit-based, not per agent. Independent listings checked in December 2026 show a Free plan with 1,000 credits a month and 2 user accounts, Starter from $29/month for 3,000 credits, and Business at $199/month for 25,000 credits, with about 20% off yearly billing. You can create as many agents as you like and pay only for the credits tasks use. Agents pause when credits run out unless automatic upgrades are on. AgentTeams has also shown older per-agent pricing on its site, so confirm current terms before you commit.</p>
+<p>The honest limits: it is a young platform, founded in 2026, so independent reviews are thin and we have not tested it hands-on. It is built for support, engineering and ops chores, not custom orchestration logic. And credit use per task is hard to predict, so run the free plan on one real workflow before you budget. Not to be confused with the open-source "Agent Teams AI" desktop app for coding agents.</p>
+<p>Best fit: a small team that lives in Slack, Gmail or a help desk and wants agents that act like junior staff, with a person approving the risky steps.</p>
+<div style="margin:14px 0 24px;">
+  <a href="${AFFILIATE_LINKS['agent-teams']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try AgentTeams Free →</a>
+</div>
+<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
+  <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
+</p>
+
 <h3>Tier 2: Automation-Native Agents (n8n, Make.com, Zapier, Bardeen, Activepieces)</h3>
 <p>These platforms started as workflow automation tools and later added AI features. They offer bigger app libraries and lower per-task pricing. Most ops teams already know how to use them. Agent behaviour, though, is an add-on layer. It sits on top of an automation-first setup, not at its core.</p>
 
@@ -258,6 +273,14 @@ const post: BlogPost = {
       <td style="padding:10px 12px;">✅ Yes</td>
       <td style="padding:10px 12px;">✅ Low-code</td>
       <td style="padding:10px 12px;">Sales &amp; ops teams</td>
+    </tr>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
+      <td style="padding:10px 12px;font-weight:600;color:#0D9488;">AgentTeams</td>
+      <td style="padding:10px 12px;">✅ 1,000 credits/mo</td>
+      <td style="padding:10px 12px;">$29/mo (credit-based)</td>
+      <td style="padding:10px 12px;">✅ Yes</td>
+      <td style="padding:10px 12px;">✅ Yes</td>
+      <td style="padding:10px 12px;">Support, ops &amp; engineering chores</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 12px;font-weight:600;color:#0D9488;">Gumloop</td>
@@ -378,6 +401,11 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">Content &amp; media team</td>
       <td style="padding:10px 14px;font-weight:600;color:#0D9488;">Gumloop</td>
       <td style="padding:10px 14px;">Research + drafting AI pipelines, multi-source content workflows</td>
+    </tr>
+    <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
+      <td style="padding:10px 14px;">Support or ops team that lives in Slack / Help Scout</td>
+      <td style="padding:10px 14px;font-weight:600;color:#0D9488;">AgentTeams</td>
+      <td style="padding:10px 14px;">Agents with their own app logins and per-action approval gates, free plan to test</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;">Technical team / developer-led</td>

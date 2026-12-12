@@ -10,6 +10,7 @@ import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 // Salesforce Agentforce : No affiliate — enterprise only
 // Kustomer        : No affiliate — linked to main site only
 // Forethought     : No affiliate — linked to main site only
+// AgentTeams      : AFFILIATE_LINKS['agent-teams']  ✅ (referral ?via= link; general agent platform, mentioned in the team-size framework only, not ranked)
 
 const post: BlogPost = {
   slug: 'best-ai-agents-customer-service-2026',
@@ -17,7 +18,7 @@ const post: BlogPost = {
   seoTitle: 'Best AI Agents for Customer Service 2026: 8 Platforms Ranked',
   metaDescription: 'Independent comparison of 8 AI customer service agents in 2026 — Intercom Fin, Zendesk AI, Freshdesk Freddy, Tidio, Ada CX & more. Resolution rates and pricing.',
   datePublished: '2026-06-28',
-  dateModified: '2026-10-15',
+  dateModified: '2026-12-12',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '12 min read',
@@ -323,12 +324,20 @@ const post: BlogPost = {
 <p>In 2026, team size and current stack almost always decide the right AI customer service agent first. AI resolution quality comes second:</p>
 <ul style="margin:12px 0;padding-left:20px;line-height:1.9;">
   <li><strong>1–10 person team, e-commerce:</strong> Tidio. Start with the free plan; upgrade to Starter ($29/month) when Lyro's 50-conversation free limit is hit. The Shopify integration removes the setup time that rivals need via Zapier or custom API work.</li>
+  <li><strong>Small support team on Help Scout, Gmail or Slack that wants a drafting agent with human approval:</strong> AgentTeams. It is a general agent platform, not a dedicated resolution engine, so there is no published autonomous-resolution rate to compare with Fin. The appeal is control: each agent has its own app logins, and replies or refunds can wait in an approval queue. The Free plan (1,000 credits a month) is enough to pilot one queue before you pay.</li>
   <li><strong>10–50 person team, SaaS:</strong> Intercom Fin on the Essential plan + Fin AI Agent at $0.99/resolution. Budget $0.99 per resolved conversation. Track your resolution rate weekly for the first 90 days. You are paying for outcomes, so the costs and gains show up right away.</li>
   <li><strong>50–200 person team, already on Freshdesk:</strong> Freshdesk Freddy Self Service add-on. Do not migrate for AI alone. The data and integration you already have on Freshdesk build on each other with Freddy. Starting fresh on Intercom cannot match that in 6 months.</li>
   <li><strong>200–1,000 person team, already on Zendesk:</strong> Zendesk AI Agents + Copilot. Upgrade to Suite Professional and enable Zendesk AI. At this scale, your past ticket data is a big edge. AI resolution quality alone cannot justify the cost of switching platforms.</li>
   <li><strong>1,000+ person team, Salesforce-native:</strong> Agentforce. The CRM-enriched resolution quality is clearly better for firms where customer data depth matters. And the per-conversation pricing ties cost to real AI usage, not seat count.</li>
   <li><strong>High-volume consumer brand (WhatsApp + Instagram heavy):</strong> Kustomer. Keeping context across channels is worth the premium for brands where 40%+ of support volume comes through social messaging channels.</li>
 </ul>
+<p><strong>AgentTeams</strong> is not ranked above because it does a different job. Dedicated tools like Fin and Zendesk AI are built to resolve conversations in their own help desks. AgentTeams lets you hire agents that work inside the tools you already run, including Help Scout, Zendesk and Intercom, and it supports per-action approval gates. Pricing is credit-based: Free with 1,000 credits a month, Starter from $29/month, Business at $199/month (independent listings, December 2026). It is new and we have not tested it hands-on, so pilot it on one queue first.</p>
+<div style="margin:14px 0 24px;">
+  <a href="${AFFILIATE_LINKS['agent-teams']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try AgentTeams Free →</a>
+</div>
+<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
+  <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
+</p>
 
 <h2>What to Look for Before You Buy</h2>
 <p>Before committing to any AI customer service agent, run these four comparisons during your trial or proof-of-concept:</p>

@@ -41,6 +41,10 @@ const SUPPLEMENTARY_LINKS: Record<string, string> = {
   lindy: 'https://www.lindy.ai/',
   'relevance-ai': 'https://relevanceai.com/?via=navneet',
   n8n: 'https://n8n.io/', // TODO: n8n has no public affiliate program as of 2026
+  // Added Dec 12 2026. AgentTeams (agentteams.com) runs a referral program via ?via=. Blog-only mention for now;
+  // if it gets a /tools/agent-teams/ page, move this link into constants.ts TOOLS and delete it here.
+  // Not the open-source "Agent Teams AI" desktop app or Claude Code's agent-teams feature: different products.
+  'agent-teams': 'https://agentteams.com?via=ainexus',
   // Tidio now has a tool page, so its link lives in constants.ts TOOLS (AFFILIATE_LINKS['tidio']).
   // Juicebox now has a tool page, so its link lives in constants.ts TOOLS (AFFILIATE_LINKS['juicebox']).
   // vidIQ now has a tool page, so its link lives in constants.ts TOOLS (AFFILIATE_LINKS['vidiq']).
