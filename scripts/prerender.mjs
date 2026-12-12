@@ -7134,7 +7134,13 @@ const BLOG_RELATED_LINKS = {
 function formatVerified(iso) {
   return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
-const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8');
+// The WebSite node in index.html carries a hand-written dateModified that goes stale. Keep it equal to
+// the newest real post edit date (never the build date, per the freshness rule above).
+const LATEST_CONTENT_DATE = BLOG_POSTS.map((p) => p.dateModified).filter(Boolean).sort().pop();
+const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8').replace(
+  /("@type":\s*"WebSite"[\s\S]*?"dateModified":\s*")\d{4}-\d{2}-\d{2}(")/,
+  (_m, a, b) => (LATEST_CONTENT_DATE ? `${a}${LATEST_CONTENT_DATE}${b}` : _m)
+); 
 
 // ── 1. Tool pages ─────────────────────────────────────────────────────────────
 console.log('Tool pages:');

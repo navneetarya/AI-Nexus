@@ -559,9 +559,9 @@ jobs:
           curl -sf "https://www.bing.com/ping?sitemap=https://ainexustools.online/sitemap.xml" \
             && echo "Bing pinged ✓" || echo "Bing ping failed (non-fatal)"
 
-      - name: Ping IndexNow
-        run: |
-          curl -sf -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json" \
-            -d '{"host":"ainexustools.online","key":"c77b73bf52984321a0009ddd249c0a20","urlList":["https://ainexustools.online/sitemap.xml"]}' \
-            && echo "IndexNow pinged ✓" || echo "IndexNow ping failed (non-fatal)"
+      - name: Ping IndexNow (pages edited in the last 2 days)
+        uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs --live --since-days 2 || echo "IndexNow submission failed (non-fatal)"
