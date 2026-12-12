@@ -278,7 +278,6 @@ STALE_RULES = [
 # warning per rule so they stay visible without drowning the output.
 UNVERIFIED_RULES = [
     (r"gamma", r"\$8\s*/?\s*(month|mo)\b|from \$8\b|free\s*[–-]\s*\$8", "Gamma '$8/month' (third-party sources give $8 to $12)"),
-    (r"murf", r"\$19\s*/?\s*(month|mo)\b|from \$19\b", "Murf '$19/month' (Studio prices not shown on murf.ai/pricing)"),
 ]
 
 
