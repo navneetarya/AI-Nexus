@@ -1769,14 +1769,6 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
 
 const TODAY = new Date().toISOString().split('T')[0];
 
-/**
- * Phase 0 (Oct 2026): the "Real output sample" block is hidden sitewide. Several
- * entries describe sample outputs as if the site generated them, which conflicts
- * with the research-only positioning. The data stays in constants.ts so this is
- * reversible: set to true to show it again once the copy has been reworded.
- */
-const SHOW_REAL_OUTPUT_EXAMPLE = false;
-
 // ── Map each tool slug to its compare article slugs (W1-T3 — internal linking audit fix) ──
 // Updated: added missing compare links per the audit report recommendations.
 // Each tool now links to ALL relevant compare pages, not just the first one found.
@@ -3122,33 +3114,6 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                 textColor={C.txt}
                 mutedColor={C.mut}
               />
-            </>
-          )
-        )}
-
-        {/* ── Real output example (Week 2 — Rytr only) ── */}
-        {SHOW_REAL_OUTPUT_EXAMPLE && tool.realOutputExample && (
-          section(
-            <>
-              {sectionTitle('Real output sample')}
-              <p style={{ fontSize: 13, color: C.mut, margin: '0 0 14px', lineHeight: 1.65, fontWeight: 300 }}>
-                Here's an unedited AI-generated output documented during research, with an editorial note on quality.
-              </p>
-              <div style={{ background: cardBg, border: `1px solid ${cardBrd}`, borderRadius: 12, padding: '18px 20px', marginBottom: 14 }}>
-                <div style={{ fontSize: 11, fontWeight: 600, color: accent, letterSpacing: '0.08em', textTransform: 'uppercase' as const, marginBottom: 10 }}>
-                  AI-generated output
-                </div>
-                <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, margin: 0, fontStyle: 'italic', fontWeight: 300 }}>
-                  "{tool.realOutputExample.output}"
-                </p>
-              </div>
-              <div style={{ background: C.sukbg, border: `1px solid ${C.sukbrd}`, borderRadius: 12, padding: '14px 18px', display: 'flex', gap: 12, alignItems: 'flex-start' }}>
-                <div style={{ fontSize: 16, flexShrink: 0 }}>✍️</div>
-                <div>
-                  <div style={{ fontSize: 11, fontWeight: 600, color: '#059669', letterSpacing: '0.06em', textTransform: 'uppercase' as const, marginBottom: 5 }}>Editorial note</div>
-                  <p style={{ fontSize: 13, color: C.txt, lineHeight: 1.65, margin: 0, fontWeight: 300 }}>{tool.realOutputExample.editorialNote}</p>
-                </div>
-              </div>
             </>
           )
         )}

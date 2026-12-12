@@ -1,5 +1,12 @@
 import { describe, it, expect } from 'vitest';
-import { appendSubId, deriveToolName, getAffiliateNetwork, getSubIdParam, normalizeToolName } from '../lib/subid-tracking';
+import { appendSubId, deriveToolName, getAffiliateNetwork, getSubIdParam, normalizeToolName, reportedLinkDomain } from '../lib/subid-tracking';
+
+describe('GA4 link_domain', () => {
+  it('maps /go/ links back to the vendor host', () => {
+    expect(reportedLinkDomain('https://ainexustools.online/go/murf?sid1=x')).toBe('get.murf.ai');
+    expect(reportedLinkDomain('https://ainexustools.online/go/elevenlabs')).toBe('try.elevenlabs.io');
+  });
+});
 
 describe('tool name normalization', () => {
   it('reports "Murf AI" and "murf" as one tool', () => {

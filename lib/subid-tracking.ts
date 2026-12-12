@@ -131,6 +131,20 @@ export function deriveToolName(url: string): string {
   }
 }
 
+/** GA4 `link_domain` for a link. /go/ links report the destination host they redirect to
+ *  so reports stay comparable with the pre-redirect data. */
+const GO_DESTINATION_HOSTS: Record<string, string> = { murf: 'get.murf.ai', elevenlabs: 'try.elevenlabs.io' };
+
+export function reportedLinkDomain(url: string): string {
+  try {
+    const u = new URL(url);
+    if (isGoLink(u)) return GO_DESTINATION_HOSTS[u.pathname.split('/')[2].toLowerCase()] ?? u.hostname.toLowerCase();
+    return u.hostname.toLowerCase();
+  } catch {
+    return 'unknown';
+  }
+}
+
 export function getSubIdParam(url: string): string {
   try {
     const host = new URL(url).hostname.toLowerCase();
@@ -302,8 +316,7 @@ function applyTracking(link: HTMLAnchorElement, args: TrackArgs): void {
   const toolName = normalizeToolName(
     args.toolName && args.toolName !== 'unknown' ? args.toolName : deriveToolName(finalUrl)
   );
-  let linkDomain = 'unknown';
-  try { linkDomain = new URL(finalUrl).hostname.toLowerCase(); } catch { /* leave 'unknown' */ }
+  const linkDomain = reportedLinkDomain(finalUrl);
   if (typeof window.gtag === 'function') {
     window.gtag('event', 'affiliate_click', {
       tool_name: toolName,
@@ -361,8 +374,7 @@ export function trackOutboundClickOnElement(
   args: { postSlug?: string; contentPosition?: string; ctaPosition?: string }
 ): void {
   if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
-  let linkDomain = 'unknown';
-  try { linkDomain = new URL(link.href).hostname.toLowerCase(); } catch { /* leave 'unknown' */ }
+  const linkDomain = reportedLinkDomain(link.href);
   window.gtag('event', 'outbound_click', {
     tool_name: deriveToolName(link.href),
     link_domain: linkDomain,

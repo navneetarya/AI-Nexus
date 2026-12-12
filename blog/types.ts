@@ -44,12 +44,6 @@ export interface Tool {
   /** 4-step getting started guide — renders a numbered onboarding section */
   setupSteps?: string[];
 
-  /** A real output sample with editorial commentary */
-  realOutputExample?: {
-    output: string;       // The actual AI-generated text
-    editorialNote: string; // Your honest take on the quality
-  };
-
   /** "5 things I use it for daily" list */
   dailyUseCases?: string[];
 

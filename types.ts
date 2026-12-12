@@ -53,12 +53,6 @@ export interface Tool {
   /** 4-step getting started guide — renders a numbered onboarding section */
   setupSteps?: string[];
 
-  /** A real output sample with editorial commentary */
-  realOutputExample?: {
-    output: string;       // The actual AI-generated text
-    editorialNote: string; // Your honest take on the quality
-  };
-
   /** Short, hosted audio clip generated through our own account (voice/audio tools only).
    *  Unset until a clip actually exists under public/audio-samples/ — no vendor-hosted audio reused. */
   audioSample?: {
