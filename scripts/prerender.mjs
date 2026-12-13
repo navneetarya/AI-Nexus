@@ -260,7 +260,7 @@ function loadAffiliateLinksMap() {
 
   const slugRe = /slug:\s*'([^']+)'/g;
   const slugMatches = [...toolsSrc.matchAll(slugRe)];
-  const linkRe = /affiliateLink:\s*'([^']+)'/g;
+  const linkRe = /affiliateLink:\s*['"]([^'"]+)['"]/g;
   const linkMatches = [...toolsSrc.matchAll(linkRe)];
 
   for (let i = 0; i < slugMatches.length; i++) {
@@ -1296,6 +1296,17 @@ const TOOLS = [
     metaDescription: 'Flowith 2026 review: branching AI canvas and Agent Neo from $19.90/month. What the credits really cost and who the canvas actually suits.',
     reviewBody: 'Flowith is an AI workspace built on an infinite canvas rather than a chat window, where every prompt and reply becomes a node you can branch, compare and reuse. Agent Neo turns a broad instruction into a visible sequence of subtasks, selects tools, creates intermediate nodes and adapts its plan while executing — inspectability that is a real advantage over black-box agents, though outputs still require source-checking and human approval. Knowledge Garden stores reusable context across projects, and several frontier models are available within one subscription. The branching structure solves a genuine problem: in linear chat, exploring a second approach means burying the first, while on a canvas both run in parallel for side-by-side comparison, which suits research and creative work where seeing several options matters more than getting one answer. Credit burn is the most consistent criticism across every independent review — the free Starter credits are a one-time allocation rather than a monthly refill, and video generation drains them quickly. Pricing runs $19.90/month for Pro, $49.90/month for Ultimate (which takes designated top models off the credit meter) and $499.90/month for Infinite, with annual billing reducing effective rates. Unlimited Mode on higher tiers runs on a lower-priority queue with fair-use monitoring and dynamic rate limits. The learning curve is real and independent review volume remains thin.',
   },
+  // ── AgentTeams — added Dec 2026. Mirrors matching entry in constants.ts TOOLS. ──
+  {
+    slug: 'agent-teams', name: 'AgentTeams', category: 'Productivity',
+    tagline: "Hire AI agents that work like employees inside Slack, Gmail and your help desk",
+    description: "AgentTeams lets you hire AI agents that work like team members. Each agent gets a role, a set of directives and its own login in the apps you already use, such as Slack, Gmail, GitHub and Help Scout. A built-in Coordinator guides setup, per-action approval gates keep a person in the loop, and every action is logged.",
+    pricing: "Free (1,000 credits/month) + from $29/month", bestFor: "Small support, engineering and ops teams that want agents handling repetitive work with human approval",
+    rating: 3.8, lastTested: 'December 2026',
+    seoTitle: 'AgentTeams Review 2026: AI Employees, Pricing & Free Plan | AI Nexus',
+    metaDescription: "AgentTeams 2026 review: hire AI agents with their own Slack and Gmail logins. Free plan, $29/month Starter, credit pricing and the caveats.",
+    reviewBody: "AgentTeams is an AI workforce platform that lets a company hire AI agents as virtual employees. Each agent is given a role, directives and its own accounts in connected apps such as Slack, Gmail, GitHub, Help Scout and Notion, and a Coordinator guides setup without code or prompt engineering. The control model is the main selling point: approval gates can be set per action, an approval queue holds risky steps, and every interaction lands in a unified activity feed with an audit trail. Pricing is credit-based rather than per agent, with a Free plan of 1,000 credits a month, Starter from $29 a month and Business at $199 a month, according to independent listings checked in December 2026. It is a young product from a self-funded 2026 startup, so independent reviews are thin, and this page is based on its public materials rather than first-hand use.",
+  },
   {
     slug: 'popai-sheets', name: 'PopAi Sheets', category: 'Productivity',
     tagline: 'Turn messy PDFs and CSVs into structured spreadsheets',
@@ -1744,6 +1755,14 @@ const TOOL_FAQS = {
     { q: 'Why use a canvas instead of a chat?', a: "In linear chat, exploring a second approach means losing or burying the first. On Flowith's canvas every prompt and reply is a node you can branch from, so several directions run in parallel for side-by-side comparison. For research and creative work with many possible paths that is a genuine advantage; for a single quick question it is unnecessary overhead." },
     { q: 'Which Flowith plan should I pick?', a: "Pro at $19.90/month is the practical choice for a solo creator or researcher. Ultimate at $49.90/month is worth it if you generate video regularly, because designated top models come off the credit meter and top-up packs unlock. Infinite at $499.90/month is a studio and team tier most individuals and small teams should skip." },
     { q: 'What is the main downside of Flowith?', a: "Credit burn — the most consistent criticism across independent reviews. Credits go faster than expected, video generation drains them, and the free starter credits do not renew. The second issue is the learning curve: the canvas is powerful but not self-explanatory, so budget real time before judging whether it fits your work." },
+  ],
+  'agent-teams': [
+    { q: "Is AgentTeams free?", a: "Yes, to start. Independent listings checked in December 2026 show a Free plan with 1,000 credits a month, 2 user accounts and no card required. The Free plan runs one task at a time, so it suits a pilot on one workflow rather than a busy team. Paid plans start at $29 a month." },
+    { q: "How much does AgentTeams cost?", a: "Pricing is credit-based. Listings show Free (1,000 credits a month), Starter from $29 a month (3,000 credits) and Business at $199 a month (25,000 credits), with about 20% off yearly billing. Enterprise is custom. AgentTeams has also shown older per-agent pricing, so confirm current terms on its site before you pay." },
+    { q: "Does AgentTeams charge per agent?", a: "No, according to current listings. You can create as many agents as you like and pay for the credits their tasks use. Agents pause when credits run out unless automatic upgrades are switched on, so watch usage during the first weeks." },
+    { q: "How does AgentTeams keep agents under control?", a: "Each agent follows directives you write, and you can set approval gates per action. Risky steps such as a refund or a customer-facing reply can wait in an approval queue until a person signs off. Every action is recorded in an activity feed with an audit trail." },
+    { q: "Is AgentTeams a good replacement for Intercom Fin or Zendesk AI?", a: "Not directly. Fin and Zendesk AI are dedicated support tools built to resolve conversations in their own help desks. AgentTeams is a general agent platform that works inside tools you already run, including Help Scout, Zendesk and Intercom. It suits small teams that want drafting and triage with approvals, and there is no published resolution rate to compare." },
+    { q: "Is AgentTeams the same as the Agent Teams AI desktop app?", a: "No. The Agent Teams AI app is an open-source desktop tool for orchestrating coding agents, and Claude Code has its own agent-teams feature. AgentTeams at agentteams.com is a separate commercial platform for business agents that work inside Slack, Gmail and help desks." },
   ],
   'popai-sheets': [
     { q: 'What is PopAi Sheets?', a: "PopAi Sheets is an AI spreadsheet editor for Excel and Google Sheets, sold as a standalone product separate from the main PopAi workspace. Its focus is extraction: upload PDFs, receipts or messy CSVs, or describe what you need in plain English, and it produces a structured table exportable to Excel, CSV or PDF. It can also draft a report from the extracted data." },
@@ -7134,13 +7153,7 @@ const BLOG_RELATED_LINKS = {
 function formatVerified(iso) {
   return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
-// The WebSite node in index.html carries a hand-written dateModified that goes stale. Keep it equal to
-// the newest real post edit date (never the build date, per the freshness rule above).
-const LATEST_CONTENT_DATE = BLOG_POSTS.map((p) => p.dateModified).filter(Boolean).sort().pop();
-const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8').replace(
-  /("@type":\s*"WebSite"[\s\S]*?"dateModified":\s*")\d{4}-\d{2}-\d{2}(")/,
-  (_m, a, b) => (LATEST_CONTENT_DATE ? `${a}${LATEST_CONTENT_DATE}${b}` : _m)
-); 
+const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8');
 
 // ── 1. Tool pages ─────────────────────────────────────────────────────────────
 console.log('Tool pages:');

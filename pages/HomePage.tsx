@@ -122,7 +122,7 @@ const BADGE_COLORS: Record<string, { bg: string; color: string }> = {
 // commission-tracked affiliateLink in constants.ts.
 const AFFILIATE_SLUGS = [
   // Added Oct 2026 (Phase 5): tracked-link tools the disclosure banner was missing for (validate_critical_fixes.py)
-  'aippt', 'alf-website-studio', 'creao-ai', 'flowith', 'popai-sheets', 'presentation-intelligence', 'pixverse', 'youcam', 'notta',
+  'aippt', 'alf-website-studio', 'creao-ai', 'flowith', 'agent-teams', 'popai-sheets', 'presentation-intelligence', 'pixverse', 'youcam', 'notta',
   'readdy', 'gitmind', 'retouch4me', 'wordtosite', 'signnow', 'webtwizz',
   // Added Oct 16 2026: Impact tools that now have review pages
   'spaceship', 'bigrock', 'domain-com', 'ssls', 'wordpress-com',

@@ -3274,6 +3274,46 @@ export const TOOLS: Tool[] = [
     reviewType: 'research-based',
   },
   {
+    id: 'p19', slug: 'agent-teams',
+    name: "AgentTeams", tagline: "Hire AI agents that work like employees inside Slack, Gmail and your help desk",
+    description: "AgentTeams lets you hire AI agents that work like team members. Each agent gets a role, a set of directives and its own login in the apps you already use, such as Slack, Gmail, GitHub and Help Scout. A built-in Coordinator guides setup, per-action approval gates keep a person in the loop, and every action is logged.",
+    category: Category.PRODUCTIVITY, affiliateLink: "https://agentteams.com?via=ainexus",
+    iconName: 'Users', color: '#6366f1', accentColor: '#4f46e5',
+    userBadge: 'AI employees', pricing: "Free (1,000 credits/month) + from $29/month", bestFor: "Small support, engineering and ops teams that want agents handling repetitive work with human approval",
+    features: ["Agents with their own logins in Slack, Gmail, GitHub, Help Scout and more", "Coordinator that guides role setup, directives and escalation rules", "Per-action approval gates with an approval queue", "Unified activity feed and audit trail across chat, email and tickets", "Event triggers for new emails, calendar invites and document comments", "Custom connectors, webhooks and API on every plan, including Free"],
+    pros: [
+      "Free plan with 1,000 credits a month and no card, so a real workflow can be piloted before paying",
+      "Credit-based pricing means no per-agent fee: create as many agents as you like and pay for the work done",
+      "Per-action approval gates suit risky steps such as refunds or customer-facing replies",
+      "Agents get their own app accounts, so their activity is separate from yours and easy to audit",
+      "Works through Slack, Teams, Telegram or a dashboard, so non-technical staff can assign work",
+    ],
+    cons: [
+      "Young platform founded in 2026, with very few independent reviews",
+      "Credit use per task is hard to predict, and agents pause when credits run out unless automatic upgrades are on",
+      "Free plan runs one task at a time with 2 user accounts",
+      "A general agent platform, not a dedicated resolution engine like Intercom Fin or Zendesk AI",
+      "Earlier per-agent pricing appeared on its site, so confirm current terms before committing",
+    ],
+    notForYou: "Teams that need a proven autonomous support resolver with published resolution rates, or developers who want fine-grained orchestration code (LangGraph or CrewAI fit better). Also skip it if you need a long independent track record: AgentTeams launched in 2026 and review volume is thin.",
+    lastTestedISO: '2026-12-12',
+    researchSources: {
+      lastVerified: '2026-12-12',
+    },
+    pricingBreakdown: [
+      { tier: "Free", price: "$0", highlight: "1,000 credits a month · 2 user accounts · one task at a time · no card required" },
+      { tier: "Starter", price: "From $29/month", highlight: "3,000 credits a month · unused credits roll over up to one month's allowance" },
+      { tier: "Business", price: "$199/month", highlight: "25,000 credits a month · dedicated onboarding" },
+      { tier: "Enterprise", price: "Custom", highlight: "Custom limits · can run on your own Claude or ChatGPT subscription" },
+    ],
+    setupSteps: ["Sign up free (no card) and let the Coordinator guide you through picking the work to hand off.", "Connect the tools your team uses. Each agent gets its own account through an OAuth connection.", "Set directives: behaviour rules, escalation steps and guardrails the agent follows every time.", "Turn on approval gates for risky actions, then watch the activity feed and approval queue."],
+    reviewBody: "AgentTeams is an AI workforce platform that lets a company hire AI agents as virtual employees. Each agent is given a role, directives and its own accounts in connected apps such as Slack, Gmail, GitHub, Help Scout and Notion, and a Coordinator guides setup without code or prompt engineering. The control model is the main selling point: approval gates can be set per action, an approval queue holds risky steps, and every interaction lands in a unified activity feed with an audit trail. Pricing is credit-based rather than per agent, with a Free plan of 1,000 credits a month, Starter from $29 a month and Business at $199 a month, according to independent listings checked in December 2026. It is a young product from a self-funded 2026 startup, so independent reviews are thin, and this page is based on its public materials rather than first-hand use.",
+    updateLog: [
+      { date: 'December 2026', note: "Page created from the AgentTeams site, its launch announcement and independent listings. Not tested hands-on. Pricing is now credit-based after earlier per-agent pricing; confirm current terms before subscribing." },
+    ],
+    reviewType: 'research-based',
+  },
+  {
     id: 'p14', slug: 'popai-sheets',
     name: 'PopAi Sheets', tagline: 'Turn messy PDFs and CSVs into structured spreadsheets',
     description: 'PopAi Sheets is a standalone AI spreadsheet editor for Excel and Google Sheets. You describe what you need in plain English or upload PDFs, receipts and messy CSVs, and it extracts the data into a structured table — then drafts a report from the findings if you want one.',
@@ -3988,6 +4028,21 @@ Object.assign(TOOL_FAQS, {
 });
 Object.assign(TOOL_KEYWORDS, {
   'presentation-intelligence': ['presentation intelligence review', 'pi ai presentation', 'pi.inc pricing', 'ai presentation generator', 'best gamma alternative'],
+});
+
+// ── AgentTeams — added Dec 2026, mirrors prerender.mjs TOOL_FAQS ──
+Object.assign(TOOL_FAQS, {
+  'agent-teams': [
+    { q: "Is AgentTeams free?", a: "Yes, to start. Independent listings checked in December 2026 show a Free plan with 1,000 credits a month, 2 user accounts and no card required. The Free plan runs one task at a time, so it suits a pilot on one workflow rather than a busy team. Paid plans start at $29 a month." },
+    { q: "How much does AgentTeams cost?", a: "Pricing is credit-based. Listings show Free (1,000 credits a month), Starter from $29 a month (3,000 credits) and Business at $199 a month (25,000 credits), with about 20% off yearly billing. Enterprise is custom. AgentTeams has also shown older per-agent pricing, so confirm current terms on its site before you pay." },
+    { q: "Does AgentTeams charge per agent?", a: "No, according to current listings. You can create as many agents as you like and pay for the credits their tasks use. Agents pause when credits run out unless automatic upgrades are switched on, so watch usage during the first weeks." },
+    { q: "How does AgentTeams keep agents under control?", a: "Each agent follows directives you write, and you can set approval gates per action. Risky steps such as a refund or a customer-facing reply can wait in an approval queue until a person signs off. Every action is recorded in an activity feed with an audit trail." },
+    { q: "Is AgentTeams a good replacement for Intercom Fin or Zendesk AI?", a: "Not directly. Fin and Zendesk AI are dedicated support tools built to resolve conversations in their own help desks. AgentTeams is a general agent platform that works inside tools you already run, including Help Scout, Zendesk and Intercom. It suits small teams that want drafting and triage with approvals, and there is no published resolution rate to compare." },
+    { q: "Is AgentTeams the same as the Agent Teams AI desktop app?", a: "No. The Agent Teams AI app is an open-source desktop tool for orchestrating coding agents, and Claude Code has its own agent-teams feature. AgentTeams at agentteams.com is a separate commercial platform for business agents that work inside Slack, Gmail and help desks." },
+  ],
+});
+Object.assign(TOOL_KEYWORDS, {
+  'agent-teams': ['agentteams review', 'agentteams pricing', 'ai employees platform', 'hire ai agents', 'ai agents for slack and gmail'],
 });
 
 // ── Alf Website Studio + Jetpack AI Assistant — added Sep 2026 (Spaceship + Automattic) ──

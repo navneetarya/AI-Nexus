@@ -34,7 +34,7 @@ const C = {
 // must be added here or its disclosure banner will not render.
 const AFFILIATE_SLUGS = [
   // Added Oct 2026 (Phase 5): tracked-link tools the disclosure banner was missing for (validate_critical_fixes.py)
-  'aippt', 'alf-website-studio', 'creao-ai', 'flowith', 'popai-sheets', 'presentation-intelligence', 'pixverse', 'youcam', 'notta',
+  'aippt', 'alf-website-studio', 'creao-ai', 'flowith', 'agent-teams', 'popai-sheets', 'presentation-intelligence', 'pixverse', 'youcam', 'notta',
   'readdy', 'gitmind', 'retouch4me', 'wordtosite', 'signnow', 'webtwizz',
   // Added Oct 16 2026: Impact tools that now have review pages
   'spaceship', 'bigrock', 'domain-com', 'ssls', 'wordpress-com',
@@ -1445,6 +1445,24 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     relatedBlogSlugs: ['best-no-code-ai-automation-tools-2026', 'best-ai-agents-for-small-business-2026', 'ai-tools-for-solopreneurs-2026'],
     rating: 4.0, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
+  'agent-teams': {
+    whatIs: "AgentTeams is an AI workforce platform that lets you hire AI agents as virtual employees. Each agent gets a role, directives and its own login in the apps your team already uses, such as Slack, Gmail, GitHub and Help Scout. A built-in Coordinator guides setup, and approval gates keep a person in control of risky actions. Paid plans start at $29 per month, with a Free plan to test.",
+    whoIsItFor: "Small support, engineering and operations teams that live in Slack, Gmail or a help desk and want agents to take repetitive work: overnight ticket drafts, issue triage and weekly reports. It suits non-technical owners, since setup is a job description rather than a workflow diagram, and teams that want a person approving the risky steps.",
+    whoShouldSkip: "Teams that need a proven autonomous support resolver with published resolution rates; Intercom Fin or Zendesk AI are built for that. Also skip it if you want fine-grained orchestration code, where LangGraph or CrewAI give more control, or if you need a long independent track record, because AgentTeams launched in 2026 and review volume is thin.",
+    myTake: "This review draws on AgentTeams' public site, its launch announcement and independent listings checked in December 2026. No first-hand testing is claimed.\n\nThe pitch is clear: treat an AI agent like a new hire. It gets a role, written directives and its own account in each tool, so its activity is separate from yours and easy to audit. For a small team that is a more natural mental model than wiring up a workflow, and the Coordinator that guides setup lowers the barrier for non-technical owners.\n\nThe control model is the strongest part. Approval gates can be set per action, so a refund or a customer-facing reply waits in a queue until someone signs off, and every action lands in an activity feed. That is the right default for work where a mistake is costly.\n\nThe caveats are maturity and cost predictability. AgentTeams is a 2026 startup, independent reviews are thin, and pricing has moved from an older per-agent model to credits. Credit use per task is hard to estimate in advance, and agents pause when credits run out unless automatic upgrades are on. Run the free plan on one real workflow before you budget.\n\nIt is also a general agent platform. If your only goal is resolving support conversations inside one help desk, a dedicated tool will likely do that job more predictably.",
+    useCases: [
+      "Drafting replies to overnight help-desk tickets, with refunds held for approval",
+      "Labelling and routing new GitHub issues and linking them to Linear or Jira",
+      "Posting a weekly summary in Slack from tickets, pull requests and analytics",
+      "Handling inbox sorting and meeting prep through a Microsoft 365 or Google Workspace account",
+      "Piloting one workflow on the free plan before committing to a paid tier",
+    ],
+    pricingSection: "**AgentTeams pricing (December 2026, from independent listings):**\n- Free ($0): 1,000 credits a month, 2 user accounts, one task at a time, no card required.\n- Starter (from $29/month): 3,000 credits a month. Unused credits roll over up to one month's allowance.\n- Business ($199/month): 25,000 credits a month with dedicated onboarding.\n- Enterprise (custom): custom limits, and it can run on your own Claude or ChatGPT subscription.\n\nThere is no per-agent fee: you pay for credits used. About 20% off with yearly billing. Agents pause when credits run out unless automatic upgrades are on. AgentTeams has shown older per-agent pricing, so confirm current terms before you subscribe.",
+    upgradeGuide: "Start on Free and run one real workflow, such as one support queue or one weekly report, for a few weeks. Watch how many credits it uses, because that number decides which plan you need.\n\nMove to Starter at $29/month when the free 1,000 credits run out or you need more than one task at a time. Business at $199/month makes sense once several agents run daily and you want onboarding help.\n\nEnterprise only matters if you need custom limits or want to bring your own Claude or ChatGPT subscription.",
+    verdict: "A sensible way to try AI agents as junior staff, with approval gates that suit risky work and a free plan generous enough to pilot one workflow. The trade-offs are a young product with thin independent reviews and credit costs that are hard to predict. Worth a free pilot for small support, engineering and ops teams; not the proven pick for resolving support conversations at scale.",
+    relatedBlogSlugs: ['best-ai-agents-for-small-business-2026', 'best-ai-agents-customer-service-2026', 'multi-agent-ai-systems-explained-2026'],
+    rating: 3.8, lastTested: "December 2026", lastTestedISO: "2026-12-12", datePublished: "2026-12-12", timeUsed: "Researched Dec 2026",
+  },
   'popai-sheets': {
     whatIs: "PopAi Sheets is an AI spreadsheet editor for Excel and Google Sheets, sold as a standalone product separate from the main PopAi workspace. Its focus is extraction: upload PDFs, receipts or messy CSVs, or describe what you need in plain English, and it produces a structured table you can export to Excel, CSV or PDF — and a drafted report from the findings if you want one.",
     whoIsItFor: "Anyone whose real bottleneck is getting numbers out of documents rather than writing formulas — finance and ops people processing invoices and statements, analysts pulling figures out of PDF reports, researchers structuring data trapped in documents. It suits teams split across Excel and Google Sheets, since it covers both.",
@@ -1921,6 +1939,7 @@ const TOOL_RADAR: Record<string, [number, number, number, number, number]> = {
   'wegic':         [4.7, 4.0, 3.5, 3.0, 3.8],
   'creao-ai':      [3.8, 3.8, 3.9, 4.2, 3.0],
   'flowith':       [3.4, 4.3, 3.4, 2.8, 3.5],
+  'agent-teams':   [4.1, 3.6, 4.0, 3.9, 3.2],
   'popai-sheets':  [4.2, 3.7, 3.6, 3.2, 3.2],
   'presentation-intelligence': [4.4, 4.0, 4.3, 3.6, 3.0],
   'aippt':                    [4.3, 3.9, 3.9, 3.4, 2.8],
