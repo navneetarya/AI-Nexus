@@ -417,7 +417,7 @@
         {
           "type": "paragraph",
           "variant": "smallEnd",
-          "text": "On the other hand, freelancers and professionals who bill clients by the hour often find the free-tier ceiling — rate limits, watermarks, slower queues — costs more in lost time than a $9–$20/month subscription would. Industry analysts covering productivity software note that paid AI tools tend to pay for themselves within the first one or two billable hours saved per month. Another perspective worth weighing: if the tool touches client-facing work, the free tier's usage caps and slower generation speeds can be a real liability, not just an inconvenience."
+          "text": "On the other hand, freelancers and professionals who bill clients by the hour often find the free-tier ceiling — rate limits, watermarks, slower queues — costs more in lost time than a $9–$20/month subscription would. Whether a paid plan pays for itself is simple arithmetic: if it saves you an hour or two of billable time a month, a $9–$20 subscription is easily covered, so check it against your own hourly rate. Another perspective worth weighing: if the tool touches client-facing work, the free tier's usage caps and slower generation speeds can be a real liability, not just an inconvenience."
         }
       ]
     },
@@ -447,7 +447,7 @@
         {
           "type": "paragraph",
           "variant": "note",
-          "text": "For the full breakdown behind these recommendations, see our [evaluation methodology](/methodology/) or [browse all {{toolCount}} researched AI tools →](/)."
+          "text": "For the full breakdown behind these recommendations, see our [evaluation methodology](/methodology/) or [browse all {{toolCount}} researched AI tools →](/tools/)."
         }
       ]
     },

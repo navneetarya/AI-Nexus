@@ -52,7 +52,7 @@ const post: BlogPost = {
     },
     {
       q: 'Does Taskade\'s AI actually save time, or is it a gimmick?',
-      a: 'In testing, Taskade\'s project generation from a prompt reliably saved 30–45 minutes of initial planning per project — the AI-generated task lists and subtasks needed editing, not rebuilding from scratch. Where it\'s weaker is highly custom workflows with unusual dependencies, where the generated structure needs more manual rework. For standard freelance project types (client deliverables, launches, content calendars), the time saving is real and repeatable, not a one-time demo trick.',
+      a: 'Vendor material describes Taskade\'s project generation from a prompt as a way to skip the initial planning step: the AI-generated task lists and subtasks need editing, not rebuilding from scratch. Where it\'s weaker is highly custom workflows with unusual dependencies, where the generated structure needs more manual rework. For standard freelance project types (client deliverables, launches, content calendars), it is a sensible way to start, but measure the time saving on one of your own projects. We have not timed it ourselves.',
     },
     {
       q: 'Is Notion AI worth the extra $10/month on top of a Notion subscription?',

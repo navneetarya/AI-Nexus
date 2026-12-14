@@ -224,7 +224,7 @@ const post: BlogPost = {
   <a href="/disclosure/">Affiliate disclosure</a>: we may earn a commission at no extra cost to you.
 </p>
 <h2>Which Free ChatGPT Alternative Should You Pick?</h2>
-<p>After testing all four extensively, here's my honest recommendation:</p>
+<p>Based on each vendor's documentation and published user reports, here's my honest recommendation:</p>
 <ul style="margin:12px 0 12px 24px;line-height:2.2;">
   <li><strong>Replace ChatGPT entirely:</strong> Use Gemini, the closest feature-for-feature match with a better free plan</li>
   <li><strong>Research and fact-checking:</strong> Use Perplexity, since citations make it objectively better for anything requiring accuracy</li>

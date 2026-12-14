@@ -250,7 +250,7 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
     "metaDescription": "Claude vs Gemini for coding compared across debugging, code generation, and explanation. Which AI model is better for developers in 2026? Honest verdict.",
     "keyword": "claude vs gemini coding",
     "publishDate": "May 2026",
-    "winnerName": "Claude 3.5 Sonnet"
+    "winnerName": "Claude"
   },
   {
     "slug": "lovable-vs-bolt-vs-v0",
@@ -291,7 +291,7 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
   {
     "slug": "best-ai-tools-for-freelancers-india-2026",
     "title": "Best AI Tools for Freelancers in India 2026: Free & Cheap Tools",
-    "seoTitle": "Best AI Tools for Freelancers India 2026 — Free + Cheap (₹500–₹2000/mo)",
+    "seoTitle": "Best AI Tools for Freelancers India 2026 — Free + Cheap",
     "metaDescription": "AI tools for Indian freelancers with free plans, affordable paid tiers (₹500–2000/month), and INR payment methods. ChatGPT, Perplexity, Grammarly, Canva reviewed for writers, designers, developers.",
     "keyword": "best ai tools for freelancers india",
     "publishDate": "June 2026",
@@ -300,7 +300,7 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
   {
     "slug": "best-ai-tools-for-teachers-india-2026",
     "title": "Best AI Tools for Teachers in India 2026: Lesson Plans, Grading, Student Engagement",
-    "seoTitle": "Best AI Tools for Teachers India 2026 — Free Tools for CBSE, ICSE, State Boards",
+    "seoTitle": "Best AI Tools for Teachers India 2026 — Free Tools",
     "metaDescription": "AI tools for Indian teachers: ChatGPT (lesson planning), Grammarly (grading), Canva (visual aids). Works with CBSE, ICSE, state board curricula. Free + paid options for schools and individual teachers.",
     "keyword": "best ai tools for teachers india",
     "publishDate": "June 2026",

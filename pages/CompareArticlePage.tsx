@@ -474,7 +474,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14, background: C.surf, borderRadius: 12, overflow: 'hidden', boxShadow: '0 1px 8px var(--brd-xs)' }}>
             <thead>
               <tr style={{ background: C.a1, color: '#fff' }}>
-                {['Tool', 'Price/mo', 'USD/mo', 'Free plan', 'AI captions', 'Platforms', 'Best for'].map(h => (
+                {['Tool', 'Price/mo', 'USD/mo', 'Free plan', 'Key features', 'Platforms', 'Best for'].map(h => (
                   <th key={h} scope="col" style={{ padding: '12px 14px', textAlign: 'left', fontWeight: 600, whiteSpace: 'nowrap', fontSize: 12 }}>{h}</th>
                 ))}
               </tr>

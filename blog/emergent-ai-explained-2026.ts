@@ -223,7 +223,7 @@ const post: BlogPost = {
 <p>I'd be skeptical of anyone who tells you it's settled either way.</p>
 <p>What's not in question is the practical takeaway. Don't assume a smaller or older model degrades gracefully on every task. Re-check capability claims after major model updates. Put human checkpoints on any multi-agent workflow doing something important.</p>
 <p>That's the useful version of "emergent AI". The rest is a live research debate worth watching, not something to take at face value from a marketing page.</p>
-<p>My own rule of thumb after testing model after model this year is simple. Treat every "emergent" capability claim as a hypothesis to verify, not a spec to trust. Say a vendor claims a model can now reason across five steps, or coordinate with another agent autonomously.</p>
+<p>My own rule of thumb from reading model release notes and vendor claims this year is simple. Treat every "emergent" capability claim as a hypothesis to verify, not a spec to trust. Say a vendor claims a model can now reason across five steps, or coordinate with another agent autonomously.</p>
 <p>That's exactly the kind of claim that's cheap to test and expensive to assume. Run your actual workflow through it first. Do that before you rebuild a process around a capability you only read about, not one you've confirmed yourself.</p>
 
 `,
