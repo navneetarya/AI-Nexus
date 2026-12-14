@@ -2761,6 +2761,7 @@ function buildPage(template, { title, description, canonical, schemas = [], robo
       <a href="${SITE}/best-ai-logo-makers/" style="color:#666;text-decoration:none">Best AI Logo Makers</a> ·
       <a href="${SITE}/how-we-analyze-ai-tools/" style="color:#666;text-decoration:none">How We Analyze Tools</a> ·
       <a href="${SITE}/find-ai-tool/" style="color:#666;text-decoration:none">Find an AI Tool</a>
+      <div style="margin-top:16px"><a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer"><img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width="240" height="56" /></a></div>
     </footer>`;
 
   const pageBody = bodyHtml
@@ -9103,6 +9104,8 @@ ${items}
       <a href="${SITE}/disclosure/" style="color:#0D9488;text-decoration:none;font-weight:500">Affiliate Disclosure</a>
       <a href="${SITE}/glossary/" style="color:#0D9488;text-decoration:none;font-weight:500">AI Glossary</a>
     </nav>
+
+    <div style="margin-top:16px"><a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer"><img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width="240" height="56" /></a></div>
 
   </article>
 </main>`;
