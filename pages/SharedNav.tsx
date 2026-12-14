@@ -642,6 +642,11 @@ export function SharedNav({
           <a href="https://www.linkedin.com/in/navneetarya/" target="_blank" rel="noopener noreferrer" style={{ color: C.mut, fontSize: 12, textDecoration: 'none' }}>LinkedIn</a>
           <a href="https://x.com/aryanavneet" target="_blank" rel="noopener noreferrer" style={{ color: C.mut, fontSize: 12, textDecoration: 'none' }}>X / Twitter</a>
         </div>
+        <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}>
+          <a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer">
+            <img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width={240} height={56} />
+          </a>
+        </div>
         <div style={{
           maxWidth: 1200, margin: '0 auto',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between',
