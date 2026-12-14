@@ -69,7 +69,21 @@ function PageLoader() {
   );
 }
 
+// Keep search snippets from being cut off: drop the brand suffix from long titles,
+// and end long descriptions at the last full sentence that fits.
+function fitTitle(title: string) {
+  return title.length > 65 ? title.replace(/ \| AI Nexus$/, '') : title;
+}
+function fitDescription(text: string) {
+  if (text.length <= 165) return text;
+  const cut = text.slice(0, 166);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  return end >= 90 ? text.slice(0, end + 1) : text;
+}
+
 function updateMeta(title: string, description: string, canonical: string, ogImage?: string) {
+  title = fitTitle(title);
+  description = fitDescription(description);
   document.title = title;
   const setMeta = (sel: string, val: string) => {
     const el = document.querySelector(sel);
@@ -371,7 +385,8 @@ function App() {
       updateMeta(
         `${post.seoTitle ?? post.title} | AI Nexus`,
         post.metaDescription,
-        `${SITE_CONFIG.siteUrl}/blog/${post.slug}/`,
+        // Keep in step with BLOG_CANONICAL_OVERRIDES in scripts/prerender.mjs
+        `${SITE_CONFIG.siteUrl}/blog/${post.slug === 'best-ai-tools-for-youtubers-2026' ? 'best-ai-tools-for-youtube-creators-2026' : post.slug}/`,
         post.ogImage
       );
       return <LazyBlogPostRoute slug={post.slug} navigate={navigate} {...themeProps} />;
@@ -597,7 +612,7 @@ function App() {
     updateMeta(
       `Best AI Tools for Freelancers ${CURRENT_YEAR} — Independently Researched | AI Nexus`,
       `The best AI tools for freelancers in 2026 — writing, design, audio, and productivity tools reviewed and ranked for independent professionals.`,
-      `${SITE_CONFIG.siteUrl}/best-ai-tools-for-freelancers/`
+      `${SITE_CONFIG.siteUrl}/blog/best-ai-tools-for-freelancers-2026/`
     );
     return <LazyBlogPostRoute slug={postMeta.slug} navigate={navigate} {...themeProps} />;
   }

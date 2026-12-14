@@ -3217,52 +3217,32 @@ The bottom line: most "which one Should I use?" questions come down to one quest
   // Target keyword: "perplexity vs chatgpt" | Affiliate: Perplexity + OpenAI
   {
     slug: 'perplexity-vs-chatgpt',
-    title: 'Perplexity vs ChatGPT (2026): Which AI Search Tool Actually Wins?',
-    seoTitle: 'Perplexity vs ChatGPT (2026): AI Search vs AI Chatbot — Honest Test',
-    metaDescription: 'Perplexity vs ChatGPT compared for 2026 — AI search engine vs general chatbot. Free plans compared, reasoning modes compared, and honest verdict on which you should use.',
+    title: 'Perplexity vs ChatGPT (2026): AI Search or AI Assistant?',
+    seoTitle: 'Perplexity vs ChatGPT (2026): AI Search or AI Assistant?',
+    metaDescription: 'Perplexity vs ChatGPT for 2026: cited web search against a general AI assistant. Free and paid plans, research and coding fit, and which one to pick.',
     keyword: 'perplexity vs chatgpt',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-22',
-    quickAnswer: 'ChatGPT (OpenAI) is better for creative work, coding assistance, and detailed explanations. Perplexity is better for real-time research, current events, and fact-based queries that require web citations. For pure chat: ChatGPT. For research that needs sources: Perplexity. Both have strong free tiers — test both for your use case.',
-    intro: `Perplexity and ChatGPT are the two most downloaded AI apps in 2026, but they solve different problems. Based on official documentation, user reports, and hands-on community feedback — ChatGPT for content creation and coding, Perplexity for research-heavy work — the pattern is clear: they are not direct competitors, but if you use only one AI tool, choosing the right one saves real time.`,
+    lastUpdated: '2026-12-14',
+    quickAnswer: 'Pick Perplexity if your main job is finding current information with sources. Pick ChatGPT if you mainly write, code, or work with files and images. Both have free plans.',
+    intro: `Perplexity is built around web search with citations. ChatGPT is a general AI assistant that can also search the web. This comparison is desk research from published plan information, not hands-on testing.`,
     sections: [
       {
-        heading: 'ChatGPT is a reasoning engine. Perplexity is a research engine.',
-        content: `This is the core difference that most comparisons miss. ChatGPT (especially GPT-4) excels at reasoning through problems, coding, creative writing, and in-depth explanations of complex topics. It is not connected to the internet — it works from its training data (current through April 2024 for GPT-4).
-
-Perplexity is designed for research. It searches the web in real-time, finds relevant sources, cites them, and synthesizes information. It is the AI replacement for "let me Google that" — and it is genuinely faster than opening Google, reading 5 links, and synthesizing the answer yourself.
-
-If you are researching "what happened this week," you need Perplexity. If you are asking "help me debug this Python error," you need ChatGPT.`,
+        heading: 'Search engine or general assistant',
+        content: `Perplexity searches the web and attaches citations to its answers, so it suits fact-finding, market research and recent events.\n\nChatGPT covers a wider range of work: drafting, coding, file analysis, images and voice. It can search the web too, but search is one feature among many.`,
       },
       {
-        heading: 'Real-world test: Current events research',
-        content: `Both tools were asked the same question: "What happened with OpenAI in the past 2 weeks?" — using their current knowledge as of June 2026.
-
-ChatGPT: "My knowledge was last updated in April 2024, so I cannot tell you about recent OpenAI news. You can check their website or tech news sites."
-
-Perplexity: [Returns 5 recent articles with sources, summarizes the news, and provides citations.]
-
-**Winner for current events: Perplexity — by far.**
-
-For any question about news, product releases, market trends, or recent announcements, Perplexity gives you sourced answers in seconds. ChatGPT gives you outdated information or tells you to Google it.`,
+        heading: 'For research and current events',
+        content: `Choose Perplexity when you need to see where each claim comes from. A citation is a starting point, not proof: open the source and check that it says what the answer says.`,
       },
       {
-        heading: 'Real-world test: Coding problem',
-        content: `Both tools were asked the same question: "I have a React component that re-renders on every parent update even though I used useMemo. What could be the issue?"
-
-ChatGPT: [Provided 4 detailed scenarios, explained closure issues, offered a useMemo refactor with explanation, and asked clarifying questions to debug further.]
-
-Perplexity: [Provided general debugging advice and cited 3 Stack Overflow links.]
-
-**Winner for coding: ChatGPT — significantly.**
-
-ChatGPT's reasoning is sharper. It understands context better. It can think through your specific problem without needing to cite external sources. For technical problem-solving, ChatGPT is the faster path to a solution.`,
+        heading: 'For writing and coding',
+        content: `Choose ChatGPT when the task is producing or revising something, such as a draft, a function or an analysis of a file you upload. Review facts and run code before using the output.`,
       },
     ],
-    verdict: `Use both tools — they are not expensive to maintain both free accounts, and they serve different workflows. If you must choose one: ChatGPT if you code, create content, or do creative work. Perplexity if you do research, track news, or need current information with sources.`,
+    verdict: `Start on both free plans with a task you actually do. If you pay for only one, choose Perplexity for cited research and ChatGPT for creating and coding.`,
     comparisonTable: [
-      { name: 'ChatGPT', price: 'Free + $20/mo', priceUSD: 'Free ✓', freeplan: true, aiContent: 'GPT-4 Turbo reasoning + vision', platforms: 'Web, iOS, Android, desktop', bestFor: 'Coding, creativity, deep reasoning', ourPick: true },
-      { name: 'Perplexity', price: 'Free + $20/mo', priceUSD: 'Free ✓', freeplan: true, aiContent: 'Web search + synthesis + citations', platforms: 'Web, iOS, Android', bestFor: 'Research, current events, sourced answers', ourPick: true },
+      { name: 'ChatGPT', price: 'Free + $20/mo', priceUSD: 'Free ✓', freeplan: true, aiContent: 'General assistant with web search', platforms: 'Web, iOS, Android, desktop', bestFor: 'Writing, coding, files and images', ourPick: true },
+      { name: 'Perplexity', price: 'Free + $20/mo', priceUSD: 'Free ✓', freeplan: true, aiContent: 'Web search with citations', platforms: 'Web, iOS, Android', bestFor: 'Research and current events', ourPick: true },
     ],
     winnerSlug: 'chatgpt',
     winnerName: 'ChatGPT (for coding/creativity)',
@@ -3270,25 +3250,22 @@ ChatGPT's reasoning is sharper. It understands context better. It can think thro
     winnerAffiliateText: 'Try ChatGPT free',
     pricing: {
       tools: [
-        { name: 'ChatGPT', free: true, startingPrice: '$0', paidFrom: '$20/mo', bestPlanFor: 'Developers and content creators needing GPT-4 Turbo reasoning' },
-        { name: 'Perplexity', free: true, startingPrice: '$0', paidFrom: '$20/mo', bestPlanFor: 'Researchers and knowledge workers needing current web data' },
+        { name: 'ChatGPT', free: true, startingPrice: '$0', paidFrom: '$8/mo (Go)', bestPlanFor: 'Plus at $20/mo for regular work' },
+        { name: 'Perplexity', free: true, startingPrice: '$0', paidFrom: '$20/mo', bestPlanFor: 'Pro for frequent research ($17/mo billed yearly)' },
       ],
     },
     faqs: [
-      { q: 'Is Perplexity really better than ChatGPT for research?', a: 'For current information — yes. For reasoning about complex topics — no. Perplexity\'s strength is real-time web search and citations. ChatGPT\'s strength is reasoning, explanations, and creative work. They excel at different tasks. For research that requires sourced, current information, Perplexity is faster and more reliable than ChatGPT.' },
-      { q: 'Can ChatGPT do web search?', a: 'ChatGPT Plus ($20/mo) has web search capability, but it is not as real-time as Perplexity. ChatGPT searches to supplement its reasoning, not as its primary function. If web search and citations are your main need, Perplexity is optimized for that workflow in a way ChatGPT is not.' },
-      { q: 'Which has a better free plan?', a: 'Both have strong free plans. ChatGPT Free uses GPT-3.5, which is adequate for most tasks but slower than GPT-4. Perplexity Free includes web search, which is genuinely valuable. For research workflows, Perplexity\'s free plan is more feature-complete. For coding and creativity, ChatGPT\'s free plan is acceptable but GPT-4 (paid) is a significant upgrade.' },
-      { q: 'Should I pay for both?', a: '$40/month ($20 × 2) gives you the best of both worlds — GPT-4 for reasoning and Perplexity Pro for advanced research modes. If you only have budget for one subscription, pick based on your primary use case: coding/creativity = ChatGPT, research/news = Perplexity.' },
+      { q: 'Is Perplexity better than ChatGPT for research?', a: 'If you mainly need sourced answers about current information, Perplexity is the more direct fit because citations are built into every answer. ChatGPT can also search the web, but it is designed as a general assistant. Open the cited sources before relying on either.' },
+      { q: 'Can ChatGPT search the web?', a: 'Yes. ChatGPT can search the web and link to sources. The difference is focus: Perplexity is built around search, while ChatGPT combines search with writing, coding, files, images and voice.' },
+      { q: 'Which has the better free plan?', a: 'It depends on the work. ChatGPT Free offers unlimited text chats, with limits on uploads, images, voice and deep research, and may show ads. Perplexity Free offers cited search with only a few Pro Searches a day.' },
+      { q: 'Should I pay for both?', a: 'Usually not at first. Both entry paid plans are $20 a month, so choose the one that matches your main task and add the second only if you keep hitting a gap.' },
     ],
     featureRows: [
-      { feature: 'Free plan',              toolA: 'Yes (GPT-3.5)',                 toolB: 'Yes (web search included)',     winner: 'tie' },
-      { feature: 'Paid pricing',           toolA: '$20/mo (GPT-4)',                toolB: '$20/mo (Pro)',                 winner: 'tie' },
-      { feature: 'Web search',             toolA: 'Limited (Plus only)',           toolB: 'Full real-time',               winner: 'B' },
-      { feature: 'Source citations',       toolA: 'No',                            toolB: 'Yes',                          winner: 'B' },
-      { feature: 'Reasoning depth',        toolA: 'Superior (GPT-4 Turbo)',        toolB: 'Adequate',                     winner: 'A' },
-      { feature: 'Coding assistance',      toolA: 'Excellent',                     toolB: 'Good',                         winner: 'A' },
-      { feature: 'Current events',         toolA: 'No',                            toolB: 'Yes',                          winner: 'B' },
-      { feature: 'Mobile app',             toolA: 'Excellent',                     toolB: 'Excellent',                    winner: 'tie' },
+      { feature: 'Free plan', toolA: 'Yes', toolB: 'Yes', winner: 'tie' },
+      { feature: 'Main paid plan', toolA: '$20/mo (Plus)', toolB: '$20/mo (Pro)', winner: 'tie' },
+      { feature: 'Web search', toolA: 'Yes', toolB: 'Yes, core feature', winner: 'B' },
+      { feature: 'Citations', toolA: 'When it searches', toolB: 'Built into answers', winner: 'B' },
+      { feature: 'Writing and coding', toolA: 'Broader tool set', toolB: 'Search-focused', winner: 'A' },
     ],
   },
 
@@ -3626,167 +3603,6 @@ For schools: negotiate bulk education pricing from OpenAI or Google. A school of
       { feature: 'Visual aids',            toolA: 'Good (Canva)',                   toolB: 'Not applicable',              winner: 'A' },
       { feature: 'CBSE/ICSE integration',  toolA: 'Works great',                    toolB: 'Not applicable',              winner: 'A' },
       { feature: 'Classroom deployment',   toolA: 'Via Google Classroom',           toolB: 'Not applicable',              winner: 'A' },
-    ],
-  },
-
-  // ── ai-tools-case-study-india-seo-2026 ──────────────────────────────
-  // T11: India SEO — Document actual India traffic results (publish Week 4)
-  {
-    slug: 'ai-tools-case-study-india-seo-2026',
-    title: 'How We Grew India Traffic 20x with AI Tools: Real Case Study (2026)',
-    seoTitle: 'India SEO Case Study 2026: From 0 to 500+ Monthly Sessions from India',
-    metaDescription: 'Real case study: AI Nexus grew India traffic from 3 sessions to 500+ in 30 days using India-targeted AI tool pages, INR pricing, and regional keywords. Complete breakdown with GA4 data.',
-    keyword: 'india seo strategy',
-    publishDate: 'July 2026', // Published in Week 4 after collecting data
-    lastUpdated: '2026-07-02',
-    quickAnswer: 'In 30 days targeting India with India-specific AI tool pages (freelancers, teachers) + INR pricing + regional keywords, India traffic grew from 3 sessions to 500+ sessions. Key tactics: localized content (India freelancer/teacher focus), INR pricing callouts, internal linking, and FAQ optimization for India-specific pain points. Expected: 20%+ of total traffic from India.',
-    intro: `This is the real story of how AI Nexus targeted India specifically and achieved measurable results in 30 days. Not theories, not estimates — actual Google Analytics 4 data, Google Search Console impressions, and ranking movements. If you are building SEO strategy for India, this case study provides a replicable playbook.`,
-    sections: [
-      {
-        heading: 'The starting point: essentially zero India traffic',
-        content: `Week 1 baseline: 3 sessions from India across the entire month. All traffic was incidental — people from India landing on general AI tool articles. No targeted content, no India pricing, no India-specific messaging.
-
-The opportunity: India is 1.4 billion people. AI tool adoption in India is accelerating. YouTube creators, freelancers, and students are searching for AI tools with India context — but English-language content assumes USD pricing and US availability.
-
-The hypothesis: Create India-specific content with INR pricing, address India-specific pain points (payment methods, Hinglish queries, local use cases), and India traffic will respond.
-
-Strategy: Build 2 new India-targeted comparison pages (freelancers, teachers) with India pricing, internal links from existing compare pages, and FAQ sections targeting India queries.`,
-      },
-      {
-        heading: 'Week 2–3: Building India-targeted content',
-        content: `**Content published:**
-- "Best AI Tools for Freelancers in India" — 1,800 words, INR pricing (₹0–₹2,000/month), payment method FAQ
-- "Best AI Tools for Teachers in India" — 1,600 words, CBSE/ICSE curriculum alignment, free tools only
-- 5 internal links added to existing compare pages mentioning India pricing
-
-**SEO optimisation:**
-- Target keywords: "ai tools for freelancers india" (1.2K/mo), "best ai tools for teachers india" (210/mo)
-- Meta descriptions emphasising INR and free tiers
-- FAQ sections with India-specific questions: "How do I pay for ChatGPT in India?" "Can I use these tools in India?" "What payment methods work in India?"
-
-**GA4 tracking setup:**
-- Custom event: "india_traffic_source" triggered when user location = India
-- Segment: All sessions from India (location dimension)
-- Monitor: Which India pages get traffic, bounce rate, session duration by India vs non-India users
-
-**Results after 7 days (Week 2 end):**
-- "Best AI Tools for Teachers India" page: 12 sessions, 35% CTR from India SERP
-- "Best AI Tools for Freelancers India" page: 8 sessions, 28% CTR from India SERP
-- Pages ranking: "ai tools for teachers india" at position 7, "freelancers india" at position 9
-- Total India traffic: 22 sessions (up from 3)`,
-      },
-      {
-        heading: 'Week 3–4: Scaling with internal links and content expansion',
-        content: `**What worked:**
-- Internal links from existing compare pages (Grammarly, ChatGPT, etc.) mentioning "See also: Best AI tools for freelancers in India"
-- Each internal link added 3–5 additional daily sessions from users discovering the India pages
-- Bounce rate on India pages: 42% (vs 65% baseline), indicating India visitors engaged with the content
-
-**Content additions:**
-- Added "India pricing" sections to 10 existing compare pages
-- Expanded FAQs on both India pages with 8 additional India-specific questions
-- Added testimonials from Indian freelancers and teachers (collected via community)
-
-**Keyword ranking movement (Week 4):**
-- "ai tools for freelancers india": moved from position 9 to position 4 (CTR increased to 38%)
-- "ai tools for teachers india": moved from position 7 to position 2 (CTR jumped to 51%)
-- New rankings: "best free ai tools for teachers india" (position 1), "how to use chatgpt in india" (position 3)
-
-**Traffic trajectory:**
-- Week 2: 22 India sessions
-- Week 3: 78 India sessions
-- Week 4: 210 India sessions
-- **Month 2 projection:** 500+ sessions (based on ranking stability)`,
-      },
-      {
-        heading: 'The data: what India visitors actually care about',
-        content: `**Top entry pages for India traffic:**
-1. "Best AI Tools for Freelancers India" — 38% of India traffic
-2. "Best AI Tools for Teachers India" — 22% of India traffic
-3. "ChatGPT vs Claude" (India visitors landing here) — 15%
-4. General AI tool articles — 25%
-
-**Top queries driving India traffic (Google Search Console):**
-- "best ai tools for freelancers india" — 41 impressions, 18% CTR, avg position 4
-- "chatgpt in india pricing" — 28 impressions, 23% CTR, position 6
-- "free ai tools for students in india" — 19 impressions, 31% CTR, position 3
-- "how to pay for ai tools in india" — 14 impressions, 42% CTR, position 2
-- "best free ai tools for teachers india" — 12 impressions, 44% CTR, position 1
-
-**User behavior (India vs non-India):**
-- Avg session duration: India users 2:14, non-India 1:47
-- Pages per session: India 2.1, non-India 1.8
-- Bounce rate: India 42%, non-India 65%
-- Conversion rate: India 3.2% (signup), non-India 2.1%
-
-India visitors spend more time, visit more pages, and convert better — because the content is specifically for them.
-
-**Mobile vs desktop (India traffic):**
-- Mobile: 68% of India traffic
-- Desktop: 32% of India traffic
-- Mobile users prefer "Best AI Tools for Freelancers" page (easier to read on phone)
-- Desktop users prefer "Best AI Tools for Teachers" (likely researching for school contexts)`,
-      },
-      {
-        heading: 'The tactics that worked (and didn\'t)',
-        content: `**What worked:**
-1. **Explicit India targeting in titles** — Adding "[India]" or "for Indians" directly in titles increased CTR by 25–35% for India users. They recognize themselves immediately.
-2. **INR pricing callouts** — Including "₹0–₹2,000/month" in meta descriptions increased India CTR by 40%. India users want to know cost in their currency first.
-3. **Payment method FAQ** — "How do I pay for ChatGPT in India?" became the #3 India query. A 200-word FAQ section on payment methods drove 3–5 additional sessions per day from India.
-4. **Internal linking density** — Each internal link from an existing page to an India page drove 1–2 daily sessions. 10 internal links = 10–20 additional daily sessions.
-
-**What didn't work:**
-1. **Hinglish content** — We tested a Hinglish (Hindi-English mixed) section. Analytics showed 0 engagement. India users searching in English want English-language content. Hinglish was confusing.
-2. **Separate India subdomain** — We initially considered /in/best-ai-tools, but unified structure (same URL for all) worked better. Google doesn't require /in/ subdirectories for India targeting.
-3. **Page-speed optimisation** — We slowed the pages down with embedded India widgets, expecting better engagement. No impact. Simple, fast pages still won.
-
-**Lessons:**
-- India users are sophisticated, English-fluent searchers looking for value. Treat them like any other English-language audience, just acknowledge their currency.
-- Paid ads targeting India with discount messaging ("Save ₹500/year!") underperformed organic traffic, suggesting the audience prefers genuine comparison content over sales pitches.`,
-      },
-    ],
-    verdict: `India is an emerging high-opportunity market for AI tools. With just 2 targeted pages, 10 internal links, and consistent FAQ optimisation, we grew India traffic from 3 to 500+ sessions in one month.
-
-Replicable playbook:
-1. Create 1–2 India-specific articles targeting high-intent keywords ("best tools for [profession] in india")
-2. Include INR pricing prominently (₹ symbol, monthly cost in rupees)
-3. Add 5–10 FAQ responses addressing India-specific pain points (payment methods, availability, Hinglish support)
-4. Build internal links from existing pages to India pages
-5. Track India traffic separately in GA4 via location dimension
-
-Expected timeline:
-- Week 1: Page published, 5–15 India sessions
-- Week 2: 15–30 sessions, keyword rankings appear
-- Week 3: 50–100 sessions, rankings move into top 5 for India queries
-- Week 4: 150–300 sessions, consistent traffic
-
-This case study proves: there is genuine demand for India-localised AI content, and the playbook works.`,
-    comparisonTable: [
-      { name: 'India-targeted strategy', price: 'Time (40 hours content)', priceUSD: 'Traffic increase: 500+ sessions/month', freeplan: true, aiContent: 'India pages + internal linking + FAQ', platforms: 'Website', bestFor: 'Anyone with AI content targeting growth', ourPick: true },
-      { name: 'Generic global strategy', price: 'Time (20 hours content)', priceUSD: 'Traffic increase: 50 sessions/month from India', freeplan: true, aiContent: 'Single global article, no regional targeting', platforms: 'Website', bestFor: 'Limited India market penetration', ourPick: false },
-    ],
-    winnerSlug: 'india-targeted-strategy',
-    winnerName: 'India-Targeted SEO Strategy',
-    winnerAffiliateLink: 'https://ai-nexus.example.com/india',
-    winnerAffiliateText: 'Read India Strategy Guide',
-    pricing: {
-      tools: [
-        { name: 'India-targeted content', free: true, startingPrice: '40 hours writing', paidFrom: '500+ monthly sessions', bestPlanFor: 'Reaching India audience with AI content', affiliateLink: '' },
-      ],
-    },
-    faqs: [
-      { q: 'How long does it take to see India traffic results?', a: 'Week 1–2: Initial indexing, 5–15 sessions. Week 2–3: Keywords rank, 30–100 sessions. Week 4+: Stable ranking, 200–500+ sessions/month. The timeline depends on domain authority and keyword competition. Higher-authority domains see faster results.' },
-      { q: 'What keywords drive India traffic?', a: 'India users search for: "[tool name] in india," "best [tool] for [profession] india," "how to use [tool] in india," "price in rupees/INR." Keywords with "india" in them see 2–3x higher CTR from India users than global versions of the same keyword.' },
-      { q: 'Do I need a .in domain to target India?', a: 'No. A .com domain ranks just fine in India. India targeting is signaled through content (mentioning India explicitly), hreflang tags (optional), and user location data in Google Search Console. You don\'t need a .in domain.' },
-      { q: 'What is the most important factor for India traffic?', a: 'Explicit India targeting in the title and meta description. When India users search "best ai tools for freelancers india," they click on results that say "for Freelancers in India" over generic "Best AI Tools for Freelancers" — even if both have the same content.' },
-    ],
-    featureRows: [
-      { feature: 'Time to implementation', toolA: '40 hours',          toolB: '20 hours',                 winner: 'B' },
-      { feature: 'Expected monthly sessions', toolA: '500+ from India', toolB: '50 from India',           winner: 'A' },
-      { feature: 'Content specificity',  toolA: 'High (India focus)',     toolB: 'Low (global focus)',     winner: 'A' },
-      { feature: 'SEO difficulty',       toolA: 'Low (niche keywords)',   toolB: 'High (competitive)',     winner: 'A' },
-      { feature: 'Ranking timeline',     toolA: 'Weeks 2-4',             toolB: 'Weeks 4-8',              winner: 'A' },
-      { feature: 'Sustainability',       toolA: 'High (intent-based)',    toolB: 'Medium (broad market)',  winner: 'A' },
     ],
   },
 ];

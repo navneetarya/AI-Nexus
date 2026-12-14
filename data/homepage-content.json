@@ -103,7 +103,7 @@
         {
           "type": "paragraph",
           "variant": "note",
-          "text": "[Browse all {{toolCount}} AI tool reviews →](/)"
+          "text": "[Browse all {{toolCount}} AI tool reviews →](/tools/)"
         }
       ]
     },

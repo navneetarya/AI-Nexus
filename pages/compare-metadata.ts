@@ -263,9 +263,9 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
   },
   {
     "slug": "perplexity-vs-chatgpt",
-    "title": "Perplexity vs ChatGPT (2026): Which AI Search Tool Actually Wins?",
-    "seoTitle": "Perplexity vs ChatGPT (2026): AI Search vs AI Chatbot — Honest Test",
-    "metaDescription": "Perplexity vs ChatGPT compared for 2026 — AI search engine vs general chatbot. Free plans reviewed, reasoning modes compared, and honest verdict on which you should use.",
+    "title": "Perplexity vs ChatGPT (2026): AI Search or AI Assistant?",
+    "seoTitle": "Perplexity vs ChatGPT (2026): AI Search or AI Assistant?",
+    "metaDescription": "Perplexity vs ChatGPT for 2026: cited web search against a general AI assistant. Free and paid plans, research and coding fit, and which one to pick.",
     "keyword": "perplexity vs chatgpt",
     "publishDate": "June 2026",
     "winnerName": "ChatGPT (for coding/creativity)"
@@ -305,15 +305,6 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
     "keyword": "best ai tools for teachers india",
     "publishDate": "June 2026",
     "winnerName": "ChatGPT Free (for teachers)"
-  },
-  {
-    "slug": "ai-tools-case-study-india-seo-2026",
-    "title": "How We Grew India Traffic 20x with AI Tools: Real Case Study (2026)",
-    "seoTitle": "India SEO Case Study 2026: From 0 to 500+ Monthly Sessions from India",
-    "metaDescription": "Real case study: AI Nexus grew India traffic from 3 sessions to 500+ in 30 days using India-targeted AI tool pages, INR pricing, and regional keywords. Complete breakdown with GA4 data.",
-    "keyword": "india seo strategy",
-    "publishDate": "July 2026",
-    "winnerName": "India-Targeted SEO Strategy"
   },
   {
     "slug": "creao-ai-vs-flowith",

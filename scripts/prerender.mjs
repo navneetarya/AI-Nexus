@@ -2186,14 +2186,14 @@ const COMPARE_ARTICLES = [
   // ── T7: perplexity-vs-chatgpt ────────────────────────────────────────────
   {
     slug: 'perplexity-vs-chatgpt',
-    title: 'Perplexity vs ChatGPT (2026): Which AI Search Tool Actually Wins?',
-    seoTitle: 'Perplexity vs ChatGPT (2026): AI Search vs AI Chatbot — Honest Test',
-    metaDescription: 'Perplexity vs ChatGPT compared for 2026 — AI search engine vs general chatbot. Free plans reviewed, reasoning modes compared, and honest verdict on which you should use.',
+    title: 'Perplexity vs ChatGPT (2026): AI Search or AI Assistant?',
+    seoTitle: 'Perplexity vs ChatGPT (2026): AI Search or AI Assistant?',
+    metaDescription: 'Perplexity vs ChatGPT for 2026: cited web search against a general AI assistant. Free and paid plans, research and coding fit, and which one to pick.',
     faqs: [
-      { q: 'Is Perplexity really better than ChatGPT for research?', a: 'For current information — yes. For reasoning about complex topics — no. Perplexity\'s strength is real-time web search and citations. ChatGPT\'s strength is reasoning, explanations, and creative work. They excel at different tasks. For research that requires sourced, current information, Perplexity is faster and more reliable than ChatGPT.' },
-      { q: 'Can ChatGPT do web search?', a: 'ChatGPT Plus ($20/mo) has web search capability, but it is not as real-time as Perplexity. ChatGPT searches to supplement its reasoning, not as its primary function. If web search and citations are your main need, Perplexity is optimized for that workflow in a way ChatGPT is not.' },
-      { q: 'Which has a better free plan?', a: 'Both have strong free plans. ChatGPT Free uses GPT-3.5, which is adequate for most tasks but slower than GPT-4. Perplexity Free includes web search, which is genuinely valuable. For research workflows, Perplexity\'s free plan is more feature-complete. For coding and creativity, ChatGPT\'s free plan is acceptable but GPT-4 (paid) is a significant upgrade.' },
-      { q: 'Should I pay for both?', a: '$40/month ($20 × 2) gives you the best of both worlds — GPT-4 for reasoning and Perplexity Pro for advanced research modes. If you only have budget for one subscription, pick based on your primary use case: coding/creativity = ChatGPT, research/news = Perplexity.' },
+      { q: 'Is Perplexity better than ChatGPT for research?', a: 'If you mainly need sourced answers about current information, Perplexity is the more direct fit because citations are built into every answer. ChatGPT can also search the web, but it is designed as a general assistant. Open the cited sources before relying on either.' },
+      { q: 'Can ChatGPT search the web?', a: 'Yes. ChatGPT can search the web and link to sources. The difference is focus: Perplexity is built around search, while ChatGPT combines search with writing, coding, files, images and voice.' },
+      { q: 'Which has the better free plan?', a: 'It depends on the work. ChatGPT Free offers unlimited text chats, with limits on uploads, images, voice and deep research, and may show ads. Perplexity Free offers cited search with only a few Pro Searches a day.' },
+      { q: 'Should I pay for both?', a: 'Usually not at first. Both entry paid plans are $20 a month, so choose the one that matches your main task and add the second only if you keep hitting a gap.' },
     ],
   },
 
@@ -2253,19 +2253,6 @@ const COMPARE_ARTICLES = [
     ],
   },
 
-  // ── T11: ai-tools-case-study-india-seo-2026 ──────────────────────────────
-  {
-    slug: 'ai-tools-case-study-india-seo-2026',
-    title: 'How We Grew India Traffic 20x with AI Tools: Real Case Study (2026)',
-    seoTitle: 'India SEO Case Study 2026: From 0 to 500+ Monthly Sessions from India',
-    metaDescription: 'Real case study: AI Nexus grew India traffic from 3 sessions to 500+ in 30 days using India-targeted AI tool pages, INR pricing, and regional keywords. Complete breakdown with GA4 data.',
-    faqs: [
-      { q: 'How long does it take to see India traffic results?', a: 'Week 1–2: Initial indexing, 5–15 sessions. Week 2–3: Keywords rank, 30–100 sessions. Week 4+: Stable ranking, 200–500+ sessions/month. The timeline depends on domain authority and keyword competition. Higher-authority domains see faster results.' },
-      { q: 'What keywords drive India traffic?', a: 'India users search for: "[tool name] in india," "best [tool] for [profession] india," "how to use [tool] in india," "price in rupees/INR." Keywords with "india" in them see 2–3x higher CTR from India users than global versions of the same keyword.' },
-      { q: 'Do I need a .in domain to target India?', a: 'No. A .com domain ranks just fine in India. India targeting is signaled through content (mentioning India explicitly), hreflang tags (optional), and user location data in Google Search Console. You don\'t need a .in domain.' },
-      { q: 'What is the most important factor for India traffic?', a: 'Explicit India targeting in the title and meta description. When India users search "best ai tools for freelancers india," they click on results that say "for Freelancers in India" over generic "Best AI Tools for Freelancers" — even if both have the same content.' },
-    ],
-  },
 ];
 
 // ── HTML manipulation helpers ─────────────────────────────────────────────────
@@ -2651,8 +2638,22 @@ function resolveOgImage(slug) {
   return `${SITE}/og-image.png`; // homepage/static pages keep existing PNG
 }
 
+// Keep search snippets from being cut off: drop the brand suffix from long titles,
+// and end long descriptions at the last full sentence that fits.
+function fitTitle(title) {
+  return title.length > 65 ? title.replace(/ \| AI Nexus$/, '') : title;
+}
+function fitDescription(text) {
+  if (text.length <= 165) return text;
+  const cut = text.slice(0, 166);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  return end >= 90 ? text.slice(0, end + 1) : text;
+}
+
 function buildPage(template, { title, description, canonical, schemas = [], robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1', datePublished = null, dateModified = null, bodyHtml = null, readTimeHtml = '', ogImage = null, ogType = 'website' }) {
   let html = template;
+  title = fitTitle(title);
+  description = fitDescription(description);
 
   // Title
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
@@ -2753,7 +2754,13 @@ function buildPage(template, { title, description, canonical, schemas = [], robo
       <a href="${SITE}/contact/" style="color:#666;text-decoration:none;margin-right:14px">Contact</a>
       <a href="${SITE}/privacy/" style="color:#666;text-decoration:none;margin-right:14px">Privacy Policy</a>
       <a href="${SITE}/terms/" style="color:#666;text-decoration:none;margin-right:14px">Terms of Service</a>
-      <a href="${SITE}/disclosure/" style="color:#666;text-decoration:none">Affiliate Disclosure</a>
+      <a href="${SITE}/disclosure/" style="color:#666;text-decoration:none">Affiliate Disclosure</a> ·
+      <a href="${SITE}/tools/" style="color:#666;text-decoration:none">All AI Tools</a> ·
+      <a href="${SITE}/best-free-ai-tools/" style="color:#666;text-decoration:none">Best Free AI Tools</a> ·
+      <a href="${SITE}/best-ai-tools-india/" style="color:#666;text-decoration:none">Best AI Tools India</a> ·
+      <a href="${SITE}/best-ai-logo-makers/" style="color:#666;text-decoration:none">Best AI Logo Makers</a> ·
+      <a href="${SITE}/how-we-analyze-ai-tools/" style="color:#666;text-decoration:none">How We Analyze Tools</a> ·
+      <a href="${SITE}/find-ai-tool/" style="color:#666;text-decoration:none">Find an AI Tool</a>
     </footer>`;
 
   const pageBody = bodyHtml
@@ -3126,6 +3133,7 @@ function generateSitemap() {
   blocks.push(urlBlock({ loc: `${SITE}/find-ai-tool/`, priority: '0.8', freq: 'monthly', mod: PAGE_LAST_UPDATED.matcher }));
   blocks.push(urlBlock({ loc: `${SITE}/editorial-policy/`,  priority: '0.4', freq: 'yearly',  mod: '2026-05-01' }));
   blocks.push(urlBlock({ loc: `${SITE}/how-we-analyze-ai-tools/`, priority: '0.5', freq: 'yearly', mod: '2026-05-01' }));
+  blocks.push(urlBlock({ loc: `${SITE}/tools/`, priority: '0.8', freq: 'weekly', mod: STABLE_FALLBACK_DATE }));
   blocks.push(urlBlock({ loc: `${SITE}/glossary/`,          priority: '0.8', freq: 'monthly', mod: STABLE_FALLBACK_DATE }));
   blocks.push(urlBlock({ loc: `${SITE}/best-free-ai-tools/`,priority: '0.9', freq: 'weekly',  mod: '2026-05-15',
     images: [{ loc: `${SITE}/og-image.png`, title: 'Best Free AI Tools 2026 — AI Nexus' }],
@@ -3156,6 +3164,8 @@ function generateSitemap() {
     images: [{ loc: `${SITE}/og-image.png`, title: 'AI Nexus Blog — AI Tool Reviews and Guides' }],
   }));
   for (const post of BLOG_POSTS) {
+    // Posts canonicalised to another URL stay out of the sitemap
+    if (BLOG_CANONICAL_OVERRIDES[post.slug]) continue;
     blocks.push(urlBlock({
       loc: `${SITE}/blog/${post.slug}/`, priority: '0.85', freq: 'monthly', mod: post.dateModified,
       images: [{ loc: resolveOgImage(`blog/${post.slug}`), title: post.title }],
@@ -8508,7 +8518,8 @@ for (const post of BLOG_POSTS) {
 
 // ── Best AI Tools for Freelancers landing page (/best-ai-tools-for-freelancers/) ──
 {
-  const canonical = `${SITE}/best-ai-tools-for-freelancers/`;
+  // Same content as the blog article, so that URL is the canonical one
+  const canonical = `${SITE}/blog/best-ai-tools-for-freelancers-2026/`;
   const title = `Best AI Tools for Freelancers 2026 — Work Faster, Earn More | AI Nexus`;
   const description = `The best AI tools for freelancers in 2026 — compared across writing, design, productivity, social media, and coding. Cut your workload in half without adding new subscriptions. Independently researched by ${AUTHOR}.`;
 
@@ -9035,7 +9046,7 @@ ${items}
       <ul style="margin:0 0 12px;padding-left:20px;line-height:1.9;font-size:.95rem">
         <li><a href="${SITE}/compare/rytr-vs-writesonic/" style="color:#0D9488">Rytr vs Writesonic — Which AI Writing Tool Is Better in 2026?</a></li>
         <li><a href="${SITE}/compare/grammarly-vs-quillbot/" style="color:#0D9488">Grammarly vs QuillBot — Grammar Checking vs Paraphrasing</a></li>
-        <li><a href="${SITE}/compare/cursor-vs-github-copilot/" style="color:#0D9488">Cursor vs GitHub Copilot — AI Code Editor Comparison</a></li>
+        <li><a href="${SITE}/compare/cursor-vs-windsurf/" style="color:#0D9488">Cursor vs Windsurf — AI Code Editor Comparison</a></li>
         <li><a href="${SITE}/compare/podcastle-vs-descript/" style="color:#0D9488">Podcastle vs Descript — AI Podcast Tool Comparison</a></li>
         <li><a href="${SITE}/compare/chatgpt-vs-claude/" style="color:#0D9488">ChatGPT vs Claude — Which AI Assistant Wins in 2026?</a></li>
         <li><a href="${SITE}/compare/" style="color:#0D9488">View all ${COMPARE_ARTICLES.length} AI tool comparisons →</a></li>
