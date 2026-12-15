@@ -3276,6 +3276,27 @@ function faqSchema(faqs) {
 // IMPORTANT: Every entry here must match the slug and metadata in blog/*.ts
 // When adding new blog posts, add them here AND in blog/index.ts
 const BLOG_POSTS = [
+  // —— Dec 15: Cursor is now Grok Build, Windsurf is now Devin Desktop ——
+  {
+    slug: 'cursor-grok-build-windsurf-devin-desktop-renames-2026',
+    title: 'Cursor Is Now Grok Build, Windsurf Is Now Devin Desktop: What Changed and What You Pay',
+    seoTitle: 'Cursor Is Now Grok Build & Windsurf Is Now Devin Desktop',
+    metaDescription: 'Cursor became Grok Build on Nov 30, 2026 and Windsurf became Devin Desktop in June 2026. What changed, what existing users pay, and the best alternatives.',
+    datePublished: '2026-12-15',
+    dateModified: '2026-12-15',
+    readTimeMinutes: 5,
+    ogImage: 'https://ainexustools.online/og-compare.webp',
+    category: 'Coding',
+    mentionedTools: ['cursor', 'windsurf', 'github-copilot'],
+    quickAnswer: 'Cursor was renamed Grok Build on 30 November 2026, and Windsurf was renamed Devin Desktop in June 2026. Both keep their desktop apps and existing plans. Listed prices are Cursor Pro $20, Pro+ $60, Ultra $200 and Devin Desktop Pro $20, Max $200, Teams $80/user. Check each vendor’s pricing page before buying.',
+    faqs: [
+      { q: 'Is Cursor now Grok Build?', a: 'Yes. Cursor announced on 30 November 2026 that it is now Grok Build. The desktop app and existing plans carry over, per the announcement on forum.cursor.com.' },
+      { q: 'Is Windsurf now Devin Desktop?', a: 'Yes. Windsurf was renamed Devin Desktop in June 2026 under Cognition, and windsurf.com now redirects to devin.ai/desktop. Existing plans carry over.' },
+      { q: 'Do I need to change my subscription?', a: 'No. Existing subscribers stay on their current plan. Check your billing page for the current plan name and price.' },
+      { q: 'What are the alternatives?', a: 'GitHub Copilot ($10/month Pro) is the cheapest paid option, Claude Code suits terminal-first workflows, and Replit suits browser-based building. See our best AI coding tools and coding agents guides for the full list.' },
+    ],
+    content: '<h2>Quick Answer</h2><p>Cursor was renamed <strong>Grok Build</strong> on 30 November 2026, and Windsurf was renamed <strong>Devin Desktop</strong> in June 2026. Apps and existing plans carry over. Both Pro plans are listed at $20/month.</p><p>See the full pricing table and alternatives on the live post.</p>',
+  },
   // —— Dec 8: Gemini 4 Live vs ElevenLabs Realtime vs OpenAI Realtime — voice-agent cost per minute ——
   {
     slug: 'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026',
