@@ -73,6 +73,8 @@ export const GSC_MONITORING_CONFIG = {
     'best ai coding tools',
     'perplexity vs chatgpt',
     'cursor vs windsurf',
+    'grok build vs devin desktop',
+    'cursor is now grok build',
     'lovable vs bolt vs v0',
     'grammarly vs quillbot',
     'ai tools for freelancers',

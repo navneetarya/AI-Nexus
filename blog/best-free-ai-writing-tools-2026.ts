@@ -31,7 +31,7 @@ const post: BlogPost = {
     },
     {
       q: 'Which AI writing tools have a completely free plan — no credit card required?',
-      a: 'Five tools offer genuine permanent free plans with no credit card required: Grammarly (unlimited grammar checks), Rytr (10,000 characters/month for content generation), QuillBot (125 words per paraphrase pass, free summariser), Writesonic (25 short-form generations/month on the free tier), and ChatGPT (GPT-3.5 access, no generation limits on the free tier). None of these require payment information to sign up.',
+      a: 'Five tools offer genuine permanent free plans with no credit card required: Grammarly (unlimited grammar checks), Rytr (10,000 characters/month for content generation), QuillBot (125 words per paraphrase pass, free summariser), Writesonic (25 short-form generations/month on the free tier), and ChatGPT (free tier with usage limits that vary by demand). None of these require payment information to sign up.',
     },
     {
       q: 'What is the difference between a free AI writing tool and a free trial?',
@@ -47,7 +47,7 @@ const post: BlogPost = {
     },
     {
       q: 'Can I use ChatGPT as a free AI writing tool?',
-      a: 'Yes. ChatGPT\'s free tier (GPT-3.5) provides unlimited text generation with no credit card required. It does not have a built-in word limit per session, making it technically the most generous free content generation option. The trade-off is that it requires more prompting skill and has no writing-specific templates, tone controls, or use-case workflows like dedicated tools such as Rytr offer.',
+      a: 'Yes. ChatGPT\'s free tier provides text generation with no credit card required, within usage limits that vary by demand and model. It has no fixed word limit per session, making it one of the most generous free content generation options. The trade-off is that it requires more prompting skill and has no writing-specific templates, tone controls, or use-case workflows like dedicated tools such as Rytr offer.',
     },
     {
       q: 'Does Writesonic have a genuinely free plan, or just a trial?',
@@ -68,7 +68,7 @@ const post: BlogPost = {
       'The best choice depends on your exact workflow, team size, and budget',
     ],
   },
-  quickAnswer: 'Best free AI writing tools in 2026 with no credit card required: Grammarly gives unlimited grammar checking, Rytr gives 10,000 characters a month for content generation, QuillBot paraphrases up to 125 words per pass, Writesonic gives 25 short-form generations monthly, and ChatGPT\'s free tier has no generation limit at all.',
+  quickAnswer: 'Best free AI writing tools in 2026 with no credit card required: Grammarly gives unlimited grammar checking, Rytr gives 10,000 characters a month for content generation, QuillBot paraphrases up to 125 words per pass, Writesonic gives 25 short-form generations monthly, and ChatGPT\'s free tier has usage limits that vary by demand.',
   myTake: "Navneet's take: Grammarly's free plan is the one I'd install for anyone regardless of what else they use — unlimited, no word cap, and it silently works across 500+ apps. Rytr is the underrated pick here: 10,000 free characters a month is a small allowance, but the 40+ templates make it faster to start from than a blank ChatGPT prompt.",
   outboundCitations: [
     { url: 'https://www.grammarly.com/plans', label: 'Grammarly — Official Pricing' },
@@ -131,7 +131,7 @@ const post: BlogPost = {
     </tr>
     <tr>
       <td style="padding:10px 14px;font-weight:600;"><a href="/tools/chatgpt/">ChatGPT</a> (wildcard)</td>
-      <td style="padding:10px 14px;">Unlimited (GPT-3.5)</td>
+      <td style="padding:10px 14px;">Usage-limited (varies)</td>
       <td style="padding:10px 14px;">❌ No</td>
       <td style="padding:10px 14px;">General content generation</td>
       <td style="padding:10px 14px;">$20/mo (Plus)</td>
@@ -231,17 +231,17 @@ const post: BlogPost = {
   <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
 </p>
 <h2>#5 ChatGPT: The Wildcard Free Writing Tool With No Generation Limit</h2>
-<p><strong>Free plan: Unlimited (GPT-3.5) · No credit card required · Paid: $20/month (Plus, GPT-4o)</strong></p>
+<p><strong>Free plan: Usage-limited · No credit card required · Paid: $20/month (Plus, more capable models)</strong></p>
 <p>ChatGPT's free tier deserves its place on this list for one reason: it is the only free AI writing tool with no generation limit. You can write 50 blog posts, draft 200 emails, and rewrite the same paragraph 30 times — all at no cost and with no monthly cap. For sheer volume, no other free writing tool competes.</p>
 <p><strong>The trade-offs versus dedicated writing tools:</strong></p>
 <ul style="margin:8px 0 12px 24px;line-height:2.2;">
   <li>No writing-specific templates: you write your own prompts for every task</li>
   <li>No tone selector or use-case workflows: prompting skill directly affects output quality</li>
   <li>No document editor or formatting tools built in</li>
-  <li>GPT-3.5 (free tier) produces noticeably lower quality output than GPT-4o (Plus, $20/month)</li>
+  <li>The free tier uses a smaller model and produces noticeably lower quality output than the more capable models in Plus ($20/month)</li>
   <li>No Grammarly-style integration: does not check text in your other apps</li>
 </ul>
-<p><strong>Who ChatGPT free is best for:</strong> Writers who are comfortable constructing detailed prompts, understand the tool's limitations, and need unlimited generation volume without a monthly spend. It rewards prompting expertise — beginners get better results from Rytr's structured templates. Experienced users get more raw output flexibility from ChatGPT than from any paid writing tool on this list.</p>
+<p><strong>Who ChatGPT free is best for:</strong> Writers who are comfortable constructing detailed prompts, understand the tool's limitations, and need high generation volume without a monthly spend (within free-tier limits). It rewards prompting expertise — beginners get better results from Rytr's structured templates. Experienced users get more raw output flexibility from ChatGPT than from any paid writing tool on this list.</p>
 
 <div style="margin:14px 0 24px;">
   <a href="https://chatgpt.com" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit ChatGPT →</a>
@@ -249,7 +249,7 @@ const post: BlogPost = {
 <h2>How to Stack These Free Tools for a Complete Writing Workflow</h2>
 <p>The smartest approach is to combine free plans across tools. Each covers a different part of the writing process:</p>
 <ol style="margin:12px 0 12px 24px;line-height:2.4;">
-  <li><strong>Generate the first draft:</strong> Rytr (10,000 chars/month free) or ChatGPT (unlimited free)</li>
+  <li><strong>Generate the first draft:</strong> Rytr (10,000 chars/month free) or ChatGPT (free tier, usage-limited)</li>
   <li><strong>Paraphrase or rework sections:</strong> QuillBot (125 words/pass free)</li>
   <li><strong>Error-check and polish the final output:</strong> Grammarly (unlimited free, works in your browser/doc editor)</li>
 </ol>

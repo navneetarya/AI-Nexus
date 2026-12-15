@@ -10,7 +10,7 @@
     }
   },
   "claude-code-alternatives-2026": {
-    "answer": "Claude Code has no free tier. It comes with a Claude Pro subscription at $20 a month ($17 on annual billing) or a Max plan. Cheaper or free options include OpenCode, which is open source and model-agnostic, and Aider, a git-native terminal tool. Cursor Pro also costs $20 a month.",
+    "answer": "Claude Code has no free tier. It comes with a Claude Pro subscription at $20 a month ($17 on annual billing) or a Max plan. Cheaper or free options include OpenCode, which is open source and model-agnostic, and Aider, a git-native terminal tool. Grok Build (formerly Cursor) Pro also costs $20 a month.",
     "verified": "2026-10-09",
     "updated": "2026-10-09"
   },
@@ -62,7 +62,7 @@
     "updated": "2026-10-09"
   },
   "best-ai-coding-agents-2026": {
-    "answer": "Claude Code and Cursor Pro each start at $20 a month, and Claude Code has no free tier. Devin is the most autonomous option and is billed by usage, so check its pricing page before committing. SWE-Agent is open source and runs on your own API keys. Pick by how much you want to hand off.",
+    "answer": "Claude Code and Grok Build (formerly Cursor) Pro each start at $20 a month, and Claude Code has no free tier. Devin is the most autonomous option and is billed by usage, so check its pricing page before committing. SWE-Agent is open source and runs on your own API keys. Pick by how much you want to hand off.",
     "verified": "2026-10-09",
     "updated": "2026-10-09"
   },

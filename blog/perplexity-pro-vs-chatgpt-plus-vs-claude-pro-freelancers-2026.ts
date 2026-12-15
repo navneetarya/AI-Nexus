@@ -22,11 +22,11 @@ const post: BlogPost = {
   faqs: [
     {
       q: 'Can I use Perplexity free instead of paying $20/month?',
-      a: 'Yes, and for many freelancers the free tier is genuinely enough. Perplexity free gives you unlimited standard searches with citations — the core feature that makes it useful for research. The Pro upgrade ($20/month) mainly adds access to GPT-4o and Claude within Perplexity (instead of the default Perplexity model), plus 600 Pro searches per day and persistent Spaces for document-based research. If you search 5–10 times per day for research, the free tier handles it fine. Pro is worth it if you\'re conducting research daily and want the best model quality on every query.',
+      a: 'Yes, and for many freelancers the free tier is genuinely enough. Perplexity free gives you unlimited standard searches with citations — the core feature that makes it useful for research. The Pro upgrade ($20/month) mainly adds access to premium models within Perplexity (instead of the default Perplexity model), plus higher Pro search limits and persistent Spaces for document-based research. If you search 5–10 times per day for research, the free tier handles it fine. Pro is worth it if you\'re conducting research daily and want the best model quality on every query.',
     },
     {
-      q: 'Is ChatGPT Plus worth it over GPT-4o free?',
-      a: 'The ChatGPT Plus upgrade ($20/month) gives you priority access to GPT-4o with higher message limits, image generation via DALL-E, advanced data analysis, the ability to create Custom GPTs, and early access to new features. On the free tier, GPT-4o is available but rate-limited — you\'ll hit the usage cap during a heavy content day. For freelancers producing 5+ pieces of content per week, the rate limits on the free plan are a real bottleneck. ChatGPT Plus removes that friction and adds tools (DALL-E, code interpreter) that solo workers actually use.',
+      q: 'Is ChatGPT Plus worth it over the free plan?',
+      a: 'The ChatGPT Plus upgrade ($20/month) gives you priority access to OpenAI\'s current flagship model with higher message limits, image generation, advanced data analysis, the ability to create Custom GPTs, and early access to new features. On the free tier, access to stronger models is available but rate-limited — you\'ll hit the usage cap during a heavy content day. For freelancers producing 5+ pieces of content per week, the rate limits on the free plan are a real bottleneck. ChatGPT Plus removes that friction and adds tools (DALL-E, code interpreter) that solo workers actually use.',
     },
     {
       q: 'Does Claude Pro work for SEO content?',
@@ -38,7 +38,7 @@ const post: BlogPost = {
     },
     {
       q: 'Which AI is best for non-English content?',
-      a: 'ChatGPT Plus (GPT-4o) has the strongest multilingual performance across the three tools, with solid output in Spanish, French, Hindi, Arabic, Portuguese, and German. Claude Pro handles European languages well but is noticeably weaker on right-to-left scripts. Perplexity Pro\'s search citations work in most languages, but the synthesis quality varies. For Indian language content — Hindi, Tamil, Marathi, Bengali — GPT-4o consistently produces the most natural output among the three.',
+      a: 'ChatGPT Plus has the strongest multilingual performance across the three tools, with solid output in Spanish, French, Hindi, Arabic, Portuguese, and German. Claude Pro handles European languages well but is noticeably weaker on right-to-left scripts. Perplexity Pro\'s search citations work in most languages, but the synthesis quality varies. For Indian language content — Hindi, Tamil, Marathi, Bengali — ChatGPT produces the most natural output among the three.',
     },
     {
       q: 'Which is the single best AI for a freelancer who can only afford one subscription?',
@@ -49,7 +49,7 @@ const post: BlogPost = {
       a: 'For most day-to-day research questions, yes. Perplexity Pro synthesises multiple sources into a direct, cited answer instead of returning ten links to click through manually. It is weaker than Google for highly specific navigational searches, like finding a particular tool\'s pricing page or login portal, where a direct search is still faster than an AI summary.',
     },
     {
-      q: 'Does ChatGPT Plus include GPT-4o unlimited usage?',
+      q: 'Does ChatGPT Plus include unlimited usage?',
       a: 'No plan is truly unlimited. ChatGPT Plus raises the message cap significantly above the free tier and gives priority access during high-traffic periods, but heavy users can still hit a rolling usage limit within a few hours of continuous use. For most freelancers producing under 5,000 words of AI-assisted content per day, the Plus limits are comfortable and rarely noticed.',
     },
     {
@@ -147,11 +147,11 @@ const post: BlogPost = {
 <h2>The Setup: Same 5 Tasks, 3 AIs</h2>
 <p>All three were independently researched through the same five tasks on the same day in May 2026. Same prompts, same brief, no editing the prompt to flatter any particular tool. The documented outputs are shown as-is — not ideal versions, not marketing copy, what actually came out.</p>
 
-<p>Quick context on what each subscription actually costs. <a href="/tools/perplexity/" style="color:#0D9488;font-weight:600;">Perplexity Pro</a> is $20/month for 600 Pro searches per day using GPT-4o or Claude within Perplexity, plus unlimited standard searches. <a href="/tools/chatgpt/" style="color:#0D9488;font-weight:600;">ChatGPT Plus</a> is $20/month for priority GPT-4o access, image generation via DALL-E, and higher message limits.</p>
-<p><a href="/tools/claude-ai/" style="color:#0D9488;font-weight:600;">Claude Pro</a> is $20/month for roughly 5× more usage than the free Claude tier, access to Claude 3.5 Opus on demand, and longer context windows. For a deeper head-to-head on two of these three, see our <a href="/compare/chatgpt-vs-claude/" style="color:#0D9488;font-weight:600;">ChatGPT vs Claude comparison</a> or our <a href="/compare/perplexity-vs-chatgpt/" style="color:#0D9488;font-weight:600;">Perplexity vs ChatGPT comparison</a>.</p>
+<p>Quick context on what each subscription actually costs. <a href="/tools/perplexity/" style="color:#0D9488;font-weight:600;">Perplexity Pro</a> is $20/month for higher Pro Search limits using premium models within Perplexity, plus unlimited standard searches. <a href="/tools/chatgpt/" style="color:#0D9488;font-weight:600;">ChatGPT Plus</a> is $20/month for priority access to OpenAI's current flagship model, image generation, and higher message limits.</p>
+<p><a href="/tools/claude-ai/" style="color:#0D9488;font-weight:600;">Claude Pro</a> is $20/month for roughly 5× more usage than the free Claude tier, access to Claude's top-tier models on demand, and longer context windows. For a deeper head-to-head on two of these three, see our <a href="/compare/chatgpt-vs-claude/" style="color:#0D9488;font-weight:600;">ChatGPT vs Claude comparison</a> or our <a href="/compare/perplexity-vs-chatgpt/" style="color:#0D9488;font-weight:600;">Perplexity vs ChatGPT comparison</a>.</p>
 
 <p>Here's the thing about Perplexity specifically: their free tier is unusually capable. It gives you unlimited standard searches with citations, which is the main feature that makes Perplexity worth using at all.</p>
-<p>The Pro upgrade is mainly about model quality (GPT-4o vs the default Perplexity model) and search volume. For some freelancers, the free tier genuinely covers their research needs. I'll come back to this in the recommendation section.</p>
+<p>The Pro upgrade is mainly about model quality (premium models vs the default Perplexity model) and search volume. For some freelancers, the free tier genuinely covers their research needs. I'll come back to this in the recommendation section.</p>
 
 <h2>Task 1: Write a 500-word blog intro from a brief</h2>
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Laptop screen showing a document draft, representing an AI-written blog intro test" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
@@ -240,16 +240,16 @@ const post: BlogPost = {
 <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Clean desk workspace with a laptop, representing a pricing and value comparison" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 
 <h3>ChatGPT Plus: $20/month</h3>
-<p>GPT-4o (flagship model) comes with higher rate limits than free. Add DALL-E image generation, file uploads, Advanced Data Analysis (code interpreter), Custom GPT access, browsing, and early access to new OpenAI features.</p>
+<p>OpenAI's current flagship model comes with higher rate limits than free. Add DALL-E image generation, file uploads, Advanced Data Analysis (code interpreter), Custom GPT access, browsing, and early access to new OpenAI features.</p>
 <p>The $20 price is well-established and the feature set has expanded significantly since launch. The rate limits on Plus are genuinely comfortable for most freelancers producing under 5,000 words of AI-assisted content per day.</p>
 
 <h3>Claude Pro: $20/month</h3>
-<p>You get roughly 5× the usage allowance of the free Claude tier and access to Claude 3.5 Opus (the highest-tier model) on demand. It also adds priority access during peak hours and extended context windows for longer documents.</p>
+<p>You get roughly 5× the usage allowance of the free Claude tier and access to Claude's top-tier models on demand (the highest-tier model). It also adds priority access during peak hours and extended context windows for longer documents.</p>
 <p>The free Claude tier is actually quite usable for light work. The Pro upgrade is specifically for volume: daily heavy use, long document processing, or running multiple conversations in parallel.</p>
 
 <h3>Perplexity Pro: $20/month</h3>
-<p>You get 600 Pro searches per day using GPT-4o or Claude 3.5 as the underlying model (you can choose per query), plus unlimited standard searches. It also includes Spaces for persistent research environments with uploaded documents, and real-time image generation.</p>
-<p>The honest thing to acknowledge here: Perplexity's free tier gives you 5 Pro searches per day plus unlimited standard searches. If your use case is researching things a few times per week and wanting cited answers, the free tier is probably sufficient. The Pro upgrade is for daily heavy research users.</p>
+<p>You get higher Pro search limits using premium models as the underlying model (you can choose per query), plus unlimited standard searches. It also includes Spaces for persistent research environments with uploaded documents, and real-time image generation.</p>
+<p>The honest thing to acknowledge here: Perplexity's free tier gives you a small daily allowance of Pro searches plus unlimited standard searches. If your use case is researching things a few times per week and wanting cited answers, the free tier is probably sufficient. The Pro upgrade is for daily heavy research users.</p>
 
 <p>For a broader look at ChatGPT alternatives at every price point, see our guide: <a href="/blog/chatgpt-alternatives-free-2026/" style="color:#0D9488;font-weight:600;">ChatGPT alternatives (including free ones) in 2026</a>.</p>
 
@@ -259,7 +259,7 @@ const post: BlogPost = {
 <p>If prose quality matters to you, Claude is the tool that gets it right most consistently. That means caring about voice and sentence rhythm rather than sounding like every other AI-written article on the internet. At $20/month for a freelance writer billing $2,000+ per month, that's noise-level cost for a real quality difference.</p>
 
 <h3>Researchers, journalists, and analysts → Perplexity Pro</h3>
-<p>Does your work need fast, verifiable, well-cited information? Nothing in this price tier beats Perplexity. The citation system alone changes how you work. And honestly, try the free tier for two weeks first. If 5 Pro searches per day isn't enough, that's your signal to upgrade.</p>
+<p>Does your work need fast, verifiable, well-cited information? Nothing in this price tier beats Perplexity. The citation system alone changes how you work. And honestly, try the free tier for two weeks first. If the free Pro-search allowance isn't enough, that's your signal to upgrade.</p>
 
 <h3>Social media managers and high-volume content producers → ChatGPT Plus</h3>
 <p>ChatGPT has the most reliable workflow for high-volume short-form content. Think captions, email subject lines, and ad variations. The DALL-E access is also genuinely useful for creating quick graphics without a design subscription.</p>

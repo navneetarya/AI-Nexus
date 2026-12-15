@@ -1896,6 +1896,22 @@
       "source": "tool-template"
     },
     {
+      "id": "q234b",
+      "cluster": "cluster-coding",
+      "category": "coding",
+      "query": "Is Grok Build (formerly Cursor) worth it in 2026?",
+      "target_page_hint": "/tools/cursor",
+      "source": "tool-template"
+    },
+    {
+      "id": "q234c",
+      "cluster": "cluster-coding",
+      "category": "coding",
+      "query": "Devin Desktop (formerly Windsurf) vs Grok Build — which is better?",
+      "target_page_hint": "/compare/cursor-vs-windsurf",
+      "source": "comparison-template"
+    },
+    {
       "id": "q235",
       "cluster": "cluster-coding",
       "category": "coding",

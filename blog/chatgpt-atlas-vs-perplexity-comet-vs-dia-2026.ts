@@ -55,7 +55,7 @@ const post: BlogPost = {
     },
     {
       q: 'Do any of these AI browsers work well for coding or developer workflows?',
-      a: 'None of the three is purpose-built for coding the way a dedicated AI code editor is — Atlas explicitly blocks code execution as a safety guardrail, and neither Comet nor Dia markets a developer-focused feature set. For coding work, a dedicated tool like GitHub Copilot, Cursor, or Windsurf remains the better fit; these AI browsers are built around general research, task automation, and browsing, not software development.',
+      a: 'None of the three is purpose-built for coding the way a dedicated AI code editor is — Atlas explicitly blocks code execution as a safety guardrail, and neither Comet nor Dia markets a developer-focused feature set. For coding work, a dedicated tool like GitHub Copilot, Grok Build (formerly Cursor), or Devin Desktop (formerly Windsurf) remains the better fit; these AI browsers are built around general research, task automation, and browsing, not software development.',
     },
   ],
   proscons: {

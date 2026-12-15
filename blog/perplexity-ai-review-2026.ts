@@ -20,8 +20,8 @@ const post: BlogPost = {
   category: 'Productivity',
   readTime: '9 min read',
   ogImage: 'https://ainexustools.online/og/blog/perplexity-ai-review-2026.webp',
-  excerpt: 'Search interest in "Perplexity vs Google" is up 280% in 30 days. As Google Search leans further into AI Overviews, and Perplexity adds Pro Search with access to GPT-4o and Claude 3.5, millions of users are asking whether traditional search is still the right tool. This review compares Perplexity with Google across eight real-world search scenarios and gives you a straight answer.',
-  quickAnswer: 'Perplexity is worth it for research-heavy work — questions that require pulling together information from multiple sources, like academic research, technical comparisons, or competitive analysis. Google still wins for navigational searches, local results, breaking news, and shopping. The free plan handles most everyday research adequately; Perplexity Pro at $20/month is justified for heavy users who need GPT-4o, Claude 3.5, Deep Research, and Spaces. Most people end up using both tools for different query types.',
+  excerpt: 'Search interest in "Perplexity vs Google" is up 280% in 30 days. As Google Search leans further into AI Overviews, and Perplexity adds Pro Search with access to leading third-party models, millions of users are asking whether traditional search is still the right tool. This review compares Perplexity with Google across eight real-world search scenarios and gives you a straight answer.',
+  quickAnswer: 'Perplexity is worth it for research-heavy work — questions that require pulling together information from multiple sources, like academic research, technical comparisons, or competitive analysis. Google still wins for navigational searches, local results, breaking news, and shopping. The free plan handles most everyday research adequately; Perplexity Pro at $20/month is justified for heavy users who need premium model choice, Deep Research, and Spaces. Most people end up using both tools for different query types.',
   myTake: 'The comparison uses the same eight query types across both tools rather than relying on impressions, and the pattern held every time: Perplexity wins the moment a question needs synthesis across sources, and loses the moment it needs freshness, location, or a specific website — know which kind of question you\'re asking before you pick a tool.',
   faqs: [
     {
@@ -30,7 +30,7 @@ const post: BlogPost = {
     },
     {
       q: 'Is Perplexity AI free to use?',
-      a: 'Yes — Perplexity has a permanent free plan with unlimited standard searches, no credit card required. The free plan uses Perplexity\'s own AI model and handles most everyday research tasks. Perplexity Pro at $20/month adds access to GPT-4o, Claude 3.5, and Gemini Ultra (300 Pro searches per day), Perplexity Deep Research, Spaces for document-based research sessions, and higher file upload limits.',
+      a: 'Yes — Perplexity has a permanent free plan with unlimited standard searches, no credit card required. The free plan uses Perplexity\'s own AI model and handles most everyday research tasks. Perplexity Pro at $20/month adds a choice of premium third-party models and higher Pro Search limits (see perplexity.ai/pro for current limits), Perplexity Deep Research, Spaces for document-based research sessions, and higher file upload limits.',
     },
     {
       q: 'What is Perplexity Deep Research?',
@@ -54,11 +54,11 @@ const post: BlogPost = {
     },
     {
       q: 'Does Perplexity work well for coding and technical questions?',
-      a: 'Yes, particularly with Pro Search using Claude 3.5 or GPT-4o for the underlying reasoning. Perplexity can explain error messages, compare library approaches, and pull in current documentation links alongside its answer, which is useful when a bug involves a recently changed API or a less common framework. It is not a full coding assistant like Claude Code or GitHub Copilot — it answers questions well but does not write and test code inside your project.',
+      a: 'Yes, particularly with Pro Search using a premium model for the underlying reasoning. Perplexity can explain error messages, compare library approaches, and pull in current documentation links alongside its answer, which is useful when a bug involves a recently changed API or a less common framework. It is not a full coding assistant like Claude Code or GitHub Copilot — it answers questions well but does not write and test code inside your project.',
     },
     {
       q: 'Is there a difference between Perplexity\'s free model and the paid models?',
-      a: 'Yes, and it matters for complex questions. The free plan uses Perplexity\'s own model, which handles straightforward research and everyday questions well but can miss nuance on multi-step reasoning tasks. Pro Search lets you pick GPT-4o, Claude 3.5, or Gemini Ultra for the underlying reasoning, which noticeably improves quality on technical comparisons, ambiguous questions, and anything requiring careful logical steps rather than simple information retrieval.',
+      a: 'Yes, and it matters for complex questions. The free plan uses Perplexity\'s own model, which handles straightforward research and everyday questions well but can miss nuance on multi-step reasoning tasks. Pro Search lets you pick from several premium models for the underlying reasoning, which noticeably improves quality on technical comparisons, ambiguous questions, and anything requiring careful logical steps rather than simple information retrieval.',
     },
     {
       q: 'How does Perplexity handle privacy compared to Google?',
@@ -87,7 +87,7 @@ const post: BlogPost = {
 <p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>Prices in USD are vendor list prices as of September 2026 (annual billing where noted).</em></p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Perplexity is worth it for research-heavy work: questions that require pulling together information from multiple sources, like academic research, technical comparisons, or competitive analysis. Google still wins for navigational searches, local results, breaking news, and shopping. The free plan handles most everyday research adequately. <strong>Perplexity Pro at $20/month</strong> is justified for heavy users who need GPT-4o, Claude 3.5, Deep Research, and Spaces. Most people end up using both tools for different query types.</p>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Perplexity is worth it for research-heavy work: questions that require pulling together information from multiple sources, like academic research, technical comparisons, or competitive analysis. Google still wins for navigational searches, local results, breaking news, and shopping. The free plan handles most everyday research adequately. <strong>Perplexity Pro at $20/month</strong> is justified for heavy users who need premium model choice, Deep Research, and Spaces. Most people end up using both tools for different query types.</p>
 </div>
 <blockquote style="border-left:3px solid #0D9488;padding:4px 0 4px 16px;margin:0 0 24px;font-style:italic;color:var(--text-secondary,#555);">
   The comparison uses the same eight query types across both tools rather than relying on impressions. The pattern held every time. Perplexity wins the moment a question needs synthesis across sources. It loses the moment a question needs freshness, location, or a specific website. Know which kind of question you're asking before you pick a tool.
@@ -125,7 +125,7 @@ const post: BlogPost = {
 <h2>What Is Perplexity, and How Does It Work?</h2>
 <p>Perplexity is an AI-powered search engine. You type a question, and instead of returning a ranked list of links, it searches the web in real time, reads the relevant pages, and synthesises the information. It returns a direct answer with inline citations showing exactly which sources it used.</p>
 <p>The key difference from Google is the last step: Perplexity does the reading for you. A Google search for "best noise-cancelling headphones under $200 in 2026" returns 10 links you have to open and read.</p>
-<p>This sounds like Google's AI Overviews, and the surface-level experience is similar. The difference is depth. Perplexity's citations are more granular, and its follow-up question feature lets you drill deeper without starting a new search. Pro Search with GPT-4o or Claude 3.5 handles complex reasoning tasks that Google's AI Overviews cannot.</p>
+<p>This sounds like Google's AI Overviews, and the surface-level experience is similar. The difference is depth. Perplexity's citations are more granular, and its follow-up question feature lets you drill deeper without starting a new search. Pro Search with a premium model handles complex reasoning tasks that Google's AI Overviews cannot.</p>
 
 <div style="background:rgba(217,119,6,.08);border-left:4px solid #d97706;padding:14px 18px;border-radius:8px;margin:20px 0;">
   <strong style="color:#d97706;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">💡 Pro Tip</strong>
@@ -177,7 +177,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;">Code help + technical debugging</td>
       <td style="padding:10px 14px;font-weight:600;"><a href="${AFFILIATE_LINKS['perplexity']}" target="_blank" rel="sponsored nofollow noopener noreferrer">Perplexity</a> (Pro)</td>
-      <td style="padding:10px 14px;">Pro Search with Claude/GPT-4o reasons through errors</td>
+      <td style="padding:10px 14px;">Pro Search with a premium model reasons through errors</td>
     </tr>
     <tr>
       <td style="padding:10px 14px;">Shopping (products + prices)</td>
@@ -239,7 +239,7 @@ const post: BlogPost = {
     <tr style="background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Pro</td>
       <td style="padding:10px 14px;">$20/month ($200/year)</td>
-      <td style="padding:10px 14px;">GPT-4o, Claude 3.5, Gemini Ultra (300 Pro searches/day), Deep Research, Spaces, higher file uploads</td>
+      <td style="padding:10px 14px;">Premium model choice, higher Pro Search limits, Deep Research, Spaces, higher file uploads</td>
     </tr>
   </tbody>
 </table>

@@ -125,7 +125,7 @@ const post: BlogPost = {
 </div>
 
 <h2>1. Claude – Your Startup's Thinking Partner</h2>
-<p>Claude 3.5 Sonnet ($20/month) is the AI startup founders reach for on high-stakes writing and thinking tasks. That means investor email drafts, product spec documents, competitor research summaries, customer discovery interview analysis, and strategic decision frameworks.</p>
+<p>Claude ($20/month for Pro) is the AI startup founders reach for on high-stakes writing and thinking tasks. That means investor email drafts, product spec documents, competitor research summaries, customer discovery interview analysis, and strategic decision frameworks.</p>
 <p>What makes Claude especially valuable for startups is output quality on nuanced tasks. Simpler AI tools produce generic responses. Claude handles context-rich requests with real specificity.</p>
 <p>Describe your startup and audience in detail, say a B2B SaaS company targeting mid-market HR teams. Ask for an email to a prospect VP of HR who mentioned budget constraints on LinkedIn. You get relevance that actually gets replies.</p>
 <p>The 200K token context window means Claude can read and analyse an entire business plan, competitor document, or long legal agreement in one session. For founders who regularly need a thorough read of complex documents, that's genuinely useful, not just a spec on a page.</p>

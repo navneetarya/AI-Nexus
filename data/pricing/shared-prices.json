@@ -1,0 +1,66 @@
+{
+  "_readme": "Single reference list for coding-tool and LLM-subscription prices and product names that appear in editorial copy (blog, compare, tool pages). Update this file first, then fix any page that disagrees. These figures are NOT vendor-verified snapshots like data/pricing/latest.json: they come from the vendor announcement or third-party listings noted in 'source'. Re-check on the 1st of every month (see data/pricing/MONTHLY-CHECK.md) and run `npm run check:prices`.",
+  "lastCheckedISO": "2026-12-15",
+  "renames": [
+    {
+      "currentName": "Grok Build",
+      "formerName": "Cursor",
+      "effectiveISO": "2026-11-30",
+      "slug": "cursor",
+      "source": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
+    },
+    {
+      "currentName": "Devin Desktop",
+      "formerName": "Windsurf",
+      "effectiveISO": "2026-06",
+      "slug": "windsurf",
+      "source": "https://devin.ai/desktop"
+    }
+  ],
+  "tools": {
+    "cursor": {
+      "name": "Grok Build (formerly Cursor)",
+      "currency": "USD",
+      "plans": { "Hobby": 0, "Pro": 20, "Pro+": 60, "Ultra": 200, "Teams (per user)": 40 },
+      "source": "third-party listings (G2) plus vendor announcement; confirm on cursor.com/pricing"
+    },
+    "windsurf": {
+      "name": "Devin Desktop (formerly Windsurf)",
+      "currency": "USD",
+      "plans": { "Free": 0, "Pro": 20, "Max": 200, "Teams (per user)": 80 },
+      "source": "devin.ai/desktop; confirm on the vendor pricing page"
+    },
+    "github-copilot": {
+      "name": "GitHub Copilot",
+      "currency": "USD",
+      "plans": { "Free": 0, "Pro": 10, "Pro+": 39, "Business (per user)": 19 },
+      "source": "github.com/features/copilot/plans"
+    },
+    "claude": {
+      "name": "Claude",
+      "currency": "USD",
+      "plans": { "Free": 0, "Pro": 20 },
+      "source": "claude.com/pricing"
+    },
+    "chatgpt": {
+      "name": "ChatGPT",
+      "currency": "USD",
+      "plans": { "Free": 0, "Plus": 20 },
+      "source": "chatgpt.com/pricing"
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "currency": "USD",
+      "plans": { "Free": 0, "Pro": 20 },
+      "note": "Do not quote per-day Pro search counts; the site previously disagreed with itself. Link to perplexity.ai/pro instead.",
+      "source": "perplexity.ai/pro"
+    }
+  },
+  "retiredModelNames": ["GPT-3.5", "Claude 3.5", "Gemini 1.5"],
+  "stalePatterns": [
+    "Cursor \\(\\$30",
+    "Cursor[^.<]{0,30}\\$30/mo",
+    "Windsurf[^.<]{0,30}\\$15/month",
+    "Claude Pro[^.<]{0,30}\\$30"
+  ]
+}

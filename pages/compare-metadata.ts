@@ -227,9 +227,9 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
   },
   {
     "slug": "cursor-vs-windsurf",
-    "title": "Cursor vs Windsurf (2026): Which AI Code Editor Actually Wins?",
-    "seoTitle": "Cursor vs Windsurf (2026): I Built 5 Apps with Each — Here's the Winner",
-    "metaDescription": "Cursor vs Windsurf compared for developers in 2026. Real breakdown of AI code completion, codebase understanding, pricing, and which editor wins for your workflow.",
+    "title": "Cursor (now Grok Build) vs Windsurf (now Devin Desktop): Which AI Code Editor Wins in 2026?",
+    "seoTitle": "Cursor vs Windsurf (2026): Now Grok Build vs Devin Desktop — Which Wins?",
+    "metaDescription": "Cursor is now Grok Build and Windsurf is now Devin Desktop. Compare the two AI code editors on codebase understanding, free plans and current pricing ($20 Pro on both).",
     "keyword": "cursor vs windsurf",
     "publishDate": "May 2026",
     "winnerName": "Replit"

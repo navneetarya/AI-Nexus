@@ -106,7 +106,7 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   [Category.CODING]: {
     title: 'Best AI Coding Tools 2026',
     seoTitle: 'Best AI Coding Tools & Assistants 2026 | AI Nexus',
-    metaDescription: 'The best AI coding tools in 2026 for developers. Compare GitHub Copilot, Replit, Cursor, Tabnine and more — tested with real coding projects and honest reviews.',
+    metaDescription: 'The best AI coding tools in 2026 for developers. Compare GitHub Copilot, Replit, Grok Build (formerly Cursor), Tabnine and more — tested with real coding projects and honest reviews.',
     h1: 'Best AI Coding Tools 2026',
     slug: 'best-ai-coding-tools',
     emoji: '💻',

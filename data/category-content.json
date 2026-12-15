@@ -722,12 +722,12 @@
       "takeaways": [
         "GitHub Copilot integrates directly into VS Code, JetBrains IDEs, and Neovim, reading open files for context.",
         "Replit combines an AI assistant with instant hosting in the browser — the lowest-friction start for beginners.",
-        "Cursor uses a chat-first workflow, letting you describe a change across multiple files at once."
+        "Grok Build (formerly Cursor) uses a chat-first workflow, letting you describe a change across multiple files at once."
       ],
       "intro": [
         {
           "type": "paragraph",
-          "text": "GitHub Copilot is the best AI coding tool for most developers in 2026 because it integrates directly into the IDE you already use; Replit is the stronger pick if you want a full AI-first environment with hosting built in, and Cursor suits developers who prefer a chat-first workflow over inline autocomplete."
+          "text": "GitHub Copilot is the best AI coding tool for most developers in 2026 because it integrates directly into the IDE you already use; Replit is the stronger pick if you want a full AI-first environment with hosting built in, and Grok Build (formerly Cursor) suits developers who prefer a chat-first workflow over inline autocomplete."
         },
         {
           "type": "paragraph",
@@ -751,11 +751,11 @@
         },
         {
           "type": "h2",
-          "text": "Replit, GitHub Copilot, and Cursor: how they compare"
+          "text": "Replit, GitHub Copilot, and Grok Build: how they compare"
         },
         {
           "type": "paragraph",
-          "text": "Replit has moved from a simple online IDE to a full AI-first development platform, documented in [Replit's official documentation](https://docs.replit.com/) — its AI assistant can generate, explain, and debug code directly in the browser, with hosting built in so a prototype is live the moment it works. GitHub Copilot remains the industry standard for IDE-integrated code completion, per [GitHub's Copilot documentation](https://docs.github.com/en/copilot), and suggestions are right often enough that most developers keep it running continuously. Cursor takes a different approach with chat-first coding workflows, letting you describe a change across multiple files at once instead of accepting suggestions line by line."
+          "text": "Replit has moved from a simple online IDE to a full AI-first development platform, documented in [Replit's official documentation](https://docs.replit.com/) — its AI assistant can generate, explain, and debug code directly in the browser, with hosting built in so a prototype is live the moment it works. GitHub Copilot remains the industry standard for IDE-integrated code completion, per [GitHub's Copilot documentation](https://docs.github.com/en/copilot), and suggestions are right often enough that most developers keep it running continuously. Grok Build (formerly Cursor) takes a different approach with chat-first coding workflows, letting you describe a change across multiple files at once instead of accepting suggestions line by line."
         },
         {
           "type": "h2",
@@ -763,7 +763,7 @@
         },
         {
           "type": "paragraph",
-          "text": "For solo developers already working in VS Code, GitHub Copilot is the lowest-friction choice — it adds AI to your existing setup rather than replacing it. For beginners learning to code, Replit's combination of AI assistance and instant hosting removes the setup step that often stalls new developers before they write their first working project. For developers who want to describe a multi-file refactor in plain English and review the diff, Cursor and Windsurf fit that workflow better than inline autocomplete tools."
+          "text": "For solo developers already working in VS Code, GitHub Copilot is the lowest-friction choice — it adds AI to your existing setup rather than replacing it. For beginners learning to code, Replit's combination of AI assistance and instant hosting removes the setup step that often stalls new developers before they write their first working project. For developers who want to describe a multi-file refactor in plain English and review the diff, Grok Build and Devin Desktop (formerly Windsurf) fit that workflow better than inline autocomplete tools."
         },
         {
           "type": "paragraph",
@@ -784,12 +784,12 @@
           "text": "Replit is a browser-based IDE with nothing to install — open a tab and start coding in 50+ languages. Every project gets a public URL instantly, with no hosting or DNS setup required. Its Ghostwriter AI assistant reads the whole project for context, not just the open file. The free plan includes full coding access with RAM limits; the $7/month Core plan adds always-on deployment."
         },
         {
-          "name": "Cursor",
-          "text": "Cursor is a fork of VS Code rebuilt around AI: Tab completions predict multi-line changes, and its @Codebase feature reads every file in a project to answer architecture questions or trace bugs across files. The Hobby free plan gives 2,000 completions per month. Pro at $20/month unlocks unlimited completions and full Composer for multi-file refactors — about double GitHub Copilot's price."
+          "name": "Grok Build",
+          "text": "Grok Build (formerly Cursor, renamed 30 November 2026) is a fork of VS Code rebuilt around AI: Tab completions predict multi-line changes, and its @Codebase feature reads every file in a project to answer architecture questions or trace bugs across files. The Hobby free plan gives 2,000 completions per month. Pro at $20/month unlocks unlimited completions and full Composer for multi-file refactors — about double GitHub Copilot's price. Pro+ is $60, Ultra $200, and Teams $40/user."
         },
         {
-          "name": "Windsurf",
-          "text": "Windsurf, built by Codeium, gives unlimited AI completions on its free plan — no monthly cap, unlike Cursor's Hobby limits. Its Cascade agent plans multi-step coding tasks and shows a diff across affected files before applying anything, which suits cautious teams needing an audit trail. The $15/month Pro plan is $5 cheaper than Cursor's Pro tier for comparable capability, though its full-codebase query is weaker than Cursor's Composer."
+          "name": "Devin Desktop",
+          "text": "Devin Desktop (formerly Windsurf, renamed in June 2026 under Cognition) gives generous AI completions on its free plan — more than Grok Build's Hobby limits. Its Cascade agent plans multi-step coding tasks and shows a diff across affected files before applying anything, which suits cautious teams needing an audit trail. The $20/month Pro plan matches Grok Build's Pro tier for comparable capability, though its full-codebase query is weaker than Grok Build's Composer. Max is $200 and Teams $80/user."
         }
       ],
       "pricing": [
@@ -804,18 +804,18 @@
           "bestFor": "Learning to code with instant hosting"
         },
         {
-          "name": "Cursor",
+          "name": "Grok Build",
           "price": "Free + $20/mo",
           "bestFor": "Chat-first, multi-file refactors"
         },
         {
-          "name": "Windsurf",
-          "price": "Free + $15/mo",
-          "bestFor": "A cheaper Cursor alternative"
+          "name": "Devin Desktop",
+          "price": "Free + $20/mo",
+          "bestFor": "A free-tier Grok Build alternative"
         }
       ],
       "mistakes": [
-        "Do not pay for Cursor if you only need inline autocomplete. GitHub Copilot costs half as much for that job.",
+        "Do not pay for Grok Build (formerly Cursor) if you only need inline autocomplete. GitHub Copilot costs half as much for that job.",
         "Do not use Replit for production workloads. It is built for learning and prototypes, not heavy traffic.",
         "Do not trust AI-generated code blindly. Review every output for security and edge cases before shipping."
       ],
@@ -829,8 +829,8 @@
           "a": "Yes, for most developers who code daily. GitHub Copilot integrates directly into VS Code and JetBrains IDEs and reads your open files for context, which usually saves more time than its subscription costs within the first few weeks of regular use."
         },
         {
-          "q": "What is the difference between Cursor and GitHub Copilot?",
-          "a": "GitHub Copilot suggests code inline as you type inside your existing editor. Cursor is a full AI-first code editor built around chat: you describe a change across multiple files and review a diff, rather than accepting line-by-line suggestions."
+          "q": "What is the difference between Grok Build (formerly Cursor) and GitHub Copilot?",
+          "a": "GitHub Copilot suggests code inline as you type inside your existing editor. Grok Build is a full AI-first code editor built around chat: you describe a change across multiple files and review a diff, rather than accepting line-by-line suggestions."
         },
         {
           "q": "Can AI coding tools write an entire application?",

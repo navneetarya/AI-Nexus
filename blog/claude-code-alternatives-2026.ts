@@ -109,7 +109,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 12px;font-weight:600;">Claude Code</td>
       <td style="padding:10px 12px;">Proprietary</td>
-      <td style="padding:10px 12px;">$30/mo (no free tier)</td>
+      <td style="padding:10px 12px;">$20/mo via Claude Pro (no free tier)</td>
       <td style="padding:10px 12px;">Anthropic only</td>
       <td style="padding:10px 12px;">Deepest codebase reasoning</td>
     </tr>
@@ -144,7 +144,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 12px;font-weight:600;">Cursor CLI</td>
       <td style="padding:10px 12px;">Proprietary</td>
-      <td style="padding:10px 12px;">Free Hobby, $30/mo Pro</td>
+      <td style="padding:10px 12px;">Free Hobby, $20/mo Pro</td>
       <td style="padding:10px 12px;">Claude, GPT, Cursor models</td>
       <td style="padding:10px 12px;">Existing Cursor users</td>
     </tr>
@@ -202,7 +202,7 @@ const post: BlogPost = {
 
 <h3>5. Cursor CLI: Best If You Already Pay for Cursor</h3>
 <p>Cursor launched a genuine terminal agent, Cursor CLI, in January 2026, extending its AI-native code editor into the command line. A Cloud Handoff feature lets a terminal session and an IDE session share the same agent state.</p>
-<p>If you are already on Cursor Pro ($30/month) for the editor, Cursor CLI is effectively a free extension of a subscription you are already paying for. It gives you access to Claude, GPT, and Cursor's own models from one billing relationship.</p>
+<p>If you are already on Cursor Pro ($20/month; Cursor is now Grok Build) for the editor, Cursor CLI is effectively a free extension of a subscription you are already paying for. It gives you access to Claude, GPT, and Cursor's own models from one billing relationship.</p>
 <p>It is a weaker pick if you are not already inside the Cursor ecosystem. There is little reason to adopt Cursor CLI for terminal work over a dedicated tool like Codex CLI or Aider, unless the IDE integration matters to you.</p>
 
 <h3>6. Warp: Best for Running Several Agents in One Terminal</h3>
@@ -253,7 +253,7 @@ const post: BlogPost = {
   <li><strong>Stick with Claude Code if</strong> your work is dominated by reasoning over large, complex, multi-file codebases where Opus-tier reasoning quality matters more than price. That remains Claude Code's clearest edge over every alternative on this list.</li>
   <li><strong>Skip Amazon Q Developer CLI</strong> regardless of your budget. Build on <a href="/blog/best-ai-coding-agents-2026/">a currently supported agent</a> instead of one AWS has already announced an end-of-support date for.</li>
 </ol>
-<p>For developers weighing terminal agents against full IDE tools like <a href="/tools/cursor/">Cursor</a> or <a href="/tools/windsurf/">Windsurf</a>, see AI Nexus's <a href="/best-ai-coding-tools/">best AI coding tools</a> roundup. It also covers browser options like <a href="/tools/replit/">Replit</a>. The <a href="/blog/claude-code-vs-github-copilot-vs-replit-2026/">Claude Code vs GitHub Copilot vs Replit</a> comparison also covers non-terminal alternatives.</p>
+<p>For developers weighing terminal agents against full IDE tools like <a href="/tools/cursor/">Cursor (now Grok Build)</a> or <a href="/tools/windsurf/">Windsurf (now Devin Desktop)</a>, see AI Nexus's <a href="/best-ai-coding-tools/">best AI coding tools</a> roundup. It also covers browser options like <a href="/tools/replit/">Replit</a>. The <a href="/blog/claude-code-vs-github-copilot-vs-replit-2026/">Claude Code vs GitHub Copilot vs Replit</a> comparison also covers non-terminal alternatives.</p>
 <p><a href="${AFFILIATE_LINKS['replit']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Replit Free →</a></p>
 <p>Not a developer? If you would rather describe an app in plain English and get a working prototype than run a terminal agent, a <a href="/blog/best-vibe-coding-tools-2026/">vibe-coding tool</a> like <a href="/tools/lovable/">Lovable</a> is the better fit. It has a free tier, so you can test one real task before paying.</p>
 <div style="margin:14px 0 24px;">

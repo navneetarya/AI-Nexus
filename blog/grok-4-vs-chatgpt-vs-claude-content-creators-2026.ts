@@ -40,11 +40,11 @@ const post: BlogPost = {
     },
     {
       q: 'What is the pricing difference between Grok 4, ChatGPT, and Claude in 2026?',
-      a: 'All three have free tiers with meaningful limitations. ChatGPT free gives access to GPT-4o with daily usage limits; ChatGPT Plus costs $20/month for GPT-5.5 access. Claude free gives access to Claude Sonnet with message limits; Claude Pro costs $20/month for priority access and extended context. Grok 4 is available free with X (formerly Twitter) — though the most capable Grok 4 Heavy model requires X Premium+ at $40/month (restructured into "The X Subscription" bundle) or the standalone SuperGrok subscription at $30/month. For most content creators, ChatGPT Plus at $20/month delivers the best balance of capability and ecosystem at that price point.',
+      a: 'All three have free tiers with meaningful limitations. ChatGPT free gives usage-limited access to a lighter model; ChatGPT Plus costs $20/month for GPT-5.5 access. Claude free gives access to Claude Sonnet with message limits; Claude Pro costs $20/month for priority access and extended context. Grok 4 is available free with X (formerly Twitter) — though the most capable Grok 4 Heavy model requires X Premium+ at $40/month (restructured into "The X Subscription" bundle) or the standalone SuperGrok subscription at $30/month. For most content creators, ChatGPT Plus at $20/month delivers the best balance of capability and ecosystem at that price point.',
     },
     {
       q: 'Can I use Grok 4, ChatGPT, and Claude for free as a content creator?',
-      a: 'Yes — all three have free tiers. ChatGPT free (GPT-4o, usage-limited), Claude free (Claude Sonnet, daily message limit), and Grok 4 free (available within the X platform, with rate limits). For light content creation — a few blog drafts or social posts per week — the free tiers are sufficient to test each tool before committing. The paid plans are worth considering if you are producing content daily or need longer context windows for research-heavy articles.',
+      a: 'Yes — all three have free tiers. ChatGPT free (lighter model, usage-limited), Claude free (Claude Sonnet, daily message limit), and Grok 4 free (available within the X platform, with rate limits). For light content creation — a few blog drafts or social posts per week — the free tiers are sufficient to test each tool before committing. The paid plans are worth considering if you are producing content daily or need longer context windows for research-heavy articles.',
     },
     {
       q: 'Which AI writes the most human-sounding content?',
@@ -110,7 +110,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Free plan</td>
       <td style="padding:10px 14px;">✅ Via X platform (rate-limited)</td>
-      <td style="padding:10px 14px;">✅ GPT-4o (usage-limited)</td>
+      <td style="padding:10px 14px;">✅ Lighter model (usage-limited)</td>
       <td style="padding:10px 14px;">✅ Claude Sonnet (message limit)</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
@@ -237,7 +237,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Free</td>
       <td style="padding:10px 14px;">Grok 4 (standard) via X — rate-limited</td>
-      <td style="padding:10px 14px;">GPT-4o — usage-capped daily</td>
+      <td style="padding:10px 14px;">Lighter model — usage-capped daily</td>
       <td style="padding:10px 14px;">Claude Sonnet — daily message limit</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">

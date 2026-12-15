@@ -71,7 +71,7 @@
           "items": [
             "Best free AI tools: [Grammarly](/tools/grammarly/) (writing), [Leonardo.ai](/tools/leonardo-ai/) (images, 150 credits/day), [Rytr](/tools/rytr/) (10K chars/month)",
             "Best value paid tier: $8–$20/month covers Rytr Saver, Canva Pro, ChatGPT Plus, and Claude Pro",
-            "Top coding AI: [Cursor](/tools/cursor/) leads on multi-file refactoring; [GitHub Copilot](/tools/github-copilot/) for inline autocomplete at $10/month",
+            "Top coding AI: [Grok Build (formerly Cursor)](/tools/cursor/) leads on multi-file refactoring; [GitHub Copilot](/tools/github-copilot/) for inline autocomplete at $10/month",
             "All {{toolCount}} tools verified against official docs, G2 & Trustpilot review data, and current live pricing",
             "Research methodology aligns with [Schema.org Review](https://schema.org/Review) standards and [Google's helpful content guidelines](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)"
           ]
@@ -89,7 +89,7 @@
           "type": "paragraph",
           "variant": "lead",
           "speakable": "tools-answer",
-          "text": "**The best AI tools in 2026 are Grammarly (writing), Cursor (coding), Leonardo.ai (images), Opus Clip (video), and ChatGPT (general use).**"
+          "text": "**The best AI tools in 2026 are Grammarly (writing), Grok Build (formerly Cursor, coding), Leonardo.ai (images), Opus Clip (video), and ChatGPT (general use).**"
         },
         {
           "type": "paragraph",
@@ -160,7 +160,7 @@
               "$12/mo"
             ],
             [
-              "[Cursor](/tools/cursor/)",
+              "[Grok Build](/tools/cursor/)",
               "AI Coding",
               "Yes — 2,000 completions/mo",
               "$20/mo"
@@ -231,7 +231,7 @@
             },
             {
               "term": "Best AI Coding Tool",
-              "text": "[Cursor](/tools/cursor/) — multi-file AI refactoring, @Codebase context, VS Code-compatible.",
+              "text": "[Grok Build](/tools/cursor/) — multi-file AI refactoring, @Codebase context, VS Code-compatible.",
               "more": {
                 "label": "See all AI coding tool reviews →",
                 "href": "/best-ai-coding-tools/"
@@ -436,7 +436,7 @@
         {
           "type": "paragraph",
           "variant": "smallWide",
-          "text": "You should try Grammarly or Rytr first if you write regularly, Cursor if you code daily, and Leonardo.ai if you need images — all three have no-credit-card free plans. Upgrade to a paid tier only after you can point to a specific limit it removes for you, not because a subscription \"feels\" more serious. Avoid stacking multiple overlapping paid tools in the same category; one well-chosen paid subscription almost always beats two half-used ones."
+          "text": "You should try Grammarly or Rytr first if you write regularly, Grok Build if you code daily, and Leonardo.ai if you need images — all three have no-credit-card free plans. Upgrade to a paid tier only after you can point to a specific limit it removes for you, not because a subscription \"feels\" more serious. Avoid stacking multiple overlapping paid tools in the same category; one well-chosen paid subscription almost always beats two half-used ones."
         },
         {
           "type": "quote",

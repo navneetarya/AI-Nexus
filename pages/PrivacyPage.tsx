@@ -11,7 +11,7 @@ const C = {
 
 export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: string) => void; isDark: boolean; toggleTheme: () => void }) {
 
-  const lastUpdated = 'May 2026';
+  const lastUpdated = 'December 2026';
 
   return (
     <div style={{ minHeight: '100vh', background: C.bg, fontFamily: "'Inter', system-ui, sans-serif", color: C.txt }}>
@@ -32,19 +32,19 @@ export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: 
         {[
           {
             title: '1. What information we collect',
-            body: `AI Nexus does not require account registration and does not collect personally identifiable information directly. The following data is collected automatically when you visit the site:\n\n• Usage data via Google Analytics 4 (GA4): pages visited, time on page, device type, browser, approximate geographic location (country/city level), and referring URL. This data is anonymised and aggregated.\n\n• We do not collect your name, email address, or payment information unless you voluntarily contact us at ${SITE_CONFIG.email}.`,
+            body: `AI Nexus does not require account registration. We collect the following:\n\n• Newsletter signup (optional): if you subscribe, the form collects your email address and, if you enter it, your name. These are sent to a small Cloudflare Worker that AI Nexus operates and stored in a private Notion database, used only to send the newsletter. Unsubscribe or ask for deletion any time by emailing ${SITE_CONFIG.email}.\n\n• Usage data via Google Analytics 4 (GA4), only if you accept the cookie banner: pages visited, time on page, device type, browser, approximate location (country/city level) and referring URL.\n\n• We do not collect payment information. If you email us, we keep your message and address to reply.`,
           },
           {
             title: '2. How we use your information',
-            body: 'Usage data collected via Google Analytics is used solely to understand which content is useful to readers and to improve the site. We do not sell your data to third parties. We do not use your data for advertising targeting.',
+            body: 'Newsletter details are used only to send you the newsletter. Usage data collected via Google Analytics is used to understand which content is useful and to improve the site. We do not sell your data. If advertising is shown on the site (see section 4), it is served by Google AdSense under Google\'s own policies.',
           },
           {
-            title: '3. Google Analytics (GA4)',
-            body: 'This site uses Google Analytics 4 (GA4) to collect anonymised usage data. GA4 is configured with IP anonymisation enabled. Data is processed by Google in accordance with their Privacy Policy (policies.google.com/privacy). You can opt out of Google Analytics tracking by installing the Google Analytics Opt-out Browser Add-on (tools.google.com/dlpage/gaoptout).',
+            title: '3. Google Analytics (GA4) and consent',
+            body: 'Google Analytics 4 loads only after you click Accept on the banner. If you decline, it is never loaded and no analytics cookies are set. You can change your choice at any time with the "Change cookie choice" button at the bottom of this page. Data is processed by Google in accordance with its Privacy Policy (policies.google.com/privacy). You can also use the Google Analytics Opt-out Browser Add-on (tools.google.com/dlpage/gaoptout).',
           },
           {
-            title: '4. Cookies',
-            body: 'Google Analytics sets cookies to distinguish unique visitors and sessions. These are first-party analytics cookies and do not track you across other websites. No advertising or third-party tracking cookies are used on this site.',
+            title: '4. Cookies and advertising',
+            body: 'If you accept, Google Analytics sets first-party cookies (such as _ga) to distinguish visitors and sessions. AI Nexus may display ads through Google AdSense (our ads.txt file authorises Google as a seller). If ads are shown, Google and its partners may use cookies or similar identifiers to serve and measure ads, and personalised ads can be turned off at adssettings.google.com. We will ask for your consent before loading advertising scripts where the law requires it.',
           },
           {
             title: '5. Affiliate links',
@@ -56,11 +56,11 @@ export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: 
           },
           {
             title: '7. Data retention',
-            body: 'Google Analytics data is retained for 14 months by default, after which it is automatically deleted. We do not store any other personal data.',
+            body: 'Google Analytics data is retained for 14 months by default, after which it is automatically deleted. Newsletter details are kept until you unsubscribe or ask us to delete them.',
           },
           {
             title: '8. Your rights',
-            body: 'If you are in the European Union (GDPR) or California (CCPA), you have the right to request access to, correction of, or deletion of any personal data we hold about you. Since we collect only anonymised analytics data and do not maintain user accounts, most data requests can be satisfied by clearing your browser cookies. For any specific requests, contact us at ' + SITE_CONFIG.email + '.',
+            body: 'If you are in the European Union or United Kingdom (GDPR) or California (CCPA), you have the right to request access to, correction of, or deletion of any personal data we hold about you, including your newsletter signup. Contact us at ' + SITE_CONFIG.email + '.',
           },
           {
             title: '9. Children\'s privacy',
@@ -88,6 +88,10 @@ export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: 
           <button onClick={() => navigate('/disclosure')}
             style={{ fontSize: 13, fontWeight: 500, color: C.a1, padding: '8px 18px', border: `1.5px solid ${C.a1brd}`, borderRadius: 100, background: C.a1card, cursor: 'pointer', fontFamily: "'Inter', system-ui, sans-serif" }}>
             Affiliate Disclosure →
+          </button>
+          <button onClick={() => (window as unknown as { ainexusResetConsent?: () => void }).ainexusResetConsent?.()}
+            style={{ fontSize: 13, fontWeight: 500, color: C.mut2, padding: '8px 18px', border: `1.5px solid ${C.barBrd}`, borderRadius: 100, background: C.surf, cursor: 'pointer', fontFamily: "'Inter', system-ui, sans-serif" }}>
+            Change cookie choice
           </button>
           <button onClick={() => navigate('/')}
             style={{ fontSize: 13, fontWeight: 500, color: C.mut2, padding: '8px 18px', border: `1.5px solid ${C.barBrd}`, borderRadius: 100, background: C.surf, cursor: 'pointer', fontFamily: "'Inter', system-ui, sans-serif" }}>

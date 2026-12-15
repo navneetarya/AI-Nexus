@@ -203,7 +203,7 @@ export function AboutPage({ navigate, isDark, toggleTheme }: { navigate: (to: st
               ['Podcast & audio', 'Podcastle, Murf AI, ElevenLabs, Riverside.fm, Adobe Podcast + more', C.a2],
               ['Productivity apps', 'Taskade, Notion AI, Perplexity, Otter.ai, Motion, Reclaim + more', C.a1],
               ['Marketing tools', 'Ocoya, Buffer, Hootsuite, Beehiiv, Mailchimp + more', C.a2],
-              ['Coding platforms', 'Replit, GitHub Copilot, Cursor, v0 + more', C.a1],
+              ['Coding platforms', 'Replit, GitHub Copilot, Grok Build (formerly Cursor), v0 + more', C.a1],
               ['Design tools', 'Gamma, Beautiful.ai, Canva AI, Figma AI + more', C.a2],
             ].map(([cat, tools, color], i) => (
               <div key={i} style={{ padding: '14px 16px', borderRadius: 12, background: `${color}08`, border: `1px solid ${color}20` }}>

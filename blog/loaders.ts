@@ -7,6 +7,7 @@ import type { BlogPost } from './types';
 type BlogPostModule = { default: BlogPost };
 
 const BLOG_POST_LOADERS: Record<string, () => Promise<BlogPostModule>> = {
+  'cursor-grok-build-windsurf-devin-desktop-renames-2026': () => import('./cursor-grok-build-windsurf-devin-desktop-renames-2026'),
   'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026': () => import('./gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026'),
   'build-booking-website-with-ai-2026': () => import('./build-booking-website-with-ai-2026'),
   'ai-video-free-tier-credits-compared-2026': () => import('./ai-video-free-tier-credits-compared-2026'),

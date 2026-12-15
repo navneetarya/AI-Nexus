@@ -177,7 +177,7 @@ const post: BlogPost = {
 <p><strong>Category: Research · Free: unlimited searches · Pro: ~₹1,660/month.</strong></p>
 <img src="/images/blog/best-ai-tools-in-india-2026/perplexity-spec-card.svg" alt="Perplexity pricing summary card" width="640" height="190" loading="lazy" style="width:100%;height:auto;max-width:640px;margin:6px 0 14px;border-radius:12px;" />
 <p>Perplexity is an AI search engine that answers questions by reading current web sources and citing them. For Indian students, researchers, and freelancers who need accurate, up-to-date information, it is a lot more useful than a standard search engine for research tasks. See our <a href="/tools/perplexity/" style="color:#0D9488;font-weight:600;">full Perplexity review</a> for more.</p>
-<p>The free plan gives unlimited basic searches, so you can use it every day for research without paying anything. Perplexity Pro unlocks advanced models (GPT-4o, Claude) and higher-quality answers, but the free tier is truly powerful for everyday research and fact-checking.</p>
+<p>The free plan gives unlimited basic searches, so you can use it every day for research without paying anything. Perplexity Pro unlocks premium models and higher-quality answers, but the free tier is truly powerful for everyday research and fact-checking.</p>
 <p>One handy use for Indian users: Perplexity handles Indian-specific topics well. Think GST rules, SEBI regulations, and UPSC preparation content. That's because it searches current web sources rather than relying purely on training data.</p>
 <p><strong>No VPN needed:</strong> Fully easy to use from India. The free plan requires only an email signup.</p>
 

@@ -451,7 +451,7 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
           {/* Explore */}
           <div>
             <div style={{ fontFamily:"'Inter',sans-serif", fontWeight:700, fontSize:11,
-              color:'rgba(255,255,255,.35)', marginBottom:12, letterSpacing:'0.1em' }}>EXPLORE</div>
+              color:'rgba(255,255,255,.6)', marginBottom:12, letterSpacing:'0.1em' }}>EXPLORE</div>
             {[
               { label: 'Explore Tools', fn: () => { setView('home'); setFilters({ search:'', category:'All' as any }); setTimeout(() => scrollToId('tools-section'), 80); } },
               { label: 'Compare Tools', fn: goCompare },
@@ -488,7 +488,7 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
           {/* Company */}
           <div>
             <div style={{ fontFamily:"'Inter',sans-serif", fontWeight:700, fontSize:11,
-              color:'rgba(255,255,255,.35)', marginBottom:12, letterSpacing:'0.1em' }}>COMPANY</div>
+              color:'rgba(255,255,255,.6)', marginBottom:12, letterSpacing:'0.1em' }}>COMPANY</div>
             {[
               { label:'About', fn: () => navigate('/about') },
               { label:'Methodology', fn: () => navigate('/methodology') },
@@ -510,7 +510,7 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
           {/* Legal */}
           <div>
             <div style={{ fontFamily:"'Inter',sans-serif", fontWeight:700, fontSize:11,
-              color:'rgba(255,255,255,.35)', marginBottom:12, letterSpacing:'0.1em' }}>LEGAL</div>
+              color:'rgba(255,255,255,.6)', marginBottom:12, letterSpacing:'0.1em' }}>LEGAL</div>
             {[
               { label:'Privacy Policy',          fn: () => navigate('/privacy') },
               { label:'Terms of Service',       fn: () => navigate('/terms') },
@@ -531,10 +531,10 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
 
         <div style={{ borderTop:'1px solid rgba(255,255,255,.06)', paddingTop:20,
           display:'flex', justifyContent:'space-between', flexWrap:'wrap' as const, gap:8 }}>
-          <p style={{ color:'rgba(255,255,255,.2)', fontSize:11.5 }}>
+          <p style={{ color:'rgba(255,255,255,.6)', fontSize:11.5 }}>
             © {new Date().getFullYear()} AI Nexus · Honest reviews, no gatekeeping.
           </p>
-          <p style={{ color:'rgba(255,255,255,.2)', fontSize:11.5 }}>
+          <p style={{ color:'rgba(255,255,255,.6)', fontSize:11.5 }}>
             Affiliate links help keep all reviews free to read.
           </p>
         </div>

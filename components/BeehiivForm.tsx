@@ -442,6 +442,8 @@ export function ScrollNewsletterPopup() {
 
     function handleScroll() {
       if (!isEligiblePage() || isPopupSuppressed()) return;
+      // Phones already have the sticky bottom bar; showing both would overlap
+      if (window.innerWidth <= 640) return;
 
       const scrolled = window.scrollY + window.innerHeight;
       const total = document.documentElement.scrollHeight;

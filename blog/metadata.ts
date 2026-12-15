@@ -21,6 +21,19 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS_META: BlogPostMeta[] = [
   {
+    "slug": "cursor-grok-build-windsurf-devin-desktop-renames-2026",
+    "title": "Cursor Is Now Grok Build, Windsurf Is Now Devin Desktop: What Changed and What You Pay",
+    "seoTitle": "Cursor Is Now Grok Build & Windsurf Is Now Devin Desktop",
+    "metaDescription": "Cursor became Grok Build on Nov 30, 2026 and Windsurf became Devin Desktop in June 2026. What changed, what existing users pay, and the best alternatives.",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "author": "Navneet Arya",
+    "category": "AI Coding",
+    "readTime": "5 min read",
+    "ogImage": "https://ainexustools.online/og-compare.webp",
+    "excerpt": "Two of the best-known AI code editors changed names this year. Cursor is now Grok Build (announced 30 November 2026) and Windsurf is now Devin Desktop (June 2026). Here is what changed, what existing users pay, and what to consider instead."
+  },
+  {
     "slug": "gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026",
     "title": "Gemini 4 Live vs ElevenLabs vs OpenAI: Voice Agent Cost 2026",
     "seoTitle": "Gemini 4 Live vs ElevenLabs vs OpenAI Voice Cost 2026",
@@ -824,7 +837,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "category": "Coding",
     "readTime": "13 min read",
     "ogImage": "https://ainexustools.online/og-tool-review.webp",
-    "excerpt": "The strongest AI coding agents in 2026 split by autonomy level: Devin (Cognition AI) for fully autonomous multi-session engineering tasks (free plan, Pro $30/month, Max $300/month), Claude Code for complex codebase reasoning in the terminal at $20/month via Claude Pro, and SWE-Agent for open-source benchmark-driven workflows. Cursor Agent sits in the middle — IDE-native agentic loops at $30/month that most working developers find the most practical entry point. This report covers 6 agents on SWE-bench performance, real-world autonomy, pricing, and which workflow each is actually built for."
+    "excerpt": "The strongest AI coding agents in 2026 split by autonomy level: Devin (Cognition AI) for fully autonomous multi-session engineering tasks (free plan, Pro $30/month, Max $300/month), Claude Code for complex codebase reasoning in the terminal at $20/month via Claude Pro, and SWE-Agent for open-source benchmark-driven workflows. Cursor Agent sits in the middle — IDE-native agentic loops at $20/month (Cursor, now Grok Build) that most working developers find the most practical entry point. This report covers 6 agents on SWE-bench performance, real-world autonomy, pricing, and which workflow each is actually built for."
   },
   {
     "slug": "best-ai-agents-customer-service-2026",
@@ -902,7 +915,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "category": "Productivity",
     "readTime": "9 min read",
     "ogImage": "https://ainexustools.online/og-tool-review.webp",
-    "excerpt": "MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Cursor, Windsurf, VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest thing the AI industry has to a universal integration layer."
+    "excerpt": "MCP (Model Context Protocol) is an open standard, introduced by Anthropic in November 2024, that lets AI models connect to external tools and data sources through one shared interface instead of a custom-built connector for every model-and-tool pair. By mid-2026 it has been adopted by OpenAI, Grok Build (formerly Cursor), Devin Desktop (formerly Windsurf), VS Code, n8n, Zapier, and thousands of community-built servers — making it the closest thing the AI industry has to a universal integration layer."
   },
   {
     "slug": "ai-agents-vs-ai-automation-difference-2026",
@@ -971,16 +984,16 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     "slug": "cursor-ai-review-2026",
-    "title": "Cursor AI Review 2026: Is It the Best AI Code Editor?",
-    "seoTitle": "Cursor AI Review 2026: Still Worth $10/mo?",
-    "metaDescription": "Cursor AI review for 2026: pricing, free plan, Tab completion, Composer, and Agent mode compared against GitHub Copilot. Is it worth $10/month?",
+    "title": "Grok Build (formerly Cursor) AI Review 2026: Is It the Best AI Code Editor?",
+    "seoTitle": "Grok Build (formerly Cursor) Review 2026: Still Worth $20/mo?",
+    "metaDescription": "Grok Build (formerly Cursor) review for 2026: pricing, free plan, Tab completion, Composer, and Agent mode compared against GitHub Copilot. Is it worth $20/month?",
     "datePublished": "2026-05-25",
-    "dateModified": "2026-10-15",
+    "dateModified": "2026-12-15",
     "author": "Navneet Arya",
     "category": "Coding",
     "readTime": "10 min read",
     "ogImage": "https://ainexustools.online/og/blog/cursor-ai-review-2026.webp",
-    "excerpt": "Cursor is the most-discussed AI code editor of 2026. Search interest for \"cursor ai review\" has climbed steadily since its viral launch. Built on VS Code with deep model integration, it promises to replace GitHub Copilot for serious developers. This review covers pricing, the free vs Pro difference, Tab completion, Composer, and Agent mode, with an honest verdict on whether it is worth the $10/month."
+    "excerpt": "Grok Build (formerly Cursor) is the most-discussed AI code editor of 2026. Search interest for \"cursor ai review\" has climbed steadily since its viral launch. Built on VS Code with deep model integration, it promises to replace GitHub Copilot for serious developers. This review covers pricing, the free vs Pro difference, Tab completion, Composer, and Agent mode, with an honest verdict on whether it is worth the $20/month."
   },
   {
     "slug": "best-ai-headshot-tools-linkedin-2026",
@@ -1131,7 +1144,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "seoTitle": "Best AI Tools for Developers 2026 — Reviewed",
     "metaDescription": "The best AI tools for software developers in 2026 — GitHub Copilot, Cursor, Claude, Replit, and Warp compared on real projects. See the verdict.",
     "datePublished": "2026-05-21",
-    "dateModified": "2026-08-22",
+    "dateModified": "2026-12-15",
     "author": "Navneet Arya",
     "category": "Coding",
     "readTime": "9 min read",
@@ -1326,7 +1339,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "seoTitle": "Best AI Coding Tools 2026: 4 Compared, Including a Free Pick",
     "metaDescription": "GitHub Copilot, Cursor, Replit, and Codeium compared on real-world projects in 2026 — honest verdict on which saves the most time and which is worth paying for.",
     "datePublished": "2026-05-04",
-    "dateModified": "2026-10-14",
+    "dateModified": "2026-12-15",
     "author": "Navneet Arya",
     "category": "Coding",
     "readTime": "8 min read",
@@ -1534,12 +1547,12 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "seoTitle": "Google Gemini AI Review 2026: Better Than ChatGPT for Writing?",
     "metaDescription": "Google Gemini 3.1 Pro reviewed for writing in 2026 — compared against ChatGPT on blog posts, email copy, and Docs integration. See the verdict.",
     "datePublished": "2026-05-13",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-15",
     "author": "Navneet Arya",
     "category": "Writing",
     "readTime": "10 min read",
     "ogImage": "https://ainexustools.online/og/blog/google-gemini-ai-review-2026.webp",
-    "excerpt": "Gemini 3.1 Pro launched recently and search interest is up 550%. The big question for writers: can Gemini replace ChatGPT — and maybe Grammarly too — for your daily writing workflow? After testing both tools across five real writing tasks, here is the honest answer."
+    "excerpt": "Gemini 3.1 Pro launched recently and search interest is up 550%. The big question for writers: can Gemini replace ChatGPT — and maybe Grammarly too — for your daily writing workflow? After comparing both tools across four common writing tasks using documentation and published user reports, here is the honest answer."
   },
   {
     "slug": "claude-code-vs-github-copilot-vs-replit-2026",
@@ -1565,7 +1578,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "category": "Productivity",
     "readTime": "9 min read",
     "ogImage": "https://ainexustools.online/og/blog/perplexity-ai-review-2026.webp",
-    "excerpt": "Search interest in \"Perplexity vs Google\" is up 280% in 30 days. As Google Search leans further into AI Overviews, and Perplexity adds Pro Search with access to GPT-4o and Claude 3.5, millions of users are asking whether traditional search is still the right tool. This review compares Perplexity with Google across eight real-world search scenarios and gives you a straight answer."
+    "excerpt": "Search interest in \"Perplexity vs Google\" is up 280% in 30 days. As Google Search leans further into AI Overviews, and Perplexity adds Pro Search with access to leading third-party models, millions of users are asking whether traditional search is still the right tool. This review compares Perplexity with Google across eight real-world search scenarios and gives you a straight answer."
   },
   {
     "slug": "best-ai-chatbot-2026",

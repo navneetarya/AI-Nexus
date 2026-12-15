@@ -12,6 +12,7 @@
     "generate:og": "node scripts/generate-blog-og-images.mjs",
     "check:og": "node scripts/generate-blog-og-images.mjs --check",
     "generate:llms": "node scripts/generate-llms-full.mjs",
+    "check:prices": "node scripts/check-price-consistency.mjs",
     "generate:pricing-json": "node scripts/generate-pricing-json.mjs",
     "verify-prerender": "node scripts/verify-prerender.mjs",
     "preview": "vite preview",

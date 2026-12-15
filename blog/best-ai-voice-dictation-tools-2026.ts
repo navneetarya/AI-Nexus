@@ -237,7 +237,7 @@ const post: BlogPost = {
 <p>The reliability concerns above still apply equally, though, regardless of which pricing tier you're on.</p>
 
 <h2>Who Should Use an AI Dictation Tool?</h2>
-<p><strong>Best for:</strong> writers, freelancers, and content creators who produce a high daily volume of emails, drafts, or messages and want to reduce typing strain. It's also a fit for developers who want to speak prompts and commit messages into AI coding tools like Cursor or <a href="/tools/claude-code/">Claude Code</a>.</p>
+<p><strong>Best for:</strong> writers, freelancers, and content creators who produce a high daily volume of emails, drafts, or messages and want to reduce typing strain. It's also a fit for developers who want to speak prompts and commit messages into AI coding tools like Grok Build (formerly Cursor) or <a href="/tools/claude-code/">Claude Code</a>.</p>
 <p>Both Wispr Flow and Superwhisper now offer editor-specific integrations for that use case. And it suits anyone managing RSI, a physical disability, or a workflow where hands-free input is a genuine accessibility need.</p>
 <p><strong>Skip if:</strong> you dictate only occasionally, since a free built-in option covers this without a subscription. Skip it too if your work involves confidential or regulated data and your organization prohibits cloud-processed audio.</p>
 <p>Superwhisper's local mode or Dragon's on-device processing are the safer starting points there. And be cautious if you're specifically drawn to Wispr Flow's marketing without having weighed its Trustpilot pattern against your own tolerance for post-trial reliability risk.</p>

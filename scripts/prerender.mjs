@@ -624,7 +624,7 @@ const TOOLS = [
     description: 'Perplexity is the AI search engine replacing Google for millions of users. Ask any question and get a direct, cited answer with sources — no ads, no SEO spam, no clicking through ten pages.',
     pricing: 'Free + $20/month Pro', bestFor: 'Researchers, students & power users',
     rating: 4.6, lastTested: 'April 2026',
-    reviewBody: 'Perplexity is the most accurate AI search tool available in 2026 — a direct-answer engine that responds to research questions with a synthesised, cited response in seconds, replacing the process of opening and reading multiple browser tabs. Every claim in a Perplexity answer includes a numbered citation linked to the original source, making answers verifiable in a way that general AI responses are not. This citation architecture is the core differentiator for researchers and students: sources can be checked directly rather than trusting the AI output. The free plan provides unlimited standard searches with no credit card required, using the standard Perplexity AI model — sufficient for most everyday research and fact-finding. Perplexity Pro at $20/month gives access to GPT-4o, Claude 3.5, and Gemini Ultra for 300 high-quality searches per day, plus Spaces (persistent research environments where documents can be uploaded and queried against a defined source set). The main limitation is content creation: Perplexity is a research and answer tool, not a writing assistant. It does not generate marketing copy, blog posts, or structured long-form content the way Jasper, Writesonic, or Rytr do. For research-heavy workflows — fact-finding, competitive analysis, academic literature review, and verifying claims before publishing — Perplexity is the most efficient tool in the category. The free tier is the strongest no-cost research tool available in 2026, and the $20/month Pro plan is the right upgrade for professionals conducting research daily who need the top available AI models.',
+    reviewBody: 'Perplexity is the most accurate AI search tool available in 2026 — a direct-answer engine that responds to research questions with a synthesised, cited response in seconds, replacing the process of opening and reading multiple browser tabs. Every claim in a Perplexity answer includes a numbered citation linked to the original source, making answers verifiable in a way that general AI responses are not. This citation architecture is the core differentiator for researchers and students: sources can be checked directly rather than trusting the AI output. The free plan provides unlimited standard searches with no credit card required, using the standard Perplexity AI model — sufficient for most everyday research and fact-finding. Perplexity Pro at $20/month gives access to premium third-party models and higher Pro Search limits (see perplexity.ai/pro for current limits), plus Spaces (persistent research environments where documents can be uploaded and queried against a defined source set). The main limitation is content creation: Perplexity is a research and answer tool, not a writing assistant. It does not generate marketing copy, blog posts, or structured long-form content the way Jasper, Writesonic, or Rytr do. For research-heavy workflows — fact-finding, competitive analysis, academic literature review, and verifying claims before publishing — Perplexity is the most efficient tool in the category. The free tier is the strongest no-cost research tool available in 2026, and the $20/month Pro plan is the right upgrade for professionals conducting research daily who need the top available AI models.',
   },
   {
     slug: 'canva-ai', name: 'Canva AI', category: 'Design',
@@ -643,14 +643,14 @@ const TOOLS = [
   // ── Week 1 Fix: cursor + lovable — present in constants.ts, missing from prerender ──
   // Without these entries Google visits /tools/cursor/ and /tools/lovable/ and gets 404.
   {
-    slug: 'cursor', name: 'Cursor', category: 'Coding',
-    tagline: 'The AI-native code editor used by 40,000 NVIDIA engineers',
-    description: 'Cursor is a fork of VS Code rebuilt from the ground up around AI. Every feature — code completion, inline edits, multi-file refactoring, and terminal commands — is designed for AI-first development. It is the fastest-growing code editor in 2026.',
+    slug: 'cursor', name: 'Grok Build (formerly Cursor)', category: 'Coding',
+    tagline: 'The AI-native code editor formerly known as Cursor',
+    description: 'Grok Build (renamed from Cursor on 30 November 2026) is a fork of VS Code rebuilt from the ground up around AI. Every feature — code completion, inline edits, multi-file refactoring, and terminal commands — is designed for AI-first development.',
     pricing: 'Free + $20/month Pro', bestFor: 'Developers who want AI built in — not bolted on',
-    rating: 4.4, lastTested: 'June 2026',
-    seoTitle: 'Cursor Review 2026 — AI Code Editor Reviewed, Free vs Pro | AI Nexus',
-    metaDescription: 'Cursor review 2026 — AI-native VS Code fork used by 40,000 NVIDIA engineers. Free plan limits, $20/month Pro, and who should switch from GitHub Copilot.',
-    reviewBody: 'Cursor is the fastest-growing AI code editor in 2026 — a fork of VS Code rebuilt specifically for AI-first development workflows. Unlike GitHub Copilot (a plugin bolted onto an existing IDE), Cursor bakes AI into every feature: Tab completions predict multi-line changes across the entire codebase, Cmd+K rewrites highlighted code with natural language instructions in under 3 seconds, and Composer handles multi-file refactoring tasks that would take hours manually. The @Codebase feature is the most powerful differentiator — it reads every file in your project and answers architecture questions, traces bugs across files, and plans refactors with full project context. User reports commonly credit it with catching cross-file issues such as missing input validation. VS Code extension compatibility is complete: Cursor installs with a first-run migration wizard that transfers all existing extensions, keybindings, and settings. The Hobby free plan needs no credit card and includes limited Agent requests and Tab completions. Pro at $20/month adds extended Agent limits and a monthly credit pool, with overages billed on top. Cursor now bills by credits rather than a fixed request count, so model choice and context size decide how far the pool goes. The main limitation compared to GitHub Copilot ($10/month) is price — Pro is double the cost. For developers spending 4+ hours daily on complex multi-file tasks, the Composer and @Codebase features justify the premium. For developers who primarily need inline autocomplete, GitHub Copilot at $10/month delivers 80% of the value at half the cost.',
+    rating: 4.4, lastTested: 'December 2026',
+    seoTitle: 'Grok Build (formerly Cursor) Review 2026 — AI Code Editor, Free vs Pro | AI Nexus',
+    metaDescription: 'Grok Build (formerly Cursor) review 2026 — AI-native VS Code fork. Free plan limits, $20/month Pro, and who should switch from GitHub Copilot.',
+    reviewBody: 'Grok Build, renamed from Cursor on 30 November 2026, is a fork of VS Code rebuilt specifically for AI-first development workflows. Unlike GitHub Copilot (a plugin bolted onto an existing IDE), Cursor bakes AI into every feature: Tab completions predict multi-line changes across the entire codebase, Cmd+K rewrites highlighted code with natural language instructions in under 3 seconds, and Composer handles multi-file refactoring tasks that would take hours manually. The @Codebase feature is the most powerful differentiator — it reads every file in your project and answers architecture questions, traces bugs across files, and plans refactors with full project context. User reports commonly credit it with catching cross-file issues such as missing input validation. VS Code extension compatibility is complete: Cursor installs with a first-run migration wizard that transfers all existing extensions, keybindings, and settings. The Hobby free plan needs no credit card and includes limited Agent requests and Tab completions. Pro at $20/month adds extended Agent limits and a monthly credit pool, with overages billed on top. Cursor now bills by credits rather than a fixed request count, so model choice and context size decide how far the pool goes. The main limitation compared to GitHub Copilot ($10/month) is price — Pro is double the cost. For developers spending 4+ hours daily on complex multi-file tasks, the Composer and @Codebase features justify the premium. For developers who primarily need inline autocomplete, GitHub Copilot at $10/month delivers 80% of the value at half the cost.',
   },
   {
     slug: 'lovable', name: 'Lovable', category: 'Coding',
@@ -682,17 +682,17 @@ const TOOLS = [
   // Without this entry /tools/windsurf/ returned 404 to Googlebot.
   // Target keyword: "windsurf ai review 2026" — 1,800–3,000/mo, KD 18
   {
-    slug: 'windsurf', name: 'Windsurf', category: 'Coding',
-    tagline: 'The AI code editor with the most generous free tier — built by Codeium',
-    description: "Windsurf is an AI-native code editor built by Codeium — the company behind one of the most widely used free AI code completion tools. As a VS Code fork, Windsurf brings Codeium's proven autocomplete engine together with Cascade: an agentic coding mode that plans and executes multi-step coding tasks with checkpoint-based confirmation. At $15/month Pro vs Cursor's $20/month, it is the lower-cost path to a full AI code editor experience.",
-    pricing: 'Free + $15/month Pro', bestFor: 'Developers who want a powerful free AI editor or a cheaper Cursor alternative',
-    rating: 4.5, lastTested: 'June 2026',
+    slug: 'windsurf', name: 'Devin Desktop (formerly Windsurf)', category: 'Coding',
+    tagline: 'The AI code editor formerly known as Windsurf, now from Cognition',
+    description: "Devin Desktop (renamed from Windsurf in June 2026) is an AI-native code editor from Cognition. As a VS Code fork it pairs autocomplete with Cascade: an agentic coding mode that plans and executes multi-step coding tasks with checkpoint-based confirmation. Pro is $20/month, the same as Grok Build (formerly Cursor) Pro.",
+    pricing: 'Free + $20/month Pro', bestFor: 'Developers who want a free AI editor with a generous free plan',
+    rating: 4.5, lastTested: 'December 2026',
     reviewType: 'research-based',
-    seoTitle: 'Windsurf Review 2026 — Free AI Code Editor by Codeium Reviewed | AI Nexus',
-    metaDescription: 'Windsurf review 2026 — free AI code editor by Codeium. Cascade agent, free plan compared to Cursor $20/month. Is it the best free AI IDE in 2026?',
-    reviewBody: "Windsurf is an AI-native code editor from Codeium that gives developers the most generous free plan of any major AI code editor in 2026. The free tier provides unlimited AI completions — no monthly cap — plus the Cascade agentic mode for task-based coding with confirmation checkpoints before any change is applied. This free-first model means developers can use Windsurf for real daily work without a paid subscription, unlike Cursor (Hobby plan limits) or GitHub Copilot (paid-only for individuals). Cascade is the flagship feature: describe a task in plain English, and Windsurf plans the changes, shows a diff across affected files, and waits for approval before executing — safer than fully autonomous agents for cautious users or teams needing audit trails. Autocomplete is powered by Codeium's engine, consistently rated at or above Cursor's completion quality for block-level and individual-file suggestions. At $15/month Pro (vs Cursor's $20/month), Windsurf saves developers $60/year for comparable coding AI capability. VS Code extension compatibility is complete — settings, themes, and extensions migrate automatically on first launch. The main limitation vs Cursor: weaker full-codebase query capability. Cursor's @Codebase and Composer handle complex multi-file refactors across large repositories more effectively. For focused, confirmation-based agent tasks on individual modules and smaller projects, Windsurf's Cascade is excellent. For full-repository AI queries on complex multi-file codebases, Cursor leads.",
+    seoTitle: 'Devin Desktop (formerly Windsurf) Review 2026 — AI Code Editor | AI Nexus',
+    metaDescription: 'Devin Desktop (formerly Windsurf) review 2026 — AI code editor with the Cascade agent. Free plan, $20/month Pro and how it compares to Grok Build (formerly Cursor).',
+    reviewBody: "Devin Desktop, renamed from Windsurf in June 2026, is an AI-native code editor that offers a generous free plan among major AI code editors. Cascade is the flagship feature: describe a task in plain English, and it plans the changes, shows a diff across affected files, and waits for approval before executing — safer than fully autonomous agents for cautious users or teams needing audit trails. Pro is $20/month, Max is $200/month and Teams is $80 per user, so price no longer separates it from Grok Build (formerly Cursor). VS Code extension compatibility is complete — settings, themes, and extensions migrate automatically on first launch. The main limitation vs Grok Build: weaker full-codebase query capability on large repositories. For focused, confirmation-based agent tasks on individual modules and smaller projects, Cascade is excellent.",
     updateLog: [
-      { date: 'June 2026', note: 'Tool entry created. Pricing verified: Free plan (unlimited completions), Pro $15/month, Teams $35/month. G2: 4.5/5 from 78 reviews.' },
+      { date: 'December 2026', note: 'Renamed from Windsurf (June 2026). Pricing rechecked: Free, Pro $20/month, Max $200/month, Teams $80 per user.' },
     ],
   },
   // No public affiliate programmes for any of these 5 as of June 2026.
@@ -1420,10 +1420,10 @@ const TOOL_FAQS = {
 
   // W2-T11: Perplexity FAQs — FAQ content for "perplexity review" (no SERP rich result since 2026-05-07) (1,900/mo)
   perplexity: [
-    { q: 'Is Perplexity AI free?', a: "Yes — Perplexity offers a permanent free plan with unlimited standard searches and no credit card required. The free tier uses Perplexity's own AI model and handles most everyday research and fact-finding tasks well. Perplexity Pro ($20/month) adds access to GPT-4o, Claude 3.5, and Gemini Ultra for 300 Pro searches per day, plus Spaces for document-based research." },
+    { q: 'Is Perplexity AI free?', a: "Yes — Perplexity offers a permanent free plan with unlimited standard searches and no credit card required. The free tier uses Perplexity's own AI model and handles most everyday research and fact-finding tasks well. Perplexity Pro ($20/month) adds premium third-party models and higher Pro Search limits (see perplexity.ai/pro for current limits), plus Spaces for document-based research." },
     { q: 'Perplexity vs Google — which is better?', a: "Perplexity is better when you need a direct, synthesised answer with cited sources — it replaces reading 6–8 browser tabs with one clearly cited paragraph. Google is better for finding specific websites, personalised shopping results, and local recommendations. For research and fact-finding, Perplexity saves significant time. For discovery and navigation, Google is still the better tool." },
     { q: 'Is Perplexity accurate?', a: "Perplexity is highly accurate for established, well-sourced factual questions. Its answers are more verifiable than ChatGPT because every claim has a numbered citation you can click and check. On very recent events, niche technical topics, or highly specialised domains, accuracy varies with the quality of available web sources. Always verify key claims before publishing." },
-    { q: 'What is Perplexity Pro and is it worth it?', a: "Perplexity Pro ($20/month) gives access to GPT-4o, Claude 3.5, and Gemini Ultra for 300 high-quality searches per day, plus Spaces (persistent research environments with uploaded documents). It's worth it for professionals who conduct research daily and need the best available AI models for complex analytical questions. For casual users searching a few times per day, the free standard model is sufficient." },
+    { q: 'What is Perplexity Pro and is it worth it?', a: "Perplexity Pro ($20/month) gives access to premium third-party models and higher Pro Search limits, plus Spaces (persistent research environments with uploaded documents). It's worth it for professionals who conduct research daily and need the best available AI models for complex analytical questions. For casual users searching a few times per day, the free standard model is sufficient." },
   ],
 
   // W2-T11: PhotoRoom FAQs — FAQ content for "photoroom review" (no SERP rich result since 2026-05-07) (1,400/mo)
@@ -2124,7 +2124,7 @@ const COMPARE_ARTICLES = [
     metaDescription: 'ChatGPT vs Claude 2026: compared for writing, coding, research, and everyday use. Real breakdown of what each AI does best — and which one to pay for.',
     faqs: [
       { q: 'Is Claude better than ChatGPT?', a: 'Claude is better for writing quality, nuanced responses, and handling very long documents (200K token context). ChatGPT is better for coding, image generation, and integration with tools and plugins. Neither is universally better — the right choice depends on your primary use case.' },
-      { q: 'Which is free — ChatGPT or Claude?', a: 'Both have free plans. ChatGPT Free gives access to GPT-4o with daily limits. Claude Free gives access to Claude 3.5 Sonnet with usage limits. Both free plans reset daily. For heavy use, both paid plans are $20/month.' },
+      { q: 'Which is free — ChatGPT or Claude?', a: 'Both have free plans. ChatGPT Free gives usage-limited access to a lighter model with daily limits. Claude Free gives access to a Claude Sonnet model with usage limits. Both free plans reset daily. For heavy use, both paid plans are $20/month.' },
       { q: 'ChatGPT Plus vs Claude Pro — which is worth $20/month?', a: 'ChatGPT Plus ($20/month) adds DALL-E 3 image generation, longer context, advanced data analysis, and plugin access. Claude Pro ($20/month) adds higher usage limits, priority access during peak times, and access to Claude\'s full 200K context window. Choose ChatGPT Plus for integrations and image generation; choose Claude Pro for writing and long-document work.' },
       { q: 'Can Claude write better than ChatGPT?', a: 'Claude is generally considered to produce more natural, human-sounding writing with better nuance and less AI-sounding phrasing. For creative writing, long-form content, and nuanced analysis, Claude has a visible quality edge. For structured, factual writing tasks, the difference is smaller.' },
       { q: 'Which AI is better for coding — ChatGPT or Claude?', a: 'ChatGPT has an advantage for coding: the built-in code interpreter can run code, debug live, and interact with files. Both models understand code well, but ChatGPT\'s execution environment and deeper integration with developer tools (GitHub Copilot underlying models) make it the stronger choice for development work.' },
@@ -2137,9 +2137,9 @@ const COMPARE_ARTICLES = [
     seoTitle: 'Cursor vs Windsurf (2026): Honest Developer Comparison',
     metaDescription: 'Cursor vs Windsurf 2026: compared on AI code completion, codebase understanding, and pricing. Which AI editor wins for your workflow? Honest verdict.',
     faqs: [
-      { q: 'Is Cursor better than Windsurf?', a: 'Cursor is better for complex multi-file projects and full codebase queries — its @Codebase feature and Composer for multi-file edits are ahead of Windsurf. Windsurf is better for developers who want a more generous free plan or lower monthly paid cost ($15/month vs $20/month), and its autocomplete performance is excellent.' },
+      { q: 'Is Cursor better than Windsurf?', a: 'Cursor is better for complex multi-file projects and full codebase queries — its @Codebase feature and Composer for multi-file edits are ahead of Windsurf. Windsurf is better for developers who want a more generous free plan, and its autocomplete performance is excellent. Paid Pro is now $20/month on both.' },
       { q: 'Is Windsurf free?', a: 'Yes — Windsurf has a free plan with more generous AI usage than Cursor\'s free tier. Windsurf was built by Codeium which has always offered free AI code completion, giving them a cost structure that supports a more functional free tier. Paid plans start at $15/month.' },
-      { q: 'Is Cursor worth $20 per month?', a: 'Cursor at $20/month is worth it for professional developers who regularly use AI for multi-file edits, full codebase queries, and complex refactoring tasks. The @Codebase and Composer features save meaningful time on large projects. For developers who primarily need autocomplete, Windsurf at $15/month or GitHub Copilot may be better value.' },
+      { q: 'Is Cursor worth $20 per month?', a: 'Cursor at $20/month is worth it for professional developers who regularly use AI for multi-file edits, full codebase queries, and complex refactoring tasks. The @Codebase and Composer features save meaningful time on large projects. For developers who primarily need autocomplete, GitHub Copilot at $10/month may be better value.' },
       { q: 'Does Cursor work with VS Code extensions?', a: 'Yes — Cursor is built on a VS Code fork and supports VS Code extensions. Your existing VS Code extensions, settings, and keybindings transfer to Cursor with minimal configuration. The same applies to Windsurf — both tools are designed to be drop-in replacements for VS Code with AI capabilities layered on top.' },
       { q: 'Which is better for beginners — Cursor or Windsurf?', a: 'Windsurf is slightly more approachable for developers new to AI editors — the interface is cleaner and the Cascade agentic feature is intuitive for guided coding tasks. Cursor has a larger community, more documentation, and more tutorials available, which helps beginners learn how to use it effectively. Both are significantly easier to start with than configuring AI tools in a standard code editor.' },
     ],
@@ -2164,9 +2164,9 @@ const COMPARE_ARTICLES = [
     seoTitle: 'Claude vs Gemini for Coding 2026 — Compared',
     metaDescription: 'Claude vs Gemini for coding compared across debugging, code generation, and explanation. Which AI model is better for developers in 2026? Honest verdict.',
     faqs: [
-      { q: 'Is Claude better than Gemini for coding?', a: 'Claude 3.5 Sonnet outperforms Gemini 1.5 Pro on most coding tasks — cleaner code generation, better debugging explanations, and more thorough test writing. Gemini is better for Google ecosystem code (Apps Script, Firebase) and has a larger free-tier context window. For general development, Claude wins. For Google-specific development, Gemini is competitive.' },
-      { q: 'Which AI model has the best free coding tier?', a: 'Gemini 1.5 Flash (free) provides more daily coding assistance than Claude\'s free tier, which has more restrictive message limits. For budget-conscious developers who need AI help frequently, Gemini\'s free tier offers more headroom. Claude\'s output quality is higher, but hitting message limits is a real constraint on the free plan.' },
-      { q: 'Can Claude handle large codebases?', a: 'Claude 3.5 Sonnet has a 200K token context window — enough for most codebases. Gemini 1.5 Pro has a 1M token context window, which is theoretically better for very large codebases. In practice, for codebases under 100K tokens, both models perform similar. The Gemini context advantage only matters for extremely large repositories.' },
+      { q: 'Is Claude better than Gemini for coding?', a: 'Claude Sonnet outperforms older Gemini models on most coding tasks — cleaner code generation, better debugging explanations, and more thorough test writing. Gemini is better for Google ecosystem code (Apps Script, Firebase) and has a larger free-tier context window. For general development, Claude wins. For Google-specific development, Gemini is competitive.' },
+      { q: 'Which AI model has the best free coding tier?', a: 'Gemini\'s free tier offers more headroom than Claude\'s free tier, which has more restrictive message limits. For budget-conscious developers who need AI help frequently, Gemini\'s free tier offers more headroom. Claude\'s output quality is higher, but hitting message limits is a real constraint on the free plan.' },
+      { q: 'Can Claude handle large codebases?', a: 'Claude Sonnet 4.x has a 200K token context window — enough for most codebases. Some Gemini models offer a 1M+ token context window, which is theoretically better for very large codebases. In practice, for codebases under 100K tokens, both models perform similar. The Gemini context advantage only matters for extremely large repositories.' },
       { q: 'Is Claude better than Gemini for Python?', a: 'For Python in general, both models are strong. Claude produces slightly cleaner Python with better edge case handling. For Python used specifically with Google ecosystem tools (Google Cloud libraries, BigQuery, Google Sheets API), Gemini\'s training on Google-specific patterns gives it an advantage. For standard Python, data science, and Flask/FastAPI development, Claude is the stronger choice.' },
     ],
   },
@@ -2611,7 +2611,7 @@ function resolveOgImage(slug) {
   // W4-T1: Category landing pages — each gets a topic-specific OG image
   if (CATEGORY_OG_MAP[slug]) return CATEGORY_OG_MAP[slug];
 
-  if (slug.startsWith('compare/')) return `${SITE}/og-compare.webp`;
+  if (slug.startsWith('compare/')) return `${SITE}/og/compare/${slug.slice('compare/'.length)}.webp`;
   if (slug.startsWith('blog/')) {
     const post = BLOG_POSTS.find(p => `blog/${p.slug}` === slug);
     if (post) {
@@ -2638,7 +2638,7 @@ function resolveOgImage(slug) {
     }
     return `${SITE}/og-blog-writing.webp`;
   }
-  if (slug.startsWith('tools/')) return `${SITE}/og-tool-review.webp`;
+  if (slug.startsWith('tools/')) return `${SITE}/og/tools/${slug.slice('tools/'.length)}.webp`;
   return `${SITE}/og-image.png`; // homepage/static pages keep existing PNG
 }
 
@@ -2725,6 +2725,7 @@ function buildPage(template, { title, description, canonical, schemas = [], robo
 
   // Inject page-specific JSON-LD schemas (inserted just before </head>)
   if (finalSchemas.length > 0) {
+    // Describe the author once per page (see dedupeAuthorSchema); later mentions reference the same @id.
     const blocks = finalSchemas
       .map(s => `\n    <script type="application/ld+json">\n    ${JSON.stringify(s, null, 2)}\n    </script>`)
       .join('');
@@ -2814,8 +2815,52 @@ function buildPage(template, { title, description, canonical, schemas = [], robo
   return html;
 }
 
+/**
+ * Add width/height attributes to <img> tags that lack them so the browser can
+ * reserve space (no layout shift). Dimensions come from the w=/h= query params
+ * on the image URL, or from a 16/9 aspect-ratio style (blog hero images).
+ */
+function addImgDimensions(html) {
+  return html.replace(/<img\b([^>]*?)(\s*\/?)>/g, (m, attrs, end) => {
+    if (/\swidth\s*=/.test(attrs) || /\sheight\s*=/.test(attrs)) return m;
+    const src = (attrs.match(/\ssrc="([^"]*)"/) || [])[1] || '';
+    const w = src.match(/[?&;]w=(\d{2,4})(?!\d)/);
+    const h = src.match(/[?&;]h=(\d{2,4})(?!\d)/);
+    let width = null, height = null;
+    if (w && h) { width = w[1]; height = h[1]; }
+    else if (/aspect-ratio:\s*16\s*\/\s*9/.test(attrs)) { width = '1200'; height = '675'; }
+    if (!width) return m;
+    return `<img${attrs} width="${width}" height="${height}"${end}>`;
+  });
+}
+
 /** Write dist/<routePath>/index.html, creating directories as needed. */
+function dedupeAuthorSchema(html) {
+  let seen = false;
+  return html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, open, body, close) => {
+    let data;
+    try { data = JSON.parse(body); } catch { return m; }
+    let changed = false;
+    const walk = (v) => {
+      if (Array.isArray(v)) return v.map(walk);
+      if (v && typeof v === 'object') {
+        if (v['@type'] === 'Person' && v['@id'] === AUTHOR_PERSON['@id'] && Object.keys(v).length > 1) {
+          if (seen) { changed = true; return { '@id': v['@id'] }; }
+          seen = true;
+        }
+        const out = {};
+        for (const k of Object.keys(v)) out[k] = walk(v[k]);
+        return out;
+      }
+      return v;
+    };
+    const next = walk(data);
+    return changed ? `${open}\n    ${JSON.stringify(next, null, 2)}\n    ${close}` : m;
+  });
+}
+
 function writeRoute(routePath, html) {
+  html = dedupeAuthorSchema(addImgDimensions(html));
   const dir = path.join(DIST, routePath);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf-8');
@@ -5218,7 +5263,7 @@ const BLOG_POSTS = [
     title: 'Best AI Coding Tools 2026 — Reviewed & Ranked',
     seoTitle: 'Best AI Coding Tools 2026: 4 Compared, Including a Free Pick',
     metaDescription: 'Best AI coding tools 2026: Replit, GitHub Copilot, Cursor, and Codeium compared on code generation, debugging, and deployment. Independent verdict.',
-    quickAnswer: 'The best AI coding tool in 2026 is Cursor ($20/mo Pro) for professional developers needing full-codebase AI. GitHub Copilot ($10/mo) wins for VS Code users on a budget. Replit (free) is best for beginners and browser-based coding. Windsurf (free + $15/mo) offers the most generous free plan. This guide compares 5 tools on features, pricing, and use case.',
+    quickAnswer: 'The best AI coding tool in 2026 is Cursor ($20/mo Pro) for professional developers needing full-codebase AI. GitHub Copilot ($10/mo) wins for VS Code users on a budget. Replit (free) is best for beginners and browser-based coding. Windsurf (now Devin Desktop, free + $20/mo) offers the most generous free plan. This guide compares 5 tools on features, pricing, and use case.',
     datePublished: '2026-05-05',
     dateModified: '2026-06-19',
     readTimeMinutes: 8,
@@ -5412,7 +5457,7 @@ const BLOG_POSTS = [
       { q: 'Is Claude better than ChatGPT for content writing?', a: 'Claude produces more nuanced, natural-sounding prose for long-form content. Its outputs avoid the repetitive structure and filler phrases that GPT-based models are prone to. Claude leads for blog posts and editorial content where quality and voice matter. ChatGPT has the edge for templated marketing content and workflows that rely on its GPT ecosystem.' },
       { q: 'Which AI is best for social media content creation in 2026?', a: 'Grok 4 is the best AI for social media content creation in 2026, specifically because it has access to real-time trending topics on X and the broader web. For evergreen social content, Claude and ChatGPT produce equally strong output.' },
       { q: 'What is the pricing difference between Grok 4, ChatGPT, and Claude in 2026?', a: 'All three have free tiers. ChatGPT Plus costs $20/month for GPT-5.5. Claude Pro costs $20/month for priority access. Grok 4 requires X Premium+ at $16/month or SuperGrok at $30/month for the most capable Heavy model. ChatGPT Plus at $20/month delivers the best balance of capability and ecosystem at that price point for most creators.' },
-      { q: 'Can I use Grok 4, ChatGPT, and Claude for free as a content creator?', a: 'Yes — all three have usable free tiers: ChatGPT free (GPT-4o, usage-limited), Claude free (Claude Sonnet, daily message limit), and Grok 4 free (within the X platform, rate-limited). For light content creation, the free tiers are sufficient to test each tool before committing.' },
+      { q: 'Can I use Grok 4, ChatGPT, and Claude for free as a content creator?', a: 'Yes — all three have usable free tiers: ChatGPT free (lighter model, usage-limited), Claude free (Claude Sonnet, daily message limit), and Grok 4 free (within the X platform, rate-limited). For light content creation, the free tiers are sufficient to test each tool before committing.' },
     ],
   },
   // 🔥 Trending +550% — Google Gemini AI Review — 18K+/mo · KD 19 · Published 2026-05-15
@@ -5425,7 +5470,7 @@ const BLOG_POSTS = [
     readTimeMinutes: 10,
     faqs: [
       { q: 'Is Google Gemini better than ChatGPT for writing in 2026?', a: 'For most writing tasks, ChatGPT (GPT-5.5) still produces more reliable prose than Gemini 3.1 Pro. Gemini has a clear edge for Google Workspace integration and real-time web research. For Google Docs users and research-backed writing, Gemini is the better choice.' },
-      { q: 'Is Google Gemini free to use?', a: 'Yes — Gemini has a free tier with Gemini 1.5 Flash. Gemini 3.1 Pro requires Google One AI Premium at $19.99/month, which also includes 2TB of Google Drive storage and full Workspace AI features.' },
+      { q: 'Is Google Gemini free to use?', a: 'Yes — Gemini has a free tier with a lighter Gemini Flash model and usage limits. Gemini 3.1 Pro requires Google One AI Premium at $19.99/month, which also includes 2TB of Google Drive storage and full Workspace AI features.' },
       { q: 'Can Gemini replace Grammarly for writing?', a: 'No. Gemini generates content when prompted; Grammarly is an inline editing layer that improves content you have already written. They solve different problems and work best together.' },
       { q: 'What is Gemini 3.1 Pro and when did it launch?', a: 'Gemini 3.1 Pro is Google\'s most capable publicly available AI model as of May 2026. It features a 2-million-token context window, deep Google Workspace integration, native multimodal input, and improved instruction-following.' },
       { q: 'Does Gemini work inside Google Docs?', a: 'Yes — Gemini is natively integrated into Google Docs, Gmail, Sheets, and Slides via Google One AI Premium. In Docs, the sidebar supports multi-turn drafting without leaving the document.' },
@@ -5457,7 +5502,7 @@ const BLOG_POSTS = [
     readTimeMinutes: 9,
     faqs: [
       { q: 'Is Perplexity better than Google Search in 2026?', a: 'Perplexity is better for research-heavy queries requiring multi-source synthesis. Google is still better for navigational queries, local search, breaking news, and shopping. For deep research tasks, Perplexity saves significant time over opening multiple tabs.' },
-      { q: 'Is Perplexity AI free to use?', a: 'Yes — Perplexity has a permanent free plan with unlimited standard searches, no credit card required. Perplexity Pro at $20/month adds GPT-4o, Claude 3.5, Gemini Ultra (300 Pro searches/day), Deep Research, and Spaces.' },
+      { q: 'Is Perplexity AI free to use?', a: 'Yes — Perplexity has a permanent free plan with unlimited standard searches, no credit card required. Perplexity Pro at $20/month adds premium models, higher Pro Search limits, Deep Research, and Spaces.' },
       { q: 'What is Perplexity Deep Research?', a: 'Perplexity Deep Research is a Pro feature that runs an extended autonomous research session, searching dozens of sources and producing a structured 1,500–3,000 word report with citations in 2–5 minutes.' },
       { q: 'Does Perplexity have a mobile app?', a: 'Yes — Perplexity has iOS and Android apps with full feature parity. The mobile app supports voice search and can replace Google in your browser address bar on iOS and Android.' },
       { q: 'Is Perplexity Pro worth the $20/month?', a: 'Perplexity Pro is worth $20/month for research-heavy workers who regularly synthesise information from multiple sources. For casual users, the free plan with unlimited standard searches is sufficient.' },
@@ -5472,11 +5517,11 @@ const BLOG_POSTS = [
     dateModified: '2026-05-23',
     readTimeMinutes: 12,
     faqs: [
-      { q: 'Can I use Perplexity free instead of paying $20/month?', a: 'Yes, the free tier gives unlimited standard searches with citations. Pro adds GPT-4o/Claude model choice and 600 Pro searches/day. For casual research (5–10 searches/day), the free tier is sufficient.' },
-      { q: 'Is ChatGPT Plus worth it over GPT-4o free?', a: 'For freelancers producing 5+ pieces per week, yes — the Plus tier removes rate limits and adds DALL-E image generation, Advanced Data Analysis, and Custom GPTs.' },
+      { q: 'Can I use Perplexity free instead of paying $20/month?', a: 'Yes, the free tier gives unlimited standard searches with citations. Pro adds premium model choice and higher Pro Search limits. For casual research (5–10 searches/day), the free tier is sufficient.' },
+      { q: 'Is ChatGPT Plus worth it over the free plan?', a: 'For freelancers producing 5+ pieces per week, yes — the Plus tier removes rate limits and adds DALL-E image generation, Advanced Data Analysis, and Custom GPTs.' },
       { q: 'Does Claude Pro work for SEO content?', a: 'Claude Pro excels at writing SEO-structured prose but lacks web browsing for current data. Pair it with Perplexity for research-backed SEO content.' },
       { q: 'Can I subscribe to multiple AI tools as a freelancer?', a: 'Claude Pro ($20) + Perplexity free covers 80% of writing and research needs. All three subscriptions simultaneously is overkill for most solo freelancers.' },
-      { q: 'Which AI is best for non-English content?', a: 'ChatGPT Plus (GPT-4o) leads for multilingual output including Indian languages. Claude Pro handles European languages well. Perplexity search works in most languages.' },
+      { q: 'Which AI is best for non-English content?', a: 'ChatGPT Plus leads for multilingual output including Indian languages. Claude Pro handles European languages well. Perplexity search works in most languages.' },
     ],
   },
   // Week 2 EEAT: ChatGPT Free vs Claude Free vs Gemini Free — high-volume evergreen keyword
@@ -5506,7 +5551,7 @@ const BLOG_POSTS = [
     dateModified: '2026-05-21',
     readTimeMinutes: 9,
     faqs: [
-      { q: 'What is the best AI tool for developers in 2026?', a: 'GitHub Copilot is the best AI coding assistant for developers already working in VS Code or JetBrains — it integrates directly into your existing workflow. Cursor is the best AI-native IDE if you want a purpose-built AI editor. Claude 3.5 Sonnet is the best AI model for complex debugging and code explanation tasks.' },
+      { q: 'What is the best AI tool for developers in 2026?', a: 'GitHub Copilot is the best AI coding assistant for developers already working in VS Code or JetBrains — it integrates directly into your existing workflow. Cursor (now Grok Build) is the best AI-native IDE if you want a purpose-built AI editor. Claude\'s latest Sonnet models are the best for complex debugging and code explanation tasks.' },
       { q: 'Is GitHub Copilot worth it for professional developers?', a: 'Yes. GitHub Copilot at $10/month saves most professional developers 30–60 minutes per day on boilerplate, repetitive code, and routine debugging. For developers who code 4+ hours daily, the productivity ROI is clear.' },
       { q: 'What is the best free AI coding tool?', a: 'Replit has the most functional free plan for beginners — it provides a full browser-based IDE with AI assistance at no cost. For developers with a local setup, GitHub Copilot now offers a limited free tier.' },
       { q: 'Can AI tools replace software developers?', a: 'No. AI coding tools accelerate development by handling boilerplate, suggesting completions, and helping with debugging. They do not understand business requirements, architectural tradeoffs, or system design. They make skilled developers faster — they do not replace the judgment that makes good software.' },
@@ -5572,7 +5617,7 @@ const BLOG_POSTS = [
     readTimeMinutes: 8,
     faqs: [
       { q: 'Which AI tools have the best free plans in 2026?', a: 'The most generous free AI plans in 2026 are: Perplexity (unlimited searches with citations), Leonardo.ai (150 tokens/day for image generation), Grammarly (unlimited basic grammar checking), Canva (generous design features), Gamma (400 AI credits for presentations), and Replit (unlimited public projects with AI). All provide enough functionality for regular productive use without paying.' },
-      { q: 'Is ChatGPT free in 2026?', a: 'ChatGPT has a free plan that provides access to GPT-4o mini with daily usage limits. GPT-4o access on the free plan is limited and can be throttled during peak usage. For unlimited access to the best models, ChatGPT Plus costs $20/month.' },
+      { q: 'Is ChatGPT free in 2026?', a: 'ChatGPT has a free plan that provides access to a lighter OpenAI model with daily usage limits. Access to stronger models on the free plan is limited and can be throttled during peak usage. For higher limits and the best models, ChatGPT Plus costs $20/month.' },
       { q: 'What can you do with free AI tools?', a: 'With the right combination of free AI tools in 2026, you can write and grammar-check all your content (Grammarly free), generate images (Leonardo.ai free), research and fact-check (Perplexity free), create presentations (Gamma free), design marketing materials (Canva free), and build projects in a browser IDE (Replit free). A complete productive AI workflow at zero cost is genuinely achievable.' },
       { q: 'Are free AI tools good enough for professional use?', a: 'For individual professionals, several free AI tools are genuinely production-quality. Grammarly free covers most grammar needs. Perplexity free handles serious research. Leonardo.ai free generates professional-quality images. The free plans become limiting primarily at high volume or when team features and integrations are needed.' },
     ],
@@ -5581,15 +5626,15 @@ const BLOG_POSTS = [
     slug: 'ai-api-pricing-comparison-2026',
     title: 'AI API Pricing Comparison 2026 — OpenAI vs Anthropic vs Google vs Meta',
     seoTitle: 'AI API Pricing 2026 — Full Comparison',
-    metaDescription: 'AI API pricing compared for 2026: OpenAI GPT-4o, Anthropic Claude, Google Gemini, and Meta Llama on cost per million tokens. Build smarter, spend less.',
+    metaDescription: 'AI API pricing compared for 2026: OpenAI GPT-5.x, Anthropic Claude, Google Gemini, and Meta Llama on cost per million tokens. Build smarter, spend less.',
     datePublished: '2026-05-24',
     dateModified: '2026-06-20',
     readTimeMinutes: 10,
     faqs: [
-      { q: 'Which AI API is the cheapest in 2026?', a: 'Meta Llama 3 hosted via providers like Together AI or Groq is the cheapest capable AI API in 2026 — roughly $0.20–0.80 per million tokens. Among proprietary APIs, Google Gemini 1.5 Flash is the most affordable at $0.075 per million input tokens for most use cases.' },
-      { q: 'How much does the OpenAI API cost in 2026?', a: 'OpenAI GPT-4o costs $5 per million input tokens and $15 per million output tokens. GPT-4o mini is $0.15/$0.60 per million tokens — significantly cheaper for tasks that don\'t need full GPT-4o capability.' },
-      { q: 'Which AI API is best for high-volume applications?', a: 'For high-volume applications where cost is a primary constraint, Gemini 1.5 Flash ($0.075/M input tokens), GPT-4o mini ($0.15/M), or open-source Llama 3 (self-hosted or $0.20–0.80/M via cloud) provide the best cost-per-quality tradeoff at scale.' },
-      { q: 'Is Claude API more expensive than GPT-4?', a: 'Claude 3.5 Sonnet API costs $3/$15 per million input/output tokens. GPT-4o costs $5/$15 per million tokens. For input-heavy workloads, Claude is cheaper. Both are competitive for production use cases requiring high-quality reasoning.' },
+      { q: 'Which AI API is the cheapest in 2026?', a: 'Meta Llama 3 hosted via providers like Together AI or Groq is the cheapest capable AI API in 2026 — roughly $0.20–0.80 per million tokens. Among proprietary APIs, Google Gemini Flash models are among the most affordable (Gemini 3.5 Flash is $1.50/$9 per million input/output tokens as of October 2026).' },
+      { q: 'How much does the OpenAI API cost in 2026?', a: 'As of October 2026, GPT-5.4 costs $2.50 per million input tokens and $15 per million output tokens, and GPT-5.5 costs $5/$30. GPT-4o has been retired and no longer appears on OpenAI\'s pricing page. Smaller models such as GPT-5.4 mini are cheaper for tasks that don\'t need flagship capability.' },
+      { q: 'Which AI API is best for high-volume applications?', a: 'For high-volume applications where cost is a primary constraint, Gemini 3.5 Flash ($1.50/$9 per million input/output tokens), GPT-5.4 mini ($0.75/$4.50), or open-source Llama models (self-hosted or via cloud) provide the best cost-per-quality tradeoff at scale. Check each provider\'s pricing page before budgeting.' },
+      { q: 'Is Claude API more expensive than GPT?', a: 'Claude Sonnet 5 bills at $3/$15 per million input/output tokens, while GPT-5.4 is $2.50/$15 and GPT-5.5 is $5/$30. At the mid tier the two are close, so the better choice depends on your workload and caching. Check each provider\'s pricing page before budgeting.' },
     ],
   },
   {
@@ -5605,8 +5650,8 @@ const BLOG_POSTS = [
       { q: "Is there a completely free AI coding assistant?", a: "Yes. Codeium is completely free for individual developers — it provides unlimited AI code completions, chat, and support for 70+ programming languages with no message limits or daily caps. It works in VS Code, JetBrains, Neovim, and most major editors via extensions." },
       { q: "Is GitHub Copilot worth $10/month?", a: "For developers who code 4+ hours daily, GitHub Copilot at $10/month is worth it. Most users report saving 30–60 minutes per day on boilerplate and repetitive code, making the ROI clear. For occasional coders, the free tier or Codeium (free) may be sufficient." },
       { q: "What is Codeium and is it free?", a: "Codeium is an AI code completion tool that is completely free for individual developers. It supports 70+ languages, integrates with VS Code, JetBrains, and Neovim, and provides unlimited AI completions and chat. Codeium Teams (for business use with shared context) costs $12/month per user." },
-      { q: "Is Cursor worth $30/month compared to cheaper tools?", a: "Cursor is worth $30/month only if you regularly use its @Codebase queries and multi-file Composer editing. For everyday autocomplete and chat, Codeium (free) or GitHub Copilot ($10) match Cursor on quality. Pay for Cursor when codebase-level context, not basic completion, is the bottleneck in your workflow." },
-      { q: "How does Windsurf compare on price to Cursor?", a: "Cursor costs $30/month. Windsurf pricing changed after its move to Cognition, so check the vendor pricing page for the current Pro price. Both are AI-native code editors with similar core features, so price is rarely the deciding factor. Choose between them on editor feel, model access and how each handles multi-file edits." },
+      { q: "Is Cursor (Grok Build) worth $20/month compared to cheaper tools?", a: "Cursor, now Grok Build, is worth $20/month only if you regularly use its @Codebase queries and multi-file Composer editing. For everyday autocomplete and chat, Codeium (free) or GitHub Copilot ($10) match Cursor on quality. Pay for Cursor when codebase-level context, not basic completion, is the bottleneck in your workflow." },
+      { q: "How does Devin Desktop (formerly Windsurf) compare on price to Cursor?", a: "They now cost the same: Pro is $20/month on both Cursor (Grok Build) and Devin Desktop (formerly Windsurf). Both are AI-native code editors with similar core features, so price is rarely the deciding factor. Choose between them on editor feel, model access and how each handles multi-file edits." },
       { q: "Do free AI coding tools have usage limits?", a: "Yes, most free tiers cap something. Codeium is the exception, with unlimited individual use. GitHub Copilot's free tier limits monthly completions and chat messages. Cursor's free tier limits AI requests per month. Replit's free plan limits compute and AI usage. Always check the current limit before assuming \"free\" means unlimited." },
       { q: "Can students get AI coding tools for free?", a: "Yes. GitHub Copilot is free for verified students through GitHub Education, removing the usual $10/month cost entirely. Codeium is already free for all individual users, students included. Combining GitHub Education with Codeium gives students two capable AI coding tools at zero cost." },
       { q: "Which cheap AI coding tool has the best chat feature?", a: "GitHub Copilot Chat ($10/month) and Codeium Chat (free) both offer solid in-editor chat for explaining code and debugging. Copilot Chat has slightly better integration with GitHub issues and pull requests. Codeium Chat is the stronger pick if budget is the deciding factor, since the quality gap is small." },
@@ -5653,9 +5698,9 @@ const BLOG_POSTS = [
     readTimeMinutes: 12,
     ogImage: 'https://ainexustools.online/og-compare.webp',
     faqs: [
-      { q: 'What is the best AI chatbot in 2026?', a: 'The best AI chatbot in 2026 depends on your use case. For research with cited sources, Perplexity is unmatched. For creative writing and long-form content, Claude 3.5 Sonnet produces the most nuanced output. For coding tasks, GPT-5.5 and Claude Code are the strongest. For real-time news and current events, Grok 4.3 with X integration has an edge. For Google Workspace users, Gemini integrates seamlessly.' },
-      { q: 'Is ChatGPT still the best AI in 2026?', a: 'ChatGPT (GPT-5.5) remains the most capable general-purpose AI chatbot in 2026 — it handles the widest range of tasks at the highest quality. However, it is no longer the clear leader in every category: Claude 3.5 beats it on long-form writing quality, Perplexity beats it for research, and Grok 4.3 beats it for real-time information. The "best" AI depends on your specific use case.' },
-      { q: 'Is Claude better than ChatGPT for writing?', a: 'For creative and long-form writing, Claude 3.5 Sonnet consistently produces more natural-sounding, nuanced text than GPT-5.5. Claude avoids the overly structured, bullet-point-heavy format that GPT defaults to for writing tasks. For factual content writing where accuracy matters more than style, ChatGPT and Perplexity are stronger because they are more likely to cite sources or flag uncertainty.' },
+      { q: 'What is the best AI chatbot in 2026?', a: 'The best AI chatbot in 2026 depends on your use case. For research with cited sources, Perplexity is unmatched. For creative writing and long-form content, Claude\'s latest Sonnet models produce the most nuanced output. For coding tasks, GPT-5.5 and Claude Code are the strongest. For real-time news and current events, Grok 4.3 with X integration has an edge. For Google Workspace users, Gemini integrates seamlessly.' },
+      { q: 'Is ChatGPT still the best AI in 2026?', a: 'ChatGPT (GPT-5.5) remains the most capable general-purpose AI chatbot in 2026 — it handles the widest range of tasks at the highest quality. However, it is no longer the clear leader in every category: Claude beats it on long-form writing quality, Perplexity beats it for research, and Grok 4.3 beats it for real-time information. The "best" AI depends on your specific use case.' },
+      { q: 'Is Claude better than ChatGPT for writing?', a: 'For creative and long-form writing, Claude\'s latest Sonnet models consistently produce more natural-sounding, nuanced text than GPT-5.5. Claude avoids the overly structured, bullet-point-heavy format that GPT defaults to for writing tasks. For factual content writing where accuracy matters more than style, ChatGPT and Perplexity are stronger because they are more likely to cite sources or flag uncertainty.' },
       { q: 'What is Grok 4 and is it better than ChatGPT?', a: 'Grok 4.3 is xAI\'s AI chatbot, launched April 30 2026, integrated with X (Twitter) for real-time social media data access. It is genuinely competitive with GPT-5.5 on reasoning tasks and outperforms it for current events and trending topics. For general use, ChatGPT and Claude remain stronger all-rounders. Grok 4 is the best choice specifically for social media monitoring and real-time trend research.' },
       { q: 'Which AI chatbot has the best free plan?', a: 'Perplexity and Google Gemini have the most generous free plans in 2026. Perplexity gives unlimited basic searches and 5 Pro searches per day for free — enough for casual research. Gemini is free for Gmail and Google Docs users. Claude and ChatGPT both have free tiers with daily usage limits. Grok 4 requires an X Premium subscription for full access.' },
     ],
@@ -5772,17 +5817,17 @@ const BLOG_POSTS = [
     title: 'Cursor AI Review 2026: Is It the Best AI Code Editor?',
     seoTitle: 'Cursor AI Review 2026: Best AI Code Editor?',
     metaDescription: 'Cursor AI reviewed for 2026: pricing, free plan, Tab completion, Composer, and Agent mode covered. Is it worth $20/month over GitHub Copilot?',
-    quickAnswer: 'Cursor is the best AI code editor in 2026 for developers doing complex multi-file work. Free plan: 2,000 completions/month. Pro: $20/month with unlimited completions, GPT-4o and Claude access, and full Composer multi-file editing. Worth it over GitHub Copilot ($10/mo) if you spend 4+ hours daily on multi-file coding tasks. For light autocomplete needs, GitHub Copilot delivers 80% of the value at half the cost.',
+    quickAnswer: 'Cursor (now Grok Build) is the best AI code editor in 2026 for developers doing complex multi-file work. Pro: $20/month with unlimited Tab completions, access to frontier models, and full Composer multi-file editing. Worth it over GitHub Copilot ($10/mo) if you spend 4+ hours daily on multi-file coding tasks. For light autocomplete needs, GitHub Copilot delivers 80% of the value at half the cost.',
     datePublished: '2026-05-25',
     dateModified: '2026-05-25',
     readTimeMinutes: 10,
     ogImage: 'https://ainexustools.online/og-tool-review.webp',
     faqs: [
-      { q: 'Is Cursor AI free to use?', a: 'Yes — Cursor has a permanent free plan (Hobby tier) that includes 2,000 Tab completions per month and 50 slow premium model requests. Cursor Pro at $20/month removes the limits and adds unlimited Tab completions, 500 premium model requests (GPT-4o, Claude Opus, and Gemini), and priority access to new features.' },
+      { q: 'Is Cursor AI free to use?', a: 'Yes — Cursor (now Grok Build) has a permanent free Hobby plan with limited Tab completions and agent requests. Cursor Pro at $20/month removes the limits and adds unlimited Tab completions, a monthly allowance for frontier models (Claude, GPT and Gemini), and priority access to new features.' },
       { q: 'Is Cursor better than GitHub Copilot in 2026?', a: 'Cursor outperforms GitHub Copilot for most professional workflows. The key advantages are Composer (multi-file editing from a single instruction), Cursor Chat with full codebase context, and Agent mode for autonomous task execution. GitHub Copilot has the edge for developers already embedded in GitHub — PR reviews, Issues, and Actions.' },
       { q: 'What is Cursor Composer?', a: 'Cursor Composer is a multi-file editing mode where you describe a change and Cursor edits every relevant file in one instruction. It plans changes across your entire project, shows a diff for each file, and lets you accept or reject individual edits before they are written to disk.' },
       { q: 'Does Cursor work with all programming languages?', a: 'Yes — Cursor is built on VS Code, inheriting support for over 100 languages including Python, JavaScript, TypeScript, Go, Rust, Java, C#, Ruby, and more. All VS Code extensions work in Cursor, and the AI features are language-agnostic.' },
-      { q: 'What models does Cursor use?', a: 'Cursor Pro gives access to GPT-4o, GPT-4o mini, Claude Opus 4.6, Claude Sonnet 4.6, Claude Haiku 4.5, and Gemini 1.5 Pro. You can switch between models per conversation depending on your task.' },
+      { q: 'What models does Cursor use?', a: 'Cursor Pro gives access to current frontier models from OpenAI, Anthropic and Google, including Claude Sonnet and Opus. You can switch between models per conversation depending on your task.' },
       { q: 'Is Cursor AI safe to use for work projects?', a: 'Cursor offers Privacy Mode that disables all code telemetry — your code is not stored or used for training. Privacy Mode is available on all plans including free. Business plan adds enforced organisation-wide Privacy Mode and SSO.' },
       { q: 'Can beginners use Cursor AI?', a: 'Yes — Cursor is built on VS Code, the most widely taught editor globally. If you have done any VS Code tutorials, you can start using Cursor immediately. Tab completion and Chat are accessible to beginners; Composer and Agent mode are more advanced.' },
     ],
@@ -6026,10 +6071,10 @@ const BLOG_POSTS = [
     readTimeMinutes: 12,
     ogImage: 'https://ainexustools.online/og-tool-review.webp',
     faqs: [
-      { q: "What is the best AI agent for customer service in 2026?", a: "The best AI customer service agent depends on your team size, existing stack, and what percentage of conversations you want AI to resolve autonomously. For AI-first teams prioritising the highest autonomous resolution rate, Intercom Fin (built on GPT-4o) resolves 50%+ of support conversations without human involvement and is the strongest pure-AI option in the category. For enterprise teams on Salesforce infrastructure, Agentforce integrates natively with CRM data for personalised resolution. For SMBs and e-commerce teams needing affordable AI chat with a free plan, Tidio is the most accessible entry point. The honest answer for most mid-market teams is that Zendesk AI or Freshdesk Freddy will deliver the best outcome if you are already on either platform — the AI layer compounds on data you already have." },
+      { q: "What is the best AI agent for customer service in 2026?", a: "The best AI customer service agent depends on your team size, existing stack, and what percentage of conversations you want AI to resolve autonomously. For AI-first teams prioritising the highest autonomous resolution rate, Intercom Fin (built on leading large language models) resolves 50%+ of support conversations without human involvement and is the strongest pure-AI option in the category. For enterprise teams on Salesforce infrastructure, Agentforce integrates natively with CRM data for personalised resolution. For SMBs and e-commerce teams needing affordable AI chat with a free plan, Tidio is the most accessible entry point. The honest answer for most mid-market teams is that Zendesk AI or Freshdesk Freddy will deliver the best outcome if you are already on either platform — the AI layer compounds on data you already have." },
       { q: "How do AI customer service agents work?", a: "AI customer service agents operate in two architectural modes. Retrieval-augmented generation (RAG) agents, used by Intercom Fin, Freshdesk Freddy, and Zendesk AI, index your help centre, FAQ documents, and past resolved tickets. A large language model then generates responses grounded in that knowledge base, rather than returning a static FAQ match. Workflow-based AI agents, used by Ada and to a degree by Tidio, follow decision trees and conditional logic guided by AI. They handle structured queries (order status, refund eligibility, password reset) by connecting to backend systems via API. Enterprise platforms like Agentforce combine both: RAG for knowledge queries plus agentic tool use (updating CRM records, processing refunds, escalating with full context)." },
       { q: "Can AI agents fully replace human customer service agents?", a: "No — and the platforms that claim otherwise are overselling their capability. The best-documented production resolution rates in 2026 are 45–65% for AI-first platforms like Intercom Fin on well-configured, knowledge-rich deployments. The 35–55% of conversations that AI cannot resolve autonomously involve complex disputes, emotionally sensitive situations, ambiguous policy decisions, and cases requiring manual investigation of account history. The right framing is AI-first, not AI-only: AI handles the high-volume, high-repetition tier of queries (order status, return policies, basic troubleshooting) and routes complex cases to human agents with full context already captured. This typically increases human agent productivity 30–50% by eliminating repetitive queries and reducing the time spent gathering context per escalated conversation." },
-      { q: "What is Intercom Fin and how does it compare to Zendesk AI?", a: "Intercom Fin is Intercom's AI customer service agent, priced per resolution. Zendesk AI is a suite of AI features inside the Zendesk Support platform, billed per seat on top of existing Zendesk plan costs. Fin is built on GPT-4o and trained on your connected knowledge sources (help centre, past conversations, Notion pages, PDFs). It handles conversations end-to-end and only escalates when it cannot reach a confident resolution. It charges $0.99 per resolved conversation on the Fin AI Agent plan, so you pay only for outcomes. Zendesk AI includes AI agents, AI Copilot for human agents, and intelligent triage. For teams choosing a platform fresh, Intercom Fin's outcome-based pricing and higher baseline resolution rate make it the stronger starting point." },
+      { q: "What is Intercom Fin and how does it compare to Zendesk AI?", a: "Intercom Fin is Intercom's AI customer service agent, priced per resolution. Zendesk AI is a suite of AI features inside the Zendesk Support platform, billed per seat on top of existing Zendesk plan costs. Fin is built on large language models and trained on your connected knowledge sources (help centre, past conversations, Notion pages, PDFs). It handles conversations end-to-end and only escalates when it cannot reach a confident resolution. It charges $0.99 per resolved conversation on the Fin AI Agent plan, so you pay only for outcomes. Zendesk AI includes AI agents, AI Copilot for human agents, and intelligent triage. For teams choosing a platform fresh, Intercom Fin's outcome-based pricing and higher baseline resolution rate make it the stronger starting point." },
       { q: "How much do AI customer service agents cost for small businesses in 2026?", a: "AI customer service costs in 2026 vary by business model. Tidio is the most accessible entry point: a free plan exists for up to 50 live chat conversations/month. The Tidio+ plan with AI Lyro starts at $29/month for up to 50 AI-resolved conversations, then about $0.70–$1.00 per extra AI conversation. Intercom Fin charges $0.99 per resolved conversation with no minimum; 200 conversations/month costs $198/month. Freshdesk's Growth plan starts at $18/agent/month with basic Freddy AI included. Enterprise platforms (Zendesk AI suite, Salesforce Agentforce, Ada CX, Kustomer) have minimum annual contracts of $15,000–$100,000+. For most SMBs: Tidio under 200 AI conversations/month, Intercom Fin for growth-stage teams, Freshdesk Freddy for Freshworks users." },
       { q: "What is a good AI resolution rate for customer service in 2026?", a: "A well-configured AI customer service agent should resolve 40–60% of incoming conversations autonomously in 2026, with the strongest deployments (Intercom Fin, Ada CX on a clean knowledge base) reaching 65–70%. Below 25–30% typically signals a thin or outdated knowledge base rather than a limitation of the platform itself. Resolution rate should always be measured against your own historical ticket distribution, not a vendor's published benchmark, since query complexity varies enormously between industries." },
       { q: "Do AI customer service agents work well for non-English support?", a: "Coverage varies significantly by platform. Zendesk AI has the broadest documented language coverage in this category, supporting 30+ languages with production-grade quality. Intercom Fin and Freshdesk Freddy both support major languages (Spanish, French, German, Portuguese, Hindi) but with less consistent quality outside English and a handful of others. For teams supporting customers primarily in non-English languages, request language-specific resolution rate data during your trial rather than assuming English-tier performance carries over." },
@@ -6052,7 +6097,7 @@ const BLOG_POSTS = [
     readTimeMinutes: 13,
     ogImage: 'https://ainexustools.online/og-compare.webp',
     faqs: [
-      { q: "What is the best AI coding agent in 2026?", a: "The best AI coding agent depends on your autonomy needs and budget. Devin (Cognition AI) is the most capable fully-autonomous agent in 2026 — it plans, codes, tests, and iterates across multi-session tasks. Cursor Agent ($30/month) offers the most practical balance of autonomy and control inside your IDE. Claude Code (Anthropic, $20/month via Claude Pro) consistently outperforms the category on large, multi-file codebases and terminal-first workflows. SWE-Agent (Princeton NLP) runs on your own LLM API keys, with no vendor lock-in. For most developers: start with Claude Code or Cursor Agent, and evaluate Devin only if your workflow involves genuinely autonomous multi-hour engineering tasks." },
+      { q: "What is the best AI coding agent in 2026?", a: "The best AI coding agent depends on your autonomy needs and budget. Devin (Cognition AI) is the most capable fully-autonomous agent in 2026 — it plans, codes, tests, and iterates across multi-session tasks. Cursor Agent ($20/month Pro; Cursor is now Grok Build) offers the most practical balance of autonomy and control inside your IDE. Claude Code (Anthropic, $20/month via Claude Pro) consistently outperforms the category on large, multi-file codebases and terminal-first workflows. SWE-Agent (Princeton NLP) runs on your own LLM API keys, with no vendor lock-in. For most developers: start with Claude Code or Cursor Agent, and evaluate Devin only if your workflow involves genuinely autonomous multi-hour engineering tasks." },
       { q: "What is SWE-bench and why does it matter for AI coding agents?", a: "SWE-bench is a benchmark developed by Princeton NLP that evaluates how well AI models can resolve real GitHub issues from popular open-source repositories — actual bug reports and feature requests requiring multi-file code changes. SWE-bench Verified is the subset of 500 issues where human annotators confirmed the problem statement is unambiguous and the canonical solution is correct. As of mid-2026, Claude Sonnet 4.6 achieves over 50% on SWE-bench Verified in agentic mode. It matters because it is the closest publicly available proxy for \"can this AI agent do real engineering work.\" However, SWE-bench scores do not capture latency, cost per resolved issue, or multi-session continuity." },
       { q: "How is Devin different from GitHub Copilot?", a: "GitHub Copilot is a code completion and suggestion tool; Devin is an autonomous software engineering agent. Copilot autocompletes lines and functions, answers questions in Copilot Chat, and generates code snippets — but the developer remains in the driver's seat for every decision. Given a task like \"fix the flaky test in PR #421,\" Devin independently plans the implementation, writes and tests the code, iterates on failures, and produces a pull request for the developer to review. Copilot accelerates a developer's output by 30–50% on existing tasks. Devin attempts to complete tasks outright, with success rates varying significantly by task complexity. Devin has a limited free plan, Pro at $30/month, Max at $300/month and Teams from $80/month; Copilot costs $10–$19/month." },
       { q: "Can I use Claude Code for free?", a: "No. Claude Code requires a Claude Pro subscription ($20/month, or $17/month billed yearly) or API access via Anthropic's API (usage-based pricing — typically $3–$15 per million tokens for Claude Sonnet 4.6 depending on input/output mix). There is no permanently free tier for Claude Code's agentic terminal mode. The free Claude.ai plan has usage limits that typically fall short of extended coding agent sessions. In India, Claude Pro is approximately ₹1,670/month. Anthropic does not currently offer INR billing or UPI payment — a USD-capable card is required. Alternatively, SWE-Agent can run similar agentic coding tasks on your own Claude or OpenAI API keys." },
@@ -7936,27 +7981,27 @@ function pricingDatasetSchema(canonical) {
     <div style="margin-bottom:18px;padding:14px 18px;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px">
       <h2 style="font-size:1rem;font-weight:700;color:#0D9488;margin-bottom:8px">Key takeaways</h2>
       <ul style="margin:0;padding-left:18px;font-size:.9rem;line-height:1.7;color:#333">
-        <li>No account is required to read this site, and we don't collect personal data unless you email us directly.</li>
-        <li>Google Analytics 4 collects anonymised, aggregated usage data — never sold to third parties.</li>
+        <li>No account is required to read this site. If you subscribe to the newsletter we store your email (and name, if given) in a private Notion database.</li>
+        <li>Google Analytics 4 loads only after you accept the cookie banner, and your data is never sold to third parties.</li>
         <li>EU (GDPR) and California (CCPA) residents can request access, correction, or deletion of any data we hold.</li>
       </ul>
     </div>
     <h2 style="font-size:1.1rem">1. What information does AI Nexus collect?</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">AI Nexus does not require account registration and does not collect personally identifiable information directly. Usage data is collected automatically via Google Analytics 4 (GA4): pages visited, time on page, device type, browser, approximate geographic location (country/city level), and referring URL. This data is anonymised and aggregated. We do not collect your name, email address, or payment information unless you voluntarily contact us at hello@ainexustools.online.</p>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">AI Nexus does not require account registration. If you subscribe to the newsletter, the form collects your email address and, if you enter it, your name; these go to a Cloudflare Worker operated by AI Nexus and are stored in a private Notion database used only to send the newsletter. If you accept the cookie banner, Google Analytics 4 (GA4) also collects usage data: pages visited, time on page, device type, browser, approximate location (country/city level), and referring URL. We do not collect payment information. If you email hello@ainexustools.online, we keep your message to reply.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">2. How we use your information</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">Usage data collected via Google Analytics is used solely to understand which content is useful to readers and to improve the site. We do not sell your data to third parties or use it for advertising targeting.</p>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">Newsletter details are used only to send you the newsletter. Usage data collected via Google Analytics is used to understand which content is useful to readers and to improve the site. We do not sell your data to third parties. If advertising is shown (see section 4), it is served by Google AdSense under Google's own policies.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">3. Google Analytics (GA4)</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">This site uses Google Analytics 4 (GA4) with IP anonymisation enabled. Data is processed by Google under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>. You can opt out of Google Analytics tracking with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>. GA4 data is aggregated across visitors — individual browsing sessions are not reviewed manually, and no one at AI Nexus can look up a specific person's browsing history from this data.</p>
-    <h2 style="font-size:1.1rem;margin-top:18px">4. Cookies</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">Google Analytics sets first-party analytics cookies to distinguish unique visitors and sessions. No advertising or third-party tracking cookies are used on this site.</p>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">This site uses Google Analytics 4 (GA4), which loads only after you click Accept on the cookie banner; if you decline, it never loads. You can change your choice with the "Change cookie choice" button on the interactive version of this page. Data is processed by Google under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>. You can opt out of Google Analytics tracking with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>. GA4 data is aggregated across visitors — individual browsing sessions are not reviewed manually, and no one at AI Nexus can look up a specific person's browsing history from this data.</p>
+    <h2 style="font-size:1.1rem;margin-top:18px">4. Cookies and advertising</h2>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">If you accept, Google Analytics sets first-party cookies (such as _ga) to distinguish visitors and sessions. AI Nexus may display ads through Google AdSense (our ads.txt file authorises Google as a seller). If ads are shown, Google and its partners may use cookies or similar identifiers to serve and measure ads; personalised ads can be turned off at adssettings.google.com. We will ask for your consent before loading advertising scripts where the law requires it.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">5. Affiliate links</h2>
     <p style="font-size:.95rem;line-height:1.7;color:#555">This site contains affiliate links. Clicking these links and making a purchase may result in AI Nexus earning a commission from the tool provider, at no additional cost to you. Affiliate links do not install any tracking software on your device. Full details are in our <a href="/disclosure/">Affiliate Disclosure</a>.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">6. Third-party links</h2>
     <p style="font-size:.95rem;line-height:1.7;color:#555">This site links to external websites including tool providers, review platforms, and documentation sources. AI Nexus is not responsible for the privacy practices of external websites.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">7. Data retention</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">Google Analytics data is retained for 14 months by default, after which it is automatically deleted. We do not store any other personal data.</p>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">Google Analytics data is retained for 14 months by default, after which it is automatically deleted. Newsletter details are kept until you unsubscribe or ask us to delete them.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">8. What rights do I have over my data?</h2>
-    <p style="font-size:.95rem;line-height:1.7;color:#555">If you are in the European Union (GDPR) or California (CCPA), you have the right to request access to, correction of, or deletion of any personal data we hold about you. Since we collect only anonymised analytics data and do not maintain user accounts, most requests can be satisfied by clearing your browser cookies. California residents can read the full list of CCPA rights directly from the <a href="https://oag.ca.gov/privacy/ccpa" target="_blank" rel="noopener noreferrer">California Attorney General's official CCPA page</a>. For specific requests, contact us at hello@ainexustools.online.</p>
+    <p style="font-size:.95rem;line-height:1.7;color:#555">If you are in the European Union or United Kingdom (GDPR) or California (CCPA), you have the right to request access to, correction of, or deletion of any personal data we hold about you, including your newsletter signup. California residents can read the full list of CCPA rights directly from the <a href="https://oag.ca.gov/privacy/ccpa" target="_blank" rel="noopener noreferrer">California Attorney General's official CCPA page</a>. For specific requests, contact us at hello@ainexustools.online.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">9. Children's privacy</h2>
     <p style="font-size:.95rem;line-height:1.7;color:#555">This site is not directed at children under 13 years of age. We do not knowingly collect personal information from children.</p>
     <h2 style="font-size:1.1rem;margin-top:18px">10. Changes to this policy</h2>
@@ -7965,8 +8010,8 @@ function pricingDatasetSchema(canonical) {
     <p style="font-size:.95rem;line-height:1.7;color:#555">If you have any questions about this Privacy Policy, please contact us at hello@ainexustools.online. See also our <a href="/terms/">Terms of Service</a> and <a href="/disclosure/">Affiliate Disclosure</a>.</p>
     <div style="margin-top:26px"><h2 style="font-size:1.15rem;font-weight:700;margin-bottom:10px;color:#111">Frequently asked questions</h2>
     <h3 style="font-size:1rem;font-weight:600;margin-top:14px;margin-bottom:4px;color:#222">Does AI Nexus sell my data?</h3><p style="font-size:.9rem;line-height:1.7;color:#555">No. We do not sell any visitor data to third parties. Anonymised Google Analytics data is used only to understand which content is useful.</p>
-    <h3 style="font-size:1rem;font-weight:600;margin-top:14px;margin-bottom:4px;color:#222">Do I need to create an account to read this site?</h3><p style="font-size:.9rem;line-height:1.7;color:#555">No. AI Nexus does not require registration and does not collect personally identifiable information unless you voluntarily email us.</p>
-    <h3 style="font-size:1rem;font-weight:600;margin-top:14px;margin-bottom:4px;color:#222">How do I opt out of analytics tracking?</h3><p style="font-size:.9rem;line-height:1.7;color:#555">Use the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>, which blocks GA4 data collection on any site you visit, including this one.</p></div>
+    <h3 style="font-size:1rem;font-weight:600;margin-top:14px;margin-bottom:4px;color:#222">Do I need to create an account to read this site?</h3><p style="font-size:.9rem;line-height:1.7;color:#555">No. AI Nexus does not require registration. We only hold personal data if you subscribe to the newsletter (email and optional name) or email us.</p>
+    <h3 style="font-size:1rem;font-weight:600;margin-top:14px;margin-bottom:4px;color:#222">How do I opt out of analytics tracking?</h3><p style="font-size:.9rem;line-height:1.7;color:#555">Use the cookie banner (decline, or reset your choice and decline) or the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>, which blocks GA4 data collection on any site you visit, including this one.</p></div>
     ${categoryByline()}
   `;
   writeRoute('privacy', buildPage(template, {
@@ -9220,7 +9265,7 @@ ${items}
     console.error('  ✗  Homepage root div not found — body injection skipped');
   }
 
-  fs.writeFileSync(homepagePath, homeHtml, 'utf-8');
+  fs.writeFileSync(homepagePath, dedupeAuthorSchema(addImgDimensions(homeHtml)), 'utf-8');
   writeMarkdownFile('', homepageBodyContent, `${SITE}/`);
   console.log('\n  ✓  / (homepage FAQPage schema + body content injected)');
   console.log('  ✓  /index.md  (markdown negotiation source)');
@@ -9329,6 +9374,57 @@ function generateApiCatalog() {
 }
 generateApiCatalog();
 
+// ── Per-page social preview cards (tools + comparisons) ──────────────────────
+// Each tool review and comparison used to share one og-tool-review / og-compare image.
+// These cards are rendered at build time straight into dist/og/{tools,compare}/<slug>.webp,
+// so nothing needs committing and new tools/comparisons get one automatically.
+async function generatePageOgImages() {
+  let sharp;
+  try { ({ default: sharp } = await import('sharp')); } catch { console.warn('  ⚠  sharp not installed — skipping per-page OG images'); return; }
+  const W = 1200, H = 630;
+  const xml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const wrap = (text, max) => {
+    const lines = []; let line = '';
+    for (const w of text.split(' ')) {
+      if ((line ? line + ' ' + w : w).length <= max) line = line ? line + ' ' + w : w;
+      else { if (line) lines.push(line); line = w; }
+    }
+    if (line) lines.push(line);
+    return lines.slice(0, 3);
+  };
+  const ACCENTS = { Writing: '#6366F1', Video: '#F59E0B', Audio: '#EC4899', Image: '#06B6D4', Design: '#06B6D4', Productivity: '#14B8A6', Marketing: '#10B981', Coding: '#8B5CF6', Automation: '#8B5CF6' };
+  const accentFor = cat => ACCENTS[Object.keys(ACCENTS).find(k => String(cat).includes(k))] || '#0D9488';
+
+  const card = ({ title, label, sub, hex }) => {
+    const lines = wrap(title, 24);
+    const size = lines.length === 1 ? 84 : lines.length === 2 ? 72 : 60;
+    const lh = size * 1.2;
+    const y0 = (H - lines.length * lh) / 2 + 10;
+    const text = lines.map((l, i) => `<text x="100" y="${y0 + i * lh}" font-family="system-ui,'Segoe UI',Helvetica,Arial,sans-serif" font-size="${size}" font-weight="800" fill="white" dominant-baseline="hanging">${xml(l)}</text>`).join('');
+    return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080C1A"/><stop offset="1" stop-color="#0F172A"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#bg)"/><rect width="10" height="${H}" fill="${hex}"/>
+  <rect x="100" y="64" rx="6" width="${label.length * 11 + 32}" height="38" fill="${hex}" fill-opacity="0.2" stroke="${hex}" stroke-opacity="0.6"/>
+  <text x="116" y="83" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="${hex}" dominant-baseline="middle">${xml(label.toUpperCase())}</text>
+  ${text}
+  <text x="100" y="${H - 96}" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="26" fill="rgba(255,255,255,0.72)">${xml(sub)}</text>
+  <text x="100" y="${H - 48}" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="white">AI Nexus</text>
+  <text x="210" y="${H - 48}" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="18" fill="rgba(255,255,255,0.55)">ainexustools.online</text>
+</svg>`);
+  };
+
+  const jobs = [
+    ...TOOLS.map(t => ({ dir: 'tools', slug: t.slug, buf: card({ title: `${t.name} Review`, label: t.category || 'AI Tool', sub: 'Pricing, features and verdict (2026)', hex: accentFor(t.category) }) })),
+    ...COMPARE_ARTICLES.map(a => ({ dir: 'compare', slug: a.slug, buf: card({ title: String(a.title).replace(/\s*\(2026\).*$/, '').replace(/:.*$/, ''), label: 'Comparison', sub: 'Side-by-side pricing and verdict (2026)', hex: '#6366F1' }) })),
+  ];
+  for (const j of jobs) {
+    const out = path.join(DIST, 'og', j.dir);
+    fs.mkdirSync(out, { recursive: true });
+    await sharp(j.buf).webp({ quality: 82 }).toFile(path.join(out, `${j.slug}.webp`));
+  }
+  console.log(`  ✓  ${jobs.length} per-page OG images (dist/og/tools, dist/og/compare)`);
+}
+await generatePageOgImages();
 // ── Done ──────────────────────────────────────────────────────────────────────
 const total = TOOLS.length + COMPARE_ARTICLES.length + 5 + BLOG_POSTS.length + 1 + 1; // +1 blog list, +5 static, +1 pricing tracker
 console.log(`\n✅  ${total} routes pre-rendered. Every URL now returns HTTP 200.\n`);

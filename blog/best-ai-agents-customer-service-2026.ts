@@ -29,7 +29,7 @@ const post: BlogPost = {
   faqs: [
     {
       q: 'What is the best AI agent for customer service in 2026?',
-      a: 'The best AI customer service agent depends on your team size, existing stack, and what percentage of conversations you want AI to resolve autonomously. For AI-first teams prioritising the highest autonomous resolution rate, Intercom Fin (built on GPT-4o) resolves 50%+ of support conversations without human involvement and is the strongest pure-AI option in the category. For enterprise teams on Salesforce infrastructure, Agentforce integrates natively with CRM data for personalised resolution. For SMBs and e-commerce teams needing affordable AI chat with a free plan, Tidio is the most accessible entry point. The honest answer for most mid-market teams is that Zendesk AI or Freshdesk Freddy will deliver the best outcome if you are already on either platform — the AI layer compounds on data you already have.',
+      a: 'The best AI customer service agent depends on your team size, existing stack, and what percentage of conversations you want AI to resolve autonomously. For AI-first teams prioritising the highest autonomous resolution rate, Intercom Fin (built on leading large language models) resolves 50%+ of support conversations without human involvement and is the strongest pure-AI option in the category. For enterprise teams on Salesforce infrastructure, Agentforce integrates natively with CRM data for personalised resolution. For SMBs and e-commerce teams needing affordable AI chat with a free plan, Tidio is the most accessible entry point. The honest answer for most mid-market teams is that Zendesk AI or Freshdesk Freddy will deliver the best outcome if you are already on either platform — the AI layer compounds on data you already have.',
     },
     {
       q: 'How do AI customer service agents work?',
@@ -41,7 +41,7 @@ const post: BlogPost = {
     },
     {
       q: 'What is Intercom Fin and how does it compare to Zendesk AI?',
-      a: 'Intercom Fin is Intercom\'s AI customer service agent, priced per resolution. Zendesk AI is a suite of AI features inside the Zendesk Support platform, billed per seat on top of existing Zendesk plan costs. Fin is built on GPT-4o and trained on your connected knowledge sources (help centre, past conversations, Notion pages, PDFs). It handles conversations end-to-end and only escalates when it cannot reach a confident resolution. It charges $0.99 per resolved conversation on the Fin AI Agent plan, so you pay only for outcomes. Zendesk AI includes AI agents, AI Copilot for human agents, and intelligent triage. For teams choosing a platform fresh, Intercom Fin\'s outcome-based pricing and higher baseline resolution rate make it the stronger starting point.',
+      a: 'Intercom Fin is Intercom\'s AI customer service agent, priced per resolution. Zendesk AI is a suite of AI features inside the Zendesk Support platform, billed per seat on top of existing Zendesk plan costs. Fin is built on large language models and trained on your connected knowledge sources (help centre, past conversations, Notion pages, PDFs). It handles conversations end-to-end and only escalates when it cannot reach a confident resolution. It charges $0.99 per resolved conversation on the Fin AI Agent plan, so you pay only for outcomes. Zendesk AI includes AI agents, AI Copilot for human agents, and intelligent triage. For teams choosing a platform fresh, Intercom Fin\'s outcome-based pricing and higher baseline resolution rate make it the stronger starting point.',
     },
     {
       q: 'How much do AI customer service agents cost for small businesses in 2026?',
@@ -127,7 +127,7 @@ const post: BlogPost = {
 
 <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Illustrative workspace for The 8 Best AI Customer Service Agents in 2026" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <h3>1. Intercom Fin: Best AI-First Customer Service Agent</h3>
-<p>Intercom Fin is the strongest pure-AI customer service agent in 2026, judged by production resolution rate. It runs on GPT-4o and connects to your knowledge sources: help centre articles, Notion docs, PDFs, past chat logs.</p>
+<p>Intercom Fin is the strongest pure-AI customer service agent in 2026, judged by production resolution rate. It runs on large language models and connects to your knowledge sources: help centre articles, Notion docs, PDFs, past chat logs.</p>
 <p>Fin handles a question start to finish. It reads the chat, pulls the right knowledge, writes a reply, and confirms the fix, with no human involved.</p>
 <p>Only when Fin can't reach a confident answer does it escalate. It hands the human agent the full chat, the customer's history, and a short note on what it tried.</p>
 <p>In real deployments, resolution rate often lands between 45% and 65% for teams with a well-kept knowledge base. That range comes from Intercom's own published case studies, so treat it as a vendor-reported figure.</p>

@@ -157,16 +157,94 @@ window.trackAffiliate = function trackAffiliate(toolName, destinationUrl) {
 // of waiting for load+idle. dataLayer.push() calls made before this
 // <script> finishes downloading are still safely queued and flushed once
 // it's ready, so nothing is lost by loading it eagerly.
-var scriptEl = document.createElement('script');
-scriptEl.src = 'https://www.googletagmanager.com/gtag/js?id=G-9M7R4GGEEK';
-scriptEl.async = true;
-scriptEl.onload = function () {
-  // Note: no `custom_map` here. That's Universal Analytics syntax for mapping
-  // numbered dimension slots and does nothing in GA4 — GA4 custom dimensions
-  // are registered in Admin > Custom definitions from the event parameter name
-  // itself (e.g. `page_type`, `tool_name`), not via a config-time mapping.
-  window.gtag('config', 'G-9M7R4GGEEK', {
-    send_page_view: false,
+var GA_ID = 'G-9M7R4GGEEK';
+var CONSENT_KEY = 'ainexus-analytics-consent';
+
+function readConsent() {
+  try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+}
+
+function saveConsent(value) {
+  try { localStorage.setItem(CONSENT_KEY, value); } catch (e) { /* ignore */ }
+}
+
+// Analytics only loads after the visitor accepts. Until then gtag() calls just
+// queue in dataLayer and nothing is sent or stored (no _ga cookie).
+function loadAnalytics() {
+  if (window.__gaLoaded) return;
+  window.__gaLoaded = true;
+  var scriptEl = document.createElement('script');
+  scriptEl.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  scriptEl.async = true;
+  scriptEl.onload = function () {
+    // No `custom_map`: GA4 custom dimensions are registered in Admin from the
+    // event parameter name itself.
+    window.gtag('config', GA_ID, { send_page_view: false });
+  };
+  document.head.appendChild(scriptEl);
+}
+
+function removeAnalyticsCookies() {
+  document.cookie.split(';').forEach(function (c) {
+    var name = c.split('=')[0].trim();
+    if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid') {
+      document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + location.hostname.replace(/^www\./, '');
+    }
   });
+}
+
+function showConsentBanner() {
+  if (document.getElementById('ainexus-consent')) return;
+  var bar = document.createElement('div');
+  bar.id = 'ainexus-consent';
+  bar.setAttribute('role', 'dialog');
+  bar.setAttribute('aria-label', 'Analytics consent');
+  bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:10001;max-width:560px;margin:0 auto;' +
+    'background:#111827;color:#f3f4f6;border:1px solid #374151;border-radius:12px;padding:14px 16px;' +
+    'font:13px/1.5 Inter,system-ui,sans-serif;box-shadow:0 8px 32px rgba(0,0,0,.4)';
+  var text = document.createElement('p');
+  text.style.cssText = 'margin:0 0 10px';
+  text.appendChild(document.createTextNode('We use Google Analytics cookies to see which pages are useful. Nothing is loaded until you accept. '));
+  var link = document.createElement('a');
+  link.href = '/privacy';
+  link.textContent = 'Privacy policy';
+  link.style.cssText = 'color:#5eead4;text-decoration:underline';
+  text.appendChild(link);
+  bar.appendChild(text);
+
+  function button(label, primary, onClick) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.style.cssText = 'cursor:pointer;border-radius:8px;padding:8px 16px;font:600 13px Inter,system-ui,sans-serif;margin-right:8px;' +
+      (primary ? 'background:#0D9488;color:#fff;border:1px solid #0D9488' : 'background:transparent;color:#f3f4f6;border:1px solid #6b7280');
+    b.addEventListener('click', onClick);
+    return b;
+  }
+  bar.appendChild(button('Accept', true, function () {
+    saveConsent('granted');
+    bar.remove();
+    loadAnalytics();
+  }));
+  bar.appendChild(button('Decline', false, function () {
+    saveConsent('denied');
+    removeAnalyticsCookies();
+    bar.remove();
+  }));
+  document.body.appendChild(bar);
+}
+
+// Lets a visitor change their mind later (linked from the privacy page).
+window.ainexusResetConsent = function () {
+  try { localStorage.removeItem(CONSENT_KEY); } catch (e) { /* ignore */ }
+  removeAnalyticsCookies();
+  showConsentBanner();
 };
-document.head.appendChild(scriptEl);
+
+if (readConsent() === 'granted') {
+  loadAnalytics();
+} else if (readConsent() !== 'denied') {
+  if (document.body) showConsentBanner();
+  else document.addEventListener('DOMContentLoaded', showConsentBanner);
+}

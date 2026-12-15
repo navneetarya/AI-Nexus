@@ -16,7 +16,7 @@ const post: BlogPost = {
   seoTitle: 'Google Gemini AI Review 2026: Better Than ChatGPT for Writing?',
   metaDescription: 'Google Gemini 3.1 Pro reviewed for writing in 2026 — compared against ChatGPT on blog posts, email copy, and Docs integration. See the verdict.',
   datePublished: '2026-05-13',
-  dateModified: '2026-11-30',
+  dateModified: '2026-12-15',
   author: 'Navneet Arya',
   category: 'Writing',
   readTime: '10 min read',
@@ -31,7 +31,7 @@ const post: BlogPost = {
     },
     {
       q: 'Is Google Gemini free to use?',
-      a: 'Yes — Gemini has a free tier that gives access to Gemini 1.5 Flash with no usage cap. The most capable model, Gemini 3.1 Pro, requires a Google One AI Premium subscription at $19.99/month (which also includes 2TB of Google Drive storage and Google Workspace AI features). There is no standalone Gemini Pro subscription — you pay for the full Google One bundle.',
+      a: 'Yes — Gemini has a free tier that gives access to a lighter Gemini Flash model, with usage limits that Google adjusts over time. The most capable model, Gemini 3.1 Pro, requires a Google One AI Premium subscription at $19.99/month (which also includes 2TB of Google Drive storage and Google Workspace AI features). There is no standalone Gemini Pro subscription — you pay for the full Google One bundle.',
     },
     {
       q: 'Can Gemini replace Grammarly for writing?',
@@ -39,7 +39,7 @@ const post: BlogPost = {
     },
     {
       q: 'What is Gemini 3.1 Pro and when did it launch?',
-      a: 'Gemini 3.1 Pro is Google\'s most capable publicly available AI model as of May 2026. It features a 2-million-token context window (the largest of any mainstream AI), deep integration with Google Search and Google Workspace, native multimodal input (text, images, audio, video, code), and significantly improved instruction-following compared to Gemini 1.5. It launched in early 2026 and is available via Google One AI Premium at $19.99/month.',
+      a: 'Gemini 3.1 Pro is Google\'s most capable publicly available AI model as of May 2026. It features a 2-million-token context window (the largest of any mainstream AI), deep integration with Google Search and Google Workspace, native multimodal input (text, images, audio, video, code), and significantly improved instruction-following compared to earlier Gemini generations. It launched in early 2026 and is available via Google One AI Premium at $19.99/month.',
     },
     {
       q: 'Does Gemini work inside Google Docs?',
@@ -55,7 +55,7 @@ const post: BlogPost = {
     },
     {
       q: 'Can I use Gemini for free without a Google One subscription?',
-      a: 'Yes. The free tier runs on Gemini 1.5 Flash with no message cap, and it is available to anyone with a Google account. Flash is noticeably less capable than 3.1 Pro for nuanced writing tasks, but it is enough for short drafts, quick rewrites, and simple email replies. Upgrading to Google One AI Premium is only necessary once you need 3.1 Pro\'s reasoning quality or the 2-million-token context window.',
+      a: 'Yes. The free tier runs on a lighter Gemini Flash model with usage limits, and it is available to anyone with a Google account. Flash is noticeably less capable than 3.1 Pro for nuanced writing tasks, but it is enough for short drafts, quick rewrites, and simple email replies. Upgrading to Google One AI Premium is only necessary once you need 3.1 Pro\'s reasoning quality or the 2-million-token context window.',
     },
     {
       q: 'Does Gemini cite its sources like Perplexity?',
@@ -201,7 +201,7 @@ const post: BlogPost = {
   <li><strong>Review the generated draft inline</strong> and use "Refine" to ask for a different tone, length, or structure without starting over.</li>
   <li><strong>Insert the accepted text</strong> directly into your document, then edit it in your own voice before publishing or sending.</li>
 </ol>
-<p>The free tier (Gemini 1.5 Flash) is enough to test this workflow. Upgrade to Google One AI Premium only once you need 3.1 Pro's reasoning quality for longer or more technical drafts.</p>
+<p>The free tier (a lighter Gemini Flash model) is enough to test this workflow. Upgrade to Google One AI Premium only once you need 3.1 Pro's reasoning quality for longer or more technical drafts.</p>
 
 <h2>Does Gemini Replace Grammarly?</h2>
 <p>Short answer: no, and it never will. <a href="/tools/grammarly/" style="color:rgb(13,148,136);">Grammarly</a> works inline as you type. It checks your own writing in real time, catching grammar errors, improving clarity, and flagging tone issues across every app you use — Gmail, Google Docs, Notion, LinkedIn, and hundreds more. Gemini generates content when you prompt it.</p>
@@ -223,7 +223,7 @@ const post: BlogPost = {
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Gemini Free</td>
       <td style="padding:10px 14px;">$0</td>
-      <td style="padding:10px 14px;">Gemini 1.5 Flash, unlimited messages, basic Workspace features</td>
+      <td style="padding:10px 14px;">Lighter Gemini Flash model, usage-limited messages, basic Workspace features</td>
     </tr>
     <tr style="background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Google One AI Premium</td>

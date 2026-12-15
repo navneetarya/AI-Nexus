@@ -1168,8 +1168,8 @@ export const TOOLS: Tool[] = [
     pros: ['Every answer is sourced — no hallucinated facts', 'Searches the live web in real time', 'Access to multiple AI models on one plan', 'Best research workflow available'],
     cons: ['Not ideal for creative writing or long-form content', 'Pro plan ($20/month) needed for full model access', 'Can miss nuanced opinions that aren\'t well-documented online'],
     pricingBreakdown: [
-      { tier: 'Free', price: '$0/month', highlight: 'Unlimited basic searches · 5 Pro searches/day · Real-time web results · Image generation (3/day)' },
-      { tier: 'Pro', price: '$20/month', highlight: 'Unlimited Pro searches · GPT-4o, Claude 3.5, Gemini Ultra access · File uploads · Spaces · API credits ($5/month included)' },
+      { tier: 'Free', price: '$0/month', highlight: 'Unlimited basic searches · Limited Pro searches · Real-time web results · Image generation (3/day)' },
+      { tier: 'Pro', price: '$20/month', highlight: 'Much higher Pro search limits · Choice of frontier models from OpenAI, Anthropic and Google · File uploads · Spaces · API credits ($5/month included)' },
     ],
     setupSteps: [
       'Go to perplexity.ai — the free plan works instantly with no sign-up required. For Pro features, create an account and subscribe.',
@@ -1195,7 +1195,8 @@ export const TOOLS: Tool[] = [
     },
     reviewType: 'research-based',
     updateLog: [
-      { date: 'May 2026', note: 'Pro plan confirmed at $20/month. Free tier: 5 Pro searches/day. Claude 3.5 Sonnet access within Pro tier verified.' },
+      { date: 'May 2026', note: 'Pro plan confirmed at $20/month. Free tier: limited Pro searches. Model access within Pro tier verified.' },
+      { date: 'December 2026', note: 'Removed per-day Pro search counts and retired model names (GPT-4o, Claude 3.5) because limits and model lineups change often. See perplexity.ai/pro for current limits.' },
     ],
   },
 
@@ -1334,8 +1335,8 @@ export const TOOLS: Tool[] = [
   // CODING
   {
     slug: 'cursor', id: 'c2',
-    name: 'Cursor', tagline: 'The AI-native code editor used by 40,000 NVIDIA engineers',
-    description: 'Cursor is a fork of VS Code rebuilt from the ground up around AI. Every feature — code completion, inline edits, multi-file refactoring, and terminal commands — is designed for AI-first development. It is the fastest-growing code editor in 2026.',
+    name: 'Grok Build (formerly Cursor)', tagline: 'The AI-native code editor used by 40,000 NVIDIA engineers',
+    description: 'Cursor was renamed Grok Build on 30 November 2026; the desktop app is the same AI-native editor, and existing plans and pricing are unchanged. It is a fork of VS Code rebuilt from the ground up around AI. Every feature — code completion, inline edits, multi-file refactoring, and terminal commands — is designed for AI-first development. It is the fastest-growing code editor in 2026.',
     category: Category.CODING, affiliateLink: 'https://cursor.com', // No affiliate programme yet — monitor cursor.com/affiliates
     iconName: 'Code2', color: '#2563eb', accentColor: '#1d4ed8',
     userBadge: 'Most wanted', pricing: 'Free + $20/month Pro', bestFor: 'Developers who want AI built in — not bolted on',
@@ -1356,6 +1357,7 @@ export const TOOLS: Tool[] = [
     updateLog: [
       { date: 'June 2026', note: 'Tool entry created. Pricing researched: Hobby free, Pro $20/mo, Business $40/user/mo.' },
       { date: 'September 2026', note: 'Pricing updated to Cursor\'s credit-based plans: Hobby free, Pro $20/mo, Pro+ $60/mo, Ultra $200/mo, Teams $40/user/mo. Removed outdated 500-fast-requests figure.' },
+      { date: 'December 2026', note: 'Cursor was renamed Grok Build on 30 November 2026. Pricing rechecked: Pro $20/mo, Pro+ $60/mo, Ultra $200/mo, Teams $40/user/mo. The $10 and $30 figures on older pages were outdated.' },
     ],
     features: ['Cmd+K inline AI edits', 'Tab multi-line completions', 'Composer: multi-file agent', 'Codebase-wide AI chat', 'VS Code extension compatibility'],
     pros: ['Fastest inline AI edits of any editor — Cmd+K rewrites selected code in seconds', 'Full VS Code extension library works unchanged', 'Codebase-aware chat understands your entire project', 'Free Hobby plan needs no card, so you can evaluate Cursor before paying'],
@@ -1484,11 +1486,11 @@ export const TOOLS: Tool[] = [
   // CODING
   {
     slug: 'windsurf', id: 'c4',
-    name: 'Windsurf', tagline: 'The AI code editor with the most generous free tier — built by Codeium',
-    description: 'Windsurf is an AI-native code editor built by Codeium — the company behind one of the most widely used free AI code completion tools. As a VS Code fork, Windsurf brings Codeium\'s proven autocomplete engine together with Cascade: an agentic coding mode that plans and executes multi-step coding tasks with checkpoint-based confirmation. At $15/month Pro vs Cursor\'s $20/month, it is the lower-cost path to a full AI code editor experience.',
+    name: 'Devin Desktop (formerly Windsurf)', tagline: 'The AI code editor with a free tier — built by Codeium, now part of Cognition\'s Devin',
+    description: 'Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it; it is the same IDE, and existing plans and pricing carried over. It is an AI-native VS Code fork built by Codeium, pairing a free autocomplete engine with Cascade: an agentic coding mode that plans and executes multi-step coding tasks with checkpoint-based confirmation. Pro is $20/month, the same as Grok Build (formerly Cursor) Pro.',
     category: Category.CODING, affiliateLink: 'https://windsurf.com', // No public affiliate programme yet — monitor windsurf.com/affiliates
     iconName: 'Wind', color: '#10b981', accentColor: '#059669',
-    userBadge: 'Best free AI editor', pricing: 'Free + $15/month Pro', bestFor: 'Developers who want a powerful free AI editor or a cheaper Cursor alternative',
+    userBadge: 'Best free AI editor', pricing: 'Free + $20/month Pro', bestFor: 'Developers who want a capable free AI editor or a Grok Build (formerly Cursor) alternative',
     notForYou: 'Developers who regularly work across large multi-file codebases requiring full-repository AI queries and complex multi-file agent tasks — Cursor\'s @Codebase and Composer are ahead here. Also skip if you need flexible model switching between GPT-4, Claude, and Gemini on a per-task basis — Windsurf is more opinionated about model selection.',
     lastTestedISO: '2026-06-11',
     researchSources: {
@@ -1498,12 +1500,13 @@ export const TOOLS: Tool[] = [
     },
     indiaPricing: {
       free: 'Free (generous completions, no hard monthly cap)',
-      paid: '~₹1,250/month Pro',
+      paid: '~₹1,670/month Pro ($20)',
       note: 'International credit card required for Pro. Free plan fully accessible with no payment — Codeium\'s free-first model makes the free tier genuinely functional for daily use.',
     },
     reviewType: 'research-based',
     updateLog: [
       { date: 'June 2026', note: 'Tool entry created. Pricing verified: Free plan (generous completions), Pro $15/month, Teams $35/month per user. No public affiliate programme at time of entry.' },
+      { date: 'December 2026', note: 'Windsurf was renamed Devin Desktop (June 2026, Cognition). Pricing rechecked against Devin\'s plans: Free, Pro $20/mo, Max $200/mo, Teams $80/user/mo. The old $15 Pro and $35 Teams figures are outdated.' },
     ],
     features: [
       'Cascade agentic coding mode',
@@ -1514,7 +1517,7 @@ export const TOOLS: Tool[] = [
     ],
     pros: [
       'Most generous free plan of any major AI code editor — Codeium\'s free-first DNA means free usage is genuinely functional, not token-starved',
-      '$15/month Pro is 25% cheaper than Cursor Pro ($20/month) — saves $60/year per developer',
+      'Pro at $20/month matches Grok Build (formerly Cursor) Pro, and the Free plan includes unlimited Tab completions and inline edits',
       'Cascade agentic mode uses confirmation checkpoints before executing changes — safer than fully autonomous agents for cautious users',
       'Autocomplete performance on individual file and block-level completion is consistently rated at or above Cursor\'s level by developers in r/cursor and r/webdev',
       'Cleaner interface — less feature overwhelm than Cursor for developers switching from standard VS Code',
@@ -1527,11 +1530,12 @@ export const TOOLS: Tool[] = [
     ],
     pricingBreakdown: [
       { tier: 'Free', price: '$0/month', highlight: 'Unlimited code completions · Cascade (limited) · AI chat · All VS Code extensions · No card required' },
-      { tier: 'Pro', price: '$15/month', highlight: 'Full Cascade access · Advanced models · Priority completions · Extended AI chat credits' },
-      { tier: 'Teams', price: '$35/month per user', highlight: 'Everything in Pro · Centralised billing · Admin dashboard · Usage analytics · Priority support' },
+      { tier: 'Pro', price: '$20/month', highlight: 'Higher quotas incl. frontier models · Cloud agents (Devin Cloud) · Free use of SWE-2 · Extra usage at API pricing' },
+      { tier: 'Max', price: '$200/month', highlight: 'Everything in Pro · Devin Bots · Significantly higher quotas' },
+      { tier: 'Teams', price: '$80/month per user', highlight: 'Everything in Pro · Shared on-demand credits · Multiplayer sessions · SSO · Centralised billing' },
     ],
     setupSteps: [
-      'Download Windsurf from windsurf.com — macOS, Windows, and Linux installers available. On first launch, it detects your existing VS Code setup and migrates settings, keybindings, and extensions automatically.',
+      'Download Devin Desktop (formerly Windsurf) from devin.ai/desktop — macOS, Windows, and Linux installers available. On first launch, it detects your existing VS Code setup and migrates settings, keybindings, and extensions automatically.',
       'Autocomplete activates immediately on any project — no API key or payment needed on the free plan. Press Tab to accept suggestions. Codeium\'s completion engine runs from the first keystroke.',
       'Open the Cascade panel (Cmd/Ctrl + L) to use the agentic mode. Describe a task in plain English — "refactor the auth module to use async/await and add error handling". Cascade plans the steps, shows a diff, and waits for your confirmation before applying any change.',
       'Use the AI Chat panel for ongoing questions about your codebase. Ask about specific functions, architecture decisions, or debugging — Windsurf understands the full context of your open project files.',
@@ -1540,7 +1544,7 @@ export const TOOLS: Tool[] = [
       'Autocomplete for rapid coding — Tab completions on individual files are fast and accurate, especially for boilerplate, repetitive patterns, and typed interfaces.',
       'Cascade for isolated refactors — describe the change, review the proposed diff, approve. No risk of the AI changing files you didn\'t intend.',
       'Codebase orientation on a new project — ask "where is the authentication logic?" and Windsurf surfaces the relevant files without a manual search.',
-      'Budget-first developer setups — free plan covers daily coding needs; Pro at ₹1,250/month is the most affordable path to a full AI IDE.',
+      'Budget-first developer setups — free plan covers daily coding needs; Pro at $20/month (about ₹1,670) is the paid step up to a full AI IDE.',
       'Switching from VS Code with minimal friction — all existing extensions, themes, and keybindings carry over on first launch.',
     ],
   },
@@ -3397,7 +3401,7 @@ export const TOOL_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     { q: "Is Grammarly safe for confidential documents?", a: "Grammarly encrypts all text in transit and at rest, and its enterprise plan offers data-residency controls and zero-data-retention options. For highly sensitive legal or financial drafts, check your organisation's policy — but for everyday business writing it is widely trusted by Fortune 500 teams." },
   ],
   writesonic: [
-    { q: "Is Writesonic free to use?", a: "Yes — Writesonic's free plan gives you 10,000 words per month powered by GPT-3.5. That covers several blog posts or dozens of social captions. Upgrading to a paid plan switches output to GPT-4 and removes the word cap." },
+    { q: "Is Writesonic free to use?", a: "Yes — Writesonic's free plan gives you 10,000 words per month. That covers several blog posts or dozens of social captions. Upgrading to a paid plan unlocks more capable models and removes the word cap." },
     { q: "How does Writesonic compare to Jasper?", a: "Writesonic is significantly cheaper than Jasper and includes a built-in AI chatbot (Chatsonic) and SEO checker that Jasper lacks. Jasper has stronger brand-voice training for large teams. For solo bloggers and small businesses, Writesonic delivers better value at every price point." },
     { q: "Can Writesonic write full SEO blog articles?", a: "Yes — the AI Article Writer generates long-form posts from a keyword, complete with an outline, headings, meta description, and an SEO score. The 5-step workflow walks you from keyword to publish-ready draft in around 10 minutes." },
     { q: "What is Chatsonic?", a: "Chatsonic is Writesonic's AI chatbot — similar to ChatGPT but with real-time web access and image generation built in. It can answer questions about current events, generate images on request, and remember your conversation context across a session." },
@@ -3514,7 +3518,7 @@ Object.assign(TOOL_FAQS, {
   ],
   perplexity: [
     { q: "How is Perplexity different from Google Search?", a: "Google returns a list of links — you have to click through, read multiple pages, and synthesise the answer yourself. Perplexity reads those pages for you and returns a direct answer with numbered citations. It's particularly better for research questions that would normally require 10+ minutes of reading across multiple tabs. Perplexity does that in 10 seconds." },
-    { q: "Is Perplexity Pro worth $20/month?", a: "Perplexity Pro is worth it if you do more than 5 research queries per day. The free plan gives 5 Pro searches daily — Pro removes the limit and adds access to GPT-4o, Claude 3.5, and Gemini Ultra in one subscription, plus file uploads and Spaces for team research. For power users, it effectively replaces separate subscriptions to multiple AI tools." },
+    { q: "Is Perplexity Pro worth $20/month?", a: "Perplexity Pro is worth it if you regularly hit the free plan's Pro Search limit. Pro raises that limit substantially and adds a choice of frontier models from OpenAI, Anthropic and Google in one subscription (check perplexity.ai/pro for current limits), plus file uploads and Spaces for team research. For power users, it effectively replaces separate subscriptions to multiple AI tools." },
     { q: "Does Perplexity make up answers?", a: "Perplexity is significantly less prone to hallucination than ChatGPT because every claim is grounded in a live web search. You can click any citation to verify the source instantly. It can still misinterpret or over-simplify sources, so for critical research always verify key claims — but the citation system makes fact-checking much easier than with uncited AI tools." },
     { q: "Can Perplexity analyse uploaded documents?", a: "Yes — on the Pro plan you can upload PDFs, Word documents, and images. Perplexity reads the content and answers questions about it, citing specific sections. This is useful for analysing reports, research papers, or contracts without reading the whole document. The free plan doesn't include file uploads." },
     { q: "How does Perplexity compare to ChatGPT for research?", a: "For factual research with verifiable sources, Perplexity is superior — it searches live web results and cites everything. ChatGPT (without browsing) works from training data and can confidently state outdated or incorrect information. For creative tasks, code generation, and nuanced conversation, ChatGPT is more capable. Many serious researchers use Perplexity for fact-finding and ChatGPT for synthesis and writing." },
@@ -3905,7 +3909,7 @@ Object.assign(TOOL_FAQS, {
   ],
   windsurf: [
     { q: 'Is Windsurf free to use?', a: 'Yes. Windsurf has a genuinely usable free tier with Codeium-powered autocomplete and limited Cascade agent access. It is one of the most generous free AI editor plans in the category, which is the main reason many developers try it before Cursor.' },
-    { q: 'Windsurf vs Cursor — which is better?', a: 'Cursor is usually stronger for deep codebase reasoning and complex multi-file refactors. Windsurf is cheaper at $15/month vs $20/month and has a more generous free tier. If price matters and you want a safer, checkpoint-style agent workflow, Windsurf is the better first try.' },
+    { q: 'Devin Desktop (formerly Windsurf) vs Grok Build (formerly Cursor) — which is better?', a: 'Grok Build is usually stronger for deep codebase reasoning and complex multi-file refactors. Both Pro plans now cost $20/month, so price no longer separates them. If you want a checkpoint-style agent workflow, try Devin Desktop first.' },
     { q: 'What is Cascade in Windsurf?', a: 'Cascade is Windsurf\'s agent workflow. You describe a coding task in plain English, it proposes a plan and code changes, and then waits for confirmation at checkpoints before applying them. It is designed to keep the human in control rather than changing many files silently.' },
     { q: 'Does Windsurf work with VS Code extensions?', a: 'Yes. Windsurf is built on a VS Code-style foundation, so the familiar editor model and extension compatibility are part of the appeal for developers switching from VS Code.' },
   ],
