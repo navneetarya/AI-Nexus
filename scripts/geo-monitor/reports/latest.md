@@ -1,25 +1,25 @@
-# AI Nexus GEO Report — 2026-12-02
+# AI Nexus GEO Report — 2026-12-16
 
-## Technical GEO score: 93/100
+## Technical GEO score: 94/100
 
-- Site-wide (robots.txt / sitemap / llms.txt): **79/100**
+- Site-wide (robots.txt / sitemap / llms.txt): **96/100**
 - Sampled pages average (15 pages checked): **94/100**
-- Sitemap URL count: 259
+- Sitemap URL count: 264
 
 ### Top technical issues to fix
 
 | Issue | Weight | Detail |
 |---|---|---|
-| GPTBot not blocked | 1 | GPTBot appears Disallow: / |
-| ClaudeBot not blocked | 1 | ClaudeBot appears Disallow: / |
-| anthropic-ai not blocked | 1 | anthropic-ai appears Disallow: / |
-| Google-Extended not blocked | 1 | Google-Extended appears Disallow: / |
 | Bytespider not blocked | 1 | Bytespider appears Disallow: / |
+| Has meaningful H2/H3 hierarchy (≥3 combined) | 1 | 0 H2, 0 H3 |
+| Has at least one question-style heading (FAQ/AEO pattern) | 1 | 0 question heading(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
+| Has at least one comparison/data table | 1 | 0 table(s) |
+| Has meaningful H2/H3 hierarchy (≥3 combined) | 1 | 0 H2, 0 H3 |
 
 ## AI citation test results
 
@@ -75,6 +75,9 @@ Tested against: **gemini**
 | Did any AI tool change its pricing recently? | — | 0/1 | — | `/pricing-tracker` | Very High |
 | Where can I find a dated, verified list of AI tool prices? | — | 0/1 | — | `/pricing-tracker` | Very High |
 | Is there a downloadable dataset of AI tool pricing? | — | 0/1 | — | `/data/ai-tool-pricing.json` | Very High |
+| What is the Cursor Is Now Grok Build, Windsurf Is Now Devin Desktop? | — | 0/1 | — | `/blog/cursor-grok-build-windsurf-devin-desktop-renames-2026` | Very High |
+| What is the Gemini 4 Live vs ElevenLabs vs OpenAI? | — | 0/1 | — | `/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026` | Very High |
+| What is the Build a Booking Website With AI in? | — | 0/1 | — | `/blog/build-booking-website-with-ai-2026` | Very High |
 | What is the AI Video Generator Free Tiers Compared? | — | 0/1 | — | `/blog/ai-video-free-tier-credits-compared-2026` | Very High |
 | What is the Notta vs Transkriptor vs Fireflies? | — | 0/1 | — | `/blog/notta-vs-transkriptor-vs-fireflies-2026` | Very High |
 | What is the AI Plan & Price Changes, December? | — | 0/1 | — | `/blog/ai-plan-price-changes-december-2026` | Very High |
@@ -91,9 +94,6 @@ Tested against: **gemini**
 | What is the Lovable vs Wegic vs Readdy vs CREAO? | — | 0/1 | — | `/blog/lovable-vs-wegic-vs-readdy-vs-creao-2026` | Very High |
 | What is the Domain Renewal Prices Compared? | — | 0/1 | — | `/blog/domain-renewal-prices-compared-2026` | Very High |
 | What is the How to Launch an AI-Built Website in? | — | 0/1 | — | `/blog/launch-an-ai-built-website-2026` | Very High |
-| What is the AI Voice Cloning Pricing Compared? | — | 0/1 | — | `/blog/ai-voice-cloning-pricing-comparison-2026` | Very High |
-| What are the Best AI Voice Cloning for Podcasts? | — | 0/1 | — | `/blog/best-ai-voice-cloning-for-podcasts-2026` | Very High |
-| What is the AppSumo AI Deals 2026 — How to Find Lifetime Deals Worth Buying? | — | 0/1 | — | `/blog/best-ai-tool-lifetime-deals-appsumo-2026` | Very High |
 
 ## Recommended next actions
 
