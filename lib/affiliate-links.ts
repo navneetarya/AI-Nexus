@@ -33,6 +33,8 @@ import { TOOLS } from '../constants';
 // a real tool page, move its link into constants.ts and delete it here.
 const SUPPLEMENTARY_LINKS: Record<string, string> = {
   make: 'https://www.make.com/en/register?pc=navneet',
+  // CluGTM partner referral link, supplied by the vendor.
+  clugtm: 'https://clugtm.com/?via=navneet',
   // Perplexity Comet now has a tool page, so its link lives in constants.ts TOOLS (AFFILIATE_LINKS['perplexity-comet']).
   // Lindy runs a public PartnerStack program (market.partnerstack.com/page/lindy). Our application is recorded as pending in
   // constants.ts, so this link stays plain until a tracked link is issued. Rates differ between Lindy's network listings, so confirm
