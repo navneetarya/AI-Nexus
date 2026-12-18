@@ -220,28 +220,28 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">Enterprise ATS + AI screening</td>
       <td style="padding:10px 14px;">~$6K/year</td>
       <td style="padding:10px 14px;">200+ employee enterprises</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Lever</td>
       <td style="padding:10px 14px;">ATS + CRM</td>
       <td style="padding:10px 14px;">~$3.5K/year</td>
       <td style="padding:10px 14px;">Series A–C, 20–100 hires/yr</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Ashby</td>
       <td style="padding:10px 14px;">Analytics-first ATS</td>
       <td style="padding:10px 14px;">~$300/mo</td>
       <td style="padding:10px 14px;">Data-driven mid-market TA</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Paradox (Olivia)</td>
       <td style="padding:10px 14px;">Conversational scheduling</td>
       <td style="padding:10px 14px;">~$2K/mo</td>
       <td style="padding:10px 14px;">High-volume frontline hiring</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Manatal</td>
@@ -255,14 +255,14 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">Talent intelligence + diversity</td>
       <td style="padding:10px 14px;">~$1.5K/mo</td>
       <td style="padding:10px 14px;">Enterprise diversity sourcing</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr>
       <td style="padding:10px 14px;font-weight:600;">HireVue</td>
       <td style="padding:10px 14px;">Video interview AI</td>
       <td style="padding:10px 14px;">~$35K/year</td>
       <td style="padding:10px 14px;">Large enterprise assessment</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
   </tbody>
 </table>

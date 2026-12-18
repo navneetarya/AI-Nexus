@@ -244,7 +244,7 @@ const post: BlogPost = {
   </tbody>
 </table>
 </div>
-<p style="font-size:12px;color:#888;font-style:italic;">Notion price includes $10/user Plus + $10 Notion AI add-on per workspace. Prices as of May 2026.</p>
+<p style="font-size:12px;color:var(--text-muted,#666);font-style:italic;">Notion price includes $10/user Plus + $10 Notion AI add-on per workspace. Prices as of May 2026.</p>
 
 <h2>Which Tool Is Right for You?</h2>
 <p>The most common mistake goes one of two ways. Some people choose Notion for execution work, where the setup overhead kills momentum. Others choose Taskade for deep knowledge management, where the simplicity becomes a limit. Be honest about which problem you actually have:</p>

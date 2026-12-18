@@ -12,22 +12,22 @@ import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 const post: BlogPost = {
   slug: 'cursor-ai-review-2026',
-  title: 'Grok Build (formerly Cursor) AI Review 2026: Is It the Best AI Code Editor?',
-  seoTitle: 'Grok Build (formerly Cursor) Review 2026: Still Worth $20/mo?',
-  metaDescription: 'Grok Build (formerly Cursor) review for 2026: pricing, free plan, Tab completion, Composer, and Agent mode compared against GitHub Copilot. Is it worth $20/month?',
+  title: 'Cursor AI Review: Historical 2026 Snapshot',
+  seoTitle: 'Cursor AI Review (Historical 2026 Snapshot) | AI Nexus',
+  metaDescription: 'Historical review of Cursor before the Grok Build rename. Former Cursor prices and plan terms below are not current; see our dated vendor-pricing update.',
   datePublished: '2026-05-25',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-18',
   author: 'Navneet Arya',
   category: 'Coding',
   readTime: '10 min read',
   ogImage: 'https://ainexustools.online/og/blog/cursor-ai-review-2026.webp',
-  excerpt: 'Grok Build (formerly Cursor) is the most-discussed AI code editor of 2026. Search interest for "cursor ai review" has climbed steadily since its viral launch. Built on VS Code with deep model integration, it promises to replace GitHub Copilot for serious developers. This review covers pricing, the free vs Pro difference, Tab completion, Composer, and Agent mode, with an honest verdict on whether it is worth the $20/month.',
-  quickAnswer: 'Cursor, renamed Grok Build on 30 November 2026, is the strongest standalone AI code editor in 2026 for developers who code more than two hours a day. Composer handles multi-file edits and Agent mode automates multi-step tasks. At $20/month Pro it costs double GitHub Copilot Pro ($10/month), but the feature gap justifies it for anyone doing coordinated changes across a real codebase.',
-  myTake: 'Navneet Arya: The $20/month price tag stops mattering the first time Composer saves you from manually touching six files for one feature — that single workflow change is worth more than the price difference versus Copilot.',
+  excerpt: 'Historical, desk-researched review of Cursor before its 30 November 2026 rename to Grok Build. Product details and former pricing in this snapshot are not current.',
+  quickAnswer: 'This is a historical review of Cursor as it was documented before the 30 November 2026 name change to Grok Build. The old Cursor plan prices and billing terms below are not current. Grok Build is included in Grok subscriptions; see our dated rename and vendor-pricing update for current details.',
+  myTake: 'This historical review summarizes Cursor-era documentation and published user reports. It does not claim hands-on testing, and its former prices and plan terms should not be used as current buying guidance.',
   faqs: [
     {
       q: 'Is Cursor AI free to use?',
-      a: 'Yes, Cursor (now Grok Build) has a permanent free Hobby plan with limited Agent requests and Tab completions, and full access to the editor. Pro at $20/month adds unlimited Tab completions, access to frontier models, cloud agents and included usage. Higher tiers are Pro+ ($60/month) and Ultra ($200/month), and Teams is $40/user/month. Check the vendor pricing page for current limits.',
+      a: 'This historical page records Cursor\'s former free and paid plan details. Those prices and terms are not current after the Grok Build rename. Grok Build is included in Grok subscriptions; see our dated rename and vendor-pricing update and xAI\'s current pricing page for present terms.',
     },
     {
       q: 'Is Cursor better than GitHub Copilot in 2026?',
@@ -126,7 +126,7 @@ const post: BlogPost = {
 </nav>
 
 <h2 id="quick-summary">Is Cursor the Best AI Code Editor in 2026?</h2>
-<p>Yes. Cursor, now called Grok Build, is the best standalone AI code editor in 2026. The renaming happened on 30 November 2026; the desktop app, plans and pricing are unchanged. The $20/month Pro plan is worth it for anyone who codes more than two hours a day. Below that, the free tier's limited allowance is usually enough, and a lighter tool costs less.</p>
+<p><strong>Historical snapshot:</strong> This review describes Cursor before the 30 November 2026 name change to Grok Build. The rename announcement confirms the new name only; former Cursor prices, billing, and plan terms are not current. Grok Build is included in Grok subscriptions. See our <a href="/blog/cursor-grok-build-windsurf-devin-desktop-renames-2026/">dated rename and official-pricing update</a> for current details.</p>
 <div style="margin:18px 0 24px;padding:14px 16px;border:1px solid rgba(13,148,136,.25);background:rgba(13,148,136,.06);border-radius:12px;">
   <p style="margin:0 0 6px;font-size:14px;line-height:1.6;"><strong>Short on time? Our top pick here is Lovable.</strong></p>
   <a href="${AFFILIATE_LINKS['lovable']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Lovable →</a>
@@ -140,9 +140,9 @@ const post: BlogPost = {
 <div style="background:rgba(99,102,241,.08);border-left:4px solid #6366f1;padding:16px 20px;border-radius:0 8px 8px 0;margin:24px 0;">
   <p style="margin:0;font-weight:700;font-size:15px;">TL;DR: Cursor AI Review 2026</p>
   <p style="margin:8px 0 0;font-size:14px;line-height:1.7;"><strong>Best for:</strong> Full-time coders, freelancers, and solo founders who want the strongest AI coding help available.</p>
-  <p style="margin:6px 0 0;font-size:14px;line-height:1.7;"><strong>Pricing:</strong> Free Hobby plan · Pro $20/month · Teams $40/user/month.</p>
+  <p style="margin:6px 0 0;font-size:14px;line-height:1.7;"><strong>Historical pricing:</strong> These former Cursor plan details are not current; see the linked Grok Build pricing update.</p>
   <p style="margin:6px 0 0;font-size:14px;line-height:1.7;"><strong>Standout feature:</strong> Composer's multi-file edits and Agent mode's hands-off task runs.</p>
-  <p style="margin:6px 0 0;font-size:14px;line-height:1.7;"><strong>Verdict:</strong> The best standalone AI code editor in 2026, worth $20/month for anyone who codes more than 2 hours/day.</p>
+  <p style="margin:6px 0 0;font-size:14px;line-height:1.7;"><strong>Verdict:</strong> Historical product review only; verify current Grok Build features and terms with xAI.</p>
 </div>
 
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1515343480029-43cdfe6b6aae?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A laptop open to the Cursor AI code editor" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />

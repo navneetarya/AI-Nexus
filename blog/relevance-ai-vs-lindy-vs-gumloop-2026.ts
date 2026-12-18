@@ -106,7 +106,7 @@ const post: BlogPost = {
   <p style="margin:10px 0 0;font-size:12px;opacity:.75;">Prices checked 12 October 2026. Details in the <a href="#pricing-matrix">pricing matrix</a> below.</p>
 </div>
 
-<blockquote style="border-left:3px solid #0D9488;padding-left:16px;margin:24px 0;font-style:italic;color:#444;">Free plans have largely vanished from this category. Lindy offers $50 in credits for 7 days, Gumloop a 14-day Pro trial, and Relevance AI's own docs say its Free plan is retired, yet plenty of "best AI agent" roundups still list free tiers for all three. Test one platform on one real task during its trial instead of stacking three.<br/><span style="font-style:normal;font-size:13px;color:#888;">— Navneet Arya, AI Nexus</span></blockquote>
+<blockquote style="border-left:3px solid #0D9488;padding-left:16px;margin:24px 0;font-style:italic;color:#444;">Free plans have largely vanished from this category. Lindy offers $50 in credits for 7 days, Gumloop a 14-day Pro trial, and Relevance AI's own docs say its Free plan is retired, yet plenty of "best AI agent" roundups still list free tiers for all three. Test one platform on one real task during its trial instead of stacking three.<br/><span style="font-style:normal;font-size:13px;color:var(--text-muted,#666);">— Navneet Arya, AI Nexus</span></blockquote>
 
 <h2>Relevance AI vs Lindy vs Gumloop: Why These Three Get Compared</h2>
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1622675205169-901710ac8643?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="People in a meeting discussing which AI agent platform fits their workflow" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0 0 24px;" />

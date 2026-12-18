@@ -330,11 +330,13 @@ export function TokenizedBlogContent({
   navigate,
   onClick,
   onAuxClick,
+  isDark = false,
 }: {
   html: string;
   navigate: (to: string) => void;
   onClick: (e: React.MouseEvent<HTMLDivElement>) => void;
   onAuxClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
+  isDark?: boolean;
 }) {
   return (
     <>
@@ -348,7 +350,7 @@ export function TokenizedBlogContent({
           <div
             key={`html-${index}`}
             style={{ color: C.txt, lineHeight: 1.75, fontSize: 16 }}
-            className="blog-content"
+            className={`blog-content ${isDark ? 'blog-content-dark' : 'blog-content-light'}`}
             onClick={onClick}
             onAuxClick={onAuxClick}
             dangerouslySetInnerHTML={{ __html: labelSponsoredLinks(segment.value) }}
@@ -631,7 +633,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
             Verified {new Date(post.dateModified).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}
           </span>
           <span aria-hidden="true">·</span>
-          <span>G2, Trustpilot &amp; Reddit analysis</span>
+          <span>Desk research from public sources; no hands-on testing is claimed</span>
           <a
             href="/about/"
             style={{ color: C.a1, textDecoration: 'none', fontWeight: 600 }}
@@ -781,7 +783,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
 
         {/* Article content — part 1: everything up to (and including) the first
             comparison table, if the post has one. */}
-        <TokenizedBlogContent html={contentBeforeTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} />
+        <TokenizedBlogContent html={contentBeforeTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} isDark={isDark} />
         {/* T5 (EEAT-High): Pros/Cons table ─────────────────────────────────────
             Renders only when post.proscons is populated. Two-column green/red card
             layout — boosts scannability and qualifies the post for rich result
@@ -863,7 +865,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
         {/* Article content — part 2: everything after the comparison table.
             Empty when the post has no table, so this is a no-op for those posts. */}
         {contentAfterTable && (
-          <TokenizedBlogContent html={contentAfterTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} />
+          <TokenizedBlogContent html={contentAfterTable} navigate={navigate} onClick={handleContentClick} onAuxClick={handleContentAuxClick} isDark={isDark} />
         )}
 
         {/* T7 (EEAT-Medium): Sources section ──────────────────────────────────
@@ -1162,6 +1164,12 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
 
       {/* Scoped blog content styles */}
       <style>{`
+        .blog-content-light {
+          --text-muted: #595959;
+        }
+        .blog-content-dark {
+          --text-muted: #b8c2d1;
+        }
         .blog-content h2 {
           font-family: 'Inter', sans-serif;
           font-size: 22px;

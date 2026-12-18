@@ -75,8 +75,12 @@ describe('category pages: structure', () => {
 
   it('external links open safely', () => {
     for (const slug of slugs) {
-      for (const a of staticHtml(slug).match(/<a [^>]*>/g) ?? []) expect(a).toContain('rel="noopener noreferrer"');
-      for (const a of reactHtml(slug).match(/<a [^>]*>/g) ?? []) expect(a).toContain('rel="noopener noreferrer"');
+      for (const a of staticHtml(slug).match(/<a [^>]*>/g) ?? []) {
+        if (/href="https?:\/\//.test(a)) expect(a).toContain('rel="noopener noreferrer"');
+      }
+      for (const a of reactHtml(slug).match(/<a [^>]*>/g) ?? []) {
+        if (/href="https?:\/\//.test(a)) expect(a).toContain('rel="noopener noreferrer"');
+      }
     }
   });
 });

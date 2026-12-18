@@ -409,7 +409,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
               🏆 Our pick: {article.winnerName}
             </div>
             <div style={{ fontSize: 13, color: C.mut }}>
-              Best for solo creators &amp; small businesses. Try free, no credit card required.
+              Review each vendor's current features, pricing, and limits to decide which fits your workflow.
             </div>
           </div>
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', flexShrink: 0 }}>
@@ -458,7 +458,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
           }}>
             🗓 Last verified: {article.lastUpdated ?? article.publishDate}
           </span>
-          <span style={{ color: C.a1, fontWeight: 600 }}>Independently reviewed — no paid placements</span>
+          <span style={{ color: C.a1, fontWeight: 600 }}>Desk research only — no hands-on benchmark or paid placements</span>
         </div>
 
         {/* Intro */}
@@ -577,7 +577,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
             Winner: {article.winnerName}
           </div>
           <div style={{ fontSize: 14, color: C.mut, marginBottom: '1.25rem' }}>
-            Best for solo creators & small businesses. Try free, no credit card required.
+            Review each vendor's current features, pricing, and limits to decide which fits your workflow.
           </div>
           <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a

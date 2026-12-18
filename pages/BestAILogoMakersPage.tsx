@@ -325,17 +325,14 @@ export function BestAILogoMakersPage({ navigate, isDark, toggleTheme }: Props) {
             How we analyzed these tools
           </h2>
           <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, marginBottom: 10 }}>
-            Each of these logo tools was independently analyzed across four real use cases: a tech startup, a
-            freelancer portfolio, a food blog, and a fitness app. Each required a completely different visual identity —
-            the startup needed something minimal and modern, the food blog needed warmth and personality, the fitness app
-            demanded bold type and high contrast. A tool that can't flex across those needs didn't make the list.
+            Each of these logo tools was researched for four common use cases: a tech startup, a freelancer portfolio,
+            a food blog, and a fitness app. We compared publicly documented templates, customization options, examples,
+            free-plan limits, and published user feedback for those needs; we did not generate logos or run hands-on tests.
           </p>
           <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, marginBottom: 10 }}>
-            Research methodology: Analysis is based on the free plan (or free-to-use features) for every tool, documenting exactly what
-            users can access without paying, and where the paywalls begin. Three criteria were evaluated: (1) logo quality
-            out of the box — does it look like something you'd actually put on a business card? (2) how much customisation
-            is possible on the free plan, and (3) whether the output is production-ready — can it be used on a real website
-            today, without a watermark?
+            Research methodology: We reviewed the free plan (or free-to-use features) for every tool using official
+            documentation, pricing pages, published examples, and user reviews. We compared documented design options,
+            free-plan limits, and export or watermark restrictions; we did not test output quality hands-on.
           </p>
           <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, marginBottom: 10 }}>
             Getting a professional logo used to cost ₹5,000–₹15,000 minimum — often more once you account for revisions

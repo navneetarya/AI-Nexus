@@ -9,7 +9,7 @@
 //   - Let's Encrypt lifetimes/wildcard support: letsencrypt.org/docs/cert-lifetimes/ (official)
 //   - Industry-wide lifetime shortening (SC-081v3) and DV/OV/EV warranty ranges: cross-checked
 //     against ecdsa.com/compare/dv-vs-ov-vs-ev and sslchecktool.com's 2026 DV/OV/EV comparison
-//   - SSLs.com pricing: reused from constants.ts's 'ssls' tool entry (lastTestedISO 2026-10-18,
+//   - SSLs.com pricing: reused from constants.ts's 'ssls' tool entry (lastVerifiedISO 2026-10-18,
 //     checked directly against SSLs.com's product pages) — SSLs.com's own pages could not be
 //     re-fetched today (JS-heavy, blocked direct fetch), so this post cites that Oct 18 date
 //     rather than claiming a fresh re-check it couldn't perform.

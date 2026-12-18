@@ -67,8 +67,8 @@ export interface Tool {
   /** "Who should NOT use this" — different from whoShouldSkip in TOOL_CONTENT */
   notForYou?: string;
 
-  /** W3-1: ISO 8601 date the tool was last tested — used in Review schema dateModified */
-  lastTestedISO?: string;
+  /** ISO 8601 date the tool's public-source research was last verified */
+  lastVerifiedISO?: string;
 
   /**
    * Optional custom <title> for the tool page. When present, App.tsx uses this

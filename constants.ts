@@ -77,7 +77,7 @@ export const TOOLS: Tool[] = [
     notForYou: 'Grammarly is not the right tool if your primary need is content generation (generating first drafts from a topic brief — Rytr or Writesonic do that), paraphrasing and rewriting existing text heavily (QuillBot\'s 7 paraphrase modes are built for this, Grammarly has one rewrite mode), or deep stylistic analysis for fiction writing (ProWritingAid\'s 25+ style reports go far deeper into pacing, dialogue, and narrative flow). Grammarly also occasionally over-corrects intentional stylistic choices — if your writing voice depends on fragments, em-dashes, or unconventional sentence structures, Premium suggestions will feel like interference rather than help. For those cases, using Grammarly on a sentence-by-sentence basis rather than in always-on mode works better.',
     titleTemplate: 'Grammarly Review 2026: Is Premium Worth $12/Month? | AI Nexus',
     metaDescription: 'Grammarly Premium costs $12/month — is it worth it in 2026? Tone detection, plagiarism checks, and free-plan limits reviewed, so you know before you upgrade.',
-    lastTestedISO: '2026-05-01',
+    lastVerifiedISO: '2026-05-01',
     researchSources: {
       trustpilot: { rating: 4.3, count: 7842, url: 'https://www.trustpilot.com/review/www.grammarly.com' },
       g2: { rating: 4.7, count: 6312 },
@@ -104,7 +104,7 @@ export const TOOLS: Tool[] = [
     features: ['AI Article Writer', 'Chatsonic chatbot', 'SEO checker', 'Ad copy generator'],
     pros: ['Best value for bloggers', 'Free plan available', 'Built-in SEO tools'],
     cons: ['Quality varies by template', 'UI can feel cluttered'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 1243, url: 'https://www.trustpilot.com/review/writesonic.com' },
       g2: { rating: 4.7, count: 1836 },
@@ -118,7 +118,7 @@ export const TOOLS: Tool[] = [
     },
     reviewType: 'deep-research',
     updateLog: [
-      { date: 'May 2026', note: 'Free plan updated: 10K words/month (changed from previous 2,500). Chatsonic feature tested with real-time search.' },
+      { date: 'May 2026', note: 'Free plan updated: 10K words/month (changed from previous 2,500). Chatsonic real-time search feature confirmed in the published product documentation.' },
     ],
   },
   {
@@ -151,7 +151,7 @@ export const TOOLS: Tool[] = [
     ],
     notForYou: 'Rytr is not the right tool if you primarily write 1,500+ word articles. Beyond 800 words, it loses coherence and tends to repeat itself — especially on complex topics. It also doesn\'t browse the web or reference current sources, so research-heavy pieces need fact-checking. If long-form SEO articles are your main output, Writesonic or Frase will serve you better. Teams needing multi-user collaboration or brand voice training should look at Jasper\'s team plans. Rytr is a short-form tool at a short-form price — trying to force it into a long-form article workflow is fighting its design.',
     titleTemplate: 'Rytr Review 2026 — Free Plan Limits & $9/Month Verdict | AI Nexus',
-    lastTestedISO: '2026-05-08',
+    lastVerifiedISO: '2026-05-08',
     researchSources: {
       trustpilot: { rating: 4.6, count: 312, url: 'https://www.trustpilot.com/review/rytr.me' },
       g2: { rating: 4.7, count: 841 },
@@ -165,7 +165,7 @@ export const TOOLS: Tool[] = [
     },
     reviewType: 'deep-research',
     updateLog: [
-      { date: 'May 2026', note: 'Free plan confirmed: 10K characters/month. Saver plan at $9/mo verified. New tone options tested — 20+ tones confirmed available.' },
+      { date: 'May 2026', note: 'Free plan confirmed: 10K characters/month. Saver plan at $9/mo verified. Published documentation lists 20+ tone options.' },
     ],
   },
   {
@@ -178,7 +178,7 @@ export const TOOLS: Tool[] = [
     features: ['7 paraphrasing modes', 'Summariser tool', 'Grammar checker', 'Citation generator'],
     pros: ['Excellent free tier', 'Best paraphrasing quality', 'Very easy to use'],
     cons: ['Not for original content creation', 'Premium needed for all modes'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     titleTemplate: 'QuillBot Review 2026 — Is the Free Paraphrasing Tool Legit? | AI Nexus',
     researchSources: {
       trustpilot: { rating: 4.5, count: 1243, url: 'https://www.trustpilot.com/review/quillbot.com' },
@@ -198,7 +198,7 @@ export const TOOLS: Tool[] = [
     features: ['SERP analysis', 'AI content briefs', 'Topic scoring', 'AI writer'],
     pros: ['Best SEO content workflow', 'Huge time saver', 'Accurate SERP data'],
     cons: ['Not for non-SEO writing', 'Word limits on lower plans'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.3, count: 186, url: 'https://www.trustpilot.com/review/frase.io' },
       g2: { rating: 4.8, count: 412 },
@@ -219,7 +219,7 @@ export const TOOLS: Tool[] = [
     features: ['Custom model training', 'Real-time canvas', 'Motion generation', '150 free credits/day'],
     pros: ['Most creative control of any image tool', 'Very generous free plan', 'Active creator community'],
     cons: ['Steep learning curve for beginners', 'Complex interface'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 3.8, count: 524, url: 'https://www.trustpilot.com/review/leonardo.ai' },
       g2: { rating: 4.5, count: 83 },
@@ -238,7 +238,7 @@ export const TOOLS: Tool[] = [
     features: ['Background removal', 'AI background generation', 'Batch editing', 'Brand kits'],
     pros: ['Best background removal available', 'Super fast', 'Works on mobile too'],
     cons: ['Limited to photo editing', 'Watermark on free plan'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.6, count: 2891, url: 'https://www.trustpilot.com/review/www.photoroom.com' },
       g2: { rating: 4.7, count: 94 },
@@ -257,7 +257,7 @@ export const TOOLS: Tool[] = [
     features: ['AI logo generation', 'Full brand kit', 'Business card design', 'Social media assets'],
     pros: ['Professional quality instantly', 'Huge variety of styles', 'One-time payment — you own it'],
     cons: ['Less unique than custom design', 'Editing limited after purchase'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 1187, url: 'https://www.trustpilot.com/review/looka.com' },
       g2: { rating: 4.2, count: 156 },
@@ -291,7 +291,7 @@ export const TOOLS: Tool[] = [
       'It is a browser editor, not a plug-in for Photoshop or Lightroom',
     ],
     notForYou: 'Professional photographers who retouch inside Photoshop, Lightroom, Capture One or Affinity Photo and want plug-in tools; Retouch4me is built for that workflow. Also skip it if you need a fixed, published monthly price before you sign up.',
-    lastTestedISO: '2026-10-13',
+    lastVerifiedISO: '2026-10-13',
     researchSources: {
       lastVerified: '2026-10-13',
     },
@@ -328,7 +328,7 @@ export const TOOLS: Tool[] = [
       "A Spacemail subscription covers one domain and cannot be used with subdomains",
     ],
     notForYou: "Buyers who want phone support or prices in rupees; BigRock is the India-focused option. Also skip it if you need an .ai or .io domain on a tight budget, since both cost well above .com, or if you want a guaranteed refund window on a new domain.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -368,7 +368,7 @@ export const TOOLS: Tool[] = [
       "Figures differ between pages: the regular .in first-year price is ₹549 in one table and ₹579 in the FAQ, and VPS shows ₹289 or ₹329 a month",
     ],
     notForYou: "Buyers outside India who want dollar pricing, and anyone who wants domain privacy included at no cost or a refund window on a domain. Spaceship includes privacy free on eligible domains and is the simpler pick for a one-year .com.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -408,7 +408,7 @@ export const TOOLS: Tool[] = [
       "It is a template builder with limited design freedom, and it does not generate sites with AI",
     ],
     notForYou: "People who want an AI builder that drafts the site from a prompt (look at Alf Website Studio or Wegic), anyone who needs full design control or code export, and larger online stores that would hit the order limits on lower plans.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -447,7 +447,7 @@ export const TOOLS: Tool[] = [
       "The tracker data on this page is older than the figures for the other registrars we compare",
     ],
     notForYou: "Price-sensitive buyers, anyone who wants free domain privacy, and owners who plan to keep a domain for years, since the renewal price compounds. Spaceship lists a much lower .com renewal with free privacy on eligible domains, and BigRock is the rupee-priced option for India.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -475,7 +475,7 @@ export const TOOLS: Tool[] = [
     pros: ['Low first-year .com price in the dated comparison research', 'Domain, hosting, email and SSL products are available from one provider', 'A straightforward option for a short-lived project'],
     cons: ['Renewal is substantially higher than the first-year promotion', 'Exact product bundles and add-on prices need checking at checkout', 'Domain privacy and other extras may change the long-term cost'],
     notForYou: 'Anyone choosing mainly on long-term renewal cost. Spaceship lists a lower .com renewal in the same comparison, while BigRock is the rupee-priced option for India.',
-    lastTestedISO: '2026-10-18',
+    lastVerifiedISO: '2026-10-18',
     researchSources: { lastVerified: '2026-10-18' },
     pricingBreakdown: [
       { tier: '.com registration', price: '$5.00 first year', highlight: 'Dated price-tracker figure from August 2026; promotional terms may change' },
@@ -497,7 +497,7 @@ export const TOOLS: Tool[] = [
     pros: ['Broad certificate and validation choice', 'Published example prices are competitive for basic certificates', 'Wildcard and multi-domain options cover more than one hostname'],
     cons: ['A separate certificate is unnecessary when the host already provides HTTPS', 'Validation requirements and renewal terms vary by product', 'Pricing and product names can change, so checkout details matter'],
     notForYou: 'Anyone whose host or website builder already supplies the HTTPS certificate they need. Buy only after checking coverage, validation and renewal terms.',
-    lastTestedISO: '2026-10-18',
+    lastVerifiedISO: '2026-10-18',
     researchSources: { lastVerified: '2026-10-18', trustpilot: { rating: 4.8, count: 89904, url: 'https://www.shopperapproved.com/reviews/SSLs.com' } },
     pricingBreakdown: [
       { tier: 'Standard SSL', price: '$3.75/year shown', highlight: 'Single domain, domain validation and basic HTTPS; confirm the current renewal price' },
@@ -519,7 +519,7 @@ export const TOOLS: Tool[] = [
     pros: ['Managed updates, security and hosting reduce maintenance work', 'WordPress.com has a genuinely usable free starting point', 'Business and Commerce plans add plugins, backups, developer access and store tooling', 'Pressable offers a stronger fit for higher-traffic managed WordPress workloads'],
     cons: ['The best WordPress.com features are split across several plans', 'Pressable is priced for serious sites rather than a small personal blog', 'WordPress.com and Pressable serve different segments, so compare the workload before choosing', 'Verify regional currency, taxes, renewal pricing and the exact Automattic product attached to the referral link'],
     notForYou: 'Anyone who wants a static site with no WordPress maintenance needs, full server control, or the lowest possible hosting price. A simpler builder or self-hosted setup may fit better.',
-    lastTestedISO: '2026-10-18',
+    lastVerifiedISO: '2026-10-18',
     researchSources: { lastVerified: '2026-10-18' },
     pricingBreakdown: [
       { tier: 'WordPress.com Free', price: '$0', highlight: 'Hosted WordPress site on a WordPress.com address with platform limits' },
@@ -554,7 +554,7 @@ export const TOOLS: Tool[] = [
       "Platform support has changed since launch, so check that your device is covered",
     ],
     notForYou: "Anyone who wants a browser with no AI assistant, people who are not comfortable letting an assistant read pages while they are signed in to sensitive accounts, and readers who only want a chatbot, for whom Perplexity's regular app or site is enough.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -592,7 +592,7 @@ export const TOOLS: Tool[] = [
       "Removing Tidio branding costs extra ($16.67/month on Starter and Growth)",
     ],
     notForYou: "Larger support teams that need guaranteed AI resolution rates, SSO or compliance features at a predictable cost: Tidio's Plus starts at $300/month plus usage and Premium is quote-only, so compare Intercom, Zendesk and Freshdesk. Also skip it if you need a published refund policy before you buy.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -632,7 +632,7 @@ export const TOOLS: Tool[] = [
       "Paid plans auto-renew, and refunds are limited to one week after renewal with no downloads since",
     ],
     notForYou: "Anyone who wants finished songs with AI vocals: Soundraw builds instrumentals, so look at Suno or Udio. Also skip it if you run a music, lo-fi or meditation channel or use tracks as hold music, since that content must come down when you cancel, or if you want a free plan to test at length.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -671,7 +671,7 @@ export const TOOLS: Tool[] = [
       "No standard free trial for paid plans, and no refund policy was found",
     ],
     notForYou: "Channels that need deep competitor tracking or team workflows at a predictable price: Enterprise is sales-led, so compare TubeBuddy and other YouTube tools. Also skip it if you need a published refund policy or a fixed monthly price before you sign up, since neither could be confirmed.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -710,7 +710,7 @@ export const TOOLS: Tool[] = [
       "A confirmed refund removes access immediately, and the product may not be re-buyable (third-party review)",
     ],
     notForYou: "Anyone who needs a vendor with long-term support guarantees or an enterprise contract: a lifetime deal depends on a small vendor staying in business. Also skip it if you would rather pay monthly and cancel than commit to a tool you have only tried briefly.",
-    lastTestedISO: '2026-10-16',
+    lastVerifiedISO: '2026-10-16',
     researchSources: {
       lastVerified: '2026-10-16',
     },
@@ -737,7 +737,7 @@ export const TOOLS: Tool[] = [
     features: ['Article to video AI', 'Auto captions', 'Brand kit', 'AI voiceover'],
     pros: ['Saves hours of video editing', 'Great for repurposing blogs', 'Easy for non-editors'],
     cons: ['Limited design customisation', 'Starter includes 200 video minutes a month; more needs a higher plan'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.3, count: 312, url: 'https://www.trustpilot.com/review/pictory.ai' },
       g2: { rating: 4.4, count: 198 },
@@ -756,7 +756,7 @@ export const TOOLS: Tool[] = [
     features: ['AI clip selection', 'Auto captions & emojis', 'Virality score', 'Multi-platform export'],
     pros: ['Saves hours of editing', 'AI picks the most engaging moments', 'Great free plan'],
     cons: ['Quality varies by source video', 'Clips sometimes miss context'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.1, count: 183, url: 'https://www.trustpilot.com/review/opus.pro' },
       g2: { rating: 4.3, count: 124 },
@@ -775,7 +775,7 @@ export const TOOLS: Tool[] = [
     features: ['Text to video AI', 'AI script writer', 'AI voiceover', '16M+ media library'],
     pros: ['Entire video from one prompt', 'Great for faceless channels', 'Generous free tier'],
     cons: ['Stock footage can look generic', 'Needs editing for premium feel'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 672, url: 'https://www.trustpilot.com/review/invideo.io' },
       g2: { rating: 4.5, count: 531 },
@@ -806,7 +806,7 @@ export const TOOLS: Tool[] = [
       'Tier structure is confusing to compare, a point several Capterra reviewers raise',
     ],
     notForYou: 'Anyone who wants the single best tool in one category — a dedicated video tool like Pictory or InVideo, or a dedicated logo tool like Looka or Canva AI, will out-perform Renderforest at that one job. It fits best when you want video, logo and a basic website covered by one account.',
-    lastTestedISO: '2026-09-30',
+    lastVerifiedISO: '2026-09-30',
     researchSources: {
       lastVerified: '2026-09-30',
     },
@@ -843,7 +843,7 @@ export const TOOLS: Tool[] = [
       'Built for short clips, not long narrative scenes',
     ],
     notForYou: 'Anyone who needs long, cinematic scenes with complex physics, or who wants a template-led editor for full explainer videos. A dedicated cinematic model or a template video tool like Renderforest will fit better.',
-    lastTestedISO: '2026-10-10',
+    lastVerifiedISO: '2026-10-10',
     researchSources: {
       lastVerified: '2026-10-10',
     },
@@ -871,7 +871,7 @@ export const TOOLS: Tool[] = [
     features: ['120+ AI voices', 'Voice changer', 'Background music library', 'Video sync'],
     pros: ['Very natural-sounding voices', 'Easy video sync', 'Great for eLearning content'],
     cons: ['Minute limits on lower plans', 'No voice cloning on basic plans'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.4, count: 428, url: 'https://www.trustpilot.com/review/murf.ai' },
       g2: { rating: 4.6, count: 321 },
@@ -903,7 +903,7 @@ export const TOOLS: Tool[] = [
       'Publish directly to Spotify, Apple Podcasts, and other platforms from the Podcastle dashboard — no separate hosting service needed',
     ],
     notForYou: 'Professional audio engineers or producers who need multi-track mixing with precise waveform editing, mastering chains, EQ automation, and studio-grade post-production. Podcastle is built for podcasters who want broadcast-quality output without a learning curve — not for audio engineers who need Audacity or Adobe Audition-level control.',
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 143, url: 'https://www.trustpilot.com/review/podcastle.ai' },
       g2: { rating: 4.5, count: 112 },
@@ -924,7 +924,7 @@ export const TOOLS: Tool[] = [
     features: ['AI deck builder', 'One-click restyling', 'Embeds & interactivity', 'Web publishing'],
     pros: ['Stunning output in under 2 minutes', 'Very easy to use', 'Best free plan for presentations'],
     cons: ['Less control than PowerPoint', 'Gamma branding on free plan'],
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 892, url: 'https://www.trustpilot.com/review/gamma.app' },
       g2: { rating: 4.7, count: 452 },
@@ -943,7 +943,7 @@ export const TOOLS: Tool[] = [
     features: ['Smart slide templates', 'AI design suggestions', 'Team collaboration', 'Brand controls'],
     pros: ['Slides always look professional', 'Fast to create decks', 'Great team features'],
     cons: ['Less flexible than Canva', 'No meaningful free plan'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 3.9, count: 324, url: 'https://www.trustpilot.com/review/beautiful.ai' },
       g2: { rating: 4.5, count: 263 },
@@ -982,7 +982,7 @@ export const TOOLS: Tool[] = [
       'Go to Create → AI Writer, enter your product or topic brief (2–3 sentences), select the platform tone (LinkedIn Professional or Instagram Casual), and generate 3–5 caption variants. Pick the best one.',
       'Schedule or publish directly: click Post → Schedule, choose your date and time, select all the channels you want, and confirm. Ocoya queues it across every connected platform simultaneously.',
     ],
-    lastTestedISO: '2026-04-28',
+    lastVerifiedISO: '2026-04-28',
     notForYou: 'Large agencies managing 20+ client accounts that need white-label PDF reporting, granular multi-user approval workflows, and enterprise-grade analytics dashboards. Ocoya\'s analytics are functional but not deep — if your agency delivers detailed monthly performance reports to clients, Sprout Social or Hootsuite\'s infrastructure is more appropriate for that scale.',
     researchSources: {
       trustpilot: { rating: 4.4, count: 93, url: 'https://www.trustpilot.com/review/ocoya.com' },
@@ -1022,7 +1022,7 @@ export const TOOLS: Tool[] = [
       'Deploy a side project to a permanent public URL for free and share it without touching any server or DevOps infrastructure',
     ],
     notForYou: 'Senior developers doing production-grade work with complex infrastructure requirements — Docker containers, custom CI/CD pipelines, demanding build processes, or high-traffic production apps. Replit\'s compute limits and environment constraints don\'t match a properly configured local development setup. For professional engineering at scale, use a local environment with GitHub Copilot layered on top.',
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.1, count: 2834, url: 'https://www.trustpilot.com/review/replit.com' },
       g2: { rating: 4.6, count: 742 },
@@ -1068,7 +1068,7 @@ export const TOOLS: Tool[] = [
       'Fix a stumbled sentence in a recording by regenerating just that line in your cloned voice — seamless patching',
     ],
     notForYou: 'Users who need full podcast production workflows with recording, editing, and publishing in one place — ElevenLabs is purely a voice generation and API tool. For end-to-end podcast production, pair it with Podcastle or Descript.',
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 1892, url: 'https://www.trustpilot.com/review/elevenlabs.io' },
       g2: { rating: 4.7, count: 382 },
@@ -1100,7 +1100,7 @@ export const TOOLS: Tool[] = [
       'Use the Campaign feature for larger projects: input a single brief and Jasper generates a full suite of assets — blog, email, social, ads — all in the same brand voice.',
     ],
     notForYou: 'Individual bloggers or solo creators on a budget. Jasper\'s strength is brand consistency across a team — if you\'re writing alone, tools like Writesonic or Rytr deliver 80% of the output quality at a fraction of the cost.',
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.2, count: 2134, url: 'https://www.trustpilot.com/review/jasper.ai' },
       g2: { rating: 4.7, count: 1254 },
@@ -1140,7 +1140,7 @@ export const TOOLS: Tool[] = [
       'Export a podcast clip as a social video: add captions, background, and music directly in Descript without switching tools',
     ],
     notForYou: 'Users who primarily want to record and do light cleanup. Descript\'s power is in editing complex content. If you just want to record a clean solo podcast and publish it, Podcastle is simpler and cheaper.',
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.4, count: 782, url: 'https://www.trustpilot.com/review/descript.com' },
       g2: { rating: 4.6, count: 564 },
@@ -1186,7 +1186,7 @@ export const TOOLS: Tool[] = [
     ],
     notForYou: 'Users who primarily need long-form writing or creative content generation. Perplexity is a research and information tool — for drafting articles, emails, and copy, Writesonic or Jasper are better suited.',
     titleTemplate: 'Perplexity AI Review 2026: Is It Better Than Google? | AI Nexus',
-    lastTestedISO: '2026-05-15',
+    lastVerifiedISO: '2026-05-15',
     researchSources: {
       trustpilot: { rating: 4.5, count: 924, url: 'https://www.trustpilot.com/review/perplexity.ai' },
       g2: { rating: 4.6, count: 184 },
@@ -1237,7 +1237,7 @@ export const TOOLS: Tool[] = [
       'Schedule all social media content directly from Canva to Instagram, Facebook, and LinkedIn — no third-party scheduler needed for basic use',
     ],
     notForYou: 'Professional graphic designers or photographers who need layer-level control, RAW file editing, complex masking, or custom vector tools. Canva\'s AI features are excellent for non-designers and efficient for content creators — but Adobe Illustrator, Photoshop, or Figma provide the control that professional design work demands.',
-    lastTestedISO: '2026-05-10',
+    lastVerifiedISO: '2026-05-10',
     researchSources: {
       trustpilot: { rating: 4.4, count: 14237, url: 'https://www.trustpilot.com/review/www.canva.com' },
       g2: { rating: 4.7, count: 4218 },
@@ -1269,7 +1269,7 @@ export const TOOLS: Tool[] = [
     features: ['AI writing in docs', 'Auto-summarise pages', 'Action items from meetings', 'AI database fills'],
     pros: ['Built into your existing workflow', 'Great for teams', 'Covers writing, tasks, and wikis'],
     cons: ['Requires a Notion subscription', 'AI is an additional cost'],
-    lastTestedISO: '2026-05-13',
+    lastVerifiedISO: '2026-05-13',
     researchSources: {
       trustpilot: { rating: 4.4, count: 5214, url: 'https://www.trustpilot.com/review/www.notion.so' },
       g2: { rating: 4.7, count: 5432 },
@@ -1311,7 +1311,7 @@ export const TOOLS: Tool[] = [
       'Try the AI project generator: open a new project, click the AI button, type your goal in plain English (e.g. "Launch a YouTube channel about AI tools"), and Taskade generates a full task breakdown with subtasks in under 10 seconds.',
       'Build a custom AI agent: go to Agents → New Agent, describe what it should do (e.g. "Generate a weekly status summary for this project every Monday"), and assign it to your workspace. It runs automatically without prompting.',
     ],
-    lastTestedISO: '2026-04-25',
+    lastVerifiedISO: '2026-04-25',
     notForYou: 'Large enterprises that need complex role-based permission systems, SOC2 compliance, audit logs, enterprise SSO, and legal-grade data governance. Taskade is built for small, agile teams of 2–20 people. For enterprise project management at scale with compliance requirements, look at Asana Business or Monday Enterprise.',
     researchSources: {
       trustpilot: { rating: 4.4, count: 188, url: 'https://www.trustpilot.com/review/taskade.com' },
@@ -1335,13 +1335,13 @@ export const TOOLS: Tool[] = [
   // CODING
   {
     slug: 'cursor', id: 'c2',
-    name: 'Grok Build (formerly Cursor)', tagline: 'The AI-native code editor used by 40,000 NVIDIA engineers',
-    description: 'Cursor was renamed Grok Build on 30 November 2026; the desktop app is the same AI-native editor, and existing plans and pricing are unchanged. It is a fork of VS Code rebuilt from the ground up around AI. Every feature — code completion, inline edits, multi-file refactoring, and terminal commands — is designed for AI-first development. It is the fastest-growing code editor in 2026.',
-    category: Category.CODING, affiliateLink: 'https://cursor.com', // No affiliate programme yet — monitor cursor.com/affiliates
+    name: 'Grok Build (formerly Cursor)', tagline: 'The AI coding agent included in Grok subscriptions',
+    description: 'Cursor was renamed Grok Build on 30 November 2026. Grok Build is now included in Grok subscriptions; current official prices and usage limits are listed on Grok’s pricing page. Its agent can search a codebase, edit multiple files, run terminal commands, and fix errors.',
+    category: Category.CODING, affiliateLink: 'https://grok.com/',
     iconName: 'Code2', color: '#2563eb', accentColor: '#1d4ed8',
-    userBadge: 'Most wanted', pricing: 'Free + $20/month Pro', bestFor: 'Developers who want AI built in — not bolted on',
-    notForYou: 'Developers primarily in JetBrains IDEs (IntelliJ, PyCharm, WebStorm) — Cursor is VS Code-based and JetBrains plugin is not yet at feature parity. Also avoid if your company has strict data-residency requirements preventing code from being sent to Anthropic or OpenAI APIs.',
-    lastTestedISO: '2026-06-01',
+    userBadge: 'Most wanted', pricing: 'Free + Grok subscriptions from $8/month', bestFor: 'Developers who want AI built in — not bolted on',
+    notForYou: 'Developers who need a standalone editor subscription or a specific usage quota should verify the current Grok plan details before committing; Grok Build is included with Grok subscriptions and published allowances vary by tier.',
+    lastVerifiedISO: '2026-12-18',
     researchSources: {
       trustpilot: { rating: 4.4, count: 312, url: 'https://www.trustpilot.com/review/cursor.com' },
       g2: { rating: 4.6, count: 189 },
@@ -1349,38 +1349,37 @@ export const TOOLS: Tool[] = [
       lastVerified: '2026-06-01',
     },
     indiaPricing: {
-      free: 'Free (limited Agent requests and Tab completions)',
-      paid: '₹1,670/month Pro',
-      note: 'International credit card required for paid plans. The free Hobby plan requires no card.',
+      free: 'Free (limited Grok Build agent requests)',
+      paid: 'From $8/month (Grok Plus; includes Grok Build)',
+      note: 'Grok Build is included with Grok subscriptions; the free tier has limited agent requests. Check the official page for current rates, regional availability, and usage limits.',
     },
     reviewType: 'research-based',
     updateLog: [
       { date: 'June 2026', note: 'Tool entry created. Pricing researched: Hobby free, Pro $20/mo, Business $40/user/mo.' },
       { date: 'September 2026', note: 'Pricing updated to Cursor\'s credit-based plans: Hobby free, Pro $20/mo, Pro+ $60/mo, Ultra $200/mo, Teams $40/user/mo. Removed outdated 500-fast-requests figure.' },
-      { date: 'December 2026', note: 'Cursor was renamed Grok Build on 30 November 2026. Pricing rechecked: Pro $20/mo, Pro+ $60/mo, Ultra $200/mo, Teams $40/user/mo. The $10 and $30 figures on older pages were outdated.' },
+      { date: 'December 2026', note: 'Cursor was renamed Grok Build on 30 November 2026. Grok’s official pricing lists Free, Plus ($8/mo), Premium ($30/mo), Super ($100/mo), and Ultra ($200/mo), with Grok Build included. It does not publish separate Pro+, or team pricing; custom plans are sales-led.' },
     ],
-    features: ['Cmd+K inline AI edits', 'Tab multi-line completions', 'Composer: multi-file agent', 'Codebase-wide AI chat', 'VS Code extension compatibility'],
-    pros: ['Fastest inline AI edits of any editor — Cmd+K rewrites selected code in seconds', 'Full VS Code extension library works unchanged', 'Codebase-aware chat understands your entire project', 'Free Hobby plan needs no card, so you can evaluate Cursor before paying'],
-    cons: ['No affiliate programme yet — zero direct monetisation for referrers', 'Pro plan at $20/month is pricier than GitHub Copilot ($10)', 'Some VS Code power users report minor keymap friction in early weeks'],
+    features: ['Codebase search', 'Multi-file edits', 'Terminal commands', 'Error fixing', 'Grok subscription usage allowances'],
+    pros: ['Included with Grok subscription tiers', 'Official help describes codebase search, multi-file edits, terminal commands, and error fixing', 'A free tier is listed with limited agent requests'],
+    cons: ['No separate Grok Build subscription is listed', 'Agent usage allowances vary by Grok tier', 'Check current regional availability and plan terms before subscribing'],
     pricingBreakdown: [
-      { tier: 'Hobby', price: '$0/month', highlight: 'Limited Agent requests · Limited Tab completions · All VS Code extensions · No card required' },
-      { tier: 'Pro', price: '$20/month', highlight: 'Extended Agent limits · Monthly credit pool · Overages billed on top' },
-      { tier: 'Pro+', price: '$60/month', highlight: 'More headroom for heavy Agent users · Larger monthly credit pool' },
-      { tier: 'Ultra', price: '$200/month', highlight: 'Highest usage limits for power users · Largest monthly credit pool' },
-      { tier: 'Teams', price: '$40/month per user', highlight: 'Centralised billing · Admin controls · SSO' },
+      { tier: 'Free', price: '$0/month', highlight: 'Limited Grok Build agent requests' },
+      { tier: 'Plus', price: '$8/month', highlight: 'Grok Build included with a shared AI usage pool' },
+      { tier: 'Premium', price: '$30/month', highlight: 'Grok Build included with 4x the Plus usage' },
+      { tier: 'Super', price: '$100/month', highlight: 'Grok Build included with 15x the Plus usage' },
+      { tier: 'Ultra', price: '$200/month', highlight: 'Grok Build included with 50x the Plus usage' },
     ],
     setupSteps: [
-      'Download Cursor from cursor.com — installs on macOS, Windows, Linux. First-run wizard migrates VS Code extensions, keybindings, and settings automatically.',
-      'Open any project and press Tab. Cursor predicts your next line based on the full codebase context — noticeably more accurate than standard Copilot.',
-      'Use Cmd+K (Mac) / Ctrl+K (Windows) to edit code with natural language. Highlight a function, describe the change, Cursor rewrites it inline in under 3 seconds.',
-      'Open Composer (Cmd+Shift+I) for multi-file tasks. Describe changes across the project and Composer plans and executes them with diffs to review before accepting.',
+      'Open Grok Build’s official product and help pages to confirm the current installation steps and supported platforms.',
+      'Review the official documentation for codebase search, multi-file edits, terminal commands, and error fixing.',
+      'Check Grok’s pricing page for the current subscription tiers and Grok Build usage allowances.',
     ],
     dailyUseCases: [
-      'Refactoring with Cmd+K — executes across files in under 30 seconds.',
-      'Codebase chat: explain auth flow from login to protected route — reads every relevant file.',
-      'Unit tests via Composer: describe edge cases, Composer generates parametrized tests.',
-      'Bug fixing: paste stack trace, ask what is causing this — finds root cause file-by-file.',
-      'PR review: are there security issues or missed edge cases — catches things fatigue misses.',
+      'Ask the documented agent to search the codebase for an unfamiliar function or flow.',
+      'Use a multi-file edit request for a change that spans related files, then review the proposed output.',
+      'Use terminal commands when a task needs the agent to run a command.',
+      'Ask the agent to investigate an error and propose a fix.',
+      'Check the plan allowance before using the agent heavily.',
     ],
   },
 
@@ -1393,7 +1392,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Sparkles', color: '#ec4899', accentColor: '#db2777',
     userBadge: 'Vibe coding 🔥', pricing: 'Free + from $25/month ($21 billed yearly)', bestFor: 'Non-developers, solopreneurs & rapid prototypers',
     notForYou: 'Teams building complex enterprise-grade SaaS with custom infrastructure, legacy backend integrations, advanced state management, or strict code quality standards. Lovable is for rapid prototyping and MVPs — generated code needs developer review for high-traffic or sensitive-data apps.',
-    lastTestedISO: '2026-12-04',
+    lastVerifiedISO: '2026-12-04',
     researchSources: {
       trustpilot: { rating: 4.5, count: 143, url: 'https://www.trustpilot.com/review/lovable.dev' },
       g2: { rating: 4.6, count: 97 },
@@ -1443,7 +1442,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Sparkles', color: '#6366f1', accentColor: '#4f46e5',
     userBadge: 'Vibe coding 🔥', pricing: 'Free + $20/month', bestFor: 'Non-technical founders who want a full working app, not just a UI mockup',
     notForYou: 'Budget-conscious builders and anyone doing frequent small iterations — the credit-based model means costs can climb fast mid-project, and this is the single most repeated complaint across Trustpilot and Reddit. If you mainly need frontend components, v0 is cheaper and more predictable.',
-    lastTestedISO: '2026-07-23',
+    lastVerifiedISO: '2026-07-23',
     researchSources: {
       trustpilot: { rating: 2.7, count: 400, url: 'https://www.trustpilot.com/review/emergent.sh' },
       reddit: 'Mixed to negative — r/vibecoding, r/nocode (credit-burn complaints dominate; some strongly positive complex-build reports)',
@@ -1481,18 +1480,17 @@ export const TOOLS: Tool[] = [
     ],
   },
 
-  // ── Week 4: Windsurf — CODING category (by Codeium) ──────────────────────
-  // No public affiliate programme yet — monitor windsurf.com/affiliates
+  // ── Week 4: Windsurf — CODING category (now Devin Desktop) ───────────────
   // CODING
   {
     slug: 'windsurf', id: 'c4',
-    name: 'Devin Desktop (formerly Windsurf)', tagline: 'The AI code editor with a free tier — built by Codeium, now part of Cognition\'s Devin',
-    description: 'Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it; it is the same IDE, and existing plans and pricing carried over. It is an AI-native VS Code fork built by Codeium, pairing a free autocomplete engine with Cascade: an agentic coding mode that plans and executes multi-step coding tasks with checkpoint-based confirmation. Pro is $20/month, the same as Grok Build (formerly Cursor) Pro.',
-    category: Category.CODING, affiliateLink: 'https://windsurf.com', // No public affiliate programme yet — monitor windsurf.com/affiliates
+    name: 'Devin Desktop (formerly Windsurf)', tagline: 'The AI code editor with published free and paid plans',
+    description: 'Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it. Devin’s current page lists Free, Pro, Max, and Teams plans. The free plan includes unlimited inline edits and Tab completions; paid plan pricing and usage terms are published by Devin.',
+    category: Category.CODING, affiliateLink: 'https://devin.ai/desktop',
     iconName: 'Wind', color: '#10b981', accentColor: '#059669',
-    userBadge: 'Best free AI editor', pricing: 'Free + $20/month Pro', bestFor: 'Developers who want a capable free AI editor or a Grok Build (formerly Cursor) alternative',
-    notForYou: 'Developers who regularly work across large multi-file codebases requiring full-repository AI queries and complex multi-file agent tasks — Cursor\'s @Codebase and Composer are ahead here. Also skip if you need flexible model switching between GPT-4, Claude, and Gemini on a per-task basis — Windsurf is more opinionated about model selection.',
-    lastTestedISO: '2026-06-11',
+    userBadge: 'Free plan available', pricing: 'Free + $20/month Pro', bestFor: 'Developers comparing free, individual, and team coding plans',
+    notForYou: 'Developers who need a specific feature or quota should verify it on Devin’s current plan page before committing; published features and usage terms can change.',
+    lastVerifiedISO: '2026-12-18',
     researchSources: {
       g2: { rating: 4.5, count: 78 },
       reddit: 'Positive — r/windsurf, r/cursor, r/webdev, r/programming',
@@ -1501,51 +1499,47 @@ export const TOOLS: Tool[] = [
     indiaPricing: {
       free: 'Free (generous completions, no hard monthly cap)',
       paid: '~₹1,670/month Pro ($20)',
-      note: 'International credit card required for Pro. Free plan fully accessible with no payment — Codeium\'s free-first model makes the free tier genuinely functional for daily use.',
+      note: 'Devin’s published Teams price is a flat $80/month for up to 100 members, not a per-user rate. Check the vendor page for current availability and plan terms.',
     },
     reviewType: 'research-based',
     updateLog: [
       { date: 'June 2026', note: 'Tool entry created. Pricing verified: Free plan (generous completions), Pro $15/month, Teams $35/month per user. No public affiliate programme at time of entry.' },
-      { date: 'December 2026', note: 'Windsurf was renamed Devin Desktop (June 2026, Cognition). Pricing rechecked against Devin\'s plans: Free, Pro $20/mo, Max $200/mo, Teams $80/user/mo. The old $15 Pro and $35 Teams figures are outdated.' },
+      { date: 'December 2026', note: 'Windsurf was renamed Devin Desktop (June 2026, Cognition). Devin’s official page lists Free, Pro ($20/mo), Max ($200/mo), and Teams at a flat $80/mo for up to 100 members.' },
     ],
     features: [
-      'Cascade agentic coding mode',
-      'Codeium-powered autocomplete (free, no hard cap)',
-      'VS Code extension compatibility',
+      'Unlimited inline edits and Tab completions on the free plan',
+      'Pro and Max individual plans',
+      'Teams plan with shared on-demand credits',
       'AI chat with full project context',
       'Checkpoint-based task execution',
     ],
     pros: [
       'Most generous free plan of any major AI code editor — Codeium\'s free-first DNA means free usage is genuinely functional, not token-starved',
-      'Pro at $20/month matches Grok Build (formerly Cursor) Pro, and the Free plan includes unlimited Tab completions and inline edits',
+      'The Free plan includes unlimited Tab completions and inline edits',
       'Cascade agentic mode uses confirmation checkpoints before executing changes — safer than fully autonomous agents for cautious users',
-      'Autocomplete performance on individual file and block-level completion is consistently rated at or above Cursor\'s level by developers in r/cursor and r/webdev',
-      'Cleaner interface — less feature overwhelm than Cursor for developers switching from standard VS Code',
+      'Free plan includes unlimited inline edits and Tab completions, according to Devin’s plan page',
+      'Teams pricing is listed as a flat $80/month for up to 100 members, with shared credits',
     ],
     cons: [
-      'Weaker than Cursor for full-codebase queries and complex multi-file refactoring — @Codebase and Composer are Cursor\'s clearest advantages',
-      'Less flexible model selection — Cursor allows switching between GPT-4, Claude, and Gemini per task; Windsurf is more opinionated',
-      'Smaller community than Cursor — fewer community tutorials, plugins, and workflow guides',
-      'No public affiliate programme — zero direct referral income currently',
+      'Plan usage limits and regional terms should be confirmed directly with Devin',
+      'This page does not include hands-on testing or a comparative performance benchmark',
     ],
     pricingBreakdown: [
-      { tier: 'Free', price: '$0/month', highlight: 'Unlimited code completions · Cascade (limited) · AI chat · All VS Code extensions · No card required' },
-      { tier: 'Pro', price: '$20/month', highlight: 'Higher quotas incl. frontier models · Cloud agents (Devin Cloud) · Free use of SWE-2 · Extra usage at API pricing' },
-      { tier: 'Max', price: '$200/month', highlight: 'Everything in Pro · Devin Bots · Significantly higher quotas' },
-      { tier: 'Teams', price: '$80/month per user', highlight: 'Everything in Pro · Shared on-demand credits · Multiplayer sessions · SSO · Centralised billing' },
+      { tier: 'Free', price: '$0/month', highlight: 'Unlimited inline edits and Tab completions' },
+      { tier: 'Pro', price: '$20/month', highlight: 'See Devin’s official page for current features and usage limits' },
+      { tier: 'Max', price: '$200/month', highlight: 'See Devin’s official page for current features and usage limits' },
+      { tier: 'Teams', price: '$80/month flat', highlight: 'Up to 100 members · Shared on-demand credits' },
     ],
     setupSteps: [
-      'Download Devin Desktop (formerly Windsurf) from devin.ai/desktop — macOS, Windows, and Linux installers available. On first launch, it detects your existing VS Code setup and migrates settings, keybindings, and extensions automatically.',
-      'Autocomplete activates immediately on any project — no API key or payment needed on the free plan. Press Tab to accept suggestions. Codeium\'s completion engine runs from the first keystroke.',
-      'Open the Cascade panel (Cmd/Ctrl + L) to use the agentic mode. Describe a task in plain English — "refactor the auth module to use async/await and add error handling". Cascade plans the steps, shows a diff, and waits for your confirmation before applying any change.',
-      'Use the AI Chat panel for ongoing questions about your codebase. Ask about specific functions, architecture decisions, or debugging — Windsurf understands the full context of your open project files.',
+      'Use Devin’s official desktop page to confirm current downloads and supported platforms.',
+      'Review Devin’s published plan page for the features and quotas included in Free, Pro, Max, and Teams.',
+      'Start with the free plan if it meets your needs, and review plan limits before upgrading.',
     ],
     dailyUseCases: [
-      'Autocomplete for rapid coding — Tab completions on individual files are fast and accurate, especially for boilerplate, repetitive patterns, and typed interfaces.',
-      'Cascade for isolated refactors — describe the change, review the proposed diff, approve. No risk of the AI changing files you didn\'t intend.',
-      'Codebase orientation on a new project — ask "where is the authentication logic?" and Windsurf surfaces the relevant files without a manual search.',
-      'Budget-first developer setups — free plan covers daily coding needs; Pro at $20/month (about ₹1,670) is the paid step up to a full AI IDE.',
-      'Switching from VS Code with minimal friction — all existing extensions, themes, and keybindings carry over on first launch.',
+      'Use the free plan’s listed inline edits and Tab completions for lightweight coding assistance.',
+      'Compare Pro and Max quotas against your expected usage before upgrading.',
+      'For teams, compare the flat monthly Teams fee with your member count and shared-credit needs.',
+      'Confirm current product features and billing terms directly with Devin.',
     ],
   },
 
@@ -1581,7 +1575,7 @@ export const TOOLS: Tool[] = [
       { tier: 'Team', price: 'from $40/month per user', highlight: 'Shared workspace · Centralised billing · Higher token pool' },
     ],
     notForYou: 'Not the right tool for maintaining large, established production codebases with complex CI/CD — Bolt is built for rapid prototyping and greenfield builds. For day-to-day work inside an existing repo, an AI-native editor like Cursor or Windsurf is a better fit.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       reddit: 'Positive — r/webdev, r/SaaS, praised for fast prototyping speed',
       lastVerified: '2026-06-13',
@@ -1623,7 +1617,7 @@ export const TOOLS: Tool[] = [
       { tier: 'Pay-per-use', price: '$0.50–$3.00 per session (typical)', highlight: 'Billed via Anthropic API tokens · No subscription · Cost scales with codebase size and task complexity' },
     ],
     notForYou: 'Not the right fit if you want predictable flat-rate monthly billing or prefer working inside a GUI code editor rather than the terminal. Developers who want AI built into a visual editor experience are better served by Cursor or Windsurf.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       reddit: 'Strongly positive — r/ClaudeAI, r/programming, praised for autonomous multi-file task handling',
       lastVerified: '2026-06-13',
@@ -1650,7 +1644,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Github', color: '#24292f', accentColor: '#0d1117',
     userBadge: 'Most widely used', pricing: 'Free (limited) + $10/month Individual', bestFor: 'Professional developers already working in VS Code or JetBrains daily',
     notForYou: 'Developers who want an agentic tool that autonomously plans and executes multi-file changes with minimal supervision — Copilot\'s core experience is inline completion and chat, not autonomous multi-step execution like Cursor\'s Composer or Windsurf\'s Cascade. Also skip if you need deep codebase-wide refactoring in a single request; Copilot Workspace is improving here but is newer and less mature than dedicated agentic editors.',
-    lastTestedISO: '2026-06-15',
+    lastVerifiedISO: '2026-06-15',
     researchSources: {
       g2: { rating: 4.5, count: 1842 },
       reddit: 'Mixed to positive — r/github, r/programming, r/webdev; praised for reliability, criticized by some for being outpaced on agentic features',
@@ -1699,7 +1693,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Layout', color: '#000000', accentColor: '#404040',
     userBadge: 'Fastest UI generation', pricing: 'Free (200 credits/month) + from $10/month Pro', bestFor: 'Frontend developers and designers who need production-ready React components fast',
     notForYou: 'Non-developers looking to ship a complete working app with a database and backend — v0 generates frontend components only, not full-stack applications like Lovable or Bolt. Also skip if your project is not React/Tailwind based; generated output assumes that stack.',
-    lastTestedISO: '2026-06-18',
+    lastVerifiedISO: '2026-06-18',
     researchSources: {
       g2: { rating: 4.4, count: 63 },
       reddit: 'Positive — r/nextjs, r/webdev, r/reactjs; praised for component quality, some noting credit limits run out fast on the free plan',
@@ -1777,7 +1771,7 @@ export const TOOLS: Tool[] = [
     ],
     notForYou: 'HeadshotPro is not the right tool if you need full-body shots or action photos (it generates head-and-shoulder portraits only), require video headshots or animated profile images, or want a printed large-format photo for a physical display — AI-generated headshots can show compression artefacts at print sizes above A4. For bespoke personal branding shoots with multiple locations and outfit changes, a human photographer still delivers a more tailored result.',
     titleTemplate: 'HeadshotPro Review 2026: Is It Worth $29 for AI Headshots? | AI Nexus',
-    lastTestedISO: '2026-05-28',
+    lastVerifiedISO: '2026-05-28',
     researchSources: {
       trustpilot: { rating: 4.8, count: 2143, url: 'https://www.trustpilot.com/review/headshotpro.com' },
       g2: { rating: 4.7, count: 312 },
@@ -1829,7 +1823,7 @@ export const TOOLS: Tool[] = [
       'Set up a welcome automation: new subscriber → immediate welcome email → 3-day follow-up → 7-day check-in. This sequence runs automatically without any manual work.',
     ],
     reviewType: 'research-based',
-    lastTestedISO: '2026-06-07',
+    lastVerifiedISO: '2026-06-07',
     researchSources: {
       g2: { rating: 4.2, count: 1143 },
       reddit: 'Mixed-positive — r/emailmarketing, r/Entrepreneur',
@@ -1871,7 +1865,7 @@ export const TOOLS: Tool[] = [
       { tier: 'Pro', price: '$96/month', highlight: '150 hours/month · Priority processing · Advanced analytics · Team workspace' },
     ],
     reviewType: 'research-based',
-    lastTestedISO: '2026-06-07',
+    lastVerifiedISO: '2026-06-07',
     researchSources: {
       reddit: 'Positive — r/NewTubers, r/youtube, r/ContentCreators',
       lastVerified: '2026-06-07',
@@ -1910,7 +1904,7 @@ export const TOOLS: Tool[] = [
       { tier: 'Basic', price: 'from $9/month', highlight: 'Higher monthly credits · All models · Commercial rights · API access' },
     ],
     reviewType: 'research-based',
-    lastTestedISO: '2026-06-07',
+    lastVerifiedISO: '2026-06-07',
     researchSources: {
       reddit: 'Emerging positive — r/StableDiffusion, r/AIArt',
       lastVerified: '2026-06-07',
@@ -1951,7 +1945,7 @@ export const TOOLS: Tool[] = [
       { tier: 'Business', price: 'from $59/month', highlight: '5 users · Advanced workflow · Custom AI personas · Priority support' },
     ],
     reviewType: 'research-based',
-    lastTestedISO: '2026-06-07',
+    lastVerifiedISO: '2026-06-07',
     researchSources: {
       g2: { rating: 4.5, count: 248 },
       reddit: 'Positive — r/contentmarketing, r/SEO',
@@ -2007,7 +2001,7 @@ export const TOOLS: Tool[] = [
     ],
     notForYou: 'Fireflies is not the right tool if you need on-device processing for highly sensitive or legally confidential meetings — audio is processed on Fireflies\' servers, which creates data residency concerns for healthcare, legal, or regulated financial settings. For those use cases, a self-hosted transcription solution (Whisper API running locally) is the appropriate alternative. Also not ideal if your meetings are primarily informal chats rather than structured discussions — the AI action item extraction adds the most value when meetings have clear deliverables and named owners.',
     titleTemplate: 'Fireflies.ai Review 2026: Best AI Meeting Recorder? | AI Nexus',
-    lastTestedISO: '2026-06-07',
+    lastVerifiedISO: '2026-06-07',
     researchSources: {
       trustpilot: { rating: 4.4, count: 892, url: 'https://www.trustpilot.com/review/fireflies.ai' },
       g2: { rating: 4.6, count: 612 },
@@ -2045,7 +2039,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Bot', color: '#10a37f', accentColor: '#0d8a6c',
     userBadge: 'Most popular AI', pricing: 'Free + $8–$200/month (Go, Plus, Pro)', bestFor: 'General research, writing, coding and everyday AI assistant use',
     notForYou: 'Developers who want the deepest agentic coding workflow — Claude Code (via Claude Pro/Max) and Cursor consistently benchmark ahead of ChatGPT\'s Codex agent for large, multi-file refactors. Also skip the Free tier if you are uncomfortable with in-chat ads, which OpenAI began testing on Free and Go in the US from February 2026.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       trustpilot: { rating: 1.3, count: 3847, url: 'https://www.trustpilot.com/review/openai.com' },
       reddit: 'Mixed on Trustpilot (billing/support disputes and the GPT-4o deprecation dominate reviews there) — considerably more positive on r/ChatGPT and r/OpenAI, where capability and everyday usefulness are the focus',
@@ -2103,7 +2097,7 @@ export const TOOLS: Tool[] = [
     iconName: 'MessageSquare', color: '#d97757', accentColor: '#c2410c',
     userBadge: 'Best for writing & code', pricing: 'Free + $17–$200/month (Pro, Max)', bestFor: 'Writers, researchers and developers who want Claude Code',
     notForYou: 'Casual users who just need quick factual answers or image/video generation — Claude has no native image generator and ChatGPT or Grok cover those use cases better. Also reconsider if you need a generous rolling usage window for all-day chat use: Claude Pro\'s 5-hour rolling limits are tighter than ChatGPT Plus for high-volume conversational use.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       trustpilot: { rating: 1.4, count: 487, url: 'https://www.trustpilot.com/review/claude.ai' },
       reddit: 'Mixed on Trustpilot (billing/subscription-tier changes and automated-agent-only support dominate reviews there) — considerably more positive on r/ClaudeAI and r/artificial, where writing quality and Claude Code performance are the focus',
@@ -2155,7 +2149,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Zap', color: '#475569', accentColor: '#334155',
     userBadge: 'Real-time X data', pricing: 'Free + $8–$300/month (X Premium, SuperGrok, Heavy)', bestFor: 'X/Twitter users who want real-time trend-aware AI plus image and video generation',
     notForYou: 'Developers who need the strongest coding performance — Claude and ChatGPT\'s Codex agent both outperform Grok on coding benchmarks. Also reconsider if you are budget-conscious: at $30/month, standalone SuperGrok costs 50% more than ChatGPT Plus, Claude Pro, or Gemini Advanced for broadly comparable core chat capability.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       g2: { rating: 4.2, count: 29 },
       reddit: 'Mixed — r/artificial and r/ChatGPT praise real-time X data and bundled image/video generation; Trustpilot reviews frequently cite billing and support complaints',
@@ -2208,7 +2202,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Users', color: '#6366f1', accentColor: '#4f46e5',
     userBadge: 'Auditable multi-agent teams', pricing: 'Free (200 Actions/mo) + $19–$349/month (Pro, Team)', bestFor: 'Sales and revenue-ops teams that need several specialized agents handing off work with a visible audit trail',
     notForYou: 'Anyone who wants a single assistant live in an hour with zero configuration — Lindy is faster to a working agent. Also reconsider if your job looks like a data pipeline (scrape, transform, publish) rather than agent-to-agent handoffs — Gumloop\'s node canvas fits that shape better. Agency owners running many isolated client environments should note the shared-workspace model makes credential isolation harder than a dedicated multi-tenant tool.',
-    lastTestedISO: '2026-08-22',
+    lastVerifiedISO: '2026-08-22',
     researchSources: {
       g2: { rating: 4.3, count: 20 },
       reddit: 'Mixed-to-positive — praised for integration breadth (9,000+ tools claimed) and the Tools + Agents audit trail; recurring complaints on Reddit and G2 center on unpredictable credit/Action consumption at production volume and a real learning curve for multi-agent conditional logic',
@@ -2257,7 +2251,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Mail', color: '#f97316', accentColor: '#ea580c',
     userBadge: 'Fastest to a working agent', pricing: 'No free plan — 7-day trial, then $49.99–$199.99/month', bestFor: 'Solo operators and small ops teams who want a working inbox or scheduling assistant live within a couple of hours',
     notForYou: 'Anyone who wants to test an AI agent builder before paying — Lindy\'s only ongoing free option is now Relevance AI or Gumloop, not Lindy itself. Also reconsider if your workflow needs several specialized agents handing off work to each other (Relevance AI\'s Tools + Agents model fits that better) or if predictable, published usage quotas matter to you — Lindy\'s "standard / 3x / 7x" tier multipliers aren\'t broken down into a hard number anywhere on its own pricing page.',
-    lastTestedISO: '2026-08-22',
+    lastVerifiedISO: '2026-08-22',
     researchSources: {
       g2: { rating: 4.9, count: 170 },
       reddit: 'Sharply split by platform rather than by user — G2\'s 4.9/5 (170+ reviews, 125 of which cite ease of use as the top strength) sits next to a roughly 1.7–2.0/5 Trustpilot score, with the negative reviews concentrated almost entirely on billing surprises, cancellation friction, and overage charges rather than core agent quality',
@@ -2306,7 +2300,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Workflow', color: '#10b981', accentColor: '#059669',
     userBadge: 'Best for data pipelines', pricing: 'Free (5,000 credits/mo) + $37/month (Pro)', bestFor: 'Teams whose AI workflow looks like ETL — scraping, enrichment, and structured data output — rather than a conversation',
     notForYou: 'Anyone who wants a conversational or inbox-centric assistant — Lindy fits that shape far better than a node canvas. Also reconsider if you need the broadest native integration count out of the box: Gumloop\'s roughly 125 native apps is the smallest of the major agent/automation builders, though its hosted MCP server support on Pro narrows that gap for teams comfortable with MCP-based tooling. AI-heavy or enrichment-heavy nodes (~60 credits per contact) can also burn through the free tier faster than the headline number suggests.',
-    lastTestedISO: '2026-08-22',
+    lastVerifiedISO: '2026-08-22',
     researchSources: {
       g2: { rating: 4.8, count: 6 },
       reddit: 'Positive but thin — G2 (4.8/5, 6 reviews) and Product Hunt (4.8/5, 144 reviews) both skew strongly positive, with reviewers praising the visual builder and fast support; the recurring criticism across G2, Capterra, and Reddit is a real learning curve once workflows move past simple scrape-and-summarize flows, plus rapid credit consumption on AI-heavy nodes',
@@ -2356,7 +2350,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Users', color: '#7c3aed', accentColor: '#6d28d9',
     userBadge: 'Best for AI sourcing', pricing: 'Free + $99–$199/seat/month', bestFor: 'Recruiters and founders who need to source passive candidates for hard-to-fill roles without writing Boolean strings',
     notForYou: 'Teams that only need to manage inbound applications — Juicebox sources people, it does not track applicants, so an ATS such as Greenhouse, Lever or Ashby is the right first purchase. Also reconsider if you hire in high volume on a tight budget: contact credits and exports are capped per seat (Starter includes 500 of each per month), and an Agents add-on at $199 each can nearly triple a Starter seat. ATS and CRM integration is listed only on the custom Business plan.',
-    lastTestedISO: '2026-10-19',
+    lastVerifiedISO: '2026-10-19',
     metaDescription: 'Juicebox 2026: free plan, $99–$119 Starter and $179–$199 Growth seats reviewed. See who AI recruiting search fits and where you still need an ATS.',
     researchSources: {
       reddit: 'Not sampled — this review relies on Juicebox\'s own pricing page and feature descriptions plus a third-party pricing comparison; no review-site rating is cited',
@@ -2409,7 +2403,7 @@ export const TOOLS: Tool[] = [
     iconName: 'GitBranch', color: '#EA4B71', accentColor: '#D63A5F',
     userBadge: 'Deepest AI-native automation', pricing: 'Free (self-hosted) + ~€20–50/month (Cloud)', bestFor: 'Technical teams building AI agent workflows who want execution-based pricing that stays flat at scale',
     notForYou: 'Anyone with zero developer resources who needs something live today — Zapier is the faster starting point by a wide margin. Also reconsider if you need thousands of pre-built one-click integrations out of the box; n8n ships a few hundred official nodes versus Zapier\'s 8,000+, compensating with a generic HTTP Request node and custom code rather than native connectors. Self-hosting the Community Edition also means you own uptime, updates, and Docker/server administration — real ongoing work, not a one-time setup cost.',
-    lastTestedISO: '2026-08-23',
+    lastVerifiedISO: '2026-08-23',
     researchSources: {
       g2: { rating: 4.7, count: 301 },
       reddit: 'Strongly positive on flexibility and value — reviewers consistently cite the self-hosted Community Edition\'s near-zero cost and the ability to mix deterministic nodes with custom JavaScript/Python as the standout strengths; the recurring criticism across G2 and Capterra is a steep learning curve for anyone unfamiliar with APIs or advanced branching logic, and debugging complex multi-node workflows taking real time',
@@ -2458,7 +2452,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Layers', color: '#6D00CC', accentColor: '#5800A3',
     userBadge: 'Best power-to-price for branching workflows', pricing: 'Free (1,000 credits/mo) + Make Plan from $9/month (5,000 credits)', bestFor: 'Teams that have outgrown Zapier\'s lower tiers and need real branching logic without the overhead of self-hosting',
     notForYou: 'Anyone who wants the single largest app library available — Zapier\'s 8,000+ pre-built connectors still outnumber Make\'s. Also reconsider if your workflows need genuine AI agent behavior (autonomous, multi-step reasoning with tool use); Make offers AI-integrated modules you drop into a scenario, not a dedicated reasoning/agent node the way n8n does — the execution path around those modules is still entirely human-designed.',
-    lastTestedISO: '2026-08-23',
+    lastVerifiedISO: '2026-08-23',
     researchSources: {
       g2: { rating: 4.6, count: 270 },
       reddit: 'Consistently positive on setup speed and affordability — reviewers repeatedly describe getting a working scenario live within minutes and highlight the catalog of off-the-shelf integrations as covering the large majority of mainstream business tools; the most common critique is a smaller native integration library than Zapier, with HTTP/webhook modules needed to fill gaps for less common services',
@@ -2506,7 +2500,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Zap', color: '#FF4A00', accentColor: '#E23F00',
     userBadge: 'Fastest onboarding, largest app library', pricing: 'Free (100 tasks/mo) + from $19.99/month (Professional, billed annually)', bestFor: 'Non-technical teams who need to be live today, with simple, low-to-moderate volume workflows',
     notForYou: 'Anyone running high-volume or multi-step workflows on a budget — task-based billing means a 5-action Zap burns 5 tasks per run, so a 750-task Professional allowance can be exhausted in as few as 150 runs of a moderately complex workflow. Also reconsider if you need genuine AI agent reasoning inside your core automation; that capability sits in the separate Zapier Agents product, not the classic Zap builder most users interact with day to day.',
-    lastTestedISO: '2026-08-23',
+    lastVerifiedISO: '2026-08-23',
     researchSources: {
       g2: { rating: 4.5, count: 1806 },
       reddit: 'Very high overall satisfaction with a consistent split — reviewers overwhelmingly praise ease of use, the drag-and-drop Trigger → Action logic, and the unmatched app library, with roughly three-quarters of G2 reviewers giving 5 stars; the recurring and specific criticism is cost, with users reporting the task-based model escalating into $500–$2,000/month in overages once volume passes roughly 100,000 tasks/month',
@@ -2563,7 +2557,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Image', color: '#8b5cf6', accentColor: '#7c3aed',
     userBadge: 'Best image quality', pricing: 'From $10/month — no free tier', bestFor: 'Artists, designers and creators who prioritise visual quality over cost or API access',
     notForYou: 'Anyone who wants to try AI image generation for free before paying, or who needs programmatic API access for an app — Midjourney has no free tier and no official API. Leonardo.ai (150 free credits/day) or Stable Diffusion (free, open-source, self-hosted) are better starting points for budget-conscious or developer use cases.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       reddit: 'Positive — r/midjourney, r/aiArt, r/design; visual quality consistently praised, with criticism focused on cost and closed ecosystem limits',
       lastVerified: '2026-07-20',
@@ -2615,7 +2609,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Sparkles', color: '#fbbf24', accentColor: '#f59e0b',
     userBadge: 'Free plan ✓', pricing: 'Free (limited) + from $7.99/month', bestFor: 'Marketers, designers, and creators who need accurate in-image text and fast, conversational edits',
     notForYou: 'Anyone who wants one dedicated subscription with a distinctive default art style — Midjourney still wins on stylistic "wow factor" out of the box. Also skip if you need a flat-rate API; Nano Banana Pro\'s official API is metered per image ($0.134–$0.24), which can outcost flat-rate competitors at high volume.',
-    lastTestedISO: '2026-07-28',
+    lastVerifiedISO: '2026-07-28',
     researchSources: {
       reddit: 'Mixed-to-positive — r/Bard, r/GoogleGeminiAI, r/aiArt; text rendering and edit speed consistently praised, with recurring complaints about the free/Plus-tier watermark and confusing Plus/Pro/Ultra tier bundling',
       lastVerified: '2026-07-28',
@@ -2665,7 +2659,7 @@ export const TOOLS: Tool[] = [
     iconName: 'Layers', color: '#0ea5e9', accentColor: '#0284c7',
     userBadge: 'Free & open-source', pricing: 'Free (self-hosted) + DreamStudio from $10/1,000 credits', bestFor: 'Developers, researchers and creators who want full control without a subscription',
     notForYou: 'Anyone without a capable GPU (8GB+ VRAM) who wants a zero-setup experience — running Stable Diffusion locally requires hardware and some technical comfort with ComfyUI or AUTOMATIC1111. If you want polished output with no setup at all, Midjourney or Leonardo.ai are simpler starting points.',
-    lastTestedISO: '2026-06-13',
+    lastVerifiedISO: '2026-06-13',
     researchSources: {
       reddit: 'Positive — r/StableDiffusion, r/comfyui, r/AIArt; strongest sentiment around control, open workflows and local generation, with setup complexity the main drawback',
       lastVerified: '2026-07-20',
@@ -2736,7 +2730,7 @@ export const TOOLS: Tool[] = [
       'Pricing is high relative to local purchasing power in some countries',
     ],
     notForYou: 'Teams with genuinely variable monthly volume — a 50-hour month and a 3-hour month cost the same under a fixed subscription, so a pay-per-hour service works out cheaper. Also reconsider if your recordings are consistently multi-speaker with overlapping dialogue, where correction time can cancel out the time saved.',
-    lastTestedISO: '2026-09-18',
+    lastVerifiedISO: '2026-09-18',
     researchSources: {
       trustpilot: { rating: 4.5, count: 1510, url: 'https://www.trustpilot.com/review/transkriptor.com' },
       reddit: 'Mixed — praised for speed and language coverage, criticised for editor friction',
@@ -2776,7 +2770,7 @@ export const TOOLS: Tool[] = [
       'Review write-ups note that accuracy drops on poor audio, background noise, strong accents and overlapping speakers',
     ],
     notForYou: 'Anyone planning to rely on the Free plan: the three-minute recording cap makes it unusable for real meetings. Also skip it if you need more than 58 languages (Transkriptor lists 100+), or if you would be unable to absorb an unexpected annual charge: read the billing terms before you start any trial and set a reminder before it ends.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       g2: { rating: 4.4, count: 236 },
       lastVerified: '2026-10-14',
@@ -2816,7 +2810,7 @@ export const TOOLS: Tool[] = [
       'We found no independent review base to check the vendor\'s claims against',
     ],
     notForYou: 'Anyone who wants a conventional WordPress workflow, or a product with user accounts and deep application logic: Lovable is the closer fit for that. Also skip it if you cannot budget for credit use, because iterating on a design consumes credits on every edit.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       lastVerified: '2026-10-14',
     },
@@ -2855,7 +2849,7 @@ export const TOOLS: Tool[] = [
       'We found no independent review base, so most feature claims come from the vendor',
     ],
     notForYou: 'Anyone who needs to import an existing project, take payments through a processor other than Stripe, or keep a fixed monthly cost: credits and metered usage make spend variable. Also skip it if you only need a simple brochure site, where a simpler builder is enough.',
-    lastTestedISO: '2026-12-04',
+    lastVerifiedISO: '2026-12-04',
     researchSources: {
       lastVerified: '2026-12-04',
     },
@@ -2892,7 +2886,7 @@ export const TOOLS: Tool[] = [
       'GitMind says no lifetime plan is offered, and several pricing details need confirming at checkout',
     ],
     notForYou: 'Teams that need a full whiteboard and diagramming workspace with heavy layout control: a dedicated whiteboard tool suits that better. Also skip it if you need to know the exact AI allowance before you pay, because GitMind\'s pricing page does not state it.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       lastVerified: '2026-10-14',
     },
@@ -2930,7 +2924,7 @@ export const TOOLS: Tool[] = [
       'It is retouching software for existing photos, not a headshot generator or a quick online editor',
     ],
     notForYou: 'Casual users who want quick one-off fixes in a browser: YouCam Online Editor suits that better. Also skip it if you want a subscription rather than per-plug-in purchases, or an AI headshot generator, which Retouch4me is not.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       lastVerified: '2026-10-14',
     },
@@ -2968,7 +2962,7 @@ export const TOOLS: Tool[] = [
       'We could not find independent reviews, so this page relies on the vendor\'s own pricing and product pages',
     ],
     notForYou: 'Anyone who just wants to run one personal or business site with the broadest feature set: a general builder such as Wix is a closer fit. Also skip it if you need independent review evidence before paying, because we could not find any.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       lastVerified: '2026-10-14',
     },
@@ -3006,7 +3000,7 @@ export const TOOLS: Tool[] = [
       'Third-party listings say the free trial excludes some features such as reusable templates and cloud storage, so confirm what the trial includes',
     ],
     notForYou: 'Anyone who signs a contract only once or twice a year and wants a permanent free plan: a free signing option may be enough. Also skip it if you want AI clause review, which signNow does not offer; use a contract-analysis tool first.',
-    lastTestedISO: '2026-10-14',
+    lastVerifiedISO: '2026-10-14',
     researchSources: {
       lastVerified: '2026-10-14',
     },
@@ -3042,7 +3036,7 @@ export const TOOLS: Tool[] = [
       'Weak e-commerce compared with dedicated store builders',
     ],
     notForYou: 'Designers and developers who want precise control over layout, or anyone building a serious online store. Wegic is strongest for simple business sites, portfolios and landing pages. If you need complex commerce, custom app logic or exact design fidelity, a conventional builder or a vibe-coding tool like Lovable will fit better.',
-    lastTestedISO: '2026-09-18',
+    lastVerifiedISO: '2026-09-18',
     researchSources: {
       reddit: 'Positive on speed and interface; recurring complaints about credit burn on failed edits',
       lastVerified: '2026-09-18',
@@ -3081,7 +3075,7 @@ export const TOOLS: Tool[] = [
       'Newer entrant than Gamma or Beautiful.ai, so less third-party testing and community troubleshooting exists',
     ],
     notForYou: 'Teams that need SSO, admin controls or a published security/compliance package for a company-wide rollout — Pi has no public enterprise tier, so Gamma or Beautiful.ai are the safer picks there. Also skip it if you want a large, independently verified review base to lean on before buying; Pi\'s public review footprint is still very small.',
-    lastTestedISO: '2026-09-21',
+    lastVerifiedISO: '2026-09-21',
     researchSources: {
       lastVerified: '2026-09-21',
     },
@@ -3116,7 +3110,7 @@ export const TOOLS: Tool[] = [
       'Selling products is limited to Stripe payment links (added May 2026), a lighter model than a full store platform',
     ],
     notForYou: 'Anyone who wants to keep ownership of the underlying code or migrate hosts later — Alf has no export path, unlike Wegic. Also skip it if you need a full online store with a large catalogue: selling is limited to Stripe payment links, added in May 2026. It fits best as a fast, bundled site for someone already using Spaceship for domains who does not want a separate hosting decision.',
-    lastTestedISO: '2026-09-22',
+    lastVerifiedISO: '2026-09-22',
     researchSources: {
       lastVerified: '2026-09-22',
     },
@@ -3150,7 +3144,7 @@ export const TOOLS: Tool[] = [
       'A newer, less-reviewed entrant than Gamma or Beautiful.ai, so there is less independent track record to check claims against',
     ],
     notForYou: 'Anyone who needs a large, independently verified review base to check a vendor\'s claims against before paying — AiPPT\'s public review footprint is thin. Also skip it if you specifically need document-grounded generation with built-in analytics (Presentation Intelligence covers that) or a large team rollout with SSO; AiPPT\'s plans are built around individual credit allowances, not enterprise administration.',
-    lastTestedISO: '2026-09-25',
+    lastVerifiedISO: '2026-09-25',
     researchSources: {
       lastVerified: '2026-09-25',
     },
@@ -3186,7 +3180,7 @@ export const TOOLS: Tool[] = [
       'Requires the Jetpack plugin (and its data connection to WordPress.com) to be installed and active',
     ],
     notForYou: 'Anyone not already running WordPress — this only works inside the WordPress block editor, so a standalone writing tool like Grammarly or Rytr fits better for any other platform. Also skip it if you need deep, specialist writing features (long-form outlining, dedicated plagiarism checking, brand tone profiles); Jetpack AI Assistant is a convenient in-editor add-on, not a full-featured writing suite.',
-    lastTestedISO: '2026-09-22',
+    lastVerifiedISO: '2026-09-22',
     researchSources: {
       lastVerified: '2026-09-22',
     },
@@ -3224,7 +3218,7 @@ export const TOOLS: Tool[] = [
       'No compliance certifications such as HIPAA published on the public site',
     ],
     notForYou: 'Enterprises with strict compliance requirements, and anyone who wants a finished product rather than an early-stage one. CREAO is a reasonable bet for individuals and small teams who enjoy building their own automations; it is not yet a safe default for business-critical workflows.',
-    lastTestedISO: '2026-09-18',
+    lastVerifiedISO: '2026-09-18',
     researchSources: {
       reddit: 'Limited — early-stage coverage only; positive on the no-code builder, critical of multi-turn context handling',
       lastVerified: '2026-09-18',
@@ -3261,7 +3255,7 @@ export const TOOLS: Tool[] = [
       'A broad generalist rather than a specialist at any single job',
     ],
     notForYou: 'Anyone who wants a simple chat assistant, or a team that needs predictable per-outcome costs. If your work is one narrow repeated job — customer support replies, say, or bulk copywriting — a specialist tool will be cheaper and better. Flowith earns its price on sprawling, context-heavy projects.',
-    lastTestedISO: '2026-09-18',
+    lastVerifiedISO: '2026-09-18',
     researchSources: {
       reddit: 'Enthusiastic about the canvas concept; the most consistent criticism is credit burn',
       lastVerified: '2026-09-18',
@@ -3300,7 +3294,7 @@ export const TOOLS: Tool[] = [
       "Earlier per-agent pricing appeared on its site, so confirm current terms before committing",
     ],
     notForYou: "Teams that need a proven autonomous support resolver with published resolution rates, or developers who want fine-grained orchestration code (LangGraph or CrewAI fit better). Also skip it if you need a long independent track record: AgentTeams launched in 2026 and review volume is thin.",
-    lastTestedISO: '2026-12-12',
+    lastVerifiedISO: '2026-12-12',
     researchSources: {
       lastVerified: '2026-12-12',
     },
@@ -3338,7 +3332,7 @@ export const TOOLS: Tool[] = [
       'Native assistants in Excel and Sheets have closed much of the gap on general formula help',
     ],
     notForYou: 'Teams already committed to Microsoft 365 Copilot or Gemini in Workspace for governed, in-suite AI, and anyone who needs live syncing from a CRM or data warehouse into their sheet — that is a different category of tool. PopAi Sheets is for document-to-table extraction, not live business-data plumbing.',
-    lastTestedISO: '2026-09-18',
+    lastVerifiedISO: '2026-09-18',
     researchSources: {
       reddit: 'Limited independent coverage — most available material is vendor-published',
       lastVerified: '2026-09-18',
@@ -3668,9 +3662,9 @@ export const TOOL_COMPARISONS: Record<string, Array<{
     { name: 'Monday.com', price: '$9–$16/mo', freeplan: false, bestFor: 'Visual project tracking', ourPick: false },
   ],
   cursor: [
-    { name: 'Cursor', price: 'Free–$200/mo', freeplan: true, bestFor: 'AI-native code editor (VS Code fork)', ourPick: true },
+    { name: 'Grok Build', price: 'Free + Grok subscriptions from $8/mo', freeplan: true, bestFor: 'Codebase search and multi-file edits, per official help', ourPick: true },
     { name: 'GitHub Copilot', price: '$10–$19/mo', freeplan: true, bestFor: 'IDE plugin for VS Code + JetBrains', ourPick: false },
-    { name: 'Windsurf', price: 'Free–$15/mo', freeplan: true, bestFor: 'Lightweight AI editor (Codeium)', ourPick: false },
+    { name: 'Devin Desktop', price: 'Free; Pro $20/mo; Teams $80/mo flat', freeplan: true, bestFor: 'Free inline edits; team plan for up to 100 members', ourPick: false },
     { name: 'Replit', price: 'Free–$20/mo', freeplan: true, bestFor: 'Browser-based coding + deploy', ourPick: false },
     { name: 'Codeium', price: 'Free–$15/mo', freeplan: true, bestFor: 'Free unlimited completions', ourPick: false },
   ],
@@ -3908,10 +3902,10 @@ Object.assign(TOOL_FAQS, {
     { q: "Does Claude AI generate images?", a: "No — Claude has no native image or video generation as of mid-2026. For AI image generation, ChatGPT (via DALL-E/Sora), Midjourney, or Grok Imagine are better fits. Claude's strengths are text-based: writing, document analysis, and coding." },
   ],
   windsurf: [
-    { q: 'Is Windsurf free to use?', a: 'Yes. Windsurf has a genuinely usable free tier with Codeium-powered autocomplete and limited Cascade agent access. It is one of the most generous free AI editor plans in the category, which is the main reason many developers try it before Cursor.' },
-    { q: 'Devin Desktop (formerly Windsurf) vs Grok Build (formerly Cursor) — which is better?', a: 'Grok Build is usually stronger for deep codebase reasoning and complex multi-file refactors. Both Pro plans now cost $20/month, so price no longer separates them. If you want a checkpoint-style agent workflow, try Devin Desktop first.' },
-    { q: 'What is Cascade in Windsurf?', a: 'Cascade is Windsurf\'s agent workflow. You describe a coding task in plain English, it proposes a plan and code changes, and then waits for confirmation at checkpoints before applying them. It is designed to keep the human in control rather than changing many files silently.' },
-    { q: 'Does Windsurf work with VS Code extensions?', a: 'Yes. Windsurf is built on a VS Code-style foundation, so the familiar editor model and extension compatibility are part of the appeal for developers switching from VS Code.' },
+    { q: 'What is Devin Desktop?', a: 'Devin Desktop is the current name for Windsurf following its June 2026 rename under Cognition. Devin’s official page lists Free, Pro, Max, and Teams plans.' },
+    { q: 'What does Devin Desktop include for free?', a: 'Devin’s official plan page lists unlimited inline edits and Tab completions on Free. Check the live page for current agent usage limits and other plan details.' },
+    { q: 'How much does Devin Desktop Teams cost?', a: 'Devin’s page lists Teams at a flat $80/month for up to 100 members, with shared on-demand credits. It is not a per-user price.' },
+    { q: 'How does Devin Desktop compare with Grok Build?', a: 'The current vendor pages describe different plans and features but do not establish which performs better for a given workflow. Compare the official plan details and test the tools against your own needs.' },
   ],
   bolt: [
     { q: 'Is Bolt.new free?', a: 'Bolt.new has a free tier with limited tokens, which is enough to test the prompt-to-app workflow and prototype smaller projects. Paid plans mainly buy more generation headroom and private project support.' },

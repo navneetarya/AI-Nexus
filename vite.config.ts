@@ -23,9 +23,8 @@ export default defineConfig(({ mode }) => {
         'process.env.NODE_ENV': JSON.stringify(mode),
       },
       build: {
-        // Raise the warning threshold — the main bundle is intentionally large
-        // because all tool/blog/compare data is statically bundled for fast navigation.
-        // Gzipped transfer size is ~266 kB which is within acceptable range.
+        // Route-specific page and data chunks are lazy-loaded in App.tsx.
+        // Keep the initial homepage graph small while allowing larger editorial pages.
         chunkSizeWarningLimit: 1000,
         rollupOptions: {
           output: {

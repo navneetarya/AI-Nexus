@@ -66,7 +66,7 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   [Category.VIDEO]: {
     title: 'Best AI Video Tools 2026',
     seoTitle: 'Best AI Video Editor & Generator Tools 2026 | AI Nexus',
-    metaDescription: 'The best AI video tools in 2026 for editing, generating, and repurposing video content. Compare InVideo, Opus Clip, Pictory and more — tested with real projects.',
+    metaDescription: 'The best AI video tools in 2026 for editing, generating, and repurposing video. Compare InVideo, Opus Clip, Pictory and more using public-source research.',
     h1: 'Best AI Video Tools 2026',
     slug: 'best-ai-video-tools',
     emoji: '🎬',
@@ -106,7 +106,7 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   [Category.CODING]: {
     title: 'Best AI Coding Tools 2026',
     seoTitle: 'Best AI Coding Tools & Assistants 2026 | AI Nexus',
-    metaDescription: 'The best AI coding tools in 2026 for developers. Compare GitHub Copilot, Replit, Grok Build (formerly Cursor), Tabnine and more — tested with real coding projects and honest reviews.',
+    metaDescription: 'The best AI coding tools in 2026 for developers. Compare GitHub Copilot, Replit, Grok Build (formerly Cursor), Tabnine and more using public-source research.',
     h1: 'Best AI Coding Tools 2026',
     slug: 'best-ai-coding-tools',
     emoji: '💻',
@@ -116,7 +116,7 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   [Category.PRODUCTIVITY]: {
     title: 'Best AI Productivity Tools 2026',
     seoTitle: 'Best AI Productivity Tools 2026 — Reviewed & Ranked | AI Nexus',
-    metaDescription: 'The best AI productivity tools in 2026 for task management, note-taking, and workflow automation. Compare Taskade, Notion AI, Motion and more — tested and reviewed.',
+    metaDescription: 'The best AI productivity tools in 2026 for task management, note-taking, and workflow automation. Compare Taskade, Notion AI, Motion and more using public-source research.',
     h1: 'Best AI Productivity Tools 2026',
     slug: 'best-ai-productivity-tools',
     emoji: '⚡',
@@ -438,7 +438,7 @@ export function CategoryPage({ category, navigate, isDark, toggleTheme }: Props)
             <BookOpen size={18} color={meta.color} /> From the blog
           </h2>
           <p style={{ fontSize: 13, color: C.mut, margin: '0 0 16px', lineHeight: 1.65 }}>
-            In-depth guides covering {meta.title.replace('Best AI ', '').replace(' 2026', '').toLowerCase()} — tested and written by Navneet Arya.
+            In-depth guides covering {meta.title.replace('Best AI ', '').replace(' 2026', '').toLowerCase()} — researched from public sources by Navneet Arya.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 12 }}>
             {relatedPosts.map((p, i) => (

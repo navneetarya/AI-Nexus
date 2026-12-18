@@ -1283,8 +1283,8 @@ function getCardRating(tool: Tool): string | null {
   return FEATURED_RATINGS[tool.slug] ?? null;
 }
 
-/** Format ISO date "2026-05-05" → "May 2026" for the Last Tested chip */
-function fmtTested(iso: string): string {
+/** Format an ISO date for the pricing-verification chip */
+function fmtVerified(iso: string): string {
   try {
     const d = new Date(iso + 'T00:00:00');
     return d.toLocaleDateString('en-US', { month:'short', year:'numeric' });
@@ -1422,12 +1422,12 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
                 <span style={{ fontSize:11, color:C.mut2 }}>
                   Best for: {tool.bestFor}
                 </span>
-                {tool.lastTestedISO && (
+                {tool.lastVerifiedISO && (
                   <div style={{ fontSize:10, fontWeight:700, color:'#0D9488',
                     background:'rgba(13,148,136,.10)', border:'1px solid rgba(13,148,136,.22)',
                     padding:'2px 8px', borderRadius:5,
                     marginTop:5, display:'inline-flex', alignItems:'center', gap:3 }}>
-                    ✓ Pricing verified · {fmtTested(tool.lastTestedISO)}
+                    ✓ Pricing verified · {fmtVerified(tool.lastVerifiedISO)}
                   </div>
                 )}
               </div>
@@ -1440,7 +1440,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
               </div>
             </div>
             <div style={{ fontSize: 11, color: 'var(--mut2)', marginTop: 4 }}>
-              By Navneet Arya · Verified {tool.lastTestedISO ? fmtTested(tool.lastTestedISO) : 'May 2026'}
+              By Navneet Arya · {tool.lastVerifiedISO ? `Pricing verified ${fmtVerified(tool.lastVerifiedISO)}` : 'Desk research'}
             </div>
           </div>
         </div>
@@ -1558,12 +1558,12 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
           borderTop:`1px solid var(--brd-sm)`, paddingTop:12 }}>
           <div>
             <span style={{ fontSize:11.5, color:C.mut2 }}>Best for: {tool.bestFor}</span>
-            {tool.lastTestedISO && (
+            {tool.lastVerifiedISO && (
               <div style={{ fontSize:10, fontWeight:700, color:'#0D9488',
                 background:'rgba(13,148,136,.10)', border:'1px solid rgba(13,148,136,.22)',
                 padding:'2px 8px', borderRadius:5,
                 marginTop:5, display:'inline-flex', alignItems:'center', gap:3 }}>
-                ✓ Pricing verified · {fmtTested(tool.lastTestedISO)}
+                ✓ Pricing verified · {fmtVerified(tool.lastVerifiedISO)}
               </div>
             )}
           </div>
@@ -1574,7 +1574,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
           </div>
         </div>
         <div style={{ fontSize: 11, color: 'var(--mut2)', marginTop: 4 }}>
-          By Navneet Arya · Verified {tool.lastTestedISO ? fmtTested(tool.lastTestedISO) : 'May 2026'}
+          By Navneet Arya · {tool.lastVerifiedISO ? `Pricing verified ${fmtVerified(tool.lastVerifiedISO)}` : 'Desk research'}
         </div>
       </div>
     </div>

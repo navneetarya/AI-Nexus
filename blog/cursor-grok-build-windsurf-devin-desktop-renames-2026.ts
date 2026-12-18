@@ -2,8 +2,8 @@
 // Target keyword: "cursor is now grok build" / "windsurf is now devin desktop"
 // Intent: existing Cursor/Windsurf users and searchers who saw the new names and want to know what changed,
 // what they pay now, and what the alternatives are.
-// Sources: forum.cursor.com "Cursor is now Grok Build" (Nov 30, 2026); Devin Desktop page (devin.ai/desktop);
-// plan prices from each vendor's pricing page. Re-verify prices before each monthly update.
+// Sources: Cursor forum for the rename only; Grok and Devin official pricing pages for plan details.
+// Re-verify prices before each monthly update.
 // Published: 2026-12-15 | Author: Navneet Arya
 
 import { BlogPost } from './types';
@@ -13,41 +13,41 @@ const post: BlogPost = {
   title: 'Cursor Is Now Grok Build, Windsurf Is Now Devin Desktop: What Changed and What You Pay',
   seoTitle: 'Cursor Is Now Grok Build & Windsurf Is Now Devin Desktop',
   metaDescription:
-    'Cursor became Grok Build on Nov 30, 2026 and Windsurf became Devin Desktop in June 2026. What changed, what existing users pay, and the best alternatives.',
+    'Cursor became Grok Build on Nov 30, 2026 and Windsurf became Devin Desktop in June 2026. What the announcements confirm, current official plans, and alternatives.',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-18',
   author: 'Navneet Arya',
   category: 'AI Coding',
   readTime: '5 min read',
   ogImage: 'https://ainexustools.online/og-compare.webp',
   excerpt:
-    'Two of the best-known AI code editors changed names this year. Cursor is now Grok Build (announced 30 November 2026) and Windsurf is now Devin Desktop (June 2026). Here is what changed, what existing users pay, and what to consider instead.',
+    'Cursor was renamed Grok Build and Windsurf is now Devin Desktop. Compare the current official Grok subscription prices that include Grok Build with Devin Desktop individual and team plans.',
   quickAnswer:
-    'Cursor was renamed Grok Build on 30 November 2026, and Windsurf was renamed Devin Desktop in June 2026. Both keep their desktop apps and existing plans. Listed prices are Cursor Pro $20, Pro+ $60, Ultra $200 and Devin Desktop Pro $20, Max $200, Teams $80/user. Check each vendor\u2019s pricing page before buying.',
+    'Cursor was renamed Grok Build on 30 November 2026, and Windsurf was renamed Devin Desktop in June 2026. Grok Build is included in Grok subscriptions, starting with limited free usage and paid plans from $8/month. Devin Desktop lists Free, Pro $20/month, Max $200/month and Teams at a flat $80/month for up to 100 members. Check the official pricing pages for current details.',
   myTake:
-    "Navneet's take: nothing forces you to switch. The renames changed the branding, not the editor you already use. Pick between them on how the editor feels with your codebase, because their entry paid plans now cost the same $20.",
+    "Navneet's take: compare the products on the workflows and usage limits you need, not on the old brand names. Grok Build is now included in Grok's bundled subscriptions, while Devin Desktop publishes separate individual and team plans.",
   faqs: [
     {
       q: 'Is Cursor now Grok Build?',
-      a: 'Yes. Cursor announced on 30 November 2026 that it is now Grok Build. The desktop app and existing plans carry over, per the announcement on forum.cursor.com.',
+      a: 'Yes. Cursor announced on 30 November 2026 that it is now Grok Build. The forum post confirms the name change; it does not establish whether previous plan prices or billing terms carry over. Check your account and the current Grok pricing page.',
     },
     {
       q: 'Is Windsurf now Devin Desktop?',
-      a: 'Yes. Windsurf was renamed Devin Desktop in June 2026 under Cognition, and windsurf.com now redirects to devin.ai/desktop. Existing plans carry over.',
+      a: 'Yes. Windsurf was renamed Devin Desktop in June 2026 under Cognition. Do not assume that old plan prices or billing terms carry over; check your account and Devin’s current pricing page.',
     },
     {
       q: 'Do I need to change my subscription?',
-      a: 'No. Existing subscribers stay on their current plan. Check your billing page for the current plan name and price.',
+      a: 'The rename announcements do not establish whether your billing terms or price changed. Check the vendor account page and your latest invoice before making subscription decisions.',
     },
     {
       q: 'What are the alternatives?',
-      a: 'GitHub Copilot ($10/month Pro) is the cheapest paid option, Claude Code suits terminal-first workflows, and Replit suits browser-based building. See our best AI coding tools and coding agents guides for the full list.',
+      a: 'GitHub Copilot Pro is listed at $10/month, while Grok Build is included in Grok subscriptions from $8/month; the plans and usage allowances are not directly equivalent. Claude Code suits terminal-first workflows, and Replit suits browser-based building. See our best AI coding tools and coding agents guides for the full list.',
     },
   ],
   proscons: {
     pros: [
-      'Existing plans and apps carry over, so there is no forced migration',
-      'Both editors now start at $20 for their Pro plan, which makes comparison simple',
+      'Grok Build is included in the currently published Grok subscription plans',
+      'Devin publishes separate individual and team plan details',
     ],
     cons: [
       'Old names still appear across the web, in docs and in older reviews',
@@ -55,26 +55,27 @@ const post: BlogPost = {
     ],
   },
   outboundCitations: [
-    { url: 'https://forum.cursor.com/t/cursor-is-now-grok-build/179623', label: 'Cursor forum \u2014 Cursor is now Grok Build' },
-    { url: 'https://devin.ai/desktop', label: 'Devin Desktop (formerly Windsurf)' },
+    { url: 'https://forum.cursor.com/t/cursor-is-now-grok-build/179623', label: 'Cursor forum — rename announcement only' },
+    { url: 'https://grok.com/pricing', label: 'Grok official pricing (includes Grok Build)' },
+    { url: 'https://devin.ai/pricing', label: 'Devin official plans and pricing' },
   ],
 
   content: `
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Cursor was renamed <strong>Grok Build</strong> on 30 November 2026, and Windsurf was renamed <strong>Devin Desktop</strong> in June 2026. Apps and existing plans carry over. Both Pro plans are listed at $20/month.</p>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Cursor announced the name <strong>Grok Build</strong> on 30 November 2026, and Windsurf is now <strong>Devin Desktop</strong>. Grok Build is included in Grok subscriptions; Devin Desktop has separate individual and team plans. Current published prices are below.</p>
 </div>
 
-<p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>Dated page, last checked 15 December 2026. Prices change; confirm on the vendor page before buying.</em></p>
+<p style="font-size:13px;opacity:.8;margin:0 0 16px;"><em>Dated page, last checked 18 December 2026 against the official Grok and Devin pricing pages. Prices and usage terms can change; confirm with the vendors before buying.</em></p>
 
 <h2>What changed</h2>
 <ul style="margin:8px 0 12px 24px;line-height:1.9;">
-  <li><strong>Cursor \u2192 Grok Build</strong> (announced 30 November 2026). The desktop app and plans are unchanged, and the <code>@Cursor</code> mention becomes <code>@Build</code> from 7 December.</li>
-  <li><strong>Windsurf \u2192 Devin Desktop</strong> (June 2026, under Cognition). windsurf.com redirects to devin.ai/desktop and plans carry over.</li>
+  <li><strong>Cursor → Grok Build</strong> (announced 30 November 2026). The Cursor forum announcement confirms the rename; consult Grok's pricing page for current plans.</li>
+  <li><strong>Windsurf → Devin Desktop</strong> (June 2026, under Cognition). The current Devin pricing page lists Devin Desktop as part of its product plans.</li>
 </ul>
 <p>Our existing pages keep their URLs, for example <a href="/tools/cursor/">/tools/cursor/</a> and <a href="/tools/windsurf/">/tools/windsurf/</a>, so your bookmarks still work.</p>
 
-<h2>What existing users pay</h2>
+<h2>Current Published Plans and Prices</h2>
 <div style="overflow-x:auto;margin:24px 0;">
 <table style="width:100%;border-collapse:collapse;font-size:14px;">
   <thead>
@@ -84,24 +85,25 @@ const post: BlogPost = {
     </tr>
   </thead>
   <tbody>
-    <tr><td style="padding:10px 14px;">Grok Build (formerly Cursor)</td><td style="padding:10px 14px;">Hobby free, Pro $20, Pro+ $60, Ultra $200, Teams $40/user</td></tr>
-    <tr><td style="padding:10px 14px;">Devin Desktop (formerly Windsurf)</td><td style="padding:10px 14px;">Free, Pro $20, Max $200, Teams $80/user</td></tr>
+    <tr><td style="padding:10px 14px;">Grok Build (included with Grok subscriptions)</td><td style="padding:10px 14px;">Free with limited agent requests; Plus $8/month, Premium $30/month, Super $100/month, Ultra $200/month. Team/custom pricing is not published; contact sales.</td></tr>
+    <tr><td style="padding:10px 14px;">Devin Desktop</td><td style="padding:10px 14px;">Free; Pro $20/month; Max $200/month; Teams $80/month flat for up to 100 members.</td></tr>
   </tbody>
 </table>
 </div>
-<p>If an older article, including some of ours before this update, showed Cursor at $10 or $30 a month or Windsurf at $15, that is out of date.</p>
+<p>Older Cursor Pro, Pro+, or Teams prices should not be carried forward as current Grok Build prices: Grok's current official page lists a bundled subscription instead, and does not publish a separate Grok Build Teams rate. Devin Teams is a flat monthly subscription, not a per-user price. Confirm regional prices, taxes, and current usage terms on the official pages before subscribing.</p>
 
 <h2>Alternatives</h2>
 <ul style="margin:8px 0 12px 24px;line-height:1.9;">
   <li><a href="/tools/github-copilot/">GitHub Copilot</a>: Pro is $10/month, the cheapest paid option here.</li>
   <li><a href="/blog/best-ai-coding-tools-2026/">Best AI coding tools</a> and <a href="/blog/best-ai-coding-agents-2026/">best AI coding agents</a>: the full ranked lists.</li>
-  <li><a href="/compare/cursor-vs-windsurf/">Cursor vs Windsurf</a>: now covers Grok Build vs Devin Desktop.</li>
+  <li><a href="/compare/cursor-vs-windsurf/">Grok Build vs Devin Desktop</a>: the comparison uses the existing URL while the products' names change.</li>
 </ul>
 
 <h2>Sources</h2>
 <ul style="line-height:1.8;">
-  <li><a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623" target="_blank" rel="noopener noreferrer">Cursor forum: Cursor is now Grok Build</a></li>
-  <li><a href="https://devin.ai/desktop" target="_blank" rel="noopener noreferrer">Devin Desktop</a></li>
+  <li><a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623" target="_blank" rel="noopener noreferrer">Cursor forum: rename announcement (name change only)</a></li>
+  <li><a href="https://grok.com/pricing" target="_blank" rel="noopener noreferrer">Grok official pricing: subscriptions that include Grok Build</a></li>
+  <li><a href="https://devin.ai/pricing" target="_blank" rel="noopener noreferrer">Devin official plans and pricing</a></li>
 </ul>
 `,
 };

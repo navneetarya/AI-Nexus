@@ -348,7 +348,7 @@ function ResultCard({
       style={{ ...S.panel, display: 'flex', flexDirection: 'column', borderColor: hasPrice ? 'var(--a1-brd)' : 'var(--brd)' }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8, flexWrap: 'wrap' }}>
-        <h3 style={{ margin: 0, fontSize: 18, fontWeight: 800 }}>{result.name}</h3>
+        <h2 style={{ margin: 0, fontSize: 18, fontWeight: 800 }}>{result.name}</h2>
         <Badge confirmed={confirmed} />
       </div>
 

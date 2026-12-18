@@ -15,7 +15,7 @@ const post: BlogPost = {
   seoTitle: 'Perplexity AI Review 2026: Is It Worth It vs Google Search?',
   metaDescription: 'Perplexity AI review for 2026 — compared against Google Search on research and everyday queries. Is it worth $20/month? See the honest verdict.',
   datePublished: '2026-05-15',
-  dateModified: '2026-09-29',
+  dateModified: '2026-12-18',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '9 min read',
@@ -193,8 +193,8 @@ const post: BlogPost = {
 <p><a href="${AFFILIATE_LINKS['taskade']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Taskade Free →</a></p>
 <p><a href="${AFFILIATE_LINKS['notion-ai']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Notion AI Free →</a></p>
 <p><strong>Google result:</strong> Ten links: a mix of each tool's pricing page, two review articles from late 2025, and a Reddit thread. To get the answer, I opened four tabs, read three pricing pages, scanned the review articles, and assembled the comparison myself. Time: about 7 minutes.</p>
-<p><strong>Perplexity result:</strong> A structured comparison table with all three tools, their current pricing tiers, key features, and a two-sentence recommendation for a solo freelancer. Sources cited inline included the tools' own pricing pages, confirming the data was current.</p>
-<p>Follow-up question suggested: "What are the main limitations of Notion AI's free plan?" I could tap it to continue the research thread. Time: about 40 seconds to read the answer.</p>
+<p>Perplexity describes its answer engine as providing synthesized answers with inline source citations. For tool comparisons, verify plan limits and prices against the linked vendor pages because the products and their pricing change frequently.</p>
+<p>Follow-up questions can continue a research thread. The time and source quality depend on the prompt, selected mode, and current web results; review cited sources before relying on an answer.</p>
 <p>For research-heavy workflows — content briefs, competitive analysis, industry deep-dives — this time saving compounds across dozens of queries per day.</p>
 <div style="margin:14px 0 24px;">
   <a href="${AFFILIATE_LINKS['perplexity']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Perplexity Free →</a>
@@ -202,8 +202,8 @@ const post: BlogPost = {
 
 <h2>Perplexity Deep Research: When to Use It</h2>
 <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Illustrative workspace for Perplexity Deep Research: When to Use It" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
-<p>Perplexity Deep Research (Pro feature) takes 2–5 minutes to complete and produces multi-section reports for complex queries. The Deep Research feature was tested on: "What is the current regulatory landscape for AI-generated content in the EU and US, and what does it mean for content creators?"</p>
-<p>The result was a 2,800-word report covering the EU AI Act's content provisions, US Section 230 implications, platform-level enforcement policies, and practical guidance for creators. It included 22 citations linking to primary sources. This is a research task that would realistically take a human 2–3 hours. Deep Research completed it in 4 minutes.</p>
+<p>Perplexity describes Deep Research as a Pro feature for complex queries that can produce multi-section reports. Its completion time, length, and citation count vary with the query and current service behavior; this guide does not report hands-on timing or output testing.</p>
+<p>A topic such as the regulatory landscape for AI-generated content in the EU and US could be used as a starting query. Treat any generated report as a research aid: inspect the cited primary sources, check for missing jurisdictions or updates, and confirm legal claims independently.</p>
 <p>Deep Research is not flawless. It can miss nuance, occasionally surfaces lower-quality sources, and requires fact-checking on specific claims before publishing. But as a starting point for complex research tasks, generating a structured overview you then verify and expand, it is genuinely transformative for knowledge workers.</p>
 
 <h2>Perplexity Spaces: For Ongoing Research Projects</h2>

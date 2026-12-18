@@ -82,8 +82,8 @@ const TOOL_CONTENT: Record<string, {
   useCases: string[];
   verdict: string;
   rating: number;
-  lastTested: string;
-  lastTestedISO?: string;
+  lastVerified: string;
+  lastVerifiedISO?: string;
   /** ISO 8601 date this review was first published — used in Review schema datePublished */
   datePublished: string;
   timeUsed: string;
@@ -136,7 +136,7 @@ The free plan limitation documented in Grammarly's own help centre and corrobora
       compareSlug: "grammarly-vs-quillbot",
     },
     relatedBlogSlugs: ['is-grammarly-premium-worth-it-2026', 'best-grammarly-alternatives', 'best-ai-writing-tools-for-beginners-2026'],
-    rating: 4.5, lastTested: "March 2026", lastTestedISO: "2026-03-15", datePublished: "2026-01-15", timeUsed: "Researched Mar 2026",
+    rating: 4.5, lastVerified: "March 2026", lastVerifiedISO: "2026-03-15", datePublished: "2026-01-15", timeUsed: "Researched Mar 2026",
   },
   'grok-ai': {
     whatIs: "Grok is xAI's AI assistant, built around live access to X (formerly Twitter) data, a DeepSearch multi-step research mode, and Grok Imagine for AI image and video generation. In 2026 it runs on Grok 4.3 with a 1M-token context window, available free with limited daily prompts, bundled into X Premium tiers, or as a standalone SuperGrok subscription from $10/month.",
@@ -159,7 +159,7 @@ G2 reviewers most frequently cite ease of use, fast research turnaround, and rea
 The most consistent limitation across G2 and Trustpilot reviews is variability: several reviewers note that response depth varies and follow-up questions are often needed for detailed insights, and billing/support issues appear disproportionately often in Trustpilot feedback relative to comparable tools like ChatGPT or Claude. Prospective subscribers should verify promotional pricing at checkout rather than relying on banner pricing alone.`,
     relatedBlogSlugs: ['grok-4-vs-chatgpt-vs-claude-content-creators-2026'],
     verdict: "Grok's biggest genuine differentiator — live, native access to X data — makes it a strong pick for social-trend-aware content creators and X power users, and SuperGrok's bundled unlimited image and video generation adds real value over ChatGPT Plus or Claude Pro. But at $30/month it's the most expensive of the major standalone chatbot subscriptions, coding performance trails Claude and ChatGPT, and billing/support complaints are a recurring theme in verified reviews. Confirm any promotional pricing at checkout, and skip Grok if coding or predictable customer support matters more to you than real-time social data.",
-    rating: 4.1, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.1, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   // Added August 2026 — AI agent builder cluster (feeds the relevance-ai-vs-lindy-vs-gumloop-2026 blog post)
   'relevance-ai': {
@@ -188,7 +188,7 @@ The most consistent limitation across G2 and Reddit is cost unpredictability at 
     },
     relatedBlogSlugs: ['relevance-ai-vs-lindy-vs-gumloop-2026', 'best-ai-agents-for-small-business-2026'],
     verdict: "Relevance AI is the strongest of the major AI agent builders for teams that need auditable, multi-step agent reasoning — its Tools + Agents structure makes it clear why an agent did what it did, which matters for sales and compliance workflows. At $19/month for Pro, it's also the lowest committed cost of the category, with a genuinely usable free tier to test before paying. The trade-off is setup time: multi-agent workflows with real conditional logic take hours, not minutes, and cost can escalate at production volume if you don't model your Action/credit usage in advance. Skip it if you just need one assistant working fast, or if your job looks more like a data pipeline than a team of agents.",
-    rating: 4.3, lastTested: "August 2026", lastTestedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
+    rating: 4.3, lastVerified: "August 2026", lastVerifiedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
   },
   lindy: {
     whatIs: "Lindy is an AI executive-assistant platform built around natural-language goal descriptions rather than a visual builder. Tell Lindy a job — manage my inbox, prep me for meetings, qualify inbound leads — and it builds a working \"AI employee\" from that instruction. It relaunched in February 2026 as a personal assistant focused on Gmail/Outlook triage, scheduling, and meeting prep. There is no ongoing free plan — only a 7-day trial — after which plans start at $49.99/month.",
@@ -216,7 +216,7 @@ The most consistent limitation, concentrated on Trustpilot rather than G2, is bi
     },
     relatedBlogSlugs: ['relevance-ai-vs-lindy-vs-gumloop-2026', 'best-ai-agents-for-small-business-2026'],
     verdict: "Lindy is the fastest path to a working AI assistant among the major agent builders — most users have an inbox or scheduling agent live within a couple of hours, and the ease-of-use praise across 170+ G2 reviews is specific and repeatable. The real risk is on the billing side: Lindy dropped its free plan in 2026, the only way to try it now is a 7-day trial, and its Trustpilot rating sits far below its G2 score, concentrated on usage-quota and cancellation complaints. Worth it if you have one clear recurring task (inbox, scheduling) and want it running fast — read the cancellation terms first, and confirm actual usage limits before committing past the trial.",
-    rating: 4.9, lastTested: "August 2026", lastTestedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
+    rating: 4.9, lastVerified: "August 2026", lastVerifiedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
   },
   gumloop: {
     whatIs: "Gumloop is a drag-and-drop, node-based automation canvas where AI calls (GPT, Claude, Gemini) are first-class step types alongside scraping, API calls, and data transforms — closer to an AI-native successor to Zapier or Make than to a chat-based assistant. It's built for structured, multi-stage data work: scrape a source, summarize with AI, pull structured fields, write to a database. The Free plan gives 5,000 credits/month ongoing; Pro starts at $37/month for 20,000+ credits.",
@@ -244,7 +244,7 @@ The most consistent limitation is a real learning curve once workflows move past
     },
     relatedBlogSlugs: ['relevance-ai-vs-lindy-vs-gumloop-2026', 'best-no-code-ai-automation-tools-2026'],
     verdict: "Gumloop is the strongest of the major AI agent/automation builders for structured, multi-stage data pipelines — scraping, enrichment, and structured output are exactly what its node canvas is built for, and the free tier (5,000 credits/month) is genuinely usable rather than a demo. Early reviews are strongly positive but the sample is thin (6 G2 reviews), so treat this as a promising early signal rather than a settled verdict. Budget real time to learn the node system past simple flows, and watch AI-heavy or enrichment nodes — they burn through credits faster than the headline free-tier number suggests. Skip it if you want a conversational assistant; Lindy is built for that instead.",
-    rating: 4.8, lastTested: "August 2026", lastTestedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
+    rating: 4.8, lastVerified: "August 2026", lastVerifiedISO: "2026-08-22", datePublished: "2026-08-22", timeUsed: "Researched Aug 2026",
   },
   // Added October 2026 — HR / recruiting (feeds the best-ai-recruitment-tools-2026 blog post)
   juicebox: {
@@ -264,7 +264,7 @@ The most consistent limitation is a real learning curve once workflows move past
     researchSummary: "This section documents Juicebox's own pricing page (checked October 2026) and its published feature descriptions, cross-checked against a third-party pricing comparison. No review-site rating is cited because a verified sample was not collected.\n\nAcross those sources the consistent points are: natural-language search with ranked, explained results; a Free plan for testing; per-seat plans with monthly contact and export credits; and an Agents add-on for background searching. The consistent limitations are that Juicebox does not track applicants, that credits cap monthly reach, that add-ons raise the real per-seat cost, and that ATS and CRM integration sits on the custom Business plan.",
     relatedBlogSlugs: ['best-ai-recruitment-tools-2026'],
     verdict: "Juicebox is a strong choice for sourcing passive candidates in plain language, and the Free plan makes it low-risk to test. Treat it as the top of the hiring funnel rather than a full recruiting stack: pair it with an ATS, and budget for credits and any Agents add-on before choosing a plan.",
-    rating: 4.3, lastTested: "October 2026", lastTestedISO: "2026-10-19", datePublished: "2026-10-19", timeUsed: "Researched Oct 2026",
+    rating: 4.3, lastVerified: "October 2026", lastVerifiedISO: "2026-10-19", datePublished: "2026-10-19", timeUsed: "Researched Oct 2026",
   },
   // Added August 2026 — n8n / Make / Zapier automation cluster (feeds the n8n-vs-make-vs-zapier-2026 blog post)
   n8n: {
@@ -293,7 +293,7 @@ The most consistent limitation across sources is a steep learning curve specific
     },
     relatedBlogSlugs: ['n8n-vs-make-vs-zapier-2026', 'best-no-code-ai-automation-tools-2026'],
     verdict: "n8n is the strongest of the three major automation platforms for AI-native, execution-heavy workflows — its native AI Agent node and deepest-in-class MCP support let it do things Zapier and Make simply can't, and free self-hosting makes it frequently the cheapest option at real volume. The tradeoff is real: steepest learning curve of the three, fewer pre-built native integrations, and self-hosting shifts genuine ongoing engineering work onto your team. Worth it if you have developer resources and want AI agents with genuine tool-use and memory, or need execution-based pricing that stays flat as workflows scale. Skip it if you need something working this afternoon with zero technical setup — that's Zapier's job.",
-    rating: 4.7, lastTested: "August 2026", lastTestedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
+    rating: 4.7, lastVerified: "August 2026", lastVerifiedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
   },
   make: {
     whatIs: "Make (formerly Integromat) is a visual, no-code automation platform that bills in credits rather than Zapier's per-task model, typically delivering a significantly higher usable allowance for a comparable monthly fee. The free plan includes 1,000 credits/month, and the paid Make Plan is priced by credit volume (Make's pricing page shows $9/month at 5,000 credits). Make ships an official first-party MCP server and pre-built AI-integrated modules for OpenAI, Anthropic, and Google AI that drop into any scenario step.",
@@ -321,7 +321,7 @@ The most consistent limitation is a smaller native integration library than Zapi
     },
     relatedBlogSlugs: ['n8n-vs-make-vs-zapier-2026', 'best-no-code-ai-automation-tools-2026'],
     verdict: "Make delivers the best power-to-price ratio of the three major automation platforms for workflows with real branching logic — meaningfully more capability than Zapier at 60–80% lower cost at comparable volume, with a genuinely fast onboarding experience and an official first-party MCP server. It's the right pick for teams that have outgrown Zapier's lower tiers but don't want to manage self-hosted infrastructure. The tradeoff: no dedicated AI agent/reasoning node, and a smaller native integration library than Zapier's. Choose Make over n8n if you want zero server management; choose it over Zapier the moment your workflows need real branching logic or volume beyond a few hundred runs a month.",
-    rating: 4.6, lastTested: "August 2026", lastTestedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
+    rating: 4.6, lastVerified: "August 2026", lastVerifiedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
   },
   zapier: {
     whatIs: "Zapier is the longest-established of the major automation platforms, built around raw integration breadth — roughly 8,000+ pre-built app connections, the largest of any platform in this category — and the gentlest learning curve, with a linear trigger-action builder that gets non-technical users live in minutes. It bills by the task (every action step in a Zap, each time it runs), and genuine AI agent behavior lives in a separate product, Zapier Agents, launched in late 2024, alongside rather than inside the classic Zap builder.",
@@ -349,7 +349,7 @@ The most consistent and specific limitation across sources is cost at scale: tas
     },
     relatedBlogSlugs: ['n8n-vs-make-vs-zapier-2026', 'best-no-code-ai-automation-tools-2026'],
     verdict: "Zapier remains the fastest path to a working automation for non-technical teams — the largest app library of any platform in this comparison, the gentlest learning curve, and the most mature support infrastructure make it the right default when you need to be live today with simple workflows. The well-documented tradeoff is cost: task-based pricing punishes multi-step and high-volume workflows specifically, and can escalate into real budget territory past a few thousand monthly runs. Model your actual task volume honestly before committing past the Starter tier — if the number looks large, Make or n8n will save real money on the exact same workflow.",
-    rating: 4.5, lastTested: "August 2026", lastTestedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
+    rating: 4.5, lastVerified: "August 2026", lastVerifiedISO: "2026-08-23", datePublished: "2026-08-23", timeUsed: "Researched Aug 2026",
   },
   writesonic: {
     whatIs: "Writesonic is an AI content writing platform built for SEO-driven long-form blog posts. Its Article Writer 6.0 generates a full 1,500-word draft from a single keyword in under 5 minutes. It includes Chatsonic — a ChatGPT alternative with real-time web search — and is priced from $19/month for unlimited words.",
@@ -371,7 +371,7 @@ The most consistent and specific limitation across sources is cost at scale: tas
     ],
     verdict: "Best value for bloggers who need to scale long-form content output. The output requires editing but the 60% time saving is real. The $19/month Individual plan is worth it if you publish more than 4 blog posts per month.",
     relatedBlogSlugs: ['best-ai-writing-tools-2026', 'jasper-ai-alternatives', 'best-ai-tools-for-startups-2026'],
-    rating: 4.2, lastTested: "February 2026", lastTestedISO: "2026-02-20", datePublished: "2026-01-20", timeUsed: "Researched Feb 2026",
+    rating: 4.2, lastVerified: "February 2026", lastVerifiedISO: "2026-02-20", datePublished: "2026-01-20", timeUsed: "Researched Feb 2026",
     upgradeGuide: "Writesonic's free plan gives you 25 one-time credits — enough to generate 2–3 full articles and test the tool properly. The quality of those test articles will tell you everything you need to know about whether it belongs in your workflow. But 25 credits disappear in a single content session, which makes the free plan a demo rather than a sustainable option.\n\nThe upgrade to the Individual plan ($19/month billed annually, unlimited words) is worth it the moment you publish more than 4 blog posts per month. Here's exactly why:\n\n1. **Article Writer 6.0.** From a single keyword, Writesonic generates a structured 1,500-word draft with an introduction, 5–6 H2 sections, an FAQ block, and a conclusion — in about 3 minutes. The draft needs editing, but it removes the blank-page problem entirely. If you write 4+ articles monthly, that's 12+ hours saved.\n\n2. **Chatsonic with real-time web search.** Unlike standard ChatGPT, Chatsonic pulls current information from the web. For trend-based content, product updates, or anything time-sensitive, this produces more accurate output than AI writers working from a frozen training set.\n\n3. **100+ templates for every content format.** Facebook ads, Google ad copy, landing page sections, email subjects, product descriptions — the templates are purpose-built for marketing workflows, not just general writing.\n\nIs Writesonic worth it? Yes — if long-form blog content is your primary output and you publish consistently. No — if you only write occasionally or primarily need short-form copy. For short-form volume, Rytr at $9/month is the better investment. For SEO research plus writing in one workflow, Frase at $15/month is worth comparing. Writesonic wins when your main need is fast, publishable long-form drafts.",
   },
   rytr: {
@@ -389,7 +389,7 @@ The most consistent and specific limitation across sources is cost at scale: tas
     verdict: "The best entry point into AI writing in 2026. The free plan is generous and genuinely useful — not a crippled demo. At $9/month unlimited, the Saver plan is the best price-to-output deal in the AI writing category. If you're new to AI tools and unsure about the investment, start here. You'll know within a week if it belongs in your workflow — and if it does, it'll save you 3–5 hours every week on short-form writing.",
     relatedBlogSlugs: ['how-to-use-rytr-to-write-blog-posts', 'best-ai-writing-tools-for-beginners-2026', 'best-ai-tools-for-content-creators-free-2026'],
     rating: 4.0,
-    lastTested: "May 2026",
+    lastVerified: "May 2026",
     datePublished: "2026-01-25",
     timeUsed: "Researched May 2026",
     upgradeGuide: "The free plan gives you 10,000 characters per month, 20+ use cases, and outputs in 30+ languages — enough to write 3–4 short blog posts or a batch of social media captions. It's a real free plan, not a 7-day trial.\n\nThe upgrade to Saver ($9/month) is worth it the moment you hit the character limit — which happens faster than expected when writing email sequences or batching content. Saver adds: unlimited characters, all 40+ use cases (including Magic Command, which lets you give free-form instructions), the Chrome extension for writing inside Gmail and Google Docs, and a plagiarism checker.\n\nThe Unlimited plan ($29/month) adds priority support, a custom use case builder, and team access. This is worth it only if you're managing a content team of 3+ or need to train Rytr on a specific brand voice.\n\nMy recommendation: use the free plan for 2 weeks. If you're hitting the character limit or want the Chrome extension, upgrade to Saver. The $9/month investment pays for itself within the first week of consistent use. Skip Unlimited unless you're running a team.",
@@ -427,7 +427,7 @@ Hindi social media caption output: multiple independent user reports in r/artifi
     ],
     verdict: "The best paraphrasing and rewriting tool available. The free plan's 125-word limit is frustrating for document-level work, but the quality of the Creative mode paraphrases is genuinely impressive. At $10/month Premium, it's the right tool for any student, academic, or ESL professional who regularly needs to rework existing text.",
     relatedBlogSlugs: ['best-grammarly-alternatives', 'best-ai-writing-tools-2026', 'best-free-ai-writing-tools-2026'],
-    rating: 4.3, lastTested: "January 2026", lastTestedISO: "2026-01-20", datePublished: "2026-01-10", timeUsed: "Researched Jan 2026",
+    rating: 4.3, lastVerified: "January 2026", lastVerifiedISO: "2026-01-20", datePublished: "2026-01-10", timeUsed: "Researched Jan 2026",
   },
   'frase': {
     whatIs: "Frase is an AI SEO content tool that analyses the top 20 Google results for any keyword and generates a data-driven content brief in 30 seconds. It shows exactly which topics, headings, and questions competitors cover — then its AI writer drafts the article to match. Priced from $15/month with a $1 five-day trial.",
@@ -456,7 +456,7 @@ Content Editor scoring: The Frase Content Score is documented across multiple G2
 $1 five-day trial value: Verified reviewers consistently document this as enough to run complete briefs on 3–5 priority keywords. The documented consensus: run briefs on your 5 most important keywords during the trial — if the gap analysis reveals clear missing content on any one of them, the tool pays for itself on the first optimisation.`,
     verdict: "The best tool for SEO-driven content creation if ranking on Google is your primary goal. The research and brief-building features alone justify the price for any content operation publishing more than 2 posts per month. Not for casual bloggers — this is for people treating content as a business investment.",
     relatedBlogSlugs: ['best-ai-marketing-tools-2026', 'best-ai-writing-tools-2026', 'best-ai-tools-for-content-creators-free-2026'],
-    rating: 4.4, lastTested: "March 2026", lastTestedISO: "2026-03-10", datePublished: "2026-02-01", timeUsed: "Researched Mar 2026",
+    rating: 4.4, lastVerified: "March 2026", lastVerifiedISO: "2026-03-10", datePublished: "2026-02-01", timeUsed: "Researched Mar 2026",
   },
   'leonardo-ai': {
     whatIs: "Leonardo.ai is a free AI image generator offering 150 generation credits per day — one of the most generous free plans available. It features custom model training for consistent character styles, a real-time canvas, and 20+ fine-tuned art models. Best suited for game developers, illustrators, and creators who need more creative control than Midjourney provides.",
@@ -488,7 +488,7 @@ Custom model training: Verified Product Hunt reviewers document training a custo
 Photorealism gap: The documented consistent limitation across r/StableDiffusion comparison threads: Leonardo's quality ceiling for photorealistic product photography and brand imagery is lower than Midjourney v6 and DALL-E 3. For illustration, concept art, and consistent fictional character generation, verified community consensus positions Leonardo as equal or superior to paid alternatives. For photorealistic brand visuals, Midjourney is documented as producing stronger output.`,
     verdict: "The most powerful free AI image tool available. The learning curve is real — spend 30 minutes watching tutorials before diving in — but the ceiling of what you can create is higher than any competitor.",
     relatedBlogSlugs: ['best-midjourney-alternatives-2026', 'leonardo-vs-midjourney-2026', 'best-ai-logo-makers-free-2026'],
-    rating: 4.5, lastTested: "February 2026", lastTestedISO: "2026-02-15", datePublished: "2026-01-18", timeUsed: "Researched Feb 2026",
+    rating: 4.5, lastVerified: "February 2026", lastVerifiedISO: "2026-02-15", datePublished: "2026-01-18", timeUsed: "Researched Feb 2026",
   },
   'photoroom': {
     whatIs: "PhotoRoom is an AI background removal and product photography tool used by 150 million people worldwide. It removes backgrounds from images in one click — handling hair, transparent objects, and complex edges better than Adobe's own tools — and replaces them with AI-generated scenes, solid colours, or custom uploads. Free plan available with a watermark; Pro is $9.99/month and unlocks batch processing, brand kit, and watermark-free exports for e-commerce sellers.",
@@ -519,7 +519,7 @@ Mobile app workflow — Indian seller use case: Verified reviews from Meesho and
 Free plan limits: The watermark on free exports is the primary documented limitation. Verified users report the watermark as visible enough to prevent use on professional or commercial listings. The Pro plan at $9.99/month is documented as the practical entry point for any seller publishing images commercially — and the batch processing (100+ images) is the feature cited most frequently as the economic justification.`,
     verdict: "The best background removal and product photography tool available. The 150 million user base reflects genuine product quality — it handles edge cases that professional tools miss. The free plan is useful for occasional use; the $9.99/month Pro plan is essential for any e-commerce seller processing images regularly.",
     relatedBlogSlugs: ['best-ai-logo-makers-free-2026', 'best-ai-tools-for-content-creators-free-2026', 'best-ai-tools-for-freelancers-2026'],
-    rating: 4.6, lastTested: "March 2026", lastTestedISO: "2026-03-15", datePublished: "2026-02-05", timeUsed: "Researched Mar 2026",
+    rating: 4.6, lastVerified: "March 2026", lastVerifiedISO: "2026-03-15", datePublished: "2026-02-05", timeUsed: "Researched Mar 2026",
   },
   looka: {
     whatIs: "Looka is an AI logo and brand identity generator for startups and small businesses. It produces 40+ logo options in under two minutes based on your industry, style preferences, and colour choices. A basic logo package starts at $20 as a one-time purchase; the $96/year Brand Kit adds business cards, social media templates, and letterhead assets.",
@@ -535,7 +535,7 @@ Free plan limits: The watermark on free exports is the primary documented limita
       { q: "What file formats does Looka provide?", a: "Looka provides PNG (transparent background, multiple sizes), SVG (scalable vector for print), EPS (professional print production), and PDF files. All formats are included in the Logo Package purchase. SVG and EPS are the formats printers and agencies will ask for — Looka includes them by default, which Canva's free plan does not." },
     ],
     relatedBlogSlugs: ['best-ai-logo-makers-free-2026', 'best-ai-tools-for-startups-2026', 'best-ai-tools-for-freelancers-2026'],
-    rating: 4.1, lastTested: "January 2026", lastTestedISO: "2026-01-15", datePublished: "2026-01-12", timeUsed: "Researched Jan 2026",
+    rating: 4.1, lastVerified: "January 2026", lastVerifiedISO: "2026-01-15", datePublished: "2026-01-12", timeUsed: "Researched Jan 2026",
   },
   pictory: {
     whatIs: "Pictory is an AI video creation tool that converts blog posts, scripts, and articles into edited videos automatically. It selects relevant stock footage from a 3-million+ clip library, adds AI-generated captions, and exports in landscape, square, or portrait formats. Designed for bloggers and content repurposers with no video editing skills; plans start at $25/month billed annually ($29 monthly).",
@@ -551,7 +551,7 @@ Free plan limits: The watermark on free exports is the primary documented limita
       { q: "Does Pictory add watermarks?", a: "Pictory's pricing page does not state whether trial exports are watermarked, so check the export screen during the trial. Starter ($25/month billed annually, $29 monthly) includes 200 video minutes per month, which is enough for most creators repurposing blog posts." },
     ],
     relatedBlogSlugs: ['best-invideo-alternatives-2026', 'best-ai-tools-for-youtubers-2026', 'how-to-use-ai-for-content-creation-2026'],
-    rating: 4.1, lastTested: "February 2026", lastTestedISO: "2026-02-15", datePublished: "2026-01-22", timeUsed: "Researched Feb 2026",
+    rating: 4.1, lastVerified: "February 2026", lastVerifiedISO: "2026-02-15", datePublished: "2026-01-22", timeUsed: "Researched Feb 2026",
   },
   'opus-clip': {
     whatIs: "Opus Clip is an AI video repurposing tool that automatically finds the best moments in long-form videos and converts them into short clips for TikTok, Reels, and YouTube Shorts. Its AI virality scoring system evaluates each clip for hook strength, emotional peaks, and quotability. Free plan includes 60 minutes of video processing per month with a watermark; paid plans start at $19/month for more monthly minutes, watermark removal, and multi-platform scheduling.",
@@ -589,7 +589,7 @@ Free plan verdict: 60 minutes/month covers 1–2 long videos — enough to evalu
       compareSlug: "opus-clip-vs-descript",
     },
     relatedBlogSlugs: ['best-ai-tools-for-youtubers-2026', 'best-ai-tools-for-content-creators-free-2026', 'how-to-use-ai-for-content-creation-2026'],
-    rating: 4.3, lastTested: "March 2026", lastTestedISO: "2026-03-15", datePublished: "2026-02-10", timeUsed: "Researched Mar 2026",
+    rating: 4.3, lastVerified: "March 2026", lastVerifiedISO: "2026-03-15", datePublished: "2026-02-10", timeUsed: "Researched Mar 2026",
   },
   invideo: {
     whatIs: "InVideo AI is a text-to-video platform that generates a complete video — script, AI voiceover, stock footage, and captions — from a single text prompt or URL. Powered by a library of 16 million+ licensed stock clips, it is purpose-built for faceless YouTube channels, educational content, and social media video creation where appearing on camera is not required. The free plan offers unlimited AI video exports with an InVideo watermark; paid plans from $20/month (billed annually) remove watermarks, unlock 1080p export, and increase monthly AI generation credits.",
@@ -627,7 +627,7 @@ Conclusion documented across verified reviews: InVideo AI's output quality-to-ef
       { q: "How many videos can I make with InVideo AI for free?", a: "The free plan limits you to 10 minutes of AI-generated video per week. This is roughly one 8-10 minute video or two 4-5 minute videos weekly. There is no hard cap on the number of exports, but the AI generation minutes reset each week. Once you hit the 10-minute weekly limit, you cannot generate new AI video until the following week." },
     ],
     relatedBlogSlugs: ['best-invideo-alternatives-2026', 'best-ai-tools-for-youtubers-2026', 'how-to-use-ai-for-content-creation-2026'],
-    rating: 4.2, lastTested: "May 2026", lastTestedISO: "2026-05-01", datePublished: "2026-02-15", timeUsed: "Tested May 2026",
+    rating: 4.2, lastVerified: "May 2026", lastVerifiedISO: "2026-05-01", datePublished: "2026-02-15", timeUsed: "Researched May 2026",
   },
   'murf-ai': {
     whatIs: "Murf AI is a professional text-to-speech voiceover platform with 200+ studio-quality voices across 35+ languages. It includes a video sync feature that automatically adjusts speech pace to match your video timeline — unique in its category. Free plan provides a limited 10-minute voice generation allowance; paid plans add downloads and commercial use rights.",
@@ -658,7 +658,7 @@ Video sync feature: Verified users document the video sync workflow: import a 47
 Free plan limits: The 10-minute monthly limit is documented as sufficient for testing 2–3 voice samples and evaluating quality across categories. Reviewers note that watermarked exports cannot be used for commercial or client-facing work. The Creator plan at $19/month is documented as the practical entry point — 2 hours of narration covers 10–15 YouTube videos per month.`,
     verdict: "The best balance of voice naturalness and production workflow in AI voiceover tools. The video sync feature alone distinguishes it from every other tool in the category. More expensive than some alternatives, but the output quality and time saving on video production justifies it for professional use.",
     relatedBlogSlugs: ['best-ai-voice-generators-for-voiceovers-2026', 'murf-ai-alternatives-2026', 'best-ai-voice-for-faceless-youtube-channels'],
-    rating: 4.4, lastTested: "January 2026", lastTestedISO: "2026-01-15", datePublished: "2026-01-08", timeUsed: "Researched Jan 2026",
+    rating: 4.4, lastVerified: "January 2026", lastVerifiedISO: "2026-01-15", datePublished: "2026-01-08", timeUsed: "Researched Jan 2026",
   },
   // W1-T2: ElevenLabs full TOOL_CONTENT — P1 keyword: "elevenlabs review" (1,600/mo)
   elevenlabs: {
@@ -684,7 +684,7 @@ Free plan limits: The 10-minute monthly limit is documented as sufficient for te
     ],
     verdict: "The best AI voice generator in 2026, and it's not close. The voice quality, cloning accuracy, and free tier generosity make it the default starting point for any creator or developer who needs realistic speech output. The $6/month Starter plan is one of the best value upgrades in the entire AI tools category.",
     relatedBlogSlugs: ['best-ai-voice-generators-for-voiceovers-2026', 'elevenlabs-alternatives-2026', 'best-ai-voice-cloning-tools-2026'],
-    rating: 4.7, lastTested: "April 2026", lastTestedISO: "2026-04-10", datePublished: "2026-04-05", timeUsed: "Researched Apr 2026",
+    rating: 4.7, lastVerified: "April 2026", lastVerifiedISO: "2026-04-10", datePublished: "2026-04-05", timeUsed: "Researched Apr 2026",
   },
   // W1-T4: Descript full TOOL_CONTENT — P1 keyword: "descript review" (1,200/mo)
   descript: {
@@ -709,7 +709,7 @@ Free plan limits: The 10-minute monthly limit is documented as sufficient for te
     ],
     verdict: "The most innovative audio and video editing tool available. The transcript-based editing workflow saves hours per episode once you adapt to it — the filler word removal alone is worth the $12/month Hobbyist plan. Steeper learning curve than Podcastle, but the time saving on editing-heavy content is significant.",
     relatedBlogSlugs: ['best-podcastle-alternatives', 'best-ai-podcast-tools-2026', 'best-ai-tools-for-youtubers-2026'],
-    rating: 4.5, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-04-01", timeUsed: "Researched Apr 2026",
+    rating: 4.5, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-04-01", timeUsed: "Researched Apr 2026",
   },
   podcastle: {
     whatIs: "Podcastle is an AI-powered podcast recording and editing platform that lets you record broadcast-quality audio directly in your browser, remove background noise with AI, and transcribe + edit audio by editing the text transcript. It's used by 500,000+ podcasters and content creators.",
@@ -737,7 +737,7 @@ Revoice word replacement: The Revoice feature is documented as Podcastle's most 
       compareSlug: "podcastle-vs-descript",
     },
     relatedBlogSlugs: ['best-podcastle-alternatives', 'best-ai-podcast-tools-2026', 'best-ai-tools-for-content-creators-free-2026'],
-    rating: 4.2, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-02-20", timeUsed: "Researched Apr 2026",
+    rating: 4.2, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-02-20", timeUsed: "Researched Apr 2026",
   },
   gamma: {
     whatIs: "Gamma is an AI presentation tool that generates a complete slide deck from a topic or outline in under 3 minutes. It also creates scrollable documents and single-page websites using the same workflow. Free plan includes 400 AI credits on signup — enough for 4–5 full presentations. Paid plans start at $8/month with unlimited AI creation and badge removal.",
@@ -747,7 +747,7 @@ Revoice word replacement: The Revoice feature is documented as Podcastle's most 
     useCases: ["Creating investor pitch decks from a brief", "Building client-ready proposals quickly", "Making course curriculum slides for educators", "Converting blog posts into presentation format"],
     verdict: "The best free presentation tool available. If you spend more than 2 hours per month making slides, Gamma will save you more time than any other tool on this list.",
     relatedBlogSlugs: ['best-ai-tools-for-startups-2026', 'ai-tools-for-students-free-2026', 'ai-tools-for-teachers-2026'],
-    rating: 4.5, lastTested: "March 2026", lastTestedISO: "2026-03-15", datePublished: "2026-02-25", timeUsed: "Researched Mar 2026",
+    rating: 4.5, lastVerified: "March 2026", lastVerifiedISO: "2026-03-15", datePublished: "2026-02-25", timeUsed: "Researched Mar 2026",
   },
   'beautiful-ai': {
     whatIs: "Beautiful.ai is an AI presentation tool with Smart Slides that automatically reformat as you add or remove content — no manual alignment or resizing needed. Every template type knows its own layout rules: add a fifth team member to the team slide and the grid reflows automatically. No permanent free plan; Pro is $12/month billed annually. The Team plan at $40/user/month adds shared brand kits, template libraries, and simultaneous collaboration — making it the preferred presentation tool for business teams who want consistent, on-brand decks without a designer.",
@@ -783,7 +783,7 @@ Smart Slide reformatting test: Reviewers document adding and removing content fr
 14-day trial value: Verified reviewers document the trial as sufficient to evaluate the Smart Slide workflow on one real project. The recommended evaluation: use it for an actual client or investor deck — not a test deck — and measure whether the layout automation translates into meaningful time saving for your specific content type.`,
     verdict: "Better than PowerPoint for business professionals who create presentations regularly. The Smart Slide system saves meaningful layout time on every deck. The lack of a free permanent plan is the main barrier — use the 14-day trial on a real project before committing to $12/month.",
     relatedBlogSlugs: ['best-ai-tools-for-startups-2026', 'best-ai-tools-for-freelancers-2026', 'ai-tools-for-teachers-2026'],
-    rating: 4.1, lastTested: "February 2026", lastTestedISO: "2026-02-15", datePublished: "2026-01-28", timeUsed: "Researched May 2026",
+    rating: 4.1, lastVerified: "February 2026", lastVerifiedISO: "2026-02-15", datePublished: "2026-01-28", timeUsed: "Researched May 2026",
   },
   ocoya: {
     whatIs: "Ocoya is an AI social media tool that combines caption writing, graphic design, and post scheduling in one dashboard. It generates platform-specific captions for Instagram, LinkedIn, Twitter/X, TikTok, and 5 other networks, and includes a Canva-style design editor. Plans start at $15/month — replacing a separate caption writer and scheduler that would cost $25–30/month combined.",
@@ -800,7 +800,7 @@ Design editor: The built-in design editor is documented as handling standard pro
 
 Scheduling workflow: The documented time-to-schedule outcome reported by verified reviewers: creating and scheduling three platform-specific posts from brief to scheduled in 12–18 minutes total. For creators managing more than two social media accounts, verified reviewers document this time-saving compounding significantly across a full week of posting.`,
     relatedBlogSlugs: ['best-ai-marketing-tools-2026', 'best-ai-tools-for-social-media-2026', 'best-ai-tools-for-freelancers-2026'],
-    rating: 4.0, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-03-01", timeUsed: "Researched Apr 2026",
+    rating: 4.0, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-03-01", timeUsed: "Researched Apr 2026",
   },
   replit: {
     whatIs: "Replit is a browser-based coding environment that requires zero local setup — no installing Node.js, Python, or any runtime. It supports 50+ programming languages, deploys apps instantly with a public URL, and includes Ghostwriter, an AI coding assistant with full project context. Free plan available; Core plan is $7/month for production hosting.",
@@ -824,7 +824,7 @@ Ghostwriter AI context: Verified developer reviewers document the difference bet
 Free plan documented limits: The compute resources on the free plan are documented as adequate for learning and lightweight prototyping but insufficient for data-intensive scripts or production web applications. Verified users report repls going to sleep after 5 minutes of inactivity on the free plan, requiring a reload before code resumes. The Core plan's always-on deployment and boosted compute is documented as the necessary upgrade for any project that needs to remain accessible continuously.`,
     verdict: "The best platform for learning to code or prototyping quickly. The free tier's usage limits can frustrate heavy users, but for getting started or building small projects it's unmatched.",
     relatedBlogSlugs: ['best-ai-coding-tools-2026', 'claude-code-vs-github-copilot-vs-replit-2026', 'best-ai-tools-for-developers-2026'],
-    rating: 4.2, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-03-05", timeUsed: "Researched Apr 2026",
+    rating: 4.2, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-03-05", timeUsed: "Researched Apr 2026",
   },
   'notion-ai': {
     whatIs: "Notion AI is an AI add-on for Notion that reads and references your existing workspace content. It summarises meeting notes, writes documents in your brand voice, translates pages, and extracts action items — all without leaving Notion. Priced at $10/month per workspace member, added on top of any existing Notion plan. Requires an active Notion account.",
@@ -853,7 +853,7 @@ Workspace-aware document generation: The most-cited unique capability in verifie
 
 Q&A across workspace: Verified users with 150+ page workspaces document the Ask AI feature answering specific questions about details buried in nested pages — finding a specific pricing decision from a meeting note 4 months prior, or locating a client preference from a project kickoff document. Response accuracy is documented as high for factual retrieval and lower for synthesis questions requiring cross-referencing multiple documents.`,
     verdict: "Essential for existing Notion power users who spend 30+ minutes daily in the workspace. The context-aware generation is genuinely better than standalone AI writers for internal documents, meeting summaries, and project briefs. The $10/month per member pricing makes it expensive for teams — evaluate whether the workspace integration saves enough time to justify the cost over free ChatGPT for simpler tasks.",
-    rating: 4.4, lastTested: "March 2026", lastTestedISO: "2026-03-15", datePublished: "2026-02-28", timeUsed: "Researched Mar 2026",
+    rating: 4.4, lastVerified: "March 2026", lastVerifiedISO: "2026-03-15", datePublished: "2026-02-28", timeUsed: "Researched Mar 2026",
     relatedBlogSlugs: ['best-notion-ai-alternatives-2026', 'taskade-vs-notion-vs-asana-2026', 'best-ai-tools-for-startups-2026'],
   },
   jasper: {
@@ -870,7 +870,7 @@ Q&A across workspace: Verified users with 150+ page workspaces document the Ask 
     ],
     verdict: "The best AI writing tool for marketing teams and agencies where brand voice consistency across multiple writers is the primary requirement. The $59/month price is only justifiable for teams — solo writers should choose Writesonic or Rytr instead.",
     relatedBlogSlugs: ['jasper-ai-alternatives', 'best-ai-marketing-tools-2026', 'best-ai-writing-tools-2026'],
-    rating: 4.3, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-02-01", timeUsed: "Researched May 2026",
+    rating: 4.3, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-02-01", timeUsed: "Researched May 2026",
     upgradeGuide: "Jasper offers a 7-day free trial with full access — no stripped-down tier. The trial is genuinely the right way to evaluate it: set up a brand voice in the first 30 minutes and generate 3–4 pieces of content before deciding. If the brand voice output doesn't immediately impress you, the paid plans won't change that assessment.\n\nJasper's paid plans are Pro and Business:\n\n**Pro ($59/month billed annually, $69 billed monthly)** — 1 seat, 2 Brand Voices, 5 Knowledge assets and 3 Audiences. This is the entry point for a solo marketer or small business owner who wants Jasper's quality. Annual billing is paid up front on a 12-month commitment; monthly billing can be cancelled anytime.\n\n**Business (custom pricing)** — Sold through sales and starts with a 12-month commitment. Because Pro includes only one seat, this is the route for any team.\n\nIs Jasper worth it? Yes — for marketing teams and agencies that need consistent brand voice across several writers. No — for solo writers. At $59/month, Pro costs several times what Writesonic ($16/month) does for comparable solo output quality. Jasper's premium is real, but it's a team premium. If you're writing alone, the money is better spent on Writesonic ($16/month) for long-form or Rytr ($9/month) for short-form.",
   },
   taskade: {
@@ -899,7 +899,7 @@ Video in-task calls: The video calling feature built directly into task contexts
       summary: "Taskade and Notion AI are both AI-enhanced productivity tools, but they're optimised for very different workflows.\n\nTaskade is an action-oriented project management workspace. Its AI agents break projects into tasks automatically, and the tool keeps tasks, team chat, and video calls in one place. The free plan is genuinely functional. For freelancers and small teams who manage client work, the AI task breakdown feature saves meaningful time on project setup.\n\nNotion AI is a knowledge management add-on for Notion workspaces. Its AI reads your existing docs, meeting notes, and databases to summarise, write, and answer questions in context. It's not a task manager — it's an intelligence layer on top of a document workspace. The AI add-on costs $10/month per member on top of any existing Notion plan.\n\nChoose Taskade if your primary need is project execution — task tracking, deadlines, and team coordination. Choose Notion AI if your primary need is knowledge management — meeting summaries, document writing, and Q&A across your workspace. If you use Notion daily for docs, its AI is more valuable in context. See the full breakdown below.",
       compareSlug: "taskade-vs-notion",
     },
-    rating: 4.2, lastTested: "April 2026", lastTestedISO: "2026-04-15", datePublished: "2026-03-10", timeUsed: "Researched Apr 2026",
+    rating: 4.2, lastVerified: "April 2026", lastVerifiedISO: "2026-04-15", datePublished: "2026-03-10", timeUsed: "Researched Apr 2026",
     relatedBlogSlugs: ['taskade-vs-notion-vs-asana-2026', 'best-notion-ai-alternatives-2026', 'best-ai-tools-for-freelancers-2026'],
   },
   'canva-ai': {
@@ -939,10 +939,10 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "The best free design tool for content creators who need design, AI copy, and image generation in one place. The free plan is genuinely functional for daily social media content. Upgrade to Pro ($15/month) when you need Magic Resize across multiple platforms, unlimited AI features, or a Brand Kit for consistent multi-platform content at scale.",
     relatedBlogSlugs: ['best-ai-logo-makers-free-2026', 'best-ai-tools-for-social-media-2026', 'best-ai-tools-for-content-creators-free-2026'],
     rating: 4.7,
-    lastTested: "May 2026",
-    lastTestedISO: "2026-05-10",
+    lastVerified: "May 2026",
+    lastVerifiedISO: "2026-05-10",
     datePublished: "2026-03-15",
-    timeUsed: "Tested May 2026",
+    timeUsed: "Researched May 2026",
   },
 
   // W2-T9: Perplexity full TOOL_CONTENT — P2 keyword: "perplexity review" (1,900/mo)
@@ -968,10 +968,10 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "The most useful research tool in 2026 for anyone who asks factual questions regularly. The free plan with unlimited searches and cited sources is genuinely better than Google for research-style queries. Replace your multi-tab research sessions with Perplexity and you'll reclaim 20–30 minutes per day within the first week of consistent use.",
     relatedBlogSlugs: ['perplexity-ai-review-2026', 'perplexity-pro-vs-chatgpt-plus-vs-claude-pro-freelancers-2026', 'best-ai-chatbot-2026'],
     rating: 4.6,
-    lastTested: "May 2026",
-    lastTestedISO: "2026-05-10",
+    lastVerified: "May 2026",
+    lastVerifiedISO: "2026-05-10",
     datePublished: "2026-03-20",
-    timeUsed: "Tested May 2026",
+    timeUsed: "Researched May 2026",
   },
   'chatgpt': {
     whatIs: "ChatGPT is OpenAI's general-purpose AI assistant, now running on GPT-5.5 with Agent Mode, the Codex coding agent, Sora video generation, and Advanced Voice. In 2026 it spans six pricing tiers — from an ad-supported free plan to a $200/month Pro tier with a 1M-token context window — making it the broadest single AI subscription on the market by feature count.",
@@ -989,7 +989,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     researchSummary: "This section documents outcomes from OpenAI's official pricing pages, Trustpilot feedback for openai.com and chat.openai.com (1,000+ verified reviews, 1.3–1.7/5), and general community sentiment on r/ChatGPT and r/OpenAI.\n\nThe Trustpilot pattern for OpenAI mirrors what's common across large consumer AI subscription products: reviews concentrate around billing disputes, cancellation friction, automated-support frustration, and reaction to model changes — particularly the GPT-4o deprecation, which generated a large volume of negative reviews from users who preferred that specific model's tone. This is a real, recurring theme worth weighing before subscribing, even though it doesn't necessarily reflect the day-to-day experience of most subscribers.\n\nCommunity sentiment on capability and usefulness is more positive than the Trustpilot score alone suggests, particularly for general research, writing, and casual coding use cases.",
     relatedBlogSlugs: ['gpt-5-5-vs-claude-opus-4-8-vs-grok-4-2026', 'best-ai-chatbot-2026'],
     verdict: "ChatGPT remains the broadest single AI subscription available — chat, voice, image generation, and a coding agent in one plan, with Go at $8/month making paid access unusually affordable. The trade-off is a support and billing experience that generates disproportionately negative Trustpilot feedback relative to how the product performs day-to-day, plus a six-tier lineup that takes a few minutes to actually compare. Read the plan comparison carefully, and if predictable support matters as much as raw capability, weigh that against alternatives before committing to an annual plan.",
-    rating: 4.3, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.3, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   'claude-ai': {
     whatIs: "Claude is Anthropic's AI assistant, built around Projects, Artifacts, and a strong reputation for careful long-form writing, document analysis, and coding via Claude Code. In 2026 Claude runs on the Sonnet 4.6 / Opus 4.7 model family across a free tier and four paid tiers, with Max plans aimed at developers running intensive Claude Code sessions throughout the day.",
@@ -1007,13 +1007,13 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     researchSummary: "This section documents outcomes from Anthropic's official pricing pages, Trustpilot feedback for anthropic.com and claude.ai (roughly 1.4/5 across 1,000+ verified reviews), and general community sentiment on r/ClaudeAI and r/artificial.\n\nThe recurring, specific themes in Trustpilot feedback are billing/subscription-tier changes and a support experience routed primarily through an automated agent — a pattern that also shows up on other major AI vendors' Trustpilot pages, suggesting it reflects an industry-wide support-scaling challenge rather than something unique to Claude. Community sentiment focused specifically on output quality and Claude Code's coding performance is considerably more positive than the Trustpilot score alone would suggest.",
     relatedBlogSlugs: ['gpt-5-5-vs-claude-opus-4-8-vs-grok-4-2026', 'best-ai-chatbot-2026'],
     verdict: "Claude's writing quality, careful reasoning, and Claude Code's agentic coding performance are its clearest strengths, and Pro at $20/month is competitively priced against ChatGPT Plus and Gemini Advanced. The trade-off is no native image/video generation and a support and billing experience that, per Trustpilot feedback, sometimes involves automated-agent-only support for billing disputes — worth understanding before committing to an annual plan, and worth double-checking your invoice after any tier change.",
-    rating: 4.4, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.4, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   cursor: {
-    whatIs: "Cursor, renamed Grok Build on 30 November 2026, is an AI-native code editor built on top of VS Code; the desktop app and your existing plans are unchanged. Instead of treating AI as a side panel, it bakes it into inline edits, multi-line completions, codebase chat, and Composer for multi-file changes. The free Hobby plan is usable, while Pro at $20/month is the tier most working developers compare directly against GitHub Copilot, Devin Desktop (formerly Windsurf), and Claude Code.",
-    whoIsItFor: "Developers already comfortable in VS Code who want AI involved in every part of the coding loop: writing, refactoring, debugging, reading unfamiliar code, and generating tests. Cursor is especially strong for solo developers and small teams working in modern TypeScript, Python, and full-stack JavaScript repos where fast multi-file context actually matters.",
-    whoShouldSkip: "Anyone who prefers JetBrains as their main IDE, wants the lowest-cost coding assistant possible, or cannot send code context to hosted models because of strict data controls. If you mainly want cheap autocomplete inside your existing editor, GitHub Copilot or Devin Desktop (formerly Windsurf) are simpler buys. If you want a no-code builder, Lovable or Bolt are closer to the real need.",
-    myTake: "Cursor's strongest advantage is not that it has AI. Every serious coding tool now has AI. Its advantage is that the best actions are in the editor surface you already use: Cmd+K for inline rewrites, codebase chat that actually understands the repo, and Composer for scoped multi-file work. That shortens the distance between 'I know what to change' and 'the change is already drafted' in a way Copilot's older chat-first workflow still doesn't match consistently.\n\nThe trade-off is price and focus. At $20/month it's double Copilot Individual, and for developers who only want completion or occasional explain-this-code help, that delta is not always justified. Cursor is worth paying for when you are refactoring, reading, and rewriting code for hours a day, not when you only need ghost text.",
+    whatIs: "Cursor announced the name Grok Build on 30 November 2026. Grok Build is included in Grok subscriptions. xAI’s official help describes an agent that can search a codebase, edit multiple files, run terminal commands, and fix errors; its pricing page lists current subscription tiers and usage allowances.",
+    whoIsItFor: "Developers considering an AI coding agent whose published workflow includes codebase search, multi-file edits, terminal commands, and error fixing. Compare the included usage allowance with your needs before choosing a Grok subscription.",
+    whoShouldSkip: "Developers who need a separately priced Grok Build plan, a guaranteed quota, or features not documented on the current vendor pages should verify availability and terms before subscribing. This page does not provide a hands-on performance comparison.",
+    myTake: "This profile is desk research based on xAI’s official product/help and pricing pages, plus historical public reviews of Cursor. It does not claim hands-on testing or a controlled benchmark. Grok Build is bundled with Grok subscriptions, and the published pricing page does not list a separate Pro+, standalone Grok Build Teams, or per-user price.",
     useCases: [
       "Inline refactors of a selected function with natural-language instructions",
       "Explaining an unfamiliar auth or data flow across multiple files",
@@ -1021,10 +1021,11 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
       "Summarising a legacy codebase before making the first change",
       "Drafting repetitive boilerplate with higher-quality completions than a generic plugin",
     ],
-    pricingSection: "**Cursor (Grok Build) pricing (December 2026):**\n- Hobby: free with limited Agent requests and Tab completions. Enough to evaluate the editor properly.\n- Pro ($20/month): unlimited Tab completions, frontier models, cloud agents and included usage.\n- Pro+ ($60/month) and Ultra ($200/month): 3.5x and 20x the included usage of Pro for power users.\n- Teams ($40/user/month): adds SSO, shared rules and centralised billing.\n\nThe real decision is simple: if you mostly want better autocomplete, the free plan or a cheaper competitor is enough. If Grok Build (formerly Cursor) is replacing part of your debugging, refactoring, and code-reading workflow every day, Pro earns its price quickly.",
-    researchSummary: "This review uses Cursor's published plan details, G2 and Trustpilot scores already surfaced on the site, and consistent community sentiment from r/cursor and r/webdev. The repeated pattern is clear: developers pay for Cursor because it changes editing and refactoring speed, not because of raw chatbot novelty.",
-    verdict: "Cursor is the best AI-native editor if your workflow lives in VS Code and you want AI to actively edit code, not just suggest it. It is more expensive than Copilot, but the upgrade is real for developers doing multi-file work daily.",
-    rating: 4.6, lastTested: "June 2026", lastTestedISO: "2026-06-01", datePublished: "2026-06-01", timeUsed: "Researched Jun 2026",
+    pricingSection: "**Grok Build pricing (December 2026; included with Grok subscriptions):**\n- Free: limited Grok Build agent requests.\n- Plus ($8/month), Premium ($30/month), Super ($100/month), and Ultra ($200/month): Grok Build is included, with different shared usage allowances.\n- Grok’s pricing page does not list a separate Pro+, standalone Grok Build Teams, or per-seat price; custom plans are sales-led.\n\nCheck [Grok's official pricing page](https://grok.com/pricing) for current rates, usage terms, and regional availability.",
+    researchSummary: "This profile summarizes xAI’s official product/help and pricing pages, alongside historical user-review sources associated with the Cursor name. The review sources are not a performance benchmark, and no hands-on testing is claimed.",
+    verdict: "Grok Build is included in Grok subscriptions, with limited agent requests on Free and paid Grok tiers from $8/month. xAI documents codebase search, multi-file edits, terminal commands, and error fixing. Verify current quotas and terms on the official pricing page before subscribing.",
+    relatedBlogSlugs: ['cursor-grok-build-windsurf-devin-desktop-renames-2026'],
+    rating: 4.6, lastVerified: "December 2026", lastVerifiedISO: "2026-12-18", datePublished: "2026-06-01", timeUsed: "Researched Dec 2026",
   },
   lovable: {
     whatIs: "Lovable is a prompt-to-app builder that generates full-stack React and Supabase applications from plain English. It is part of the 'vibe coding' category, but unlike frontend-only tools, it handles database wiring, auth, deployment, and iterative edits from the same chat loop. The free plan is small, at 5 build credits a day capped at 30 a month, while Pro at $25/month ($21 billed yearly) is the practical entry point for building real MVPs.",
@@ -1040,7 +1041,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Lovable pricing (USD; checked 4 December 2026 against lovable.dev/pricing and docs.lovable.dev):**\n- Free: 5 build credits a day, capped at 30 a month, plus a daily chat allowance and Git sync.\n- Pro: $25/month, or $21/month billed yearly, for 100 credits, scaling in tiers up to 10,000 credits. Adds custom domains, code editing and download, badge removal and credit rollovers.\n- Business: $50/month, or $42/month billed yearly, for 100 credits. Adds SSO, role-based access and priority support.\n\nCredits are spent by task complexity, and Cloud and AI use inside a deployed app has its own monthly grant first. Use the free plan to see how fast a real project spends credits before you pay.",
     verdict: "Lovable is the clearest no-code-to-working-app bridge in the current vibe-coding market. It is best when speed to prototype matters more than perfect code ownership on day one.",
-    rating: 4.4, lastTested: "December 2026", lastTestedISO: "2026-12-04", datePublished: "2026-06-01", timeUsed: "Researched Dec 2026",
+    rating: 4.4, lastVerified: "December 2026", lastVerifiedISO: "2026-12-04", datePublished: "2026-06-01", timeUsed: "Researched Dec 2026",
   },
   emergent: {
     whatIs: "Emergent (emergent.sh) is a YC-backed AI 'vibe coding' platform that builds full-stack web and mobile apps from natural-language prompts, then handles deployment and hosting. It grew from roughly $100K to a reported $100M in annualized revenue in under 8 months and raised a Series B led by Khosla Ventures and SoftBank. Pricing runs on a credit system: Free (10 credits/month), Standard at $20/month (100 credits), and Pro at $200/month (750 credits, 1M-token context window).",
@@ -1057,7 +1058,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Emergent pricing (verified July 2026, cross-checked across 6 sources):**\n- Free: 10 credits/month — enough to test the workflow, not to finish a real project.\n- Standard ($20/month, $17/month billed annually): 100 credits/month, private project hosting, GitHub save/collaboration.\n- Pro ($200/month, $167/month billed annually): 750 credits/month, 1M-token context window, custom agent creation, priority support.\n- Team/Enterprise: reported inconsistently across sources as of this review — one source describes a $300/month Team tier, another states team features now sit under a custom-priced Enterprise plan. Contact sales for current structure.\n\nThe credit system is the real cost driver: reviewers consistently report that a non-trivial app can burn through 100 credits well before it's finished, making the effective monthly cost higher than the sticker price for anyone iterating heavily.",
     verdict: "Emergent builds genuinely complete, deployed full-stack applications from prompts, and its growth and funding suggest real product-market fit — but the credit-based pricing is a real cost risk that shows up too consistently across independent reviews to wave away. Best for well-scoped, higher-budget builds; risky for anyone expecting flat, predictable monthly costs.",
     researchSummary: "This section documents pricing and sentiment verified across emergent.sh's official pricing page, Trustpilot's public review page for emergent.sh (aggregator-reported rating due to a blocked direct fetch — flagged as an estimate, not an exact live figure), Product Hunt's listing, and Reddit threads in r/vibecoding and r/nocode, cross-checked as of July 2026.",
-    rating: 3.4, lastTested: "July 2026", lastTestedISO: "2026-07-23", datePublished: "2026-07-23", timeUsed: "Researched Jul 2026",
+    rating: 3.4, lastVerified: "July 2026", lastVerifiedISO: "2026-07-23", datePublished: "2026-07-23", timeUsed: "Researched Jul 2026",
   },
   'nano-banana-pro': {
     whatIs: "Nano Banana Pro is Google's flagship AI image generation and editing model (Gemini 3 Pro Image), reachable via the Gemini app, Google AI Studio, and the Gemini API. It leads the category on in-image text accuracy and native 4K output, and can ground images in real-time Search data for accurate infographics.",
@@ -1075,13 +1076,13 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     researchSummary: "This entry documents pricing verified against Google's official Gemini and AI Studio pricing pages, cross-checked across multiple independent API-pricing trackers as of July 2026. No independent G2, Trustpilot, or Capterra listing exists for Nano Banana Pro specifically, since it ships as a Google Gemini model feature rather than a standalone SaaS product — this is stated explicitly rather than an invented rating. Sentiment is sourced from Reddit communities (r/Bard, r/GoogleGeminiAI, r/aiArt) instead.",
     relatedBlogSlugs: ['leonardo-vs-midjourney-2026', 'best-midjourney-alternatives-2026', 'best-nano-banana-pro-alternatives-2026'],
     verdict: "Nano Banana Pro is the strongest choice available today for anyone who needs accurate in-image text, native 4K output, or fast conversational edits — and its free tier is a genuinely usable way to test that before paying. The confusing multi-tier Google AI bundling is the real friction point, not the model quality itself.",
-    rating: 4.3, lastTested: "July 2026", lastTestedISO: "2026-07-28", datePublished: "2026-07-28", timeUsed: "Researched Jul 2026",
+    rating: 4.3, lastVerified: "July 2026", lastVerifiedISO: "2026-07-28", datePublished: "2026-07-28", timeUsed: "Researched Jul 2026",
   },
   windsurf: {
-    whatIs: "Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it; it is the same Codeium-built AI-native code editor, and existing plans carry over. Built on a VS Code-style experience, it combines strong free autocomplete with Cascade, an agent workflow for planning and applying multi-step coding changes. Pro is $20/month, the same as Cursor (now Grok Build) Pro, so its draw is the free plan rather than a lower paid price.",
-    whoIsItFor: "Developers who want a serious AI editor with a genuinely usable free plan and safer human-in-the-loop agent workflows. It fits especially well for solo developers, indie hackers, and budget-conscious teams who want daily AI help without stepping up to the highest monthly pricing tier in the category.",
-    whoShouldSkip: "Anyone whose main need is the deepest codebase-wide reasoning and aggressive multi-file refactoring. Cursor still has the edge there. Also skip if you want a non-editor experience like Claude Code in the terminal or a browser-only builder like Bolt.",
-    myTake: "Devin Desktop (formerly Windsurf) gives you a lot of the AI-editor experience people like in Cursor (now Grok Build), with a more generous free tier. Pro is now $20/month on both, so the free plan is the main reason to pick it, especially for developers who are AI-curious but not yet ready to pay.\n\nIts limit is that it is usually strongest when the task is scoped and the human is still steering. Cascade's checkpoint style is safer and more controlled, but when you want the tool to deeply reason across a larger codebase, Cursor and Claude Code still feel more powerful.",
+    whatIs: "Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it. Devin’s current plan page lists Free, Pro, Max, and Teams; its Free plan includes unlimited inline edits and Tab completions. The published paid tiers are Pro at $20/month, Max at $200/month, and Teams at a flat $80/month for up to 100 members.",
+    whoIsItFor: "Developers comparing an editor with a free plan that lists unlimited inline edits and Tab completions, plus Pro, Max, and team tiers. Check Devin’s published allowances and billing terms against your workflow.",
+    whoShouldSkip: "Developers who need a feature, quota, or platform guarantee that is not described on Devin’s current product and pricing pages should confirm it with the vendor. This page does not include hands-on testing or a comparative performance benchmark.",
+    myTake: "Devin’s official pricing distinguishes its individual plans from Teams: Teams costs a flat $80 per month for up to 100 members, with shared credits. Compare the published quota and included features for the plan you need; Grok Build is bundled with Grok subscriptions and does not have a directly equivalent standalone Pro plan.",
     useCases: [
       "Low-cost daily autocomplete and chat inside a VS Code-style editor",
       "Human-reviewed agentic refactors through Cascade checkpoints",
@@ -1089,9 +1090,10 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
       "Generating tests and repetitive boilerplate quickly",
       "Replacing a generic completion plugin with a fuller AI editor",
     ],
-    pricingSection: "**Devin Desktop (formerly Windsurf) pricing (December 2026):**\n- Free: light agent quota with unlimited inline edits and Tab completions.\n- Pro ($20/month): increased quotas including frontier models, cloud agents (Devin Cloud), and free use of SWE-2.\n- Max ($200/month): significantly higher quotas and Devin Bots.\n- Teams ($80/user/month): shared credits, multiplayer sessions, SSO and centralised billing.\n\nExisting Windsurf plans and pricing carried over automatically with the rename. Pro now costs the same as Cursor (Grok Build), so the free plan is the main differentiator.",
-    verdict: "Devin Desktop (formerly Windsurf) is the best free-tier AI editor for developers who want more than Copilot but do not need Cursor's strongest repo-scale features. The free tier is better than most competitors, and Pro is priced in line with the category.",
-    rating: 4.3, lastTested: "June 2026", lastTestedISO: "2026-06-11", datePublished: "2026-06-11", timeUsed: "Researched Jun 2026",
+    pricingSection: "**Devin Desktop pricing (December 2026):**\n- Free: limited usage, unlimited inline edits, and unlimited Tab completions.\n- Pro ($20/month): increased quotas and cloud agents.\n- Max ($200/month): higher quotas.\n- Teams ($80/month flat for up to 100 members): shared on-demand credits.\n\nSee [Devin’s official pricing page](https://devin.ai/pricing) for current features and billing terms. Teams is not priced per user.",
+    verdict: "Devin Desktop’s official pricing lists Free, Pro at $20/month, Max at $200/month, and Teams at a flat $80/month for up to 100 members. The free plan lists unlimited inline edits and Tab completions. Confirm current quotas and terms directly with Devin before subscribing.",
+    relatedBlogSlugs: ['cursor-grok-build-windsurf-devin-desktop-renames-2026'],
+    rating: 4.3, lastVerified: "December 2026", lastVerifiedISO: "2026-12-18", datePublished: "2026-06-11", timeUsed: "Researched Dec 2026",
   },
   bolt: {
     whatIs: "Bolt.new is StackBlitz's browser-based AI development environment for generating and shipping full-stack JavaScript apps from prompts. It uses WebContainers, so the app runs directly in the browser, with live preview and deployment built in. It sits between a no-code builder and a developer IDE: more flexible than website generators, but still oriented around rapid greenfield builds rather than maintaining mature codebases.",
@@ -1107,7 +1109,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Bolt pricing (2026):**\n- Free: token-based access for light prototyping.\n- Pro ($20/month): more tokens, faster generation, and private projects.\n- Team: higher shared usage and workspace controls.\n\nThe paid plan makes sense when the free token pool stops covering a full prototype workflow. If you only build occasionally, the free tier is enough to learn how far the tool can go.",
     verdict: "Bolt is one of the fastest ways to turn a web-app prompt into a working browser-based prototype. It is strongest at greenfield speed, not long-term codebase maintenance.",
-    rating: 4.1, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.1, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   'claude-code': {
     whatIs: "Claude Code is Anthropic's terminal-native coding agent. Instead of living inside a GUI editor, it reads files, runs tests, executes shell commands, and makes multi-file changes directly in your local codebase from the command line. Pricing is pay-per-use through Anthropic's API rather than a flat monthly subscription.",
@@ -1123,7 +1125,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Claude Code pricing (2026):**\n- No free subscription tier. Usage is billed through Anthropic API tokens from the first session.\n- Typical small sessions are inexpensive, but long or repeated agent runs can cost more than a flat monthly editor subscription.\n\nClaude Code is a better fit when you want to pay for capability as needed rather than keep another always-on monthly coding subscription.",
     verdict: "Claude Code is one of the best agentic coding tools available if you are comfortable in the terminal and want deep, repo-aware task execution. It is not the cheapest or most beginner-friendly option, but it is one of the most capable.",
-    rating: 4.5, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.5, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   'github-copilot': {
     whatIs: "GitHub Copilot is Microsoft's AI coding assistant for VS Code, JetBrains, Neovim, and GitHub itself. It started as an inline completion product and has expanded into chat, pull-request assistance, and Workspace for broader task-based coding. At $10/month for Individual, it remains the cheapest mainstream paid coding subscription with first-party IDE integration.",
@@ -1139,7 +1141,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**GitHub Copilot pricing (2026):**\n- Free: limited access for verified students, teachers, and certain open-source maintainers.\n- Individual ($10/month): unlimited completions, chat, and Workspace access.\n- Business ($19/user/month): adds admin and policy controls.\n\nAt $10/month, Individual is still the easiest low-friction paid coding upgrade for developers who do not want to change editors.",
     verdict: "GitHub Copilot remains the safest mainstream AI coding buy for developers who want strong completions inside their existing IDE. It is less agentic than newer tools, but cheaper and easier to adopt.",
-    rating: 4.2, lastTested: "June 2026", lastTestedISO: "2026-06-15", datePublished: "2026-06-15", timeUsed: "Researched Jun 2026",
+    rating: 4.2, lastVerified: "June 2026", lastVerifiedISO: "2026-06-15", datePublished: "2026-06-15", timeUsed: "Researched Jun 2026",
   },
   v0: {
     whatIs: "v0 by Vercel is a text-to-React UI generator focused on components, page sections, and frontend layouts. It generates styled React and Tailwind code, integrates well with shadcn/ui, and fits naturally into Next.js and Vercel-heavy workflows. It is not a full-app builder; it is best understood as the fastest way to move from a UI idea to production-grade component code.",
@@ -1155,7 +1157,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**v0 pricing (2026):**\n- Free: 200 credits/month for prototyping and exploration.\n- Premium ($10/month): 5,000 credits, private projects, and heavier usage.\n- Team: shared credits and collaboration features.\n\nThe free tier is enough to decide if the output style fits your frontend stack. Premium only becomes necessary once v0 is part of the daily component workflow.",
     verdict: "v0 is one of the best frontend-only AI tools for React teams because it stays focused on component generation instead of pretending to solve every part of app development. It is strongest when UI speed is the bottleneck.",
-    rating: 4.3, lastTested: "June 2026", lastTestedISO: "2026-06-18", datePublished: "2026-06-18", timeUsed: "Researched Jun 2026",
+    rating: 4.3, lastVerified: "June 2026", lastVerifiedISO: "2026-06-18", datePublished: "2026-06-18", timeUsed: "Researched Jun 2026",
   },
   headshotpro: {
     whatIs: "HeadshotPro is an AI headshot generator that turns 10–20 selfies into studio-style professional portraits in roughly 1–2 hours. It is sold as a one-time purchase rather than a subscription, starting at $29, and is built for LinkedIn, resumes, company profile pages, and speaker bios rather than casual portrait photography.",
@@ -1171,7 +1173,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**HeadshotPro pricing (2026):**\n- Basic ($29 one-time): 30 headshots in about 2 hours.\n- Professional ($39 one-time): 50 headshots in about 30 minutes, plus a free redo.\n- Executive ($59 one-time): 70 headshots in 4K in about 15 minutes, plus a free redo.\n\nProfessional is the best value for most people; pick Executive if you need 4K files. There is no subscription and no free plan, but every package has a money-back Realism Guarantee.",
     verdict: "HeadshotPro is worth it when you need a professional profile image quickly and cheaply. It does not replace a premium custom photoshoot, but it does replace the need for one in many everyday professional use cases.",
-    rating: 4.6, lastTested: "May 2026", lastTestedISO: "2026-05-28", datePublished: "2026-05-28", timeUsed: "Researched May 2026",
+    rating: 4.6, lastVerified: "May 2026", lastVerifiedISO: "2026-05-28", datePublished: "2026-05-28", timeUsed: "Researched May 2026",
   },
   getresponse: {
     whatIs: "GetResponse is an all-in-one email marketing platform that combines campaign sending, automation workflows, AI email generation, landing pages, and webinars in a single subscription. Pricing starts around $13.30/month for 1,000 contacts, putting it between lightweight newsletter tools and more expensive automation-heavy platforms like ActiveCampaign.",
@@ -1187,7 +1189,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**GetResponse pricing (2026):**\n- Free: limited plan for up to 500 contacts.\n- Email Marketing (from $13.30/month): AI email generation and unlimited sends for smaller lists.\n- Marketing Automation (from $41.30/month): the tier where serious lifecycle automation starts.\n\nGetResponse is worth considering when you need more than newsletters. If you only need broadcasts, lighter tools are simpler.",
     verdict: "GetResponse is a strong mid-market marketing platform for businesses that want email, funnels, and automation under one roof. It is best when breadth matters more than interface simplicity.",
-    rating: 4.1, lastTested: "June 2026", lastTestedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
+    rating: 4.1, lastVerified: "June 2026", lastVerifiedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
   },
   munch: {
     whatIs: "Munch AI is a video repurposing platform that turns long-form content into shorter social clips and scores them for likely engagement. It is aimed at creators publishing across YouTube Shorts, TikTok, Instagram, and LinkedIn, with a built-in content calendar layered on top. Pricing starts at $49/month, which positions it above basic clip tools like Opus Clip.",
@@ -1203,7 +1205,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Munch pricing (2026):**\n- Free trial: enough to test the workflow.\n- Starter ($49/month): the real entry tier for regular use.\n- Pro ($96/month): more hours, analytics, and team headroom.\n\nMunch only makes sense when repurposing is part of the business, not just an occasional experiment.",
     verdict: "Munch is a premium repurposing tool for creators and teams that need clip prioritisation and multi-platform planning, not just automated cuts. It is expensive, but the positioning is clearer than many budget competitors.",
-    rating: 4.0, lastTested: "June 2026", lastTestedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
+    rating: 4.0, lastVerified: "June 2026", lastVerifiedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
   },
   basedlabs: {
     whatIs: "BasedLabs is a multi-model AI image and short-video platform that gives users access to Flux, Stable Diffusion XL, and proprietary fine-tuned models from one interface. The paid plan starts at $9/month and includes commercial rights, making it a budget-friendly option for creators who want model variety instead of a single house style.",
@@ -1219,7 +1221,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**BasedLabs pricing (2026):**\n- Free: daily credits for testing.\n- Paid (from $9/month): all models, commercial rights, and higher generation limits.\n\nAt this price, the value case is model variety. If you only need one polished image engine, a bigger-name tool may be a better fit.",
     verdict: "BasedLabs is a worthwhile low-cost option for creators who want access to multiple AI image models in one place. It is more compelling for explorers than for beginners.",
-    rating: 4.0, lastTested: "June 2026", lastTestedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
+    rating: 4.0, lastVerified: "June 2026", lastVerifiedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
   },
   narrato: {
     whatIs: "Narrato is an AI content workspace for teams, combining AI writing, SEO briefs, editorial planning, workflow management, and collaboration in one platform. It is not trying to be the cheapest AI writer; it is trying to be the place content teams manage the whole brief-to-publish process. Pricing starts at $36/month.",
@@ -1235,7 +1237,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Narrato pricing (2026):**\n- Free trial: enough to test the workspace.\n- Pro (from $36/month): the first serious tier for small teams.\n- Business (from $59/month): more users and workflow depth.\n\nNarrato is worth paying for when team process is the bottleneck. If writing speed alone is the problem, cheaper tools solve enough.",
     verdict: "Narrato is a strong AI content operations tool for teams and agencies that need workflow as much as writing help. It is a better workspace product than it is a budget solo-writer product.",
-    rating: 4.3, lastTested: "June 2026", lastTestedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
+    rating: 4.3, lastVerified: "June 2026", lastVerifiedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
   },
   fireflies: {
     whatIs: "Fireflies.ai is an AI meeting recorder and transcription platform that joins calls, records them, creates summaries, extracts action items, and keeps a searchable archive. It supports Zoom, Google Meet, Microsoft Teams, and many other platforms, with a free plan and paid tiers from $10/month per seat.",
@@ -1251,7 +1253,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Fireflies pricing (2026):**\n- Free: 800 minutes of storage and limited summaries. Enough for a real trial.\n- Pro ($10/month per seat): unlimited transcription and fuller AI summaries.\n- Business ($19/month per seat): adds stronger admin and analytics features.\n\nThe free plan proves the workflow. Pro is the practical tier once meetings happen often enough that summary limits become annoying.",
     verdict: "Fireflies is one of the clearest ROI meeting tools because searchable transcripts and action items save real follow-up time. It is best for teams where meetings drive work, not just conversation.",
-    rating: 4.4, lastTested: "June 2026", lastTestedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
+    rating: 4.4, lastVerified: "June 2026", lastVerifiedISO: "2026-06-07", datePublished: "2026-06-07", timeUsed: "Researched Jun 2026",
   },
   midjourney: {
     whatIs: "Midjourney is the benchmark AI image generator for polished, cinematic, high-aesthetic output. It runs as a paid subscription with no free tier, and in 2026 its V7/V8.1 model family continues to be the reference point many creators compare other image tools against for raw visual quality rather than cost or API flexibility.",
@@ -1267,7 +1269,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Midjourney pricing (2026):**\n- Basic ($10/month): entry plan with limited fast GPU time.\n- Standard ($30/month): adds Relax Mode and is the practical working tier.\n- Pro ($60/month): private generations via Stealth Mode.\n- Mega ($120/month): highest usage headroom.\n\nThe Standard plan is where Midjourney starts feeling comfortable for regular use. Basic is enough to learn the tool, not to work heavily.",
     verdict: "Midjourney is still the image-quality benchmark for creators who care most about aesthetic output. It is not the cheapest or most flexible option, but it remains one of the easiest tools for producing impressive visuals fast.",
-    rating: 4.5, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.5, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   'stable-diffusion': {
     whatIs: "Stable Diffusion is the leading open-weight AI image model family for people who want control, local execution, and zero subscription lock-in. You can run it yourself through interfaces like ComfyUI or AUTOMATIC1111, fine-tune it with LoRAs, or use Stability AI's hosted DreamStudio credits instead of self-hosting. It is the opposite of Midjourney's closed subscription model.",
@@ -1283,7 +1285,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     ],
     pricingSection: "**Stable Diffusion pricing (2026):**\n- Local/self-hosted: free under the community licence for qualifying organisations and individual use.\n- DreamStudio: pay-as-you-go credits instead of a subscription.\n\nThe economic trade-off is simple: Stable Diffusion is cheapest if you already have hardware or need volume. It is less attractive if you only want easy occasional generations and no setup.",
     verdict: "Stable Diffusion is the strongest choice for users who want ownership, customisation, and local control over AI image generation. It is not the easiest tool, but it is still the most flexible one.",
-    rating: 4.4, lastTested: "June 2026", lastTestedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
+    rating: 4.4, lastVerified: "June 2026", lastVerifiedISO: "2026-06-13", datePublished: "2026-06-13", timeUsed: "Researched Jun 2026",
   },
   // ── Phase 1 Step B (Sep 2026): five new affiliate tool pages ─────────────
   transkriptor: {
@@ -1302,7 +1304,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "The strongest option in this category if you need broad language coverage and want file uploads and live meeting capture under one subscription. Expect to spend real time in the editor on difficult audio. Best value for people with steady monthly volume; a poor fit for anyone whose transcription needs swing between heavy and near-zero months.",
     upgradeGuide: "Start on the free tier and transcribe a file that represents your hardest case — your noisiest recording, your most accented speaker, or your least common language. That is the only test that matters, because Transkriptor's accuracy varies more by recording quality than by plan.\n\nLite at $9.99/month covers 5 hours, which suits a few interviews or lectures a month. Most people who transcribe regularly outgrow it.\n\nPro is the tier that makes sense for ongoing work: 40 hours a month, and on annual billing the effective rate drops to $8.33/month. It also unlocks translation and the AI chat layer over transcripts, which is where the tool stops being a transcription service and starts being a research tool.\n\nTeam only earns its price when multiple people need shared access to the same transcript archive.",
     relatedBlogSlugs: ['best-ai-meeting-tools-2026', 'best-ai-voice-dictation-tools-2026', 'best-ai-podcast-tools-2026'],
-    rating: 4.3, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
+    rating: 4.3, lastVerified: "September 2026", lastVerifiedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
   notta: {
     whatIs: "Notta is an AI transcription and meeting-notes service that turns recorded audio, video, live online meetings and in-person conversations into searchable text with summaries. It supports 58 transcription languages, works with Zoom, Google Meet and Microsoft Teams, and adds speaker identification and AI summaries. Translation is included on paid plans, while real-time translation and bilingual transcription are sold as add-ons.",
@@ -1319,7 +1321,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Notta pricing (US figures; prices vary by region and billing currency, so verify on notta.ai/pricing):**\n- Free: $0. 120 transcription minutes per month, 3-minute cap per recording, 10 AI summaries per month, limited export.\n- Pro: $8.17/month billed annually ($97.99 a year) for 1,800 minutes per month. Monthly billing costs more at $13.49.\n- Business: $16.67/seat/month billed annually ($199.99 a year) with unlimited minutes, team features and CRM integrations. Monthly billing is $27.99 per seat.\n- Enterprise: custom pricing.\n- Add-ons: real-time translation and bilingual transcription are paid add-ons from about $6/month.\n\nOlder review sites quote different figures, so confirm the current plan table before you pay.",
     verdict: "A low-cost transcription tool with a generous Pro allowance and 58-language support. Test it on a short clip of your own audio, read the billing terms and set a reminder before any trial ends. Choose Transkriptor instead if you need 100+ languages.",
     relatedBlogSlugs: ['best-ai-meeting-tools-2026', 'best-ai-transcription-software-2026', 'best-ai-podcast-tools-2026'],
-    rating: 3.8, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 3.8, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   readdy: {
     whatIs: "Readdy is a no-code AI website builder. You describe a site in plain language, or start from a template, a screenshot or a reference URL, and it generates the pages, which you then refine in a visual editor. Paid plans add Readdy Backend (databases, functions and forms), custom domain support, publishing with hosting and SSL, and an AI Receptionist that captures leads. Agency tiers add client management and white-label features.",
@@ -1331,7 +1333,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A sensible no-code option for a small business site that needs hosting, forms and lead capture in one place. Spend the free credits on one real page, count how many edits you need, then compare the credit cost against a simpler builder. Choose Lovable if the project needs logins or a database, or a WordPress-based builder if you need that workflow.",
     upgradeGuide: "Start on the free plan and build the one page you care about most. At about 25 credits an action, you will know within a few edits whether 250 credits a month is enough.\n\nStarter is the first plan with custom domain support, publishing, the backend and the AI Receptionist, so it is the realistic entry point for a live business site. Check the yearly-billing price against the monthly one before you commit.\n\nMove to Pro only if you need more credits, higher form and storage limits, or a second live site. Agency tiers make sense only if you are building sites for clients.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'lovable-vs-wegic-vs-readdy-vs-creao-2026', 'launch-an-ai-built-website-2026', 'best-vibe-coding-tools-2026'],
-    rating: 3.9, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 3.9, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   webtwizz: {
     whatIs: "WebTwizz is an AI app builder. You describe a site or app in plain language, and it generates the pages with a built-in database, sign-ins and payments through your own Stripe account. You then refine the result by clicking on the page, in a code editor or with the AI. Paid plans add a custom domain, code export and GitHub sync, and the same project can become a native iPhone and Android app.",
@@ -1343,7 +1345,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A sensible option for a small business that needs a site with booking, sign-ins or payments from the first prompt, and wants to edit by clicking. Spend the free credits on one real page, watch how fast they go, then price Standard against your expected traffic. Choose Lovable if you prefer a chat-first workflow, or a simpler builder if you only need pages.",
     upgradeGuide: "Start on the free plan and build the one page or flow you care about most, such as a booking form. With 100 credits to start and 10 a day after that, you will see within a few edits whether the allowance is enough.\n\nStandard is the realistic entry point for a live business site, because it is the first plan with a custom domain, no badge, code export and GitHub sync. Compare the yearly price of $21 a month with the monthly $25 before you commit.\n\nMove to Pro only if you need more credits, more databases or priority support. Check how traffic and database use are billed, because past the plan allowance they come out of your credits.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'lovable-vs-wegic-vs-readdy-vs-creao-2026', 'best-vibe-coding-tools-2026', 'launch-an-ai-built-website-2026'],
-    rating: 3.8, lastTested: "December 2026", lastTestedISO: "2026-12-04", datePublished: "2026-12-04", timeUsed: "Researched Dec 2026",
+    rating: 3.8, lastVerified: "December 2026", lastVerifiedISO: "2026-12-04", datePublished: "2026-12-04", timeUsed: "Researched Dec 2026",
   },
   gitmind: {
     whatIs: "GitMind is a browser-based mind-mapping tool with AI generation. It can build a mind map from text, a file or a link, and it offers templates for mind maps, flowcharts, org charts and infographics. Maps are stored in the cloud with auto-save, can be shared by link, edited together in real time, and exported to PNG, PDF or text. Nodes can hold tasks, notes and priorities.",
@@ -1355,7 +1357,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A low-cost mind-mapping tool with a usable free plan and AI generation from text, files or links. Test the AI on the free plan, check the credit rules, and only then take the annual plan. Pick a full whiteboard tool instead if you need detailed diagram control.",
     upgradeGuide: "Stay on the free Basic plan until you hit the 10-map limit. It has no watermark, so you can judge the output before paying.\n\nIf you need unlimited maps, the annual plan at $4.08 a month is far cheaper than the $9 monthly rate, but it commits you for a year, so be sure first.\n\nBefore you rely on the AI features, test them on your own documents. The pricing page does not state the AI allowance, and reviewers say AI use can get expensive.",
     relatedBlogSlugs: ['best-ai-presentation-tools-2026', 'best-notion-ai-alternatives-2026', 'ai-tools-for-students-free-2026', 'ai-tools-for-solopreneurs-2026'],
-    rating: 3.8, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 3.8, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   retouch4me: {
     whatIs: "Retouch4me makes AI retouching plug-ins for professional photographers, built around Photoshop. Each plug-in handles one job: Heal removes blemishes, Skin Tone evens redness, Dodge & Burn smooths skin while keeping texture, and others cover stray hairs, eyes, teeth, fabric and studio backdrops. A free Photoshop panel combines several tools, and the free Arams app handles culling and batch retouching.",
@@ -1367,7 +1369,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A strong choice for photographers who retouch portraits in Photoshop and want natural-looking results, with demos to test first. It is expensive if you want several plug-ins, and it is not for casual users. Start with the free tools and one demo, and buy only the plug-in that fixes your most repeated problem.",
     upgradeGuide: "Start with the free tools: the Photoshop panel and Arams cost nothing and show how the workflow feels.\n\nThen demo the plug-in that matches your most repeated chore, usually Heal or Skin Tone for portraits. Test it on your own files, not the sample images.\n\nBuy one plug-in at a time. Individual licences are mostly $145 each, so adding five tools costs a few hundred dollars. Confirm the licence terms and the host apps supported before checkout.",
     relatedBlogSlugs: ['best-ai-headshot-tools-linkedin-2026', 'best-ai-photo-upscaler-tools-2026'],
-    rating: 4.1, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 4.1, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   wordtosite: {
     whatIs: "WordToSite is a platform that builds client-ready WordPress sites with AI. You supply the content, and it applies one of 200 ready-made designs, writes AI text and generates AI images, then publishes a live preview without you setting up hosting first. Paid plans keep sites live, add your own domain, DNS and SSL, and give access to a Content Bank.",
@@ -1379,7 +1381,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A focused tool for agencies and freelancers who sell WordPress sites and want a finished-looking demo fast. Build one test site on the free plan and check the handoff before paying. A general website builder is the better pick if you only need to run one site.",
     upgradeGuide: "Use the free plan to build one site and see the design and AI copy quality. Remember it expires after seven days.\n\nSingle Site at $12 a month is the plan for one real, permanent site on your own domain. Pro at $49 a month is the point where an agency with several active client demos starts to make sense.\n\nBefore choosing Business, work out how many live sites you keep at once, because extra sites are billed per day.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'launch-an-ai-built-website-2026'],
-    rating: 3.7, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 3.7, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   signnow: {
     whatIs: "signNow is an e-signature service. You place signature fields on a document, send it to the other party and keep a record of who signed and when. It is not an AI tool and does not review contracts: it handles the signing step after you have reviewed and negotiated the terms. It offers a 7-day free trial and no permanent free plan.",
@@ -1391,7 +1393,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A practical e-signature step for people who send contracts regularly, best used after you have finished contract review. It is not an AI tool and has no permanent free plan. Use the 7-day trial on a real contract, and check current prices before you subscribe.",
     upgradeGuide: "Start with the 7-day trial and send one real contract through the full flow: fields, sending and the signed record. That is the test that matters.\n\nBefore subscribing, check the official pricing page for the plan, whether prices are per user, and any document limits. Independent sources disagree on prices.\n\nIf you sign only occasionally, a permanent free signing option may be enough.",
     relatedBlogSlugs: ['ai-contract-analysis-tools-2026', 'best-ai-tools-for-freelancers-2026', 'best-ai-tools-for-freelancers-india-2026'],
-    rating: 3.6, lastTested: "October 2026", lastTestedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
+    rating: 3.6, lastVerified: "October 2026", lastVerifiedISO: "2026-10-14", datePublished: "2026-10-14", timeUsed: "Researched Oct 2026",
   },
   wegic: {
     whatIs: "Wegic is an AI website builder that works through conversation instead of a drag-and-drop editor. You describe your business, it asks follow-up questions about style and requirements, then generates a responsive multi-page site you keep refining by chat. Sites are mobile-optimised automatically, and the underlying code can be exported.",
@@ -1408,7 +1410,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Wegic pricing (from wegic.ai/pricing, October 2026):**\n- Free credits: 100 credits on signup for chatting with the AI. Website generation itself is a paid feature.\n- Trial pack ($2.99 one-time): one website generation, no edit credits.\n- Starter ($23.90/month billed annually, $286.80/year; $39.90 billed monthly): 600 credits a month, .wegic.net domain, code export, watermark removed.\n- Premium ($41.90/month billed annually, $502.80/year): 2,000 credits a month, custom domain, SEO optimization.\n\nCredits do not roll over, and plan payments are non-refundable. Wegic's pricing has changed several times, so confirm on its pricing page before buying.",
     verdict: "The fastest route from idea to live site for someone who does not want to learn a website builder, and code export means trying it is genuinely low-risk. Budget by how much you expect to iterate rather than by the monthly price, because credits are consumed by failed edits and do not roll over. Best for simple business sites and landing pages; weak for commerce and for anyone who needs precise design control.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'ai-tools-for-solopreneurs-2026', 'best-ai-tools-for-startups-2026'],
-    rating: 4.0, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
+    rating: 4.0, lastVerified: "September 2026", lastVerifiedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
   'creao-ai': {
     whatIs: "CREAO is a no-code AI agent builder that runs entirely in the browser. You describe a task in plain language, CREAO writes and executes the code in a sandbox, and once the output is right you save it as a reusable agent that anyone can re-run with one click — or schedule to run automatically. No install, no server, no terminal.",
@@ -1425,7 +1427,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**CREAO pricing (2026):**\n- Free: no credit card required, with small daily bonus credits that accumulate over a month. Usable for real evaluation rather than a short trial.\n- Pro ($20/month, around $16 billed annually): monthly credit allowance plus scheduled runs — the cheapest tier that supports actual business use.\n- Higher tiers (up to around $150/month): larger credit pools and higher concurrency.\n\nThe free plan is more generous than most competitors, which typically paywall everything after a short trial. Watch credit consumption on Pro: 200 credits sounds like plenty until tasks get substantial.",
     verdict: "A genuinely interesting take on AI automation — saving working prompts as reusable, schedulable agents is the right idea, and sandboxed code execution means the outputs are real. The constraint is maturity, not concept: the public evidence base is thin and parts of the builder are rough. Worth the free tier's time if you have recurring manual work; not yet the right choice for business-critical automation.",
     relatedBlogSlugs: ['best-no-code-ai-automation-tools-2026', 'best-ai-agents-for-small-business-2026', 'ai-agents-vs-ai-automation-difference-2026'],
-    rating: 3.8, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
+    rating: 3.8, lastVerified: "September 2026", lastVerifiedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
   flowith: {
     whatIs: "Flowith is an AI workspace built on an infinite canvas rather than a chat window. Every prompt and reply is a node you can branch, compare and reuse. Its agent, Neo, turns a broad instruction into a visible sequence of subtasks and works through them, while Knowledge Garden stores reusable context across projects. Paid plans start at $19.90 per month.",
@@ -1443,7 +1445,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     upgradeGuide: "Spend the free Starter credits on the kind of work you actually plan to do, not on test prompts. They are a one-time allocation, so they are the only free look you get.\n\nPro at $19.90/month is the right default for individuals. It covers ordinary research and creative work comfortably.\n\nUltimate at $49.90/month is worth the jump specifically if you generate video. Taking designated top models off the credit meter changes the economics substantially for heavy use, and top-up packs cover overflow.\n\nInfinite at $499.90/month is built for studios. For a small team, cheaper agent platforms are worth weighing first.",
     verdict: "The best expression yet of the idea that AI work belongs on a canvas rather than in a chat log, and Agent Neo's visible planning is a real advantage over black-box agents. Credit burn is the consistent complaint and the learning curve is genuine. Worth it for long, context-heavy, exploratory work; overkill for anything simpler.",
     relatedBlogSlugs: ['best-no-code-ai-automation-tools-2026', 'best-ai-agents-for-small-business-2026', 'ai-tools-for-solopreneurs-2026'],
-    rating: 4.0, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
+    rating: 4.0, lastVerified: "September 2026", lastVerifiedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
   'agent-teams': {
     whatIs: "AgentTeams is an AI workforce platform that lets you hire AI agents as virtual employees. Each agent gets a role, directives and its own login in the apps your team already uses, such as Slack, Gmail, GitHub and Help Scout. A built-in Coordinator guides setup, and approval gates keep a person in control of risky actions. Paid plans start at $29 per month, with a Free plan to test.",
@@ -1461,7 +1463,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     upgradeGuide: "Start on Free and run one real workflow, such as one support queue or one weekly report, for a few weeks. Watch how many credits it uses, because that number decides which plan you need.\n\nMove to Starter at $29/month when the free 1,000 credits run out or you need more than one task at a time. Business at $199/month makes sense once several agents run daily and you want onboarding help.\n\nEnterprise only matters if you need custom limits or want to bring your own Claude or ChatGPT subscription.",
     verdict: "A sensible way to try AI agents as junior staff, with approval gates that suit risky work and a free plan generous enough to pilot one workflow. The trade-offs are a young product with thin independent reviews and credit costs that are hard to predict. Worth a free pilot for small support, engineering and ops teams; not the proven pick for resolving support conversations at scale.",
     relatedBlogSlugs: ['best-ai-agents-for-small-business-2026', 'best-ai-agents-customer-service-2026', 'multi-agent-ai-systems-explained-2026'],
-    rating: 3.8, lastTested: "December 2026", lastTestedISO: "2026-12-12", datePublished: "2026-12-12", timeUsed: "Researched Dec 2026",
+    rating: 3.8, lastVerified: "December 2026", lastVerifiedISO: "2026-12-12", datePublished: "2026-12-12", timeUsed: "Researched Dec 2026",
   },
   'popai-sheets': {
     whatIs: "PopAi Sheets is an AI spreadsheet editor for Excel and Google Sheets, sold as a standalone product separate from the main PopAi workspace. Its focus is extraction: upload PDFs, receipts or messy CSVs, or describe what you need in plain English, and it produces a structured table you can export to Excel, CSV or PDF — and a drafted report from the findings if you want one.",
@@ -1478,7 +1480,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**PopAi Sheets pricing (2026):**\n- Free: limited usage — enough to test extraction quality on your own documents, which is the only test worth running.\n- Paid: AI Sheets is billed as a standalone product with its own premium tier, separate from the main PopAi workspace subscription.\n\nFull tier details were not published at the time of writing, so check the current pricing page. Do not assume a PopAi workspace subscription includes AI Sheets — it does not.",
     verdict: "Worth a look if your spreadsheet bottleneck is documents rather than formulas, since that focus separates it from tools now competing directly with native Excel and Sheets assistants. Treat the \"hallucination-free\" marketing with appropriate scepticism and verify extracted figures. Independent evidence is thin, so run the free tier on your own hardest documents before paying.",
     relatedBlogSlugs: ['ai-tools-for-solopreneurs-2026', 'best-free-ai-tool-plans-2026'],
-    rating: 3.7, lastTested: "September 2026", lastTestedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
+    rating: 3.7, lastVerified: "September 2026", lastVerifiedISO: "2026-09-18", datePublished: "2026-09-18", timeUsed: "Researched Sep 2026",
   },
   aippt: {
     whatIs: "AiPPT.com is an AI presentation generator that turns a text prompt, an uploaded Word or PDF file, a pasted outline, or a webpage URL into a complete, designed slide deck. It offers three generation modes — a one-shot Classic builder, an agent-driven Flow mode, and an image-heavy Visual mode — plus a large filterable template library and one-click export to PPT, PDF or image.",
@@ -1495,7 +1497,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Is AiPPT.com free?** There's a free plan, but it's a one-time 140-credit allocation capped at 10 slides per deck on the base generation model — not a recurring monthly amount.\n\n**AiPPT.com pricing (2026):**\n- Free: 140 credits (one-time), up to 10 slides per deck, base generation model, PPT/PDF/image export.\n- Plus (from ~$3–9/month depending on billing term and region): 600 credits/month, up to 20 slides per deck, advanced generation model.\n- Pro (from ~$4–11.49/month): 1,200 credits/month, up to 50 slides per deck, access to state-of-the-art generation models.\n- Lifetime (~$108–140 one-time, reported — verify at checkout): a one-time alternative to a recurring Plus/Pro subscription.\n\nDollar figures for Plus, Pro and Lifetime vary across third-party listing sites and weren't independently confirmed on the live pricing page at review time — check the current price at aippt.com/price before buying.",
     verdict: "Worth trying via the free plan if your bottleneck is turning existing material — a document, an outline, a rough prompt — into a designed deck fast, especially if the one-time Lifetime plan appeals over another subscription. The catch is evidence, not functionality: independent reviews are scarce and published pricing is inconsistent across listing sites, so verify the current price at checkout and don't take marketing claims at face value until you've tested output quality on your own content.",
     relatedBlogSlugs: ['best-ai-presentation-tools-2026'],
-    rating: 3.9, lastTested: "September 2026", lastTestedISO: "2026-09-25", datePublished: "2026-09-25", timeUsed: "Researched Sep 2026",
+    rating: 3.9, lastVerified: "September 2026", lastVerifiedISO: "2026-09-25", datePublished: "2026-09-25", timeUsed: "Researched Sep 2026",
   },
   'presentation-intelligence': {
     whatIs: "Presentation Intelligence, branded Pi and hosted at pi.inc, is an AI presentation generator that turns a prompt, PDF, Word file, PowerPoint, webpage or image into a fully designed slide deck. Its Design Engine generates content and layout together rather than pouring AI text into a fixed template. A free plan and paid Pro, Max and Studio plans are published, with Pro at $168 a year.",
@@ -1512,7 +1514,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Pi pricing (from pi.inc/pricing, October 2026):**\n- Free: 400-point welcome bonus, up to 10 cards per prompt, 100 MB storage. Export requires a membership.\n- Pro: $168 per year (about $14 per month), or $240 a year paid monthly. 12,000 credits a month, up to 50 cards per prompt, 100 GB storage, multi-format export.\n- Max: $336 per year. Studio: $888 per year.\n\nNo team or enterprise tier is published. Plan limits for young products change, so confirm before you subscribe.",
     verdict: "A wide range of input formats and a free plan for testing make Pi an easy tool to try for turning existing material into slides. The constraint is evidence and maturity, not concept: reviews are thin, large imports can fail, free-plan export needs a membership, and there is no enterprise tier. Good for individuals and small teams; not the safe pick for a company-wide rollout.",
     relatedBlogSlugs: ['best-ai-presentation-tools-2026', 'ai-tools-for-solopreneurs-2026'],
-    rating: 3.9, lastTested: "September 2026", lastTestedISO: "2026-09-21", datePublished: "2026-09-21", timeUsed: "Researched Sep 2026",
+    rating: 3.9, lastVerified: "September 2026", lastVerifiedISO: "2026-09-21", datePublished: "2026-09-21", timeUsed: "Researched Sep 2026",
   },
   'renderforest': {
     whatIs: "Renderforest is an all-in-one AI creative platform covering video, images, audio, logos, mockups and a website builder under one account. It offers 1,200+ video templates plus AI generators that run on models such as Google Veo 3.1, Kling 3.0 Omni and Seedance 2.5 alongside Renderforest's own engine. It has a free plan and Lite, Pro and Business paid plans.",
@@ -1529,7 +1531,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Renderforest pricing (verify on renderforest.com/subscription):**\n- Free: access to basic templates and tools; exports carry a Renderforest watermark and are limited in resolution.\n- Lite, Pro and Business: paid tiers that remove the watermark and enable higher-quality exports, including Full HD and 4K. Commercial usage rights are included on paid plans, and Business adds a reseller license.\n\nMonthly prices vary by tier and billing period and are not reproduced here because third-party listings disagree; confirm the current rate at checkout. Upgrade when you need watermark-free HD or 4K output or commercial use.",
     verdict: "A sensible choice when you want video, images, logos and a basic website covered by one subscription and are happy with template-led, semi-custom output. It is not the strongest tool in any single category and it is not built for cinematic production, so pick a specialist if one task dominates your work. Start on the free plan to judge output quality, then upgrade only when you need watermark-free exports.",
     relatedBlogSlugs: ['best-ai-video-generators-2026', 'best-ai-logo-makers-free-2026', 'best-invideo-alternatives-2026'],
-    rating: 4.0, lastTested: "October 2026", lastTestedISO: "2026-10-08", datePublished: "2026-09-30", timeUsed: "Researched Oct 2026",
+    rating: 4.0, lastVerified: "October 2026", lastVerifiedISO: "2026-10-08", datePublished: "2026-09-30", timeUsed: "Researched Oct 2026",
   },
   'pixverse': {
     whatIs: "PixVerse is an AI video generator for short clips. You type a prompt or upload an image, and its own models, led by PixVerse V6, turn it into a video. The same account adds effect templates, lip sync, consistent characters, an AI agent, a node-based Canvas, mini-apps and mobile apps. Pro and higher plans also unlock third-party video models such as Seedance, Kling and Sora 2.",
@@ -1546,7 +1548,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**PixVerse pricing (verify on app.pixverse.ai/subscribe):**\n- Free: 60 starting credits + 30 daily credits, up to 540p, watermarked, PixVerse models only.\n- Standard ($10/month, or $8/month yearly): 1,200 credits every 30 days + 60 daily, up to 720p, no watermark.\n- Pro ($30/month, or $24/month yearly): 6,000 credits every 30 days, up to 4K, third-party video models.\n- Premium and Ultra: 15,000 and 25,000 credits every 30 days; check the current price on the pricing page.\n\nCredit packs start at $5 for 500 credits. Daily and membership credits expire if unused, so pick a plan that matches how often you actually generate.",
     verdict: "A strong, low-cost pick for short, stylized social clips, with one of the more usable free plans in AI video. Start free to judge the output, then move to Standard once you need watermark-free 720p. Pick a cinematic model or a template video tool instead if your work centres on long scenes or full explainers.",
     relatedBlogSlugs: ['best-ai-video-generators-2026', 'best-ai-tools-for-youtube-creators-2026', 'best-ai-tools-for-content-creators-free-2026', 'best-ai-tools-for-social-media-2026'],
-    rating: 4.1, lastTested: "October 2026", lastTestedISO: "2026-10-10", datePublished: "2026-10-10", timeUsed: "Researched Oct 2026",
+    rating: 4.1, lastVerified: "October 2026", lastVerifiedISO: "2026-10-10", datePublished: "2026-10-10", timeUsed: "Researched Oct 2026",
   },
   'youcam': {
     whatIs: "YouCam Online Editor is a browser-based AI photo editor from Perfect Corp, so there is nothing to download. Its photo tools include a Photo Enhancer that upscales to 4K, an Object Remover, background removal and change, Photo Repair for old photos, Face Retouch, Face Reshape, AI Lighting, Colorize, an Image Extender and an AI Headshot Generator. The same account adds video tools and an AI agent that edits by chat.",
@@ -1563,7 +1565,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**YouCam Online Editor pricing (verify on yce.perfectcorp.com):**\n- Free start: new users get 5 free credits, with no credit card needed.\n- Credits: advanced tools run on credits, which you can buy individually.\n- Membership: a credit-based membership is also offered.\n\nWe do not quote a monthly price. We could not find a current official plan table, and third-party listings disagree. Check the official pricing page, and judge the output on your free credits first.",
     verdict: "A convenient browser tool for quick AI photo fixes, with a wide toolset and a small free start. Try the 5 free credits on your own photos, then check the official pricing page before you commit. Professionals who retouch in Photoshop or Lightroom should look at plug-in tools such as Retouch4me instead.",
     relatedBlogSlugs: ['best-ai-photo-upscaler-tools-2026', 'best-ai-headshot-tools-linkedin-2026', 'best-ai-tools-for-social-media-2026', 'best-ai-tools-for-content-creators-free-2026'],
-    rating: 3.7, lastTested: "October 2026", lastTestedISO: "2026-10-13", datePublished: "2026-10-13", timeUsed: "Researched Oct 2026",
+    rating: 3.7, lastVerified: "October 2026", lastVerifiedISO: "2026-10-13", datePublished: "2026-10-13", timeUsed: "Researched Oct 2026",
   },
   "tidio": {
     whatIs: "Tidio is a customer-service platform for small and mid-sized businesses. It puts live chat, ticketing, email and social conversations in one inbox, and adds Lyro, an AI agent that answers visitor questions, plus Flows, which automate chat prompts and follow-ups. It runs as a chat widget on your website.",
@@ -1580,7 +1582,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Tidio pricing (USD; verify on tidio.com/pricing):**\n- Free: $0, with 50 billable conversations a month, 10 seats and the first 100 Flows visitors a month.\n- Starter: $24.17 a month billed yearly ($29 billed monthly, per a third-party tracker), with 100 billable conversations and 50 one-off Lyro conversations.\n- Growth: from $49.17 a month billed yearly ($59 billed monthly), from 250 billable conversations, with advanced analytics and user permissions.\n- Plus: from $300 a month plus usage. Premium: quote only.\n- Lyro AI agent add-on: from $32.50 a month billed yearly, with a 7-day free trial.\n- No-branding add-on: $16.67 a month on Starter and Growth.\n\nTidio does not publish overage rates on the page we checked. Confirm the checkout total and renewal terms before paying.",
     verdict: "A sensible low-cost start for live chat on a small business site, with a free plan you can test on real traffic. Treat Lyro as a separate cost, check the renewal and refund terms before paying for a year, and look at Intercom, Zendesk or Freshdesk if you need guaranteed AI resolution at larger scale.",
     relatedBlogSlugs: ['best-ai-agents-customer-service-2026', 'ai-tools-for-solopreneurs-2026', 'best-ai-agents-for-small-business-2026', 'best-ai-receptionist-small-business-2026'],
-    rating: 3.8, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.8, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "soundraw": {
     whatIs: "Soundraw is an AI music generator for royalty-free instrumental tracks. You choose a genre and mood, then use a browser mixer to switch instruments on and off and adjust intensity, tempo and length, and Soundraw rebuilds the track. Its AI is described as trained only on music its in-house team created.",
@@ -1597,7 +1599,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Soundraw pricing (USD; verify on soundraw.io/pricing):**\n- Creator: $16.99 a month on yearly billing ($19.99 monthly, per the Creator plan page), with unlimited mp3 downloads.\n- Artist Starter: $29.99 a month on yearly billing, 10 downloads a month, mp3.\n- Artist Pro: $35.99 a month on yearly billing, 20 downloads a month, mp3, WAV and stems.\n- Artist Unlimited: about $50 a month on yearly billing, unlimited downloads, mp3, WAV and stems.\n- Enterprise: for companies with 10 or more employees, contact Soundraw.\n\nThe pricing page also shows lower figures for each plan (Creator $11.04) without labeling them, and says \"up to 67% off with annual\". It describes no free plan or trial, though a Try for free link leads to the generator. Confirm the checkout total.",
     verdict: "A straightforward pick for creators who need royalty-free background music with a clear commercial license. Read the cancellation exceptions and the Content ID rule first, confirm the price at checkout since Soundraw's pages differ, and look at a vocal-capable generator such as Suno if you want full songs.",
     relatedBlogSlugs: ['best-ai-music-generator-tools-2026', 'best-ai-tools-for-youtube-creators-2026', 'best-ai-tools-for-content-creators-free-2026', 'best-ai-podcast-tools-2026'],
-    rating: 3.6, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.6, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "vidiq": {
     whatIs: "vidIQ is a YouTube growth tool that combines keyword and niche trend research, data-backed video ideas, channel analytics and an AI Coach. It is used alongside YouTube to decide what to make and how to title and optimize it. vidIQ also lists an MCP connection so its data can be used inside Claude, ChatGPT or other AI tools.",
@@ -1614,7 +1616,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**vidIQ pricing (USD; verify on vidiq.com/plans):**\n- Free: $0, with 150 AI credits a month, niche trends, content ideas, AI Coach tips and the vidIQ MCP connection.\n- Boost: 2,000 AI credits a month, billed yearly. Third-party trackers list about $199 a year.\n- Max: 6,000 AI credits a month, billed yearly. Third-party trackers list about $39 a month billed yearly.\n- Coaching + Boost: mentioned in vidIQ's FAQ; a third-party tracker lists about $99 a month billed yearly.\n- Enterprise: contact sales, for more than 3 channels or several team members.\n\nThe plans page text we could read showed no Boost or Max prices, and trackers disagree on monthly pricing, so we do not quote a monthly price. Confirm the total and the refund terms before paying for a year.",
     verdict: "A reasonable starting point for YouTubers who want research, ideas and analytics in one tool, with a free plan to test the workflow. Confirm Boost and Max prices on vidiq.com before paying, remember that both are billed yearly, and compare TubeBuddy if you need a published monthly price.",
     relatedBlogSlugs: ['best-ai-tools-for-youtube-creators-2026', 'best-ai-tools-for-youtubers-2026', 'best-ai-tools-for-content-creators-free-2026', 'best-ai-voice-for-faceless-youtube-channels'],
-    rating: 3.6, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.6, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "appsumo": {
     whatIs: "AppSumo is a digital marketplace for business software, founded in 2010 by Noah Kagan. It partners with software companies to sell tools at reduced prices, including lifetime deals that cost a one-time payment with no monthly fee. It advertises discounts of up to 95% and a 60-day money-back guarantee.",
@@ -1631,7 +1633,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**AppSumo pricing (USD; verify on appsumo.com):**\n- Deals: a one-time payment that varies by deal, with access for as long as the vendor operates and honors the deal.\n- Refund window: AppSumo advertises a 60-day money-back guarantee. The window is most commonly 60 days and is listed on each deal page, and some listings are excluded.\n- Plus (optional, third-party figures): $12 a month, $99 a year with $100 a year in store credit, or $199 a year for Pro with a 24-month shutdown coverage period. All tiers list 10% off deals and early access.\n\nWe do not name current deals because they change. Read the Deal Terms section before you buy, and confirm Plus prices on AppSumo.",
     verdict: "A useful way to try software for a one-time price, as long as you treat lifetime as 'while the vendor lasts'. Read each deal's refund terms, redeem on the day you buy, and buy only the tier you need now. Skip it if you need long-term vendor guarantees.",
     relatedBlogSlugs: ['best-ai-tool-lifetime-deals-appsumo-2026', 'best-free-ai-tool-plans-2026', 'ai-tools-for-solopreneurs-2026', 'best-ai-tools-for-startups-2026'],
-    rating: 3.6, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.6, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "spaceship": {
     whatIs: "Spaceship is a domain registrar that also sells web hosting, business email and an AI site builder. Its domains page lists .com at $8.88 for the first year, $9.98 to renew and $9.48 to transfer, with a $0.20 ICANN fee added each year. Domain privacy is free on eligible registrations and transfers. The same account covers shared hosting, EasyWP managed WordPress, VPS, a CDN, Spacemail business email and Alf Website Studio.",
@@ -1648,7 +1650,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Spaceship pricing (USD; verify on spaceship.com before buying):**\n- .com registration: $8.88 for the first year (list price $9.66), plus a $0.20 ICANN fee.\n- .com renewal: $9.98 per year, plus the ICANN fee.\n- .com transfer: $9.48 (list price $9.98).\n- Domain privacy: free on eligible registrations and transfers.\n- Spacemail: Pro $18.88 for two years, Business $28.68 and Advanced $44.69, each with a 30-day free trial. Higher tiers show introductory discounts, so check renewal terms.\n\nDomains are generally non-refundable. Read the refund policy before you buy a promotional domain, because promotional purchases are not eligible for a refund.",
     verdict: "A strong pick for a low-cost .com with free privacy and a modest renewal, with hosting and email available in the same account. Treat every domain purchase as final, check the exact extension price at checkout, and look at BigRock instead if you want rupee pricing or phone support.",
     relatedBlogSlugs: ['domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026', 'best-ai-website-builders-2026', 'ai-tools-for-solopreneurs-2026'],
-    rating: 4.1, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 4.1, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "bigrock": {
     whatIs: "BigRock is an ICANN-accredited domain registrar and web host aimed at Indian buyers, with prices shown in rupees. It sells domains, shared, WordPress, reseller and VPS hosting, dedicated servers, business email, SSL certificates and a website builder. Its pages say its platform powers over 6 million domains and that it has joined forces with HostGator India.",
@@ -1665,7 +1667,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**BigRock pricing (INR; verify on bigrock.in before buying):**\n- .com: ₹1 for year one on a three-year registration (regular first year ₹749), then ₹1,405 a year. Standard renewal is ₹1,479.\n- .in: ₹1 for year one on a three-year registration (regular first year ₹549), then ₹899 a year.\n- .ai: ₹4,699 for year one, two-year purchase required. .net ₹1,199 and .org ₹999 are shown in the site header.\n- Shared hosting: from ₹69 a month. VPS: ₹289 to ₹329 a month depending on the page. Google Workspace: ₹96 a month.\n- Domain Protect+ (contact-info hiding) is a separate add-on; no price was shown.\n\nThe ₹1 offer is limited-time, and some pages disagree on regular prices. Check the checkout total, including any taxes.",
     verdict: "A reasonable pick for India-based owners who want rupee pricing and will keep the domain for three years. Judge the offer by the renewal price, budget for privacy separately, and look at Spaceship instead if you want free privacy and one-year flexibility.",
     relatedBlogSlugs: ['domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026', 'best-free-ai-tools-for-students-in-india-2026', 'best-ai-website-builders-2026'],
-    rating: 3.5, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.5, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "site123": {
     whatIs: "SITE123 is a drag-and-drop website builder aimed at beginners. It is not an AI site generator: you pick a template, fill in sections and publish. Its pricing page lists a Free plan with 250 MB of storage and bandwidth on a SITE123 subdomain, and paid Premium plans that add a custom domain, more storage and bandwidth, store features and removal of the SITE123 floating tag. Premium plans carry a stated 14-day money-back guarantee.",
@@ -1681,7 +1683,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**SITE123 pricing (USD; verify on site123.com before buying):**\n- Free: $0, 250 MB storage, 250 MB bandwidth, SITE123 subdomain, no time limit.\n- Premium plans: Basic, Advanced, Professional and Gold are listed on the pricing page, and some reviews also list Platinum. One May 2026 reading shows Basic from about $10.80 a month.\n- Prices depend on the term. One reviewer lists Basic from $19 a month on a 3-month term down to $5 on a 120-month term, so the same plan can look very different between sources.\n- A 14-day money-back guarantee is stated on Premium plans.\n\nConfirm the plan, term and total at checkout before paying.",
     verdict: "A sensible starting point if you want a plain, non-AI builder with a free plan and live support. Judge it by the checkout total for the term you pick, and look at an AI builder instead if you want the site drafted for you.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'launch-an-ai-built-website-2026', 'best-free-ai-tools-for-students-in-india-2026', 'lovable-vs-wegic-vs-readdy-vs-creao-2026'],
-    rating: 3.7, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.7, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "network-solutions": {
     whatIs: "Network Solutions is a long-established domain registrar and web host. Besides domains it sells hosting, website builders, business email and SSL certificates. The main thing to know is the price shape: a May 2026 price tracker lists a .com at $9.59 for the first year and $32.99 to renew, and third-party reviews quote renewals between about $29 and $38. Domain privacy is a paid add-on rather than included.",
@@ -1697,7 +1699,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Network Solutions pricing (USD; verify on networksolutions.com before buying):**\n- .com registration: $9.59 for the first year on a price tracker read on 26 May 2026, against a regular first-year price of $11.99 on the same tracker. Some reviews quote $20 to $25.\n- .com renewal: $32.99 a year on the tracker. Other sources list $28.99 on the vendor's pricing page and $37.99 in reviews.\n- .com transfer: $10.99 on the tracker.\n- Domain privacy: a paid add-on; the price was not confirmed.\n\nThe renewal price is the one to budget for. Confirm the registration total, renewal price and add-ons at checkout.",
     verdict: "A recognisable registrar with a wide choice of add-ons, but one of the more expensive places to keep a .com. Compare the renewal price and the cost of privacy against Spaceship before you register.",
     relatedBlogSlugs: ['domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026', 'best-ai-website-builders-2026', 'best-free-ai-tools-for-students-in-india-2026'],
-    rating: 3.0, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.0, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   "perplexity-comet": {
     whatIs: "Perplexity Comet is an AI web browser built on Chromium. A sidecar assistant reads the page you are on and answers questions about it, and it can act on your behalf. Comet launched in July 2025 for Perplexity Max subscribers and became free for everyone on 2 October 2025. Comet Plus is an optional $5 a month add-on with publisher content, and it is included with Perplexity Pro and Max.",
@@ -1713,7 +1715,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Perplexity Comet pricing (USD; verify on perplexity.ai before buying):**\n- Comet browser: free for everyone since 2 October 2025.\n- Comet Plus: $5 a month, adding publisher content. It is included with Perplexity Pro and Max.\n- Perplexity Pro: $20 a month per a third-party guide, with Comet Plus included.\n- Perplexity Max: $200 a month; at launch it also carried a background assistant.\n\nOne review notes that Perplexity's old pricing URL stopped working in June 2026, so confirm current plans on its main site.",
     verdict: "Worth installing if you already use Perplexity, because the browser is free and costs nothing to test. Decide on Pro or Max separately, and check what the assistant can do on signed-in pages before you rely on it.",
     relatedBlogSlugs: ['chatgpt-atlas-vs-perplexity-comet-vs-dia-2026', 'perplexity-ai-review-2026', 'perplexity-pro-vs-chatgpt-plus-vs-claude-pro-freelancers-2026', 'chatgpt-alternatives-free-2026'],
-    rating: 3.9, lastTested: "October 2026", lastTestedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
+    rating: 3.9, lastVerified: "October 2026", lastVerifiedISO: "2026-10-16", datePublished: "2026-10-16", timeUsed: "Researched Oct 2026",
   },
   'alf-website-studio': {
     whatIs: "Alf Website Studio is Spaceship's conversational website builder. You describe the site to Alf, Spaceship's AI assistant, which generates the pages, copy, branding and images; you then refine the result by chat or in a visual editor. Hosting, domain connection and an SSL certificate are handled for you. Spaceship's published pricing is a 30-day free trial, then $5 per month.",
@@ -1731,7 +1733,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     verdict: "A low-friction option for non-technical users who want a site, hosting and SSL bundled at a fixed $5 per month, with both chat and visual editing. It gets stronger the more your domain already lives at Spaceship and weaker if you want hosting flexibility or an easy way out. Run the free trial with a real brief before deciding, and read the documentation on hosting limits first.",
     vsVerdict: { tool: "Wegic", summary: "Alf Website Studio bundles hosting, domain connection and SSL at $5 per month and keeps you inside Spaceship's ecosystem. Wegic is a stand-alone chat-built site generator with credit-based pricing. Choose Alf if you already use Spaceship and want one bill; compare Wegic if you want a builder that is not tied to one registrar. The full comparison is in the linked article.", compareSlug: "wegic-vs-alf-website-studio" },
     relatedBlogSlugs: ['launch-an-ai-built-website-2026', 'best-ai-website-builders-2026', 'ai-tools-for-solopreneurs-2026'],
-    rating: 3.8, lastTested: "October 2026", lastTestedISO: "2026-10-08", datePublished: "2026-09-22", timeUsed: "Researched Oct 2026",
+    rating: 3.8, lastVerified: "October 2026", lastVerifiedISO: "2026-10-08", datePublished: "2026-09-22", timeUsed: "Researched Oct 2026",
   },
   'jetpack-ai-assistant': {
     whatIs: "Jetpack AI Assistant is the AI writing feature built into the Jetpack plugin for WordPress. Jetpack describes it as generating post drafts, titles, translations and summaries inside the editor, and third-party guides add tone adjustment and spelling and grammar correction. Jetpack's pricing page lists 20 requests on the Free, Security and Growth plans and high request capacity on the Complete bundle.",
@@ -1748,7 +1750,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Jetpack AI Assistant pricing (verify on jetpack.com):**\n- Free, Security and Growth plans: 20 requests.\n- Complete bundle: high request capacity. Listed at $24.95 per month for the first year on yearly billing, then $49.95 per month, per Jetpack's pricing page.\n- AI-only paid tier: reported by third parties at roughly $9.95 per month on yearly billing; confirm the current rate and any promotion on Jetpack's AI page.\n\nJetpack offers a 14-day refund on yearly plans and 7 days on monthly plans. Free usage is a small fixed allowance, so budget for a paid option if you publish regularly.",
     verdict: "A handy in-editor shortcut for WordPress users who want occasional AI help without leaving the page. The 20-request free allowance is enough to try it, and only the Complete bundle raises the cap on Jetpack's current plan table. Choose a standalone writing tool if you are not on WordPress or need advanced writing features.",
     relatedBlogSlugs: ['best-ai-writing-tools-for-beginners-2026', 'best-ai-website-builders-2026'],
-    rating: 3.5, lastTested: "October 2026", lastTestedISO: "2026-10-08", datePublished: "2026-09-22", timeUsed: "Researched Oct 2026",
+    rating: 3.5, lastVerified: "October 2026", lastVerifiedISO: "2026-10-08", datePublished: "2026-09-22", timeUsed: "Researched Oct 2026",
   },
   'domain-com': {
     whatIs: "Domain.com is a domain registrar and web-presence provider offering domain registration, hosting, email, SSL certificates and website-building products. Existing 2026 price research lists a .com at $5.00 for the first year, $22.99 to renew and $10.99 to transfer. Those figures are dated, so check the current checkout total.",
@@ -1759,7 +1761,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**Domain.com pricing (USD; dated figures, verify before buying):**\n- .com registration: $5.00 for the first year.\n- .com renewal: $22.99 per year.\n- .com transfer: $10.99.\n\nConfirm the current registration, renewal, privacy, tax and add-on totals at checkout.",
     verdict: "A workable short-project registrar when the introductory price is the priority. It is a weaker long-term value than Spaceship on the dated renewal figures, so compare the full renewal and privacy cost before registering.",
     relatedBlogSlugs: ['domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026'],
-    rating: 3.2, lastTested: 'October 2026', lastTestedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
+    rating: 3.2, lastVerified: 'October 2026', lastVerifiedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
   },
   ssls: {
     whatIs: "SSLs.com sells TLS/SSL certificates for websites, including domain validation, organization validation and extended validation. Its catalog includes single-domain, wildcard and multi-domain certificates, with official pages describing SHA-2 encryption, site seals and guided activation. A separate certificate is only useful when your host does not already supply the HTTPS coverage you need.",
@@ -1770,7 +1772,7 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**SSLs.com pricing examples (verify current terms):**\n- Standard SSL: $3.75/year shown for one domain.\n- Standard Wildcard SSL: $38.53/year shown for wildcard coverage.\n- EV SSL: $39.75/year shown for extended validation.\n\nThe examples are dated and certificate renewal prices, validation steps and eligible domains vary by product.",
     verdict: "A broad certificate marketplace with useful wildcard and multi-domain options. It is worth comparing when your host does not include HTTPS, but unnecessary for most managed hosts that already provide a suitable certificate.",
     relatedBlogSlugs: ['domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026'],
-    rating: 3.8, lastTested: 'October 2026', lastTestedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
+    rating: 3.8, lastVerified: 'October 2026', lastVerifiedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
   },
   'wordpress-com': {
     whatIs: "WordPress.com is Automattic's managed WordPress hosting platform. It offers a free plan and paid Personal, Premium, Business and Commerce plans, with managed hosting, security and SSL. Paid plans add features such as a custom domain for the first year, premium themes and plugins; the platform also includes an AI-assisted site builder. Pressable is Automattic's higher-resource managed WordPress hosting option.",
@@ -1781,11 +1783,10 @@ Free plan documented limits: The text-to-image credit allowance depletes quickly
     pricingSection: "**WordPress.com and Pressable pricing (verify current regional prices):**\n- WordPress.com Free: $0, with platform limits.\n- WordPress.com Personal, Premium, Business and Commerce: paid plans with regional pricing; the current page shows managed hosting, a free first-year domain on paid plans, and progressively more storage, analytics, plugins, backups and store features.\n- Pressable Signature 1: $250/year, listed as $20.83/month, for one WordPress install, up to 30K visits and 20GB storage.\n\nPrices, taxes, renewals and included features vary by region and billing term. Confirm the plan and checkout total before subscribing.",
     verdict: "A sensible managed WordPress starting point with a free entry tier and a clear path from a simple site to a store. Use WordPress.com for general publishing and compare Pressable when traffic, migrations, backups and support justify the higher hosting budget.",
     relatedBlogSlugs: ['best-ai-website-builders-2026', 'best-ai-tools-for-startups-2026', 'best-ai-writing-tools-for-beginners-2026', 'domain-renewal-prices-compared-2026', 'launch-an-ai-built-website-2026'],
-    rating: 4.0, lastTested: 'October 2026', lastTestedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
+    rating: 4.0, lastVerified: 'October 2026', lastVerifiedISO: '2026-10-18', datePublished: '2026-10-18', timeUsed: 'Researched Oct 2026',
   },
 };
 
-const TODAY = new Date().toISOString().split('T')[0];
 
 // ── Map each tool slug to its compare article slugs (W1-T3 — internal linking audit fix) ──
 // Updated: added missing compare links per the audit report recommendations.
@@ -2159,7 +2160,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                     {tool.category.toUpperCase()}
                   </span>
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 11, fontWeight: 700, letterSpacing: '0.02em', color: accent, background: cardBg, border: `1px solid ${cardBrd}`, padding: '3px 10px', borderRadius: 100 }}>
-                    🔍 Independently reviewed — <time dateTime={content?.lastTestedISO ?? (content?.lastTested ? new Date(content.lastTested).toISOString().split('T')[0] : TODAY)}>{content?.lastTested || 'May 2026'}</time> · 8 min read
+                    🔍 Independently researched — desk research from public sources · 8 min read
                   </span>
                   <span style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 12, color: C.mut2 }}>
                     <User size={12} /> Reviewed by {SITE_CONFIG.authorName}
@@ -2182,7 +2183,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
 
             {/* T1.7: Author byline strip — directly below H1 per audit spec.
                 Google quality raters check for authored pages vs anonymous directories.
-                Photo + name + title + lastTested + "About the reviewer" link = +5 EEAT Trust pts. */}
+                Photo + name + title + lastVerified + "About the reviewer" link = +5 EEAT Trust pts. */}
             <div style={{
               display: 'flex', alignItems: 'center', gap: 12,
               padding: '12px 16px',
@@ -2203,7 +2204,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                 </div>
                 <div style={{ fontSize: 11, color: C.mut2 }}>
                   {SITE_CONFIG.authorTitle}
-                  {(content?.lastTested) && ` · Last tested: ${content.lastTested}`}
+                  {(content?.lastVerified) && ` · Last verified: ${content.lastVerified}`}
                 </div>
               </div>
               <a
@@ -2227,7 +2228,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               </div>
             )}
 
-            {(tool.lastTestedISO || content?.lastTested) && (
+            {(tool.lastVerifiedISO || content?.lastVerified) && (
               <span style={{
                 display: 'inline-flex', alignItems: 'center', gap: 4,
                 fontSize: 12, color: C.mut,
@@ -2236,7 +2237,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                 borderRadius: 100, padding: '3px 10px',
                 marginBottom: 16,
               }}>
-                🗓 Last reviewed: {tool.lastTestedISO ?? content?.lastTested ?? 'May 2026'} by Navneet Arya
+                🗓 Last verified: {tool.lastVerifiedISO ?? content?.lastVerified} by Navneet Arya
               </span>
             )}
 
@@ -2255,6 +2256,9 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
 
             <p style={{ fontSize: 16, lineHeight: 1.75, color: C.mut, margin: '0 0 24px', fontWeight: 300 }}>
               {tool.description}
+            </p>
+            <p style={{ fontSize: 12, lineHeight: 1.6, color: C.mut, margin: '-14px 0 22px' }}>
+              Research-only review based on public documentation, pricing, and published user reports; no hands-on testing is claimed.
             </p>
 
             {!verdictFacts && (<>
@@ -2457,7 +2461,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                 <Check size={14} color="#059669" style={{ flexShrink: 0 }} />
                 <span>
                   <strong>Free plan independently verified:</strong>{' '}
-                  {(tool.lastTestedISO && tool.pricing?.toLowerCase().includes('free'))
+                  {(tool.lastVerifiedISO && tool.pricing?.toLowerCase().includes('free'))
                     ? <span style={{ color: '#059669', fontWeight: 600 }}>YES</span>
                     : <span style={{ color: '#dc2626', fontWeight: 600 }}>NO</span>
                   }
@@ -2518,8 +2522,8 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
             fontSize: 13, color: C.mut, lineHeight: 1.6,
           }}>
             <strong style={{ color: C.txt, fontWeight: 600 }}>How this review was made: </strong>
-            Official documentation + published user reviews from G2, Trustpilot &amp; Capterra
-            + live pricing verified as of {content.lastTested || 'May 2026'}.{' '}
+            Official documentation and published user reviews from G2, Trustpilot, and Capterra.
+            {content.lastVerified ? ` Pricing verified ${content.lastVerified}.` : ' Check the vendor page for current pricing.'}{' '}
             <a
               href="/methodology/"
               style={{ color: C.a1, fontWeight: 600, textDecoration: 'none' }}
@@ -2655,7 +2659,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
             <>
               {sectionTitle('From the blog')}
               <p style={{ fontSize: 13, color: C.mut, margin: '0 0 14px', lineHeight: 1.65, fontWeight: 300 }}>
-                In-depth guides covering {tool.category.toLowerCase()} tools — tested and written by Navneet Arya.
+                In-depth guides covering {tool.category.toLowerCase()} tools — researched from public sources by Navneet Arya.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column' as const, gap: 10 }}>
                 {relatedPosts.map((p, i) => (
@@ -2888,7 +2892,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                   Free Plan Research
                 </div>
                 <div style={{ fontSize: 11, color: C.mut2 }}>
-                  {SITE_CONFIG.authorName} · documented from verified user reports · {content.lastTested}
+                  {SITE_CONFIG.authorName} · documented from verified user reports · {content.lastVerified}
                 </div>
               </div>
             </div>
@@ -2926,7 +2930,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                 href="/methodology/"
                 style={{ fontSize: 12, color: 'var(--a1)', fontWeight: 600, textDecoration: 'none' }}
               >
-                How I test every tool — full methodology →
+                How I research every tool — full methodology →
               </a>
             </div>
           </section>

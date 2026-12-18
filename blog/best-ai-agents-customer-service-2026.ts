@@ -261,21 +261,21 @@ const post: BlogPost = {
       <td style="padding:10px 14px;color:#0D9488;">45–65%</td>
       <td style="padding:10px 14px;">$0.99/resolved conv</td>
       <td style="padding:10px 14px;">AI-first SaaS + e-commerce</td>
-      <td style="padding:10px 14px;color:#888;">No (14-day trial)</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">No (14-day trial)</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Zendesk AI</td>
       <td style="padding:10px 14px;">35–55%</td>
       <td style="padding:10px 14px;">$115/agent/mo</td>
       <td style="padding:10px 14px;">Enterprise (200+ agents)</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Freshdesk Freddy</td>
       <td style="padding:10px 14px;">30–50%</td>
       <td style="padding:10px 14px;">$18/agent/mo (+ Freddy add-on)</td>
       <td style="padding:10px 14px;">Mid-market, Freshworks stack</td>
-      <td style="padding:10px 14px;color:#888;">21-day trial</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">21-day trial</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;"><a href="${AFFILIATE_LINKS['tidio']}" target="_blank" rel="sponsored nofollow noopener noreferrer">Tidio (Lyro)</a></td>
@@ -289,33 +289,33 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">50–70% (configured)</td>
       <td style="padding:10px 14px;">~$2,000/month</td>
       <td style="padding:10px 14px;">Growth-enterprise, high volume</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);background:rgba(13,148,136,.03);">
       <td style="padding:10px 14px;font-weight:600;">Salesforce Agentforce</td>
       <td style="padding:10px 14px;">40–60% (CRM-enriched)</td>
       <td style="padding:10px 14px;">$2/AI conversation</td>
       <td style="padding:10px 14px;">Enterprise, Salesforce-native</td>
-      <td style="padding:10px 14px;color:#888;">Requires SF contract</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Requires SF contract</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
       <td style="padding:10px 14px;font-weight:600;">Kustomer</td>
       <td style="padding:10px 14px;">30–45%</td>
       <td style="padding:10px 14px;">$89/user/month</td>
       <td style="padding:10px 14px;">Omnichannel consumer brands</td>
-      <td style="padding:10px 14px;color:#888;">Demo only</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Demo only</td>
     </tr>
     <tr>
       <td style="padding:10px 14px;font-weight:600;">Forethought</td>
       <td style="padding:10px 14px;">35–50%</td>
       <td style="padding:10px 14px;">~$1,500/month</td>
       <td style="padding:10px 14px;">Knowledge-management focus</td>
-      <td style="padding:10px 14px;color:#888;">Free trial available</td>
+      <td style="padding:10px 14px;color:var(--text-muted,#666);">Free trial available</td>
     </tr>
   </tbody>
 </table>
 </div>
-<p style="font-size:12px;color:#888;margin-top:-12px;"><em>AI resolution rates are rough ranges from published case studies and verified review data (G2, Trustpilot, Gartner Peer Insights). Real rates vary greatly based on knowledge base quality, query type mix, and deployment setup. Rates above assume a well-kept knowledge base and a standard e-commerce/SaaS query mix.</em></p>
+<p style="font-size:12px;color:var(--text-muted,#666);margin-top:-12px;"><em>AI resolution rates are rough ranges from published case studies and verified review data (G2, Trustpilot, Gartner Peer Insights). Real rates vary greatly based on knowledge base quality, query type mix, and deployment setup. Rates above assume a well-kept knowledge base and a standard e-commerce/SaaS query mix.</em></p>
 
 <img src="https://images.unsplash.com/photo-1686061592689-312bbfb5c055?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Computer screen showing a bar chart dashboard for tracking support metrics" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 

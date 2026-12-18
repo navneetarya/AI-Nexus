@@ -81,7 +81,7 @@ const post: BlogPost = {
   <p style="margin:8px 0 0;font-size:15px;line-height:1.6;"><strong>Aider</strong> remains the safest git-native default. Claude Code still leads on codebase reasoning depth, but Pro starts at $20/month ($17 billed yearly) with no free tier.</p>
 </div>
 
-<blockquote style="border-left:3px solid #0D9488;padding-left:16px;margin:24px 0;font-style:italic;color:#444;">The honest reason to look past Claude Code in 2026 is not quality. Opus 4.8 still leads the pack on SWE-bench Pro. It is that the terminal-agent category has closed most of the capability gap while undercutting Claude Code heavily on price. Two of the strongest alternatives here, Codex CLI and OpenCode, cost nothing beyond a subscription you may already have or your own API key. That changes the calculus for anyone not already locked into a Max plan.<br/><span style="font-style:normal;font-size:13px;color:#888;">Navneet Arya, AI Nexus</span></blockquote>
+<blockquote style="border-left:3px solid #0D9488;padding-left:16px;margin:24px 0;font-style:italic;color:#444;">The honest reason to look past Claude Code in 2026 is not quality. Opus 4.8 still leads the pack on SWE-bench Pro. It is that the terminal-agent category has closed most of the capability gap while undercutting Claude Code heavily on price. Two of the strongest alternatives here, Codex CLI and OpenCode, cost nothing beyond a subscription you may already have or your own API key. That changes the calculus for anyone not already locked into a Max plan.<br/><span style="font-style:normal;font-size:13px;color:var(--text-muted,#666);">Navneet Arya, AI Nexus</span></blockquote>
 
 <h2>Why Look Beyond Claude Code in July 2026</h2>
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Illustrative workspace for Why Look Beyond Claude Code in July 2026" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
@@ -202,7 +202,7 @@ const post: BlogPost = {
 
 <h3>5. Cursor CLI: Best If You Already Pay for Cursor</h3>
 <p>Cursor launched a genuine terminal agent, Cursor CLI, in January 2026, extending its AI-native code editor into the command line. A Cloud Handoff feature lets a terminal session and an IDE session share the same agent state.</p>
-<p>If you are already on Cursor Pro ($20/month; Cursor is now Grok Build) for the editor, Cursor CLI is effectively a free extension of a subscription you are already paying for. It gives you access to Claude, GPT, and Cursor's own models from one billing relationship.</p>
+<p>Cursor announced the name Grok Build on 30 November 2026, but the rename announcement does not establish that former Cursor subscriptions or billing carry over. Grok Build is included with Grok subscriptions; check the current vendor plan details and our <a href="/blog/cursor-grok-build-windsurf-devin-desktop-renames-2026/">dated rename and pricing update</a> before comparing CLI costs.</p>
 <p>It is a weaker pick if you are not already inside the Cursor ecosystem. There is little reason to adopt Cursor CLI for terminal work over a dedicated tool like Codex CLI or Aider, unless the IDE integration matters to you.</p>
 
 <h3>6. Warp: Best for Running Several Agents in One Terminal</h3>

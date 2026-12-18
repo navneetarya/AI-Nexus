@@ -1,7 +1,7 @@
 {
   "version": 1,
   "spec": "docs/homepage-content-format.md",
-  "updated": "2026-11-03",
+  "updated": "2026-12-18",
   "toc": {
     "heading": "Table of Contents",
     "items": [
@@ -162,8 +162,8 @@
             [
               "[Grok Build](/tools/cursor/)",
               "AI Coding",
-              "Yes — 2,000 completions/mo",
-              "$20/mo"
+              "Free tier: limited agent requests",
+              "From $8/mo (Grok Plus)"
             ],
             [
               "[Leonardo.ai](/tools/leonardo-ai/)",
@@ -231,7 +231,7 @@
             },
             {
               "term": "Best AI Coding Tool",
-              "text": "[Grok Build](/tools/cursor/) — multi-file AI refactoring, @Codebase context, VS Code-compatible.",
+              "text": "[Grok Build](/tools/cursor/) — its agent can search your codebase and edit multiple files; Grok's official pricing lists the coding agent in its subscriptions.",
               "more": {
                 "label": "See all AI coding tool reviews →",
                 "href": "/best-ai-coding-tools/"
@@ -540,7 +540,7 @@
         {
           "type": "paragraph",
           "variant": "noteLoose",
-          "text": "**Data points:** {{toolCount}} tools researched · Desk research from public sources, no hands-on testing · Published user reviews analysed where available · Pricing verified quarterly against official pages · No sponsored rankings · Research ongoing since 2022 · [About the Reviewer](/about/) · [Full Methodology](/methodology/)"
+          "text": "**Data points:** {{toolCount}} tools researched · Desk research from public sources, no hands-on testing · Published user reviews analysed where available · Pricing verified monthly against official pages · No sponsored rankings · Research ongoing since 2022 · [About the Reviewer](/about/) · [Full Methodology](/methodology/)"
         }
       ]
     }

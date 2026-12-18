@@ -651,7 +651,7 @@ function App() {
 
   updateMeta(
       `Best AI Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`,
-    `Honest reviews of the best AI tools for writing, video, audio, podcasting, and productivity. Independently researched by ${SITE_CONFIG.authorName} — official docs, published user reviews, live pricing verified May 2026.`,
+    `Desk-researched AI tool reviews from public documentation, published user reports, and vendor pricing pages. No hands-on testing is claimed; pricing is checked monthly.`,
     SITE_CONFIG.siteUrl
   );
   return <HomePage navigate={navigate} {...themeProps} />;

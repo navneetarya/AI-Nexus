@@ -922,7 +922,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
             Want the full reviews?
           </h2>
           <p style={{ color: 'rgba(255,255,255,.5)', fontSize: 14, marginBottom: 24 }}>
-            Every tool on this page has a detailed review with real output examples, pros & cons, and an honest verdict from independent testing.
+            Every tool on this page has a detailed review with documented features, pricing, pros & cons, and an honest verdict from public-source research. We do not claim hands-on testing.
           </p>
           <button
             onClick={() => navigate('/')}

@@ -227,12 +227,12 @@ export const COMPARE_ARTICLES_META: CompareArticleMeta[] = [
   },
   {
     "slug": "cursor-vs-windsurf",
-    "title": "Cursor (now Grok Build) vs Windsurf (now Devin Desktop): Which AI Code Editor Wins in 2026?",
-    "seoTitle": "Cursor vs Windsurf (2026): Now Grok Build vs Devin Desktop — Which Wins?",
-    "metaDescription": "Cursor is now Grok Build and Windsurf is now Devin Desktop. Compare the two AI code editors on codebase understanding, free plans and current pricing ($20 Pro on both).",
+    "title": "Grok Build vs Devin Desktop: Which AI Code Editor Should You Choose?",
+    "seoTitle": "Grok Build vs Devin Desktop: AI Code Editor Comparison",
+    "metaDescription": "Compare Grok Build and Devin Desktop using current official plan details, published features, free usage, and verified pricing.",
     "keyword": "cursor vs windsurf",
-    "publishDate": "May 2026",
-    "winnerName": "Replit"
+    "publishDate": "December 2026",
+    "winnerName": "Grok Build"
   },
   {
     "slug": "gemini-vs-perplexity",

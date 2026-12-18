@@ -739,7 +739,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Accuracy and context awareness matter more than raw speed. A tool that generates syntactically correct but logically wrong code creates more work than it saves, so every tool below was tested against real projects, not toy snippets."
+          "text": "Accuracy and context awareness matter more than raw speed. A tool that generates syntactically correct but logically wrong code creates more work than it saves. This comparison is desk research based on vendor documentation, published user reviews, and current pricing; it does not claim hands-on tests."
         },
         {
           "type": "h3",
@@ -785,11 +785,11 @@
         },
         {
           "name": "Grok Build",
-          "text": "Grok Build (formerly Cursor, renamed 30 November 2026) is a fork of VS Code rebuilt around AI: Tab completions predict multi-line changes, and its @Codebase feature reads every file in a project to answer architecture questions or trace bugs across files. The Hobby free plan gives 2,000 completions per month. Pro at $20/month unlocks unlimited completions and full Composer for multi-file refactors — about double GitHub Copilot's price. Pro+ is $60, Ultra $200, and Teams $40/user."
+          "text": "Grok Build (formerly Cursor, renamed 30 November 2026) is described by xAI as an AI coding agent that can search a codebase, edit multiple files, run terminal commands, and fix errors. Grok's official pricing lists Grok Build with limited agent requests on Free, then Plus at $8/month, Premium at $30/month, Super at $100/month, and Ultra at $200/month. The pricing page does not list a separate Pro+, standalone Grok Build Teams, or per-user price. See the [dated rename and official-pricing update](/blog/cursor-grok-build-windsurf-devin-desktop-renames-2026/) before comparing plans."
         },
         {
           "name": "Devin Desktop",
-          "text": "Devin Desktop (formerly Windsurf, renamed in June 2026 under Cognition) gives generous AI completions on its free plan — more than Grok Build's Hobby limits. Its Cascade agent plans multi-step coding tasks and shows a diff across affected files before applying anything, which suits cautious teams needing an audit trail. The $20/month Pro plan matches Grok Build's Pro tier for comparable capability, though its full-codebase query is weaker than Grok Build's Composer. Max is $200 and Teams $80/user."
+          "text": "Devin Desktop (formerly Windsurf, renamed in June 2026 under Cognition) lists Free with unlimited inline edits and Tab completions, Pro at $20/month, Max at $200/month, and Teams at a flat $80/month for up to 100 members with shared credits. These are vendor-published plan details, not a feature benchmark; check Devin's page for current limits and terms."
         }
       ],
       "pricing": [
@@ -805,17 +805,17 @@
         },
         {
           "name": "Grok Build",
-          "price": "Free + $20/mo",
+          "price": "Free + Grok subscriptions from $8/mo",
           "bestFor": "Chat-first, multi-file refactors"
         },
         {
           "name": "Devin Desktop",
-          "price": "Free + $20/mo",
-          "bestFor": "A free-tier Grok Build alternative"
+          "price": "Free + Pro from $20/mo; Teams $80/mo flat",
+          "bestFor": "Free inline edits and published team plans"
         }
       ],
       "mistakes": [
-        "Do not pay for Grok Build (formerly Cursor) if you only need inline autocomplete. GitHub Copilot costs half as much for that job.",
+        "Do not choose a coding subscription solely from its brand or headline price; compare its included features and usage limits with your actual workflow.",
         "Do not use Replit for production workloads. It is built for learning and prototypes, not heavy traffic.",
         "Do not trust AI-generated code blindly. Review every output for security and edge cases before shipping."
       ],

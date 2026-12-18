@@ -1,6 +1,6 @@
 # AI Nexus — Full Content Export
 # https://ainexustools.online
-# Generated: 2026-12-15
+# Generated: 2026-12-18
 # Author: Navneet Arya
 # Purpose: Machine-readable flat-text for AI crawler ingestion (llms-full.txt standard)
 # All tool reviews are independently researched. Affiliate links disclosed on every page.
@@ -2181,7 +2181,7 @@ MCP (Model Context Protocol) is an open standard, introduced by Anthropic in Nov
 
 ## Cursor Is Now Grok Build, Windsurf Is Now Devin Desktop: What Changed and What You Pay
 **URL:** https://ainexustools.online/blog/cursor-grok-build-windsurf-devin-desktop-renames-2026
-Two of the best-known AI code editors changed names this year. Cursor is now Grok Build (announced 30 November 2026) and Windsurf is now Devin Desktop (June 2026). Here is what changed, what existing users pay, and what to consider instead.
+Cursor was renamed Grok Build and Windsurf is now Devin Desktop. Compare the current official Grok subscription prices that include Grok Build with Devin Desktop individual and team plans.
 
 ## Gemini 4 Live vs ElevenLabs vs OpenAI: Voice Agent Cost 2026
 **URL:** https://ainexustools.online/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026

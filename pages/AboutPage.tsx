@@ -163,7 +163,7 @@ export function AboutPage({ navigate, isDark, toggleTheme }: { navigate: (to: st
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 12 }}>
             {[
               { n: 'No hands-on testing', label: 'reviews are desk research, not product testing' },
-              { n: 'May 2026', label: 'live pricing verified against official pages' },
+              { n: 'Monthly', label: 'live pricing verified against official pages' },
               { n: '8',       label: 'categories researched from official docs, reviews, and documented free-plan limits' },
               { n: 'Public sources', label: 'every review is built from official docs, user reviews, and pricing pages' },
             ].map(({ n, label }, i) => (

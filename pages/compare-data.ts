@@ -2682,136 +2682,111 @@ If you only pay for one: choose based on your primary use case. Writers and rese
   // ── cursor-vs-windsurf ───────────────────────────────────────────────────
   {
     slug: 'cursor-vs-windsurf',
-    title: 'Cursor (now Grok Build) vs Windsurf (now Devin Desktop): Which AI Code Editor Wins in 2026?',
-    seoTitle: 'Cursor vs Windsurf (2026): Now Grok Build vs Devin Desktop — Which Wins?',
-    metaDescription: 'Cursor is now Grok Build and Windsurf is now Devin Desktop. Compare the two AI code editors on codebase understanding, free plans and current pricing ($20 Pro on both).',
+    title: 'Grok Build vs Devin Desktop: Which AI Code Editor Should You Choose?',
+    seoTitle: 'Grok Build vs Devin Desktop: AI Code Editor Comparison',
+    metaDescription: 'Compare Grok Build and Devin Desktop using current official plan details, published features, free usage, and verified pricing.',
     keyword: 'cursor vs windsurf',
-    publishDate: 'May 2026',
-    quickAnswer: `Both editors have been renamed: Cursor became Grok Build on 30 November 2026, and Windsurf became Devin Desktop in June 2026. The products are the same editors, and both now list Pro at $20/month. Cursor (Grok Build) is the more established AI code editor with superior codebase understanding via its @codebase feature. Windsurf (Devin Desktop, by Codeium) has a more generous free tier and competitive performance on individual file completion. For complex multi-file projects, Cursor leads. For free usage, Windsurf is the better starting point.`,
-    intro: `Cursor (now Grok Build) and Windsurf (now Devin Desktop) are the two most talked-about AI-native code editors in 2026 — both built on VS Code forks, both designed to replace your existing editor with something meaningfully smarter. Cursor was renamed Grok Build on 30 November 2026 and Windsurf was renamed Devin Desktop in June 2026 after Cognition acquired it; existing plans and pricing carried over on both. This comparison keeps the familiar Cursor and Windsurf names so you can follow older reviews, and breaks down where each tool wins based on real developer workflows rather than marketing claims.`,
+    publishDate: 'December 2026',
+    lastUpdated: '2026-12-18',
+    quickAnswer: `Cursor announced the name Grok Build on 30 November 2026; Windsurf is now Devin Desktop. Grok Build is included in Grok subscriptions: Free with limited agent requests, then Plus ($8/month), Premium ($30/month), Super ($100/month), and Ultra ($200/month). Devin Desktop lists Free, Pro ($20/month), Max ($200/month), and Teams at a flat $80/month for up to 100 members. These are current published prices, not a feature benchmark; check the vendors' pages for usage limits and regional terms.`,
+    intro: `Cursor was renamed Grok Build on 30 November 2026, and Windsurf became Devin Desktop in June 2026. The old comparison URL remains available for existing links, but this page uses the current product names and current official plan details. It is desk research based on vendor documentation and pricing pages, not hands-on testing or a controlled feature benchmark.`,
     sections: [
       {
-        heading: 'Cursor vs Windsurf: what each tool actually is',
-        content: `**Cursor** is a VS Code fork built by Anysphere, with deep AI integration layered throughout the editing experience. It lets you choose between OpenAI, Anthropic and Google models as your underlying model, and adds features like @codebase queries, Composer for multi-file edits, and inline AI chat. Cursor was one of the first editors to make AI feel like a native part of the development workflow rather than a bolted-on assistant.
+        heading: 'Grok Build vs Devin Desktop: current products',
+        content: `**Grok Build** is included in the Grok subscription lineup. Grok's official help page describes an agent that searches a codebase, edits multiple files, runs terminal commands, and fixes errors. The current pricing page describes the subscription tiers and their relative usage pools.
 
-**Windsurf** is built by Codeium — a company that built its reputation on free AI code completion before expanding into a full IDE fork. Where Codeium's original product was purely a completion tool, Windsurf adds an agentic coding layer called Cascade, a full chat interface, and the broader IDE experience. Because Codeium has always operated on a free-first model, Windsurf inherits a cost structure that supports more generous free usage.
+**Devin Desktop** is listed on Devin's official pricing page alongside Free, Pro, Max, and Teams plans. The free plan includes unlimited inline edits and Tab completions; Teams is a flat $80/month for up to 100 members.
 
-Both editors are VS Code forks, which means your extensions, settings, keybindings, and muscle memory transfer with minimal configuration. Switching to either tool does not require learning a new editor — it requires learning how to use the AI features on top of the editor you already know.`,
+Product names, plans, and included features can change independently. The older Cursor/Windsurf comparison URL is retained for existing links, not as evidence that the earlier product or pricing details still apply.`,
       },
       {
-        heading: 'Where Cursor wins',
-        content: `**@Codebase for full repository context:** Cursor\'s @codebase feature lets you query your entire repository in a single AI chat message. Ask "where is the authentication logic?" or "find all places this function is called" and Cursor searches and summarises across your whole codebase. This is genuinely useful on large projects and is one of Cursor\'s most differentiating features.
-
-**AI model selection:** Cursor lets you switch between OpenAI, Anthropic and Google models at the model level — meaning you can choose the best model for each task. Windsurf is more opinionated about which models it uses, offering less flexibility for developers who have a preferred model.
-
-**Composer for multi-file edits:** Cursor\'s Composer feature allows you to make coordinated changes across multiple files in a single AI-driven workflow. This is essential for refactoring, feature additions that touch multiple modules, and any task where the change doesn\'t fit neatly into one file.
-
-**Larger community and documentation:** Cursor has been widely adopted, particularly in the startup and indie developer community. The result is a larger body of tutorials, community tips, and third-party documentation. For developers learning to use AI editors effectively, this community knowledge is genuinely valuable.
-
-**GitHub Copilot-style integrations:** Cursor integrates well with the broader VS Code extension ecosystem, including tools that developers already rely on. The AI chat works with your entire codebase context, making it more powerful than standalone chat tools for development-specific questions.`,
+        heading: 'Grok Build: documented agent workflow',
+        content: `Grok's official help describes Grok Build's agent as searching a codebase, editing multiple files, running terminal commands, and fixing errors. The pricing page says Grok Build is included across the subscription tiers, with different shared usage allowances. These statements describe published capabilities; this page has not independently benchmarked their performance.`,
       },
       {
-        heading: 'Where Windsurf wins',
-        content: `**More generous free tier:** Codeium\'s background in free AI code completion means Windsurf is built for a free-first usage model. The free plan includes more AI usage than Cursor\'s free tier, making Windsurf the better choice for developers who want to evaluate an AI editor seriously without committing to a paid plan.
-
-**Cascade for agentic workflows:** Windsurf\'s Cascade feature enables agentic coding — where the AI takes a high-level task, breaks it into steps, and executes them with confirmation checkpoints. For developers new to AI-assisted coding, Cascade\'s guided workflow is often easier to start with than Cursor\'s more open-ended Composer.
-
-**Autocomplete performance:** Windsurf\'s autocomplete is consistently rated as faster and more accurate on individual file completion tasks — a direct inheritance from Codeium\'s years of investment in code completion. If your primary use of an AI editor is line-by-line and block-level autocomplete, Windsurf\'s performance is competitive with or ahead of Cursor\'s.
-
-**Cleaner interface for new AI editor users:** Windsurf\'s UI is slightly more streamlined, which can reduce the learning curve for developers switching from a standard VS Code setup. Cursor packs more features into the interface, which is powerful for experienced users but can be overwhelming initially.
-
-**Same price, different strengths:** Both Pro plans are now $20/month, so the choice comes down to features and free-plan usage rather than cost.`,
+        heading: 'Devin Desktop: published plans',
+        content: `Devin's official plan page lists a free tier with unlimited inline edits and Tab completions, Pro at $20/month, Max at $200/month, and Teams at a flat $80/month for up to 100 members. Teams credits are shared. The plan page does not describe Teams as a per-seat price.`,
       },
       {
         heading: 'Pricing comparison for developers',
-        content: `**Cursor (Grok Build) pricing:**
-- **Hobby (free)** — Limited Agent requests and Tab completions. Functional for light use but heavy users will hit the cap quickly.
-- **Pro ($20/month)** — Unlimited Tab completions, frontier models and cloud agents with included usage. The plan most professional developers use.
-- **Pro+ ($60/month), Ultra ($200/month), Teams ($40/user/month)** — More included usage for power users and teams.
+        content: `**Grok Build** is included in the official Grok subscription plans: Free (limited agent requests), Plus ($8/month), Premium ($30/month), Super ($100/month), and Ultra ($200/month). The page does not publish separate Pro+, standalone Grok Build Teams, or per-seat prices; custom plans are sales-led.
 
-**Windsurf (Devin Desktop) pricing:**
-- **Free** — Light quota for agents, plus unlimited inline edits and Tab completions.
-- **Pro ($20/month)** — Increased quotas including frontier models and cloud agents (Devin Cloud).
-- **Max ($200/month) and Teams ($80/user/month)** — Higher quotas, Devin Bots and team controls.
+**Devin Desktop** is listed as Free, Pro ($20/month), Max ($200/month), and Teams ($80/month flat for up to 100 members).
 
-**How to decide:** If you primarily use an AI editor for autocomplete and individual file suggestions, Devin Desktop's free tier offers excellent value. If you regularly use AI for full-codebase queries, multi-file refactoring, and complex reasoning tasks, Grok Build's capabilities justify the $20/month price — the @Codebase and Composer features save meaningful time on large projects. Many developers also compare both against GitHub Copilot Pro ($10/month), which integrates directly into VS Code rather than requiring a separate editor. Pricing was checked against vendor and G2 listings in December 2026; confirm on the vendor pages before buying.`,
+**Official sources checked 18 December 2026:** [Grok pricing](https://grok.com/pricing) and [Devin pricing](https://devin.ai/pricing). Confirm regional rates, taxes, and usage allowances directly with each vendor before subscribing.`,
       },
     ],
-    verdict: `Cursor (Grok Build) is currently the stronger tool for professional development teams and complex codebases — the @codebase and Composer features are genuinely ahead of what Windsurf (Devin Desktop) offers for multi-file and full-repository workflows. Windsurf is the better choice for developers who want a capable AI editor with a more generous free plan, and its autocomplete performance is excellent.
-
-Both tools are significantly ahead of not using an AI editor at all. If you\'re on the fence, try the Windsurf free tier first — it\'s more functional than Cursor\'s free plan. If you need full-codebase queries and multi-file editing on professional projects, the $20/month Cursor Pro plan is worth it.`,
+    verdict: `The current official pages describe different subscription structures rather than equivalent Pro tiers: Grok Build is bundled with Grok subscriptions, while Devin Desktop publishes individual and team plans. Choose based on the vendor-documented workflow and the quota you need; verify actual performance and fit with your own requirements before committing.`,
     comparisonTable: [
       {
-        name: 'Cursor (Grok Build)',
-        price: 'Free/$20/mo',
-        priceUSD: 'Free/$20',
+        name: 'Grok Build',
+        price: 'Free; paid from $8/mo',
+        priceUSD: 'Free; paid from $8',
         freeplan: true,
-        aiContent: '@Codebase, Composer, multi-model',
+        aiContent: 'Codebase-searching agent, multi-file edits',
         platforms: 'Mac, Windows, Linux (VS Code fork)',
-        bestFor: 'Professional devs & complex codebases',
+        bestFor: 'Developers comparing Grok subscriptions',
         ourPick: true,
       },
       {
-        name: 'Windsurf (Devin Desktop)',
-        price: 'Free/$20/mo',
-        priceUSD: 'Free/$20',
+        name: 'Devin Desktop',
+        price: 'Free; Pro from $20/mo',
+        priceUSD: 'Free; Pro from $20',
         freeplan: true,
-        aiContent: 'Cascade, autocomplete, chat',
+        aiContent: 'Unlimited free inline edits and Tab completions',
         platforms: 'Mac, Windows, Linux (VS Code fork)',
-        bestFor: 'Budget-conscious devs, new AI editor users',
+        bestFor: 'Individuals and teams comparing published plans',
         ourPick: false,
       },
     ],
-    winnerSlug: 'replit',
-    winnerName: 'Replit',
-    winnerAffiliateLink: 'https://replit.com/refer/navneetarya1989',
-    winnerAffiliateText: 'Try Replit free — build and deploy in browser',
+    winnerSlug: 'cursor',
+    winnerName: 'Grok Build',
+    winnerAffiliateLink: 'https://grok.com/',
+    winnerAffiliateText: 'Visit Grok Build',
     pricing: {
       tools: [
         {
-          name: 'Cursor (Grok Build)',
+          name: 'Grok Build',
           free: true,
           startingPrice: '$0',
-          paidFrom: '$20/mo',
-          bestPlanFor: 'Developers using AI chat + multi-file editing daily',
+          paidFrom: '$8/mo',
+          bestPlanFor: 'Developers comparing Grok subscription usage',
         },
         {
-          name: 'Windsurf (Devin Desktop)',
+          name: 'Devin Desktop',
           free: true,
           startingPrice: '$0',
           paidFrom: '$20/mo',
-          bestPlanFor: 'Developers wanting generous free autocomplete and inline edits',
+          bestPlanFor: 'Individuals and teams comparing published plans',
         },
       ],
     },
     featureRows: [
-      { feature: 'Free plan',              toolA: 'Limited Agent requests',             toolB: 'More generous free tier',              winner: 'B' },
-      { feature: 'Paid pricing',           toolA: '$20/month',                          toolB: '$20/month',                            winner: 'tie' },
-      { feature: 'Codebase understanding', toolA: '@Codebase full-repo context',        toolB: 'Good file-level context',              winner: 'A' },
-      { feature: 'AI models available',    toolA: 'OpenAI, Claude, Gemini selectable',   toolB: 'Windsurf proprietary + models',        winner: 'A' },
-      { feature: 'Multi-file editing',     toolA: 'Composer (excellent)',               toolB: 'Cascade (competitive)',                winner: 'A' },
-      { feature: 'Autocomplete speed',     toolA: 'Good',                              toolB: 'Excellent (Codeium background)',        winner: 'B' },
+      { feature: 'Free plan',              toolA: 'Limited Grok Build agent requests', toolB: 'Unlimited inline edits and Tab completions', winner: 'tie' },
+      { feature: 'Published paid plans',   toolA: 'Grok subscriptions from $8/month',  toolB: 'Pro from $20/month; Teams $80 flat/month', winner: 'tie' },
+      { feature: 'Documented workflow',    toolA: 'Codebase search, multi-file edits, terminal commands', toolB: 'See current official plan documentation', winner: 'tie' },
+      { feature: 'Independent benchmark',  toolA: 'Not tested in this review',         toolB: 'Not tested in this review',                winner: 'tie' },
     ],
     faqs: [
       {
-        q: 'Is Cursor (Grok Build) better than Windsurf (Devin Desktop)?',
-        a: 'Cursor (now Grok Build) is better for complex multi-file projects and full codebase queries — its @Codebase feature and Composer for multi-file edits are ahead of Windsurf (now Devin Desktop). Devin Desktop is better for developers who want a more generous free plan, and its autocomplete performance is excellent. Paid Pro plans are now the same price ($20/month) on both.',
+        q: 'Is Grok Build better than Devin Desktop?',
+        a: 'The current official product pages describe different features and plan structures, but do not establish which performs better for your workflow. Compare the published features and test each on your own requirements before committing.',
       },
       {
-        q: 'Is Windsurf (Devin Desktop) free?',
-        a: 'Yes — Windsurf, now Devin Desktop, has a free plan with unlimited Tab completions and inline edits plus a light agent quota, which is more generous than Cursor\'s free tier. Paid plans start at $20/month (Pro).',
+        q: 'Is Grok Build included in a free plan?',
+        a: 'Grok’s official pricing lists a Free subscription with limited Grok Build agent requests. Paid Grok subscriptions also include Grok Build with different usage allowances.',
       },
       {
-        q: 'Is Cursor worth $20 per month?',
-        a: 'Cursor (now Grok Build) at $20/month is worth it for professional developers who regularly use AI for multi-file edits, full codebase queries, and complex refactoring tasks. The @Codebase and Composer features save meaningful time on large projects. For developers who primarily need autocomplete, Windsurf (now Devin Desktop) on its free plan or GitHub Copilot Pro at $10/month may be better value.',
+        q: 'How much does Grok Build cost?',
+        a: 'Grok Build is included in Grok subscriptions. The official page lists Plus at $8/month, Premium at $30/month, Super at $100/month, and Ultra at $200/month; custom plans are sales-led.',
       },
       {
-        q: 'Does Cursor work with VS Code extensions?',
-        a: 'Yes — Cursor is built on a VS Code fork and supports VS Code extensions. Your existing VS Code extensions, settings, and keybindings transfer to Cursor with minimal configuration. The same applies to Windsurf — both tools are designed to be drop-in replacements for VS Code with AI capabilities layered on top.',
+        q: 'How much does Devin Desktop Teams cost?',
+        a: 'Devin’s official pricing page lists Teams at a flat $80/month for up to 100 members, with shared on-demand credits. It is not a per-user price.',
       },
       {
-        q: 'Which is better for beginners — Cursor or Windsurf?',
-        a: 'Windsurf is slightly more approachable for developers new to AI editors — the interface is cleaner and the Cascade agentic feature is intuitive for guided coding tasks. Cursor has a larger community, more documentation, and more tutorials available, which helps beginners learn how to use it effectively. Both are significantly easier to start with than configuring AI tools in a standard code editor.',
+        q: 'Where can I check current plans?',
+        a: 'Check the official Grok pricing page at grok.com/pricing and Devin’s page at devin.ai/pricing. Plan names, allowances, and regional prices can change.',
       },
     ],
   },
