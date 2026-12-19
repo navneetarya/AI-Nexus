@@ -61,7 +61,14 @@ jobs:
         # creates dist/<route>/index.html for every URL in the sitemap.
         # This ensures GitHub Pages returns HTTP 200 (not 404) for all pages,
         # making them crawlable by Google, Bing, and AI answer engines.
-        run: npm run build
+        env:
+          VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
+        run: |
+          if [ -z "$VITE_TURNSTILE_SITE_KEY" ]; then
+            echo "::error::Set the VITE_TURNSTILE_SITE_KEY Actions variable before deploying."
+            exit 1
+          fi
+          npm run build
 
       - name: Check static sections match the shared JSON
         # T6.1: every <section id> on the static homepage must exist in
