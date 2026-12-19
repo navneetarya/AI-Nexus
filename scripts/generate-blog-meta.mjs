@@ -240,6 +240,10 @@ function buildMetadataFile(posts) {
       for (const field of META_FIELDS) {
         if (p[field] !== undefined) obj[field] = p[field];
       }
+      if (!obj.dateModified) obj.dateModified = obj.datePublished;
+      if (!obj.datePublished || !obj.dateModified) {
+        fail(`post "${p.slug}" (${p.__filePath}.ts) needs datePublished and dateModified`);
+      }
       return '  ' + JSON.stringify(obj, null, 2).split('\n').join('\n  ') + ',';
     })
     .join('\n');

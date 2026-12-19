@@ -85,14 +85,14 @@ export const COMPARE_ARTICLES: CompareArticle[] = [
   {
     slug: 'notta-vs-transkriptor',
     toolSlugs: ['notta', 'transkriptor'],
-    title: "Notta vs Transkriptor (2026): Which AI Transcription Tool Fits Your Audio?",
-    seoTitle: "Notta vs Transkriptor 2026: Which to Pick?",
+    title: "Notta vs Transkriptor (2026): Minutes, Languages & Business Use",
+    seoTitle: "Notta vs Transkriptor 2026: Minutes vs Teams",
     metaDescription: "Notta vs Transkriptor compared for 2026: 58 vs 100+ languages, monthly minute limits, annual vs monthly pricing, free plans and billing cautions.",
     keyword: "notta vs transkriptor",
     publishDate: 'October 2026',
     lastUpdated: '2026-10-14',
     quickAnswer: "Transkriptor is the better default for most individuals: annual Pro is $8.33 a month for 2,400 minutes against Notta's $8.17 for 1,800, and it lists 100+ languages to Notta's 58. Notta suits heavy team use, as Business removes the minute cap from $16.67 a seat. Read Notta's billing terms before any trial.",
-    intro: "Both tools turn recordings and live meetings into searchable text with speaker labels and AI summaries, and both sell it as a subscription with a monthly minute allowance. On paper they look alike. The differences that matter are the size of that allowance, the number of languages, and how each company handles billing after a trial.\n\nEverything below uses the figures on our own tool pages ([Notta review](/tools/notta/) and [Transkriptor review](/tools/transkriptor/)), which draw on each vendor's published pricing and independent review platforms, with the arithmetic worked out. No first-hand testing is claimed for either tool, and Notta's prices should be confirmed on notta.ai/pricing before you pay.",
+    intro: "Both tools turn recordings and live meetings into searchable text with speaker labels and AI summaries, and both sell it as a subscription with a monthly minute allowance. On paper they look alike. The differences that matter are the size of that allowance, the number of languages, and how each company handles billing after a trial.\n\n**See also:** [Fireflies.ai vs Transkriptor](/compare/fireflies-vs-transkriptor/) focuses on recurring meeting bots and unlimited transcription, while this page compares Notta and Transkriptor as two minute-capped plans.\n\nEverything below uses the figures on our own tool pages ([Notta review](/tools/notta/) and [Transkriptor review](/tools/transkriptor/)), which draw on each vendor's published pricing and independent review platforms, with the arithmetic worked out. No first-hand testing is claimed for either tool, and Notta's prices should be confirmed on notta.ai/pricing before you pay.",
     sections: [
       {
         heading: "The real difference: allowance, languages and billing risk",
@@ -240,14 +240,14 @@ export const COMPARE_ARTICLES: CompareArticle[] = [
   // Figures read from the vendors' own pages on 2026-10-08 (see section text for what could not be verified).
   {
     slug: 'fireflies-vs-transkriptor',
-    title: "Fireflies.ai vs Transkriptor (2026): Which AI Transcription Tool Fits How You Work?",
-    seoTitle: "Fireflies.ai vs Transkriptor 2026: Which to Pick?",
+    title: "Fireflies vs Transkriptor (2026): Meeting Bots vs Upload-Based Transcription",
+    seoTitle: "Fireflies vs Transkriptor 2026: Meeting vs File",
     metaDescription: "Fireflies.ai vs Transkriptor compared for 2026: unlimited transcription vs minute-capped plans, real pricing, free tiers, and which wins for meetings or files.",
     keyword: "fireflies vs transkriptor",
     publishDate: 'October 2026',
     lastUpdated: '2026-10-08',
     quickAnswer: "Fireflies.ai is the better default for recurring meetings: transcription is unlimited on paid plans, and Pro is $10 per seat a month on annual billing. Transkriptor suits batches of recorded files such as interviews and lectures: Pro covers 40 hours a month, with AI summaries, from $8.33 a month billed annually.",
-    intro: "Both tools turn speech into searchable text, join Zoom, Google Meet and Microsoft Teams calls, and add AI summaries on top. On paper the feature lists look almost the same in 2026, which is why most comparisons end in a coin flip. What actually decides the choice is what each plan limits.\n\nFireflies.ai leaves transcription itself unlimited and caps storage and AI features instead. Transkriptor caps the hours of audio you can process each month, and unused minutes expire. Everything below uses the vendors' own pricing pages, read on 8 October 2026, with the break-even arithmetic worked out where it matters. Single-tool write-ups: [Fireflies.ai review](/tools/fireflies/) and [Transkriptor review](/tools/transkriptor/).",
+    intro: "Both tools turn speech into searchable text, join Zoom, Google Meet and Microsoft Teams calls, and add AI summaries on top. On paper the feature lists look almost the same in 2026, which is why most comparisons end in a coin flip. What actually decides the choice is what each plan limits.\n\n**See also:** [Notta vs Transkriptor](/compare/notta-vs-transkriptor/) compares two uploaded-file and meeting-transcription plans, while this page focuses on Fireflies's meeting-first workflow.\n\nFireflies.ai leaves transcription itself unlimited and caps storage and AI features instead. Transkriptor caps the hours of audio you can process each month, and unused minutes expire. Everything below uses the vendors' own pricing pages, read on 8 October 2026, with the break-even arithmetic worked out where it matters. Single-tool write-ups: [Fireflies.ai review](/tools/fireflies/) and [Transkriptor review](/tools/transkriptor/).",
     sections: [
       {
         heading: "The real difference: what each plan limits",
@@ -3249,9 +3249,9 @@ The bottom line: most "which one Should I use?" questions come down to one quest
     metaDescription: 'HeadshotPro vs Aragon compared for LinkedIn headshots and professional photos in 2026. Quality compared, pricing compared, and honest verdict.',
     keyword: 'headshotpro vs aragon',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-22',
-    quickAnswer: 'HeadshotPro generates more natural-looking professional headshots and uses a simpler workflow — upload your photo, AI upscales and stylizes it. Aragon is more flexible for creative variations but requires more configuration. For LinkedIn photos: HeadshotPro. For multiple styles and angles: Aragon.',
-    intro: `AI headshot tools have become essential for professionals who need LinkedIn photos, portfolio images, or profile pictures without hiring a photographer. This comparison is based on verified user reviews, sample output galleries, and official pricing and turnaround data for HeadshotPro and Aragon.`,
+    lastUpdated: '2026-12-19',
+    quickAnswer: 'HeadshotPro remains the simpler choice for a polished LinkedIn portrait: individual packs start at $29 once, checked against the current vendor page. Aragon starts at $35 once for 40 headshots and offers more style and pack choices. For one natural-looking professional portrait, HeadshotPro. For a larger set of styles, Aragon.',
+    intro: `AI headshot tools have become essential for professionals who need LinkedIn photos, portfolio images, or profile pictures without hiring a photographer. This December 2026 update uses the vendors' current public pricing and plan terms, plus published review data. No hands-on photo-generation test is claimed.`,
     sections: [
       {
         heading: 'The key difference: Generation vs. upscaling',
@@ -3272,8 +3272,8 @@ Aragon: Upload photo → Configure style/setting → Generate variations → Rev
     ],
     verdict: `For standard LinkedIn headshots: HeadshotPro. For creative multiple styles and variations: Aragon. Most professionals will prefer HeadshotPro for its simplicity and natural-looking results.`,
     comparisonTable: [
-      { name: 'HeadshotPro', price: '$29 one-time', priceUSD: '$29 (no subscription)', freeplan: false, aiContent: 'Photo upscaling + professional enhancements', platforms: 'Web-based', bestFor: 'LinkedIn headshots, professional photos', ourPick: true },
-      { name: 'Aragon', price: '$39/mo', priceUSD: '$39 monthly subscription', freeplan: false, aiContent: 'AI photo generation with style variations', platforms: 'Web + mobile app', bestFor: 'Multiple style variations, creative headshots', ourPick: false },
+      { name: 'HeadshotPro', price: '$29 one-time', priceUSD: '$29 Basic pack', freeplan: false, aiContent: '30+ professional headshots, style and edit credits vary by pack', platforms: 'Web-based', bestFor: 'LinkedIn headshots, professional photos', ourPick: true },
+      { name: 'Aragon', price: '$35 one-time', priceUSD: '$35 Basic pack', freeplan: false, aiContent: '40+ AI headshots with multiple style and background choices', platforms: 'Web + mobile app', bestFor: 'Multiple style variations, larger packs', ourPick: false },
     ],
     winnerSlug: 'headshotpro',
     winnerName: 'HeadshotPro',

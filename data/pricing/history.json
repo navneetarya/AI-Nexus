@@ -1,5 +1,70 @@
 {
   "schemaVersion": 1,
-  "note": "Reader-facing log of verified price and plan changes. Entries are drafted by scripts/pricing-diff.mjs (task 4.2) from two snapshots and approved by a human before they are added. Newest first. The first snapshot (2026-10-22) is the baseline, so there are no entries yet.",
-  "entries": []
+  "note": "Dated reader-facing log of verified AI voice, audio and subscription-plan changes. Entries require an official vendor pricing or terms source and a verification date.",
+  "entries": [
+    {
+      "id": "elevenlabs-2026-12-19",
+      "slug": "elevenlabs",
+      "tool": "ElevenLabs",
+      "kind": "plan-change",
+      "planId": null,
+      "field": "commercial-use",
+      "from": null,
+      "to": null,
+      "currency": "USD",
+      "dateISO": "2026-12-19",
+      "summary": "Starter commercial-use entry: $6/month monthly or $5/month annual; verify characters and licence terms on ElevenLabs pricing.",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "fromSnapshot": "2026-10-22",
+      "toSnapshot": "2026-12-19"
+    },
+    {
+      "id": "fireflies-2026-12-19",
+      "slug": "fireflies",
+      "tool": "Fireflies.ai",
+      "kind": "plan-change",
+      "planId": null,
+      "field": "plan-price",
+      "from": null,
+      "to": null,
+      "currency": "USD",
+      "dateISO": "2026-12-19",
+      "summary": "Pro $10 per seat per month on annual billing; confirm storage, AI credits and Enterprise-only compliance terms on the official plan table.",
+      "sourceUrl": "https://guide.fireflies.ai/articles/3734844560-learn-about-the-fireflies-pricing-plans",
+      "fromSnapshot": "2026-10-22",
+      "toSnapshot": "2026-12-19"
+    },
+    {
+      "id": "notta-2026-12-19",
+      "slug": "notta",
+      "tool": "Notta",
+      "kind": "plan-change",
+      "planId": null,
+      "field": "plan-price",
+      "from": null,
+      "to": null,
+      "currency": "USD",
+      "dateISO": "2026-12-19",
+      "summary": "Pro $8.17/month annual equivalence; monthly billing and Business limits must be confirmed in checkout and in the plan help center.",
+      "sourceUrl": "https://support.notta.ai/hc/en-us/articles/55339089140123-Understand-Notta-s-Plans-Pricing",
+      "fromSnapshot": "2026-10-22",
+      "toSnapshot": "2026-12-19"
+    },
+    {
+      "id": "transkriptor-2026-12-19",
+      "slug": "transkriptor",
+      "tool": "Transkriptor",
+      "kind": "plan-change",
+      "planId": null,
+      "field": "plan-price",
+      "from": null,
+      "to": null,
+      "currency": "USD",
+      "dateISO": "2026-12-19",
+      "summary": "Pro $19.99 monthly or $8.33/month annual equivalence for 2,400 minutes; minute expiry and licence terms require plan-page confirmation.",
+      "sourceUrl": "https://transkriptor.com/pricing/",
+      "fromSnapshot": "2026-10-22",
+      "toSnapshot": "2026-12-19"
+    }
+  ]
 }

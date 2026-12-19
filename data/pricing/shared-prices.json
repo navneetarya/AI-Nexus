@@ -1,6 +1,6 @@
 {
   "_readme": "Single reference list for coding-tool and LLM-subscription prices and product names that appear in editorial copy (blog, compare, tool pages). Update this file first, then fix any page that disagrees. These figures are NOT vendor-verified snapshots like data/pricing/latest.json: they come from the vendor announcement or third-party listings noted in 'source'. Re-check on the 1st of every month (see data/pricing/MONTHLY-CHECK.md) and run `npm run check:prices`.",
-  "lastCheckedISO": "2026-12-15",
+  "lastCheckedISO": "2026-12-19",
   "renames": [
     {
       "currentName": "Grok Build",

@@ -21,6 +21,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import ts from 'typescript';
@@ -135,6 +136,18 @@ const MONTH_NUMBERS = {
   January:'01', February:'02', March:'03', April:'04', May:'05', June:'06',
   July:'07', August:'08', September:'09', October:'10', November:'11', December:'12',
 };
+function gitLastModified(relativePath, fallback) {
+  try {
+    const iso = execFileSync('git', ['log', '-1', '--format=%cs', '--', relativePath], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso : fallback;
+  } catch {
+    return fallback;
+  }
+}
 // compare-data.ts is the source of truth for compare-article edit dates (read at build time)
 const COMPARE_LAST_UPDATED = (() => {
   try {
@@ -3183,10 +3196,10 @@ ${lastmodXml}    <changefreq>${freq}</changefreq>
 
   // Static pages
   blocks.push(urlBlock({ loc: `${SITE}/about/`,            priority: '0.7', freq: 'monthly', mod: PAGE_LAST_UPDATED.about }));
-  blocks.push(urlBlock({ loc: `${SITE}/contact/`,          priority: '0.5', freq: 'yearly',  mod: '2026-05-01' }));
-  blocks.push(urlBlock({ loc: `${SITE}/privacy/`,          priority: '0.4', freq: 'yearly',  mod: '2026-05-01' }));
-  blocks.push(urlBlock({ loc: `${SITE}/terms/`,            priority: '0.4', freq: 'yearly',  mod: '2026-06-26' }));
-  blocks.push(urlBlock({ loc: `${SITE}/disclosure/`,        priority: '0.3', freq: 'yearly',  mod: '2026-05-01' }));
+  blocks.push(urlBlock({ loc: `${SITE}/contact/`,          priority: '0.5', freq: 'yearly',  mod: gitLastModified('pages/ContactPage.tsx', '2026-05-01') }));
+  blocks.push(urlBlock({ loc: `${SITE}/privacy/`,          priority: '0.4', freq: 'yearly',  mod: gitLastModified('pages/PrivacyPage.tsx', '2026-05-01') }));
+  blocks.push(urlBlock({ loc: `${SITE}/terms/`,            priority: '0.4', freq: 'yearly',  mod: gitLastModified('pages/TermsPage.tsx', '2026-06-26') }));
+  blocks.push(urlBlock({ loc: `${SITE}/disclosure/`,        priority: '0.3', freq: 'yearly',  mod: gitLastModified('pages/DisclosurePage.tsx', '2026-05-01') }));
   blocks.push(urlBlock({ loc: `${SITE}/methodology/`,       priority: '0.7', freq: 'monthly', mod: PAGE_LAST_UPDATED.methodology }));
   blocks.push(urlBlock({ loc: `${SITE}/pricing-tracker/`,    priority: '0.8', freq: 'monthly', mod: PAGE_LAST_UPDATED.pricingTracker }));
   blocks.push(urlBlock({ loc: `${SITE}/calculators/voice-cost/`, priority: '0.8', freq: 'monthly', mod: PAGE_LAST_UPDATED.voiceCalculator }));
@@ -6683,6 +6696,36 @@ const BLOG_EXTRA_RELATED = {
 };
 
 const BLOG_RELATED_LINKS = {
+  'ai-plan-price-changes-december-2026': [
+    ['/blog/chatgpt-go-plus-pro-india-2026/', 'ChatGPT Go vs Plus vs Pro in India 2026'],
+    ['/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/', 'GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 Plans'],
+    ['/blog/llm-api-pricing-comparison-2026/', 'LLM API Pricing by Model 2026'],
+    ['/pricing-tracker/', 'AI Tool Pricing Tracker'],
+  ],
+  'chatgpt-go-plus-pro-india-2026': [
+    ['/blog/ai-plan-price-changes-december-2026/', 'December 2026 AI Plan & Price Changes'],
+    ['/blog/gpt-6-2-vs-claude-fable-5-2-vs-gemini-4-2026/', 'GPT-6.2 vs Claude Fable 5.2 vs Gemini 4 2026'],
+    ['/tools/chatgpt/', 'ChatGPT Review and Current Plan Details'],
+    ['/blog/best-ai-tools-in-india-2026/', 'Best AI Tools in India 2026'],
+  ],
+  'ai-voice-cloning-pricing-comparison-2026': [
+    ['/blog/ai-voice-commercial-use-by-plan-2026/', 'Cheapest AI Voice Plan with Commercial Use Rights'],
+    ['/blog/ai-voice-generator-api-pricing-compared-2026/', 'AI Voice Generator API Pricing Compared'],
+    ['/blog/best-ai-voice-cloning-tools-2026/', 'Best AI Voice Cloning Tools 2026'],
+    ['/tools/elevenlabs/', 'ElevenLabs Voice, Plan and Credit Review'],
+  ],
+  'ai-voice-commercial-use-by-plan-2026': [
+    ['/blog/ai-voice-cloning-pricing-comparison-2026/', 'AI Voice Cloning Plan and Licence Comparison'],
+    ['/blog/ai-voice-generator-api-pricing-compared-2026/', 'Developer API Pricing for AI Voice Generators'],
+    ['/blog/elevenlabs-youtube-commercial-rights-2026/', 'ElevenLabs Commercial Rights for YouTube'],
+    ['/blog/best-ai-voice-generators-2026/', 'Best AI Voice Generators 2026'],
+  ],
+  'ai-voice-generator-api-pricing-compared-2026': [
+    ['/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026/', 'Gemini 4 Live vs ElevenLabs vs OpenAI Voice Cost'],
+    ['/blog/ai-voice-commercial-use-by-plan-2026/', 'Commercial Use Rights by AI Voice Plan'],
+    ['/blog/elevenlabs-pricing-character-credits-2026/', 'ElevenLabs Character Credits and Pricing'],
+    ['/blog/murf-ai-pricing-2026/', 'Murf AI Pricing 2026'],
+  ],
   // Dec 8: voice-agent pricing post links the TTS API comparison, the ElevenLabs tool page and consumer pricing post,
   // the LLM API pricing guide, and the December plan-changes series; the TTS API post links back to it.
   'gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026': [
@@ -7436,6 +7479,29 @@ for (const tool of TOOLS) {
       <p itemprop="text" style="font-size:.95rem;line-height:1.7;color:#333;margin:0">${esc(tool.description)}</p>
     </section>`;
 
+  const expandedToolSlugs = new Set([
+    'grammarly','rytr','writesonic','canva-ai','taskade','perplexity','elevenlabs','murf-ai',
+    'descript','replit','github-copilot','notion-ai','gamma','headshotpro','aragon',
+  ]);
+  const alternativeTools = expandedToolSlugs.has(tool.slug)
+    ? TOOLS.filter(candidate => candidate.slug !== tool.slug && candidate.category === tool.category)
+        .slice(0, 3)
+    : [];
+  const expandedResearchHtml = expandedToolSlugs.has(tool.slug)
+    ? `<section style="margin-top:24px;padding:18px 20px;border:1px solid #e2e8f0;border-radius:12px">
+        <h2 style="font-size:1.15rem;margin:0 0 10px">Plan, Fit, Limits and Privacy Guide</h2>
+        <p style="font-size:.95rem;line-height:1.75;color:#333">Start with the free or lowest-cost published tier only if it covers the workflow you actually need. A useful trial should test the monthly allowance, export limits, commercial terms, cancellation rules, account-seat count and the cost of exceeding a quota. Do not compare the headline price alone: annual billing, tax, currency conversion and usage overages can change the first year's total.</p>
+        <h3 style="font-size:1rem;margin:14px 0 6px">Who this plan suits</h3>
+        <p style="font-size:.95rem;line-height:1.75;color:#333">${esc(tool.bestFor || `Choose ${tool.name} when its published features match the main job you need to complete and the allowance is large enough for your normal workload.`)} The free tier is best for evaluation, occasional use or a fixed low-volume workload. Paid plans suit repeat use, commercial delivery, larger projects or more than one active account holder.</p>
+        <h3 style="font-size:1rem;margin:14px 0 6px">What may be missing</h3>
+        <p style="font-size:.95rem;line-height:1.75;color:#333">The most common missing details are a public volume allowance, commercial-use status, a regional India price, data-retention rules, export ownership, collaboration limits and model or quality guarantees. Where a plan does not publish that information, AI Nexus marks it as unverified rather than inferring a policy. Check the official pricing, terms and privacy pages before uploading confidential material or placing client work under the plan.</p>
+        <h3 style="font-size:1rem;margin:14px 0 6px">Privacy and account checks</h3>
+        <p style="font-size:.95rem;line-height:1.75;color:#333">Review whether uploaded prompts or files may be used for training, how long account data is retained, whether deletion is available, and whether team owners can export or remove records. For regulated or client-sensitive work, confirm SOC/GDPR/HIPAA status and the plan level that enables enterprise controls. This is a documentation check, not a claim that the service was personally tested or security-certified by AI Nexus.</p>
+        ${alternativeTools.length ? `<h3 style="font-size:1rem;margin:14px 0 6px">Three alternatives to compare</h3><ul style="margin:0;padding-left:20px;line-height:1.9;font-size:.95rem">${alternativeTools.map(candidate => `<li><a href="/tools/${candidate.slug}/" style="color:#0D9488;font-weight:600">${esc(candidate.name)}</a> — ${esc(candidate.tagline)}</li>`).join('')}</ul>` : ''}
+        <p style="font-size:.82rem;line-height:1.6;color:#6B7280;margin-top:12px">Research sources: official pricing and terms pages, plus published third-party review data. Plans and licences can change; recheck the current vendor page before purchase.</p>
+      </section>`
+    : '';
+
   const toolBodyHtml = `
     <p data-speakable="summary" style="font-size:1rem;line-height:1.6;color:#333">${esc(description)}</p>
     ${lastVerifiedHtml}
@@ -7449,6 +7515,7 @@ for (const tool of TOOLS) {
     </div>
     ${researchSourcesHtml}
     ${updateLogHtml}
+    ${expandedResearchHtml}
     ${toolFaqHtml}
     ${relatedHtml}`;
 
@@ -7869,6 +7936,15 @@ function pricingDatasetSchema(canonical) {
   const matcherBodyHtml = `
     <p style="font-size:1rem;line-height:1.7;color:#333;max-width:720px">Answer three questions and get up to three recommendations from the currently verified facts dataset.</p>
     ${VERDICT_SSR.renderMatcherHtml()}
+    <section style="margin-top:24px;padding:20px;border:1px solid #e5e7eb;border-radius:12px">
+      <h2 style="font-size:22px;margin:0 0 12px">How the AI tool matcher works</h2>
+      <p style="font-size:15px;line-height:1.75;color:#333">The matcher compares your workflow, budget, and strongest requirement against the current AI Nexus facts dataset. It starts with the tasks a tool is designed to handle, then filters for a free-plan requirement or a stated monthly budget and applies a commercial-use, voice-cloning, or long-form-audio constraint when you select one. The result is a short list of tools that match the answers you chose, rather than a popularity ranking or an affiliate-driven placement.</p>
+      <h3 style="font-size:17px;margin:16px 0 8px">Who the matcher is for</h3>
+      <p style="font-size:15px;line-height:1.75;color:#333">It is useful for solo creators, freelancers, small businesses, teachers, marketers, developers, and students who need to narrow a search before comparing plan details. If you need an editor to prepare documents, choose the writing task. For meeting notes or interviews, choose transcription. For a product demo or social clip, choose video. For narration, podcasts, voice cloning, or commercial voice work, choose audio.</p>
+      <h3 style="font-size:17px;margin:16px 0 8px">How to read the examples</h3>
+      <p style="font-size:15px;line-height:1.75;color:#333">A podcaster who needs a voiceover and must publish it commercially should select audio, any or under-$20 budget, and commercial use. A freelancer who only has a fixed free tier should select writing or video, a free-plan requirement, and no extra constraint. A developer may find that the current task set does not cover every coding workflow; in that case, use the verified tool directory and category pages for broader filtering.</p>
+      <p style="font-size:15px;line-height:1.75;color:#333">Results are evidence-led. Every card links to the official pricing page and explains which facts support the match. A missing result may mean the tool is not in the dataset, the published plan details are incomplete, or no tool satisfies every answer. Because prices and limits change, check the vendor page before purchasing and treat this matcher as a shortlist—not a substitute for a final terms review.</p>
+    </section>
   `;
   writeRoute('find-ai-tool', buildPage(template, {
     title, description, canonical,
@@ -8432,7 +8508,7 @@ for (const post of BLOG_POSTS) {
     // FIX 11 (AEO-Medium): ItemList — enables carousel rich results for this landing page
     itemListSchema({ name: 'Best Free AI Tools 2026', url: canonical, items: freeToolItems }),
     faqSchema([
-      { q: 'Are there any truly free AI tools?', a: 'Yes — 13 of the tools we have tested offer a permanent free plan (not just a trial). The best completely free AI tools are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (10,000 characters per month for writing). All three are free forever with no credit card required.' },
+      { q: 'Are there any truly free AI tools?', a: 'Yes — documented pricing and plan pages show that 13 tools offer a permanent free plan (not just a trial). The best completely free AI tools are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (10,000 characters per month for writing). All three are free forever with no credit card required.' },
       { q: 'What is the best free AI writing tool?', a: 'Grammarly is the best free AI writing tool for editing and improving existing text. Rytr is the best free tool for generating new content, with 10,000 characters per month on its free plan and over 40 writing templates. Quillbot is the best free paraphrasing and summarisation tool.' },
       { q: 'What is the best free AI image generator?', a: 'Leonardo.ai is the best free AI image generator, offering 150 credits per day on its free plan — roughly 1,500 AI images per month. It requires no credit card and runs entirely in the browser. Photoroom is the best free AI tool for product photo editing and background removal.' },
       { q: 'Which free AI tools have no watermark?', a: 'Tools with no watermark on their free plan include Grammarly, Rytr, Quillbot, Leonardo.ai (downloaded images), Gamma (shareable links), Replit (shared projects), and Taskade. Murf AI, InVideo and PhotoRoom do add watermarks on the free tier.' },
@@ -8711,6 +8787,12 @@ function categoryByline() {
         <a href="https://www.linkedin.com/in/navneetarya/" target="_blank" rel="noopener noreferrer" style="color:#0D9488;text-decoration:none">LinkedIn</a> ·
         <a href="https://github.com/navneetarya" target="_blank" rel="noopener noreferrer" style="color:#0D9488;text-decoration:none">GitHub</a> ·
         <a href="/about/" style="color:#0D9488;text-decoration:none">About the reviewer →</a>
+      </div>
+      <div style="margin-top:8px;font-size:.78rem;color:#4B5563">
+        Explore: <a href="/best-ai-video-tools/" style="color:#0D9488;text-decoration:none">AI Video Tools</a> ·
+        <a href="/best-ai-marketing-tools/" style="color:#0D9488;text-decoration:none">AI Marketing Tools</a> ·
+        <a href="/best-ai-audio-tools/" style="color:#0D9488;text-decoration:none">AI Audio Tools</a> ·
+        <a href="/best-ai-coding-tools/" style="color:#0D9488;text-decoration:none">AI Coding Tools</a>
       </div>
     </div>
   </div>`;
@@ -8998,16 +9080,9 @@ ${items}
   }), null, 2);
 
   // Keep navigation nodes separate from the homepage's tool ItemList.
-  const siteNavSchema = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@graph': [
-      { '@type': 'SiteNavigationElement', position: 1, name: 'AI Tool Reviews', url: `${SITE}/` },
-      { '@type': 'SiteNavigationElement', position: 2, name: 'Compare AI Tools', url: `${SITE}/compare/` },
-      { '@type': 'SiteNavigationElement', position: 3, name: 'AI Tools Blog', url: `${SITE}/blog/` },
-      { '@type': 'SiteNavigationElement', position: 4, name: 'About & Methodology', url: `${SITE}/about/` },
-      { '@type': 'SiteNavigationElement', position: 5, name: 'AI Glossary', url: `${SITE}/glossary/` },
-    ],
-  }, null, 2);
+  // SiteNavigationElement is intentionally omitted: the visible footer/navigation
+  // already exposes this one consistent list, and a second JSON-LD copy caused
+  // duplicate structured homepage data.
 
   // ── Homepage WebPage schema with dateModified ────────────────────────────────
   // Adds dateModified to signal freshness; prevents "year in title but no
@@ -9073,7 +9148,7 @@ ${items}
     dateModified: PAGE_LAST_UPDATED.home,
   }), null, 2);
 
-  const faqScriptTag = `\n    <script type="application/ld+json">\n    ${homepageFaqSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageItemListSchema}\n    </script>\n    <script type="application/ld+json">\n    ${siteNavSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageWebPageSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageBreadcrumbSchema}\n    </script>\n      <script type="application/ld+json">\n    ${homepageArticleSchema}\n    </script>`;
+  const faqScriptTag = `\n    <script type="application/ld+json">\n    ${homepageFaqSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageItemListSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageWebPageSchema}\n    </script>\n    <script type="application/ld+json">\n    ${homepageBreadcrumbSchema}\n    </script>\n      <script type="application/ld+json">\n    ${homepageArticleSchema}\n    </script>`;
   homeHtml = homeHtml.replace('</head>', `${faqScriptTag}\n  </head>`);
 
   // ── Homepage static body content injection ──────────────────────────────────

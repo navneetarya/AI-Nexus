@@ -11,7 +11,7 @@ const post: BlogPost = {
   seoTitle: 'Best AI Tools for Freelancers in 2026 — Full Guide',
   metaDescription: 'Spending too much time on writing, design, and admin? See the 7 AI tools that actually cut freelancer workload in 2026 — picked by use case.',
   datePublished: '2026-04-28',
-  dateModified: '2026-08-21',
+  dateModified: '2026-12-19',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '6 min read',

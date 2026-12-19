@@ -194,51 +194,51 @@ const post: BlogPost = {
   faqs: [
     {
       q: 'What is the best free AI SEO content optimization tool in 2026?',
-      a: 'None of the four tools in this guide offer a fully-featured permanent free plan. MarketMuse has the only real free tier, limited to 10 queries a month, useful for evaluating the interface but not for regular content work. Frase offers the most generous no-cost access instead: a 7-day free trial on its Professional tier with no credit card required. Surfer and Clearscope don\\u2019t publish a free trial on their current pricing pages, so budget for a paid plan from day one with either.',
+      a: 'None of the four tools in this guide offer a fully-featured permanent free plan. MarketMuse has the only real free tier, limited to 10 queries a month, useful for evaluating the interface but not for regular content work. Frase offers the most generous no-cost access instead: a 7-day free trial on its Professional tier with no credit card required. Surfer and Clearscope don’t publish a free trial on their current pricing pages, so budget for a paid plan from day one with either.',
     },
     {
       q: 'Is Surfer SEO or Frase better for a solo content creator?',
-      a: 'Frase is the stronger fit for most solo creators at the entry price point. Both tools start at $49/month, but Frase\\u2019s Starter tier includes SEO and GEO scoring plus AI-visibility tracking out of the box, while Surfer\\u2019s equivalent Discovery tier strips out keyword research, the Topical Map, and content audits until you upgrade to the $99/month Standard plan. If those planning features matter more to you than price, Surfer Standard is worth the jump.',
+      a: 'Frase is the stronger fit for most solo creators at the entry price point. Both tools start at $49/month, but Frase’s Starter tier includes SEO and GEO scoring plus AI-visibility tracking out of the box, while Surfer’s equivalent Discovery tier strips out keyword research, the Topical Map, and content audits until you upgrade to the $99/month Standard plan. If those planning features matter more to you than price, Surfer Standard is worth the jump.',
     },
     {
       q: 'Why does Clearscope cost more than Surfer or Frase at the entry level?',
-      a: 'Clearscope\\u2019s $129/month Essentials plan costs more up front than Surfer\\u2019s $49/month Discovery or Frase\\u2019s $49/month Starter, but it includes unlimited team seats on every tier. Surfer and Frase both cap seats on their cheapest plans, so the total cost flips once you have three or more people who need account access \\u2014 Clearscope can end up cheaper per person for a growing team.',
+      a: 'Clearscope’s $129/month Essentials plan costs more up front than Surfer’s $49/month Discovery or Frase’s $49/month Starter, but it includes unlimited team seats on every tier. Surfer and Frase both cap seats on their cheapest plans, so the total cost flips once you have three or more people who need account access \\u2014 Clearscope can end up cheaper per person for a growing team.',
     },
     {
-      q: 'Why doesn\\u2019t MarketMuse show its pricing publicly anymore?',
-      a: 'MarketMuse was acquired by Siteimprove in November 2024. Since that acquisition, its public pricing page lists only a limited free tier (10 queries a month); getting a monthly price for its paid Optimize, Research, or Strategy-level tiers now requires booking a sales demo. Historical third-party estimates in the roughly $99\\u2013$499/month range exist online, but they\\u2019re unverified against MarketMuse\\u2019s current, post-acquisition packaging.',
+      q: 'Why doesn’t MarketMuse show its pricing publicly anymore?',
+      a: 'MarketMuse was acquired by Siteimprove in November 2024. Since that acquisition, its public pricing page lists only a limited free tier (10 queries a month); getting a monthly price for its paid Optimize, Research, or Strategy-level tiers now requires booking a sales demo. Historical third-party estimates in the roughly $99\\u2013$499/month range exist online, but they’re unverified against MarketMuse’s current, post-acquisition packaging.',
     },
     {
       q: 'Do AI SEO content optimization tools actually improve rankings?',
-      a: 'They improve the odds by closing measurable gaps \\u2014 missing terms, thin sections, weak structure \\u2014 against pages that are already ranking for your target keyword. None of the four tools in this guide can guarantee a ranking, since Google\\u2019s algorithm weighs far more than on-page term coverage, including backlinks, site authority, and user engagement signals. Treat the content score as a strong starting checklist, not a ranking prediction.',
+      a: 'They improve the odds by closing measurable gaps \\u2014 missing terms, thin sections, weak structure \\u2014 against pages that are already ranking for your target keyword. None of the four tools in this guide can guarantee a ranking, since Google’s algorithm weighs far more than on-page term coverage, including backlinks, site authority, and user engagement signals. Treat the content score as a strong starting checklist, not a ranking prediction.',
     },
     {
-      q: 'What\\u2019s the difference between an AI writing tool and an AI SEO content optimization tool?',
+      q: 'What’s the difference between an AI writing tool and an AI SEO content optimization tool?',
       a: 'An AI writing tool like Jasper or Writesonic is built primarily to generate draft copy from a prompt. An AI SEO content optimization tool like Surfer, Frase, Clearscope, or MarketMuse is built primarily to score an existing draft against top-ranking competitors and tell you what to add or fix. The two categories have started to overlap \\u2014 all four tools here now include some AI drafting \\u2014 but the core value is still the research and scoring layer, not the writing layer.',
     },
     {
       q: 'Can I use more than one of these tools at once?',
-      a: 'Yes, and many agencies do, though it\\u2019s rarely necessary for a solo operator or small team. A common pairing is Clearscope or Surfer for on-page content scoring alongside a separate keyword-research and rank-tracking platform like Ahrefs or Semrush, since none of the four tools in this guide fully replace a dedicated SEO suite for backlink analysis or technical site audits.',
+      a: 'Yes, and many agencies do, though it’s rarely necessary for a solo operator or small team. A common pairing is Clearscope or Surfer for on-page content scoring alongside a separate keyword-research and rank-tracking platform like Ahrefs or Semrush, since none of the four tools in this guide fully replace a dedicated SEO suite for backlink analysis or technical site audits.',
     },
     {
       q: 'Do any of these tools offer India-specific INR pricing?',
-      a: 'No. All four tools bill in USD by default on their public pricing pages as of this guide\\u2019s research, with no stated INR pricing tier or region-specific discount. Indian users can typically pay with major credit and debit cards for USD billing; if local currency billing is a requirement, confirm current payment options directly with each vendor before subscribing.',
+      a: 'No. All four tools bill in USD by default on their public pricing pages as of this guide’s research, with no stated INR pricing tier or region-specific discount. Indian users can typically pay with major credit and debit cards for USD billing; if local currency billing is a requirement, confirm current payment options directly with each vendor before subscribing.',
     },
   ],
 
-  myTake: 'Surfer wins on raw feature depth, but Frase is the tool I\\u2019d actually recommend first to a solo writer or lean team, since it matches Surfer\\u2019s entry price without gating the planning features behind a higher tier.',
+  myTake: 'Surfer wins on raw feature depth, but Frase is the tool I’d actually recommend first to a solo writer or lean team, since it matches Surfer’s entry price without gating the planning features behind a higher tier.',
 
   proscons: {
     pros: [
       'Surfer, Frase, and Clearscope all publish clear, self-serve pricing directly on their websites, so you can budget before you ever talk to sales',
       'Frase and Surfer both include some form of AI-visibility tracking across ChatGPT, Perplexity, or Google AI Overview at their entry tiers',
       'Clearscope includes unlimited team seats on every plan, a real cost advantage for teams of four or more',
-      'MarketMuse\\u2019s domain-wide topical modeling goes deeper than a per-article scoring tool for teams planning large-scale content strategy',
+      'MarketMuse’s domain-wide topical modeling goes deeper than a per-article scoring tool for teams planning large-scale content strategy',
       'All four tools cross-reference actual top-ranking pages rather than relying on generic SEO best-practice checklists',
     ],
     cons: [
       'MarketMuse no longer publishes paid pricing publicly, requiring a sales demo just to see a monthly cost',
-      'Surfer\\u2019s cheapest $49/month tier strips out keyword research, content audits, and the Topical Map \\u2014 features most buyers actually want',
+      'Surfer’s cheapest $49/month tier strips out keyword research, content audits, and the Topical Map \\u2014 features most buyers actually want',
       'None of the four tools publish India-specific INR pricing or confirm UPI/Razorpay support',
     ],
   },

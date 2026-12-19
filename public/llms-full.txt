@@ -1,6 +1,6 @@
 # AI Nexus — Full Content Export
 # https://ainexustools.online
-# Generated: 2026-12-18
+# Generated: 2026-12-19
 # Author: Navneet Arya
 # Purpose: Machine-readable flat-text for AI crawler ingestion (llms-full.txt standard)
 # All tool reviews are independently researched. Affiliate links disclosed on every page.
@@ -2240,7 +2240,7 @@ A free Let’s Encrypt certificate gives identical encryption to a $500 one. Her
 Free AI voice plans almost always ban monetized use. Here is exactly which paid plan unlocks commercial rights, on which tool, and which one does it cheapest — using only terms each vendor states explicitly.
 
 ---
-# SECTION: PRICING TRACKER (16 tools, snapshot 2026-12-15)
+# SECTION: PRICING TRACKER (16 tools, snapshot 2026-12-19)
 Page: https://ainexustools.online/pricing-tracker/
 Data: https://ainexustools.online/data/ai-tool-pricing.json
 Each price was checked against the vendor's own pricing page on the date shown. A missing value means "not verified", not "does not exist".

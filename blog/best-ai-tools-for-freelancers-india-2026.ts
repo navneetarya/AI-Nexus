@@ -10,11 +10,11 @@ import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 const post: BlogPost = {
   slug: 'best-ai-tools-for-freelancers-india-2026',
-  title: 'Best AI Tools for Freelancers in India 2026 — Free Plans, INR Pricing & What Actually Works',
-  seoTitle: 'Best AI Tools for Freelancers India 2026 — INR Pricing',
+  title: 'Best AI Tools for Indian Freelancers 2026 — Writing, Design & Billing',
+  seoTitle: 'Indian Freelancer AI Tools 2026 — Best by Job',
   metaDescription: 'AI tools for Indian freelancers 2026 — INR pricing, free tiers without a credit card, Fiverr and Upwork India picks. Independently researched.',
   datePublished: '2026-05-09',
-  dateModified: '2026-10-09',
+  dateModified: '2026-12-19',
   author: 'Navneet Arya',
   category: 'india',
   readTime: '7 min read',
@@ -75,6 +75,7 @@ const post: BlogPost = {
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <h2>What Are the Best AI Tools for Freelancers in India in 2026?</h2>
+<p><strong>See also:</strong> <a href="/blog/best-ai-tools-in-india-2026/">Best AI Tools in India 2026</a> is the broader country-wide guide; this page narrows the shortlist to freelancer workflows, client work, and billing.</p>
 <p>The best AI tools for freelancers in India in 2026 cover four jobs. Grammarly is the non-negotiable baseline for every client message. Rytr writes content faster without needing a dollar card. The other two jobs — project delivery and getting paid without losing money to conversion fees — are covered further down.</p>
 <p><a href="/tools/canva-ai/">Canva AI</a> covers free design work, and Taskade handles juggling multiple client projects. All of them have INR-friendly or genuinely free tiers, which most global guides never mention.</p>
 <p>Search for AI tools for freelancers and you'll find lists built for US and European readers. They're priced in USD, require a credit card, and centre on Western client workflows.</p>

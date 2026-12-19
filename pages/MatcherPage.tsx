@@ -107,6 +107,23 @@ export function MatcherPage({ navigate, isDark, toggleTheme }: Props) {
         <h1 style={{ fontSize: 'clamp(26px, 5vw, 38px)', fontWeight: 800, lineHeight: 1.15, margin: '0 0 12px' }}>Find an AI tool for your workflow</h1>
         <p style={{ maxWidth: 720, margin: '0 0 24px', color: 'var(--mut)', lineHeight: 1.65 }}>Answer three questions and get up to three recommendations from the currently verified facts dataset.</p>
         <MatcherBody />
+        <section aria-labelledby="matcher-how-it-works" style={{ display: 'grid', gap: 16, padding: 'clamp(16px, 4vw, 24px)', border: '1px solid var(--brd)', borderRadius: 16, background: 'var(--surf)' }}>
+          <h2 id="matcher-how-it-works" style={{ fontSize: 22, margin: 0 }}>How the AI tool matcher works</h2>
+          <p style={{ margin: 0, color: 'var(--mut)', lineHeight: 1.72 }}>
+            The matcher compares your workflow, budget, and strongest requirement against the current AI Nexus facts dataset. It starts with the tasks a tool is designed to handle, then filters for a free-plan requirement or a stated monthly budget and applies a commercial-use, voice-cloning, or long-form-audio constraint when you select one. The result is a short list of tools that match the answers you chose, rather than a popularity ranking or an affiliate-driven placement.
+          </p>
+          <h3 style={{ fontSize: 17, margin: '4px 0 0' }}>Who the matcher is for</h3>
+          <p style={{ margin: 0, color: 'var(--mut)', lineHeight: 1.72 }}>
+            It is useful for solo creators, freelancers, small businesses, teachers, marketers, developers, and students who need to narrow a search before comparing plan details. If you need an editor to prepare documents, choose the writing task. For meeting notes or interviews, choose transcription. For a product demo or social clip, choose video. For narration, podcasts, voice cloning, or commercial voice work, choose audio.
+          </p>
+          <h3 style={{ fontSize: 17, margin: '4px 0 0' }}>How to read the examples</h3>
+          <p style={{ margin: 0, color: 'var(--mut)', lineHeight: 1.72 }}>
+            A podcaster who needs a voiceover and must publish it commercially should select audio, any or under-$20 budget, and commercial use. A freelancer who only has a fixed free tier should select writing or video, a free-plan requirement, and no extra constraint. A developer may find that the current task set does not cover every coding workflow; in that case, use the verified tool directory and category pages for broader filtering.
+          </p>
+          <p style={{ margin: 0, color: 'var(--mut)', lineHeight: 1.72 }}>
+            Results are evidence-led. Every card links to the official pricing page and explains which facts support the match. A missing result may mean the tool is not in the dataset, the published plan details are incomplete, or no tool satisfies every answer. Because prices and limits change, check the vendor page before purchasing and treat this matcher as a shortlist—not a substitute for a final terms review.
+          </p>
+        </section>
       </main>
     </div>
   );

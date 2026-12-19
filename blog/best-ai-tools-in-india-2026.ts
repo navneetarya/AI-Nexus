@@ -8,11 +8,11 @@ import { AFFILIATE_LINKS } from '../lib/affiliate-links';
 
 const post: BlogPost = {
   slug: 'best-ai-tools-in-india-2026',
-  title: 'Best AI Tools in India 2026 — INR Pricing, Free Plans & Honest Reviews',
-  seoTitle: 'Best AI Tools in India 2026 — INR Pricing',
+  title: 'Best AI Tools in India 2026 — Categories, INR Pricing & Free Plans',
+  seoTitle: 'Best AI Tools in India 2026 — Categories & Prices',
   metaDescription: 'The best AI tools available in India for 2026 — with INR pricing, free plan details, and Hindi support info. No VPN needed. See honest picks.',
   datePublished: '2026-05-08',
-  dateModified: '2026-09-29',
+  dateModified: '2026-12-19',
   author: 'Navneet Arya',
   category: 'Productivity',
   readTime: '8 min read',
@@ -80,6 +80,7 @@ const post: BlogPost = {
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate links: AI Nexus may earn a commission at no extra cost to you. <a href="/disclosure/">How we pick</a>.</p>
 <h2>What Are the Best AI Tools in India in 2026?</h2>
+<p><strong>See also:</strong> <a href="/blog/best-ai-tools-for-freelancers-india-2026/">Best AI Tools for Indian Freelancers 2026</a> focuses on writing, design, client work, and freelancer billing rather than the full India-wide category mix.</p>
 <p>The best AI tools in India in 2026 are Rytr for writing, Grammarly for editing on a forever free plan, and Canva AI for design. Perplexity offers research with cited sources on its free tier, and Leonardo.ai gives free AI image generation. Local payment support and INR billing matter as much as raw features for most of these picks.</p>
 <p>Every one of these works without a dollar card, a VPN, or a hidden USD-only paywall.</p>
 <p>Every "best AI tools" roundup I've read lists prices in USD. It assumes you're paying with a US card. It doesn't mention GST once. As someone running an AI tools site from Noida, I kept getting the same questions from readers.</p>
