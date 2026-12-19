@@ -424,7 +424,7 @@ function ResultCard({
               boxSizing: 'border-box',
               fontSize: 14,
               fontWeight: 700,
-              color: '#fff',
+              color: 'var(--gradient-on)',
               textDecoration: 'none',
               background: 'linear-gradient(135deg,var(--a1),var(--a2))',
               borderRadius: 10,

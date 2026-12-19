@@ -157,7 +157,7 @@ export function VerdictCard({ facts, affiliateLink, navigate }: VerdictCardProps
             minHeight: 44,
             maxWidth: '100%',
             background: 'linear-gradient(135deg,var(--a1),var(--a2))',
-            color: '#fff',
+            color: 'var(--gradient-on)',
             borderRadius: 100,
             padding: '12px 24px',
             fontSize: 14,

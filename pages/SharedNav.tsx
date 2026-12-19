@@ -120,7 +120,7 @@ export function SharedNav({
   // Skip-to-content link for accessibility (WCAG 2.1 Level A)
   const skipLinkStyle: React.CSSProperties = {
     position: 'absolute', top: '-40px', left: '0',
-    background: 'var(--a1)', color: '#fff', padding: '8px',
+    background: 'var(--a1)', color: 'var(--a1-on)', padding: '8px',
     textDecoration: 'none', zIndex: 100, fontSize: '12px', fontWeight: 600
   };
   const onSkipClick = () => { const el = document.getElementById('main-content'); if (el) el.focus(); };
@@ -220,7 +220,7 @@ export function SharedNav({
       <style>{NAV_CSS}</style>
       <a href="#main" className="sr-only" style={{
         position:'absolute', left:'-9999px', top:'auto', width:'1px', height:'1px', overflow:'hidden',
-        zIndex:999, padding:'8px 16px', background:C.a1, color:'#fff', borderRadius:4,
+        zIndex:999, padding:'8px 16px', background:C.a1, color:'var(--a1-on)', borderRadius:4,
         fontSize:14, textDecoration:'none',
       }} onFocus={e => { e.currentTarget.style.left = '8px'; e.currentTarget.style.top = '8px'; e.currentTarget.style.width = 'auto'; e.currentTarget.style.height = 'auto'; }}
         onBlur={e => { e.currentTarget.style.left = '-9999px'; e.currentTarget.style.width = '1px'; e.currentTarget.style.height = '1px'; }}>

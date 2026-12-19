@@ -1881,7 +1881,7 @@ function ToolLogoImg({ slug, size = 32, name, color }: { slug: string; size?: nu
   }
   return (
     <span style={{ width: size, height: size, borderRadius: Math.round(size * 0.27),
-      background: color ?? 'var(--a1)', color: '#fff', display: 'flex', alignItems: 'center',
+      background: color ?? 'var(--a1)', color: color ? '#fff' : 'var(--a1-on)', display: 'flex', alignItems: 'center',
       justifyContent: 'center', fontSize: size * 0.45, fontWeight: 700,
       fontFamily: "'Inter', sans-serif", flexShrink: 0 }}>
       {initial}
@@ -2156,7 +2156,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               <ToolLogoImg slug={tool.slug} size={64} name={tool.name} color={accent} />
               <div style={{ flex: 1, minWidth: 200 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8, flexWrap: 'wrap' as const }}>
-                  <span style={{ background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', padding: '5px 14px', borderRadius: 100 }}>
+                  <span style={{ background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', padding: '5px 14px', borderRadius: 100 }}>
                     {tool.category.toUpperCase()}
                   </span>
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 11, fontWeight: 700, letterSpacing: '0.02em', color: accent, background: cardBg, border: `1px solid ${cardBrd}`, padding: '3px 10px', borderRadius: 100 }}>
@@ -2267,7 +2267,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               {/* W4-T2: rel="sponsored nofollow" added for FTC/Google compliance */}
               <a href={tool.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer"
                 onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'hero' })}
-                style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', borderRadius: 100, padding: '12px 24px', fontSize: 14, fontWeight: 600, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
+                style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', borderRadius: 100, padding: '12px 24px', fontSize: 14, fontWeight: 600, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
                 {tool.ctaText || `Try ${tool.name} Free`} <ExternalLink size={14} />
               </a>
               {tool.pricing && (
@@ -2410,7 +2410,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               <>
                 <span style={{ color: C.mut2, fontSize: 12 }}>·</span>
                 <span style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 12, color: C.mut2, fontWeight: 500 }}>
-                  <Star size={12} color="#f97316" fill="#f97316" />
+                  <Star size={12} color="var(--warning-text)" fill="var(--warning-text)" />
                   <span><strong style={{ color: C.txt }}>{tool.researchSources.g2.rating}/5</strong> G2</span>
                   <span style={{ color: C.mut2 }}>({tool.researchSources.g2.count.toLocaleString()} reviews)</span>
                 </span>
@@ -2570,7 +2570,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'post_verdict' })}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: 8,
-                background: C.a1, color: '#fff',
+                background: C.a1, color: 'var(--a1-on)',
                 borderRadius: 10, padding: '10px 20px',
                 fontSize: 13.5, fontWeight: 700,
                 fontFamily: "'Inter', sans-serif", textDecoration: 'none',
@@ -2982,7 +2982,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                           {row.ourPick && (
                             <a href={tool.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer"
                               onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'comparison_table' })}
-                              style={{ fontSize: 11, padding: '4px 10px', borderRadius: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', fontWeight: 600, textDecoration: 'none', whiteSpace: 'nowrap' as const }}>
+                              style={{ fontSize: 11, padding: '4px 10px', borderRadius: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', fontWeight: 600, textDecoration: 'none', whiteSpace: 'nowrap' as const }}>
                               Try free →
                             </a>
                           )}
@@ -3040,7 +3040,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               <div style={{ marginTop: 8 }}>
                 <a href={tool.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer"
                   onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'pricing_card' })}
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', borderRadius: 100, padding: '10px 20px', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', borderRadius: 100, padding: '10px 20px', fontSize: 13, fontWeight: 600, textDecoration: 'none' }}>
                   Start free — no credit card required <ExternalLink size={13} />
                 </a>
               </div>
@@ -3063,7 +3063,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                   <span style={{ fontSize: 13, color: C.mut }}>Read the full {tool.name} vs {vs.tool} breakdown →</span>
                   <button
                     onClick={() => navigate(`/compare/${vs.compareSlug}/`)}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', border: 'none', borderRadius: 100, cursor: 'pointer', padding: '8px 18px', fontSize: 13, fontWeight: 600, fontFamily: "'Inter', sans-serif" }}>
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', border: 'none', borderRadius: 100, cursor: 'pointer', padding: '8px 18px', fontSize: 13, fontWeight: 600, fontFamily: "'Inter', sans-serif" }}>
                     Full comparison →
                   </button>
                 </div>
@@ -3106,7 +3106,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
               <div style={{ marginTop: 16 }}>
                 <a href={tool.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer"
                   onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'pricing_card_text' })}
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', borderRadius: 100, padding: '10px 20px', fontSize: 13, fontWeight: 700, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', borderRadius: 100, padding: '10px 20px', fontSize: 13, fontWeight: 700, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
                   {tool.ctaText || `Start free — no credit card required`} <ExternalLink size={13} />
                 </a>
               </div>
@@ -3129,7 +3129,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                       width: 28, height: 28, borderRadius: '50%', flexShrink: 0,
                       background: `linear-gradient(135deg,${C.a1},${C.a2})`,
                       display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 700, color: '#fff',
+                      fontFamily: "'Inter', sans-serif", fontSize: 12, fontWeight: 700, color: 'var(--gradient-on)',
                     }}>{i + 1}</div>
                     <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.65, margin: 0, fontWeight: 300, paddingTop: 4 }}>{step}</p>
                   </div>
@@ -3223,7 +3223,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
                       style={{
                         display: 'inline-flex', alignItems: 'center', gap: 6,
                         background: `linear-gradient(135deg,${C.a1},${C.a2})`,
-                        color: '#fff', border: 'none', borderRadius: 100, cursor: 'pointer',
+                        color: 'var(--gradient-on)', border: 'none', borderRadius: 100, cursor: 'pointer',
                         padding: '8px 18px', fontSize: 13, fontWeight: 600,
                         fontFamily: "'Inter', sans-serif", whiteSpace: 'nowrap' as const,
                       }}>
@@ -3272,7 +3272,7 @@ export function ToolPage({ tool, navigate, isDark, toggleTheme }: ToolPageProps)
             </p>
             <a href={tool.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer"
               onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'bottom_final' })}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', borderRadius: 100, padding: '14px 32px', fontSize: 15, fontWeight: 600, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', borderRadius: 100, padding: '14px 32px', fontSize: 15, fontWeight: 600, fontFamily: "'Inter', sans-serif", textDecoration: 'none' }}>
               Start free with {tool.name} <ExternalLink size={15} />
             </a>
             <p style={{ fontSize: 11, color: C.mut2, marginTop: 12 }}>

@@ -22,9 +22,9 @@ import type { CompareArticle, ComparePricing, FeatureRow } from './compare-data'
 
 // ── T3.1: Feature Comparison Table Component ──────────────────────────────
 function FeatureComparisonTable({ rows, toolA, toolB }: { rows: FeatureRow[]; toolA: string; toolB: string }) {
-  const WIN_A  = { bg: 'rgba(16,185,129,.12)', color: '#10b981', label: toolA };
-  const WIN_B  = { bg: 'rgba(99,102,241,.12)',  color: '#6366f1', label: toolB };
-  const WIN_TIE = { bg: 'rgba(245,158,11,.10)', color: '#f59e0b', label: 'Tie' };
+  const WIN_A  = { bg: 'rgba(16,185,129,.12)', color: 'var(--success-text)', label: toolA };
+  const WIN_B  = { bg: 'rgba(99,102,241,.12)',  color: 'var(--info-text)', label: toolB };
+  const WIN_TIE = { bg: 'rgba(245,158,11,.10)', color: 'var(--warning-text)', label: 'Tie' };
 
   return (
     <div style={{ marginBottom: '1.75rem' }}>
@@ -38,7 +38,7 @@ function FeatureComparisonTable({ rows, toolA, toolB }: { rows: FeatureRow[]; to
               {['Feature', toolA, toolB, 'Winner'].map((h, i) => (
                 <th key={h} scope="col" style={{
                   padding: '10px 14px', textAlign: 'left', fontWeight: 700, fontSize: 11.5,
-                  color: i === 0 ? C.mut2 : i === 1 ? C.a1 : i === 2 ? '#6366f1' : C.mut,
+                  color: i === 0 ? C.mut2 : i === 1 ? C.a1 : i === 2 ? 'var(--info-text)' : C.mut,
                   borderBottom: `1px solid ${C.brdSm}`, whiteSpace: 'nowrap' as const,
                   textTransform: 'uppercase' as const, letterSpacing: '0.06em',
                 }}>{h}</th>
@@ -102,7 +102,7 @@ function PricingTable({ pricing }: { pricing: ComparePricing }) {
                   ) : tool.name}
                 </td>
                 <td style={{ padding: '10px 14px', textAlign: 'center' }}>
-                  {tool.free ? <Check size={15} color="#10b981" /> : <X size={15} color="#ef4444" />}
+                  {tool.free ? <Check size={15} color="var(--success-text)" /> : <X size={15} color="var(--error-text)" />}
                 </td>
                 <td style={{ padding: '10px 14px', color: C.txt, fontWeight: 600 }}>{tool.startingPrice}</td>
                 <td style={{ padding: '10px 14px', color: C.mut }}>{tool.paidFrom}</td>
@@ -418,7 +418,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
               target="_blank"
               rel="sponsored nofollow noopener noreferrer"
               onClick={(e) => trackAffiliateClick(e, { toolName: article.winnerName, ctaPosition: 'top' })}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: C.a1, color: '#fff', padding: '0.65rem 1.25rem', borderRadius: 10, fontWeight: 700, fontSize: 14, textDecoration: 'none', whiteSpace: 'nowrap' }}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: C.a1, color: 'var(--a1-on)', padding: '0.65rem 1.25rem', borderRadius: 10, fontWeight: 700, fontSize: 14, textDecoration: 'none', whiteSpace: 'nowrap' }}
             >
               {article.winnerAffiliateText} <ExternalLink size={14} />
             </a>
@@ -473,7 +473,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
         <div style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14, background: C.surf, borderRadius: 12, overflow: 'hidden', boxShadow: '0 1px 8px var(--brd-xs)' }}>
             <thead>
-              <tr style={{ background: C.a1, color: '#fff' }}>
+              <tr style={{ background: C.a1, color: 'var(--a1-on)' }}>
                 {['Tool', 'Price/mo', 'USD/mo', 'Free plan', 'Key features', 'Platforms', 'Best for'].map(h => (
                   <th key={h} scope="col" style={{ padding: '12px 14px', textAlign: 'left', fontWeight: 600, whiteSpace: 'nowrap', fontSize: 12 }}>{h}</th>
                 ))}
@@ -490,14 +490,14 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
                   <td style={{ padding: '12px 14px', fontWeight: row.ourPick ? 700 : 500, color: row.ourPick ? C.a1 : C.txt }}>
                     {row.name}
                     {row.ourPick && (
-                      <span style={{ marginLeft: 6, background: C.a1, color: '#fff', borderRadius: 4, fontSize: 10, padding: '2px 6px', fontWeight: 700 }}>
+                      <span style={{ marginLeft: 6, background: C.a1, color: 'var(--a1-on)', borderRadius: 4, fontSize: 10, padding: '2px 6px', fontWeight: 700 }}>
                         Our pick
                       </span>
                     )}
                   </td>
                   <td style={{ padding: '12px 14px', color: C.txt }}>{row.price}</td>
                   <td style={{ padding: '12px 14px', color: C.txt }}>{row.priceUSD}</td>
-                  <td style={{ padding: '12px 14px' }}>{row.freeplan ? <Check size={15} color="#10b981" /> : <X size={15} color="#ef4444" />}</td>
+                  <td style={{ padding: '12px 14px' }}>{row.freeplan ? <Check size={15} color="var(--success-text)" /> : <X size={15} color="var(--error-text)" />}</td>
                   <td style={{ padding: '12px 14px', color: C.mut, fontSize: 13 }}>{row.aiContent}</td>
                   <td style={{ padding: '12px 14px', color: C.mut }}>{row.platforms}</td>
                   <td style={{ padding: '12px 14px', color: C.mut, fontSize: 13 }}>{row.bestFor}</td>
@@ -585,7 +585,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
               target="_blank"
               rel="sponsored nofollow noopener noreferrer"
               onClick={(e) => trackAffiliateClick(e, { toolName: article.winnerName, ctaPosition: 'verdict' })}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: C.a1, color: '#fff', padding: '0.75rem 1.5rem', borderRadius: 10, fontWeight: 700, fontSize: 15, textDecoration: 'none' }}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: C.a1, color: 'var(--a1-on)', padding: '0.75rem 1.5rem', borderRadius: 10, fontWeight: 700, fontSize: 15, textDecoration: 'none' }}
             >
               {article.winnerAffiliateText} <ExternalLink size={15} />
             </a>

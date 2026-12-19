@@ -92,7 +92,7 @@ function Result({ result }: { result: MatcherResult }) {
       <p style={{ margin: 0, color: 'var(--mut)', lineHeight: 1.55 }}>{result.bestFor}</p>
       <ul style={{ margin: 0, paddingLeft: 18, color: 'var(--mut)', lineHeight: 1.55 }}>{result.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul>
       <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
-        <a href={result.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer" onClick={click} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 14px', borderRadius: 9, background: 'var(--a1)', color: '#fff', textDecoration: 'none', fontWeight: 700 }}>Check {result.name} <ExternalLink size={14} /></a>
+        <a href={result.affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer" onClick={click} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '10px 14px', borderRadius: 9, background: 'var(--a1)', color: 'var(--a1-on)', textDecoration: 'none', fontWeight: 700 }}>Check {result.name} <ExternalLink size={14} /></a>
         <a href={result.sourceUrl} target="_blank" rel="nofollow noopener noreferrer" style={{ color: 'var(--a1)', fontSize: 13 }}>Official pricing</a>
       </div>
     </article>

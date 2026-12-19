@@ -236,7 +236,7 @@ function ToolLogo({ slug, size = 36, name, color }: { slug: string; size?: numbe
   }
   return (
     <span style={{
-      width: size, height: size, borderRadius: r, background: color ?? C.a1, color: '#fff',
+      width: size, height: size, borderRadius: r, background: color ?? C.a1, color: color ? '#fff' : 'var(--a1-on)',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       fontSize: size * 0.45, fontWeight: 700, fontFamily: "'Inter', sans-serif", flexShrink: 0,
     }}>
@@ -272,7 +272,7 @@ const IndiaToolCard: React.FC<{
       {/* Rank badge */}
       <div style={{
         position: 'absolute', top: 16, right: 16,
-        background: C.a1, color: '#fff',
+        background: C.a1, color: 'var(--a1-on)',
         width: 28, height: 28, borderRadius: '50%',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
         fontSize: 12, fontWeight: 800,
@@ -310,7 +310,7 @@ const IndiaToolCard: React.FC<{
           background: 'rgba(16,185,129,.06)', border: '1px solid rgba(16,185,129,.18)',
           borderRadius: 10, padding: '10px 12px',
         }}>
-          <div style={{ fontSize: 10, fontWeight: 700, color: '#10b981', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 3 }}>
+          <div style={{ fontSize: 10, fontWeight: 700, color: 'var(--success-text)', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 3 }}>
             Free Plan
           </div>
           <div style={{ fontSize: 13, fontWeight: 600, color: C.txt }}>{indiaTool.inrFree}</div>
@@ -332,7 +332,7 @@ const IndiaToolCard: React.FC<{
           display: 'inline-flex', alignItems: 'center', gap: 5,
           fontSize: 12, fontWeight: 600, padding: '4px 10px', borderRadius: 100,
           background: indiaTool.hindiSupport ? 'rgba(16,185,129,.1)' : 'rgba(100,116,139,.1)',
-          color: indiaTool.hindiSupport ? '#10b981' : C.mut,
+          color: indiaTool.hindiSupport ? 'var(--success-text)' : C.mut,
           border: `1px solid ${indiaTool.hindiSupport ? 'rgba(16,185,129,.25)' : 'rgba(100,116,139,.2)'}`,
         }}>
           {indiaTool.hindiSupport
@@ -344,7 +344,7 @@ const IndiaToolCard: React.FC<{
         <span style={{
           display: 'inline-flex', alignItems: 'center', gap: 5,
           fontSize: 12, fontWeight: 600, padding: '4px 10px', borderRadius: 100,
-          background: 'rgba(16,185,129,.1)', color: '#10b981',
+          background: 'rgba(16,185,129,.1)', color: 'var(--success-text)',
           border: '1px solid rgba(16,185,129,.25)',
         }}>
           <CheckCircle size={11} /> No VPN needed
@@ -387,7 +387,7 @@ const IndiaToolCard: React.FC<{
           onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'india_card' })}
           style={{
             flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6,
-            background: C.a1, color: '#fff', borderRadius: 8,
+            background: C.a1, color: 'var(--a1-on)', borderRadius: 8,
             fontSize: 12.5, fontWeight: 700, padding: '8px 14px',
             textDecoration: 'none',
           }}
@@ -515,9 +515,9 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
           borderRadius: 12, padding: '14px 18px',
           display: 'flex', gap: 10, alignItems: 'flex-start',
         }}>
-          <Star size={15} color="#f59e0b" style={{ marginTop: 2, flexShrink: 0 }} />
+          <Star size={15} color="var(--warning-text)" style={{ marginTop: 2, flexShrink: 0 }} />
           <p style={{ fontSize: 13, color: C.txt, lineHeight: 1.65, margin: 0 }}>
-            <strong style={{ color: '#f59e0b' }}>GST Note:</strong> If you purchase any paid AI tool subscription from India, 18% GST is added to the displayed price. A ₹1,000/month plan costs ~₹1,180/month after GST. Use a business GST number at checkout to reclaim input tax credit if applicable.
+            <strong style={{ color: 'var(--warning-text)' }}>GST Note:</strong> If you purchase any paid AI tool subscription from India, 18% GST is added to the displayed price. A ₹1,000/month plan costs ~₹1,180/month after GST. Use a business GST number at checkout to reclaim input tax credit if applicable.
           </p>
         </div>
       </div>
@@ -612,7 +612,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
                         {tool.name}
                       </button>
                     </td>
-                    <td style={{ padding: '11px 14px', fontSize: 12, color: '#10b981', fontWeight: 600, borderTop: `1px solid ${C.barBrd}` }}>
+                    <td style={{ padding: '11px 14px', fontSize: 12, color: 'var(--success-text)', fontWeight: 600, borderTop: `1px solid ${C.barBrd}` }}>
                       {it.inrFree.startsWith('Free') ? it.inrFree : '—'}
                     </td>
                     <td style={{ padding: '11px 14px', fontSize: 12, color: C.txt, borderTop: `1px solid ${C.barBrd}`, whiteSpace: 'nowrap' }}>
@@ -620,11 +620,11 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
                     </td>
                     <td style={{ padding: '11px 14px', borderTop: `1px solid ${C.barBrd}` }}>
                       {it.hindiSupport
-                        ? <CheckCircle size={14} color="#10b981" />
+                        ? <CheckCircle size={14} color="var(--success-text)" />
                         : <XCircle size={14} color="#64748b" />
                       }
                     </td>
-                    <td style={{ padding: '11px 14px', fontSize: 12, fontWeight: 700, borderTop: `1px solid ${C.barBrd}`, color: '#10b981' }}>
+                    <td style={{ padding: '11px 14px', fontSize: 12, fontWeight: 700, borderTop: `1px solid ${C.barBrd}`, color: 'var(--success-text)' }}>
                       No
                     </td>
                   </tr>
@@ -663,7 +663,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
                       <span style={{ fontWeight: 700, fontSize: 14, color: C.txt }}>{tool.name}</span>
-                      <span style={{ fontSize: 11, color: '#10b981', fontWeight: 600 }}>{it.inrFree}</span>
+                      <span style={{ fontSize: 11, color: 'var(--success-text)', fontWeight: 600 }}>{it.inrFree}</span>
                       {it.hindiSupport && (
                         <span style={{
                           fontSize: 10, padding: '1px 6px', borderRadius: 4,
@@ -682,7 +682,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
                     onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'india_list' })}
                     style={{
                       flexShrink: 0, display: 'flex', alignItems: 'center', gap: 5,
-                      background: C.a1, color: '#fff', borderRadius: 7,
+                      background: C.a1, color: 'var(--a1-on)', borderRadius: 7,
                       fontSize: 12, fontWeight: 700, padding: '7px 14px',
                       textDecoration: 'none',
                     }}
@@ -764,7 +764,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
                     display: 'inline-flex', alignItems: 'center', gap: 4,
                     fontSize: 10, fontWeight: 700, padding: '2px 8px', borderRadius: 100,
                     background: ok ? 'rgba(16,185,129,.1)' : 'rgba(245,158,11,.1)',
-                    color: ok ? '#10b981' : '#f59e0b',
+                    color: ok ? 'var(--success-text)' : 'var(--warning-text)',
                     border: `1px solid ${ok ? 'rgba(16,185,129,.25)' : 'rgba(245,158,11,.25)'}`,
                   }}>
                     {ok ? '✓ UPI Supported' : '⚠ Intl. Card Needed'}
@@ -927,7 +927,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
           <button
             onClick={() => navigate('/')}
             style={{
-              background: C.a1, color: '#fff', border: 'none', borderRadius: 10,
+              background: C.a1, color: 'var(--a1-on)', border: 'none', borderRadius: 10,
               padding: '12px 28px', fontSize: 14, fontWeight: 700, cursor: 'pointer',
               display: 'inline-flex', alignItems: 'center', gap: 8,
             }}

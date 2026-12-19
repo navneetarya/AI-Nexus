@@ -155,7 +155,7 @@ export function PricingTrackerBody({ navigate, snapshot = PRICING_SNAPSHOT, hist
                       <div style={{ marginTop: 6 }}>
                         <span
                           data-changed-flag="true"
-                          style={{ display: 'inline-block', fontSize: 11, fontWeight: 700, letterSpacing: '0.04em', textTransform: 'uppercase', color: '#fff', background: C.a1, borderRadius: 100, padding: '2px 9px', whiteSpace: 'nowrap' }}
+                          style={{ display: 'inline-block', fontSize: 11, fontWeight: 700, letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--a1-on)', background: C.a1, borderRadius: 100, padding: '2px 9px', whiteSpace: 'nowrap' }}
                         >
                           Changed {shortDate(recent[0].dateISO)}
                         </span>

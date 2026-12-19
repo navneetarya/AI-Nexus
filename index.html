@@ -80,7 +80,7 @@
     <!-- Content-Security-Policy via meta — governs what resources can load.
          Note: frame-ancestors and HSTS must be set as HTTP headers (not possible on
          GitHub Pages without a Cloudflare Worker or proxy). -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://cloudflareinsights.com https://ai-nexus-leads.navneetarya1989.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://cloudflareinsights.com https://ai-nexus-leads.navneetarya1989.workers.dev https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'">
     <!-- X-Content-Type-Options / X-Frame-Options / HSTS / Permissions-Policy:
          Set these as HTTP response headers via Cloudflare Transform Rules or a Worker.
          Example Cloudflare rule headers to add:
@@ -211,7 +211,7 @@
     }
     </script>
 
-    <script src="/js/ga-init.js" defer></script>
+    <script src="/js/ga-init-consent-v2.js" defer></script>
 
     <!-- Self-hosted Inter font — eliminates external DNS lookups, saves LCP -->
     <!-- Font files placed in /public/fonts/ — Inter v20 -->
@@ -243,11 +243,17 @@
         --bg:        #F0F5F4;
         --surf:      #FFFFFF;
         --surf2:     #F4F7F6;
-        --a1:        #0D9488;
-        --a2:        #F97316;
+        --a1:        #076E66;
+        --a1-on:     #FFFFFF;
+        --a2:        #C2410C;
+        --gradient-on: #FFFFFF;
+        --success-text: #047857;
+        --warning-text: #C2410C;
+        --error-text: #B91C1C;
+        --info-text: #4338CA;
         --txt:       #0F1C1A;
         --mut:       rgba(15,28,26,.62);
-        --mut2:      rgba(15,28,26,.58);
+        --mut2:      rgba(15,28,26,.64);
         --a1-card:   rgba(13,148,136,.08);
         --a1-brd:    rgba(13,148,136,.20);
         --a2-card:   rgba(249,115,22,.08);
@@ -285,7 +291,13 @@
           --surf:      #141C1A;
           --surf2:     #1A2422;
           --a1:        #14B8A6;
-          --a2:        #FB923C;
+          --a1-on:     #0C1210;
+          --a2:        #FDBA74;
+          --gradient-on: #0C1210;
+          --success-text: #34D399;
+          --warning-text: #FDBA74;
+          --error-text: #FCA5A5;
+          --info-text: #A5B4FC;
           --txt:       #E2EDEA;
           --mut:       rgba(180,220,210,.60);
           --mut2:      rgba(180,220,210,.56);
@@ -322,7 +334,13 @@
         --surf:      #141C1A;
         --surf2:     #1A2422;
         --a1:        #14B8A6;
-        --a2:        #FB923C;
+        --a1-on:     #0C1210;
+        --a2:        #FDBA74;
+        --gradient-on: #0C1210;
+        --success-text: #34D399;
+        --warning-text: #FDBA74;
+        --error-text: #FCA5A5;
+        --info-text: #A5B4FC;
         --txt:       #E2EDEA;
         --mut:       rgba(180,220,210,.60);
         --mut2:      rgba(180,220,210,.56);
@@ -388,7 +406,7 @@
   </head>
   <body>
     <!-- Skip to main content — accessibility & ARIA best practice -->
-    <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:8px;width:1px;height:1px;overflow:hidden;z-index:999;padding:8px 16px;background:var(--a1);color:#fff;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;border-radius:0 0 8px 0;transition:left 0s">Skip to main content</a>
+    <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:8px;width:1px;height:1px;overflow:hidden;z-index:999;padding:8px 16px;background:var(--a1);color:var(--a1-on);font-family:'Inter',sans-serif;font-size:14px;font-weight:600;border-radius:0 0 8px 0;transition:left 0s">Skip to main content</a>
     <!-- Note: <h1> is rendered by React (HomePage.tsx) on hydration.
          Removed static fallback H1 to prevent duplicate-H1 SEO penalty. -->
     <div id="root" data-prerender="homepage"><!-- Static skeleton shell — mirrors React layout geometry so hydration causes zero visual jump.
@@ -488,24 +506,24 @@
         <footer role="contentinfo" aria-label="Site footer" style="background:#0A1512;padding:28px 24px 20px">
           <div style="max-width:1200px;margin:0 auto">
             <nav aria-label="Footer navigation" style="display:flex;flex-wrap:wrap;gap:16px 24px;margin-bottom:16px">
-              <a href="/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Home</a>
-              <a href="/about/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">About the Reviewer</a>
-              <a href="/blog/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">AI Research Blog</a>
-              <a href="/compare/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Compare AI Tools</a>
-              <a href="/methodology/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Methodology</a>
-              <a href="/contact/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Contact</a>
-              <a href="/privacy/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Privacy Policy</a>
-              <a href="/terms/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Terms of Service</a>
-              <a href="/disclosure/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Affiliate Disclosure</a>
-              <a href="/glossary/" style="color:rgba(255,255,255,.55);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">AI Glossary</a>
+              <a href="/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Home</a>
+              <a href="/about/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">About the Reviewer</a>
+              <a href="/blog/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">AI Research Blog</a>
+              <a href="/compare/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Compare AI Tools</a>
+              <a href="/methodology/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Methodology</a>
+              <a href="/contact/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Contact</a>
+              <a href="/privacy/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Privacy Policy</a>
+              <a href="/terms/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Terms of Service</a>
+              <a href="/disclosure/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">Affiliate Disclosure</a>
+              <a href="/glossary/" style="color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-size:13px;text-decoration:none">AI Glossary</a>
             </nav>
             <div style="margin-bottom:16px">
               <a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer">
                 <img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width="240" height="56" />
               </a>
             </div>
-            <p style="color:rgba(255,255,255,.25);font-family:'Inter',sans-serif;font-size:11px;margin:0">
-              © 2026 AI Nexus — Independent AI tool research by <a href="/about/" style="color:#0D9488;text-decoration:none">Navneet Arya</a>.
+            <p style="color:rgba(255,255,255,.65);font-family:'Inter',sans-serif;font-size:11px;margin:0">
+              © 2026 AI Nexus — Independent AI tool research by <a href="/about/" style="color:#14B8A6;text-decoration:none">Navneet Arya</a>.
               Affiliate links help keep all reviews free.
             </p>
           </div>

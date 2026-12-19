@@ -58,7 +58,7 @@ function ToolLogo({ slug, size = 28, name, color }: { slug: string; size?: numbe
     );
   }
   return (
-    <span style={{ width: size, height: size, borderRadius: r, background: color ?? C.a1, color: '#fff',
+    <span style={{ width: size, height: size, borderRadius: r, background: color ?? C.a1, color: color ? '#fff' : 'var(--a1-on)',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       fontSize: Math.round(size * 0.5), fontWeight: 700 }}>
       {initial}
@@ -109,13 +109,13 @@ const CAT_ACCENT: Record<string, 'a1' | 'a2'> = {
 };
 
 const BADGE_COLORS: Record<string, { bg: string; color: string }> = {
-  'Free plan ✓':        { bg: 'rgba(13,148,136,.1)',  color: '#0D9488' },
-  'Most popular':       { bg: 'rgba(249,115,22,.12)', color: '#c2410c' },
-  'Best value':         { bg: 'rgba(16,185,129,.1)',  color: '#059669' },
-  'Free trial ✓':       { bg: 'rgba(13,148,136,.1)',  color: '#0D9488' },
-  'SEO pick':           { bg: 'rgba(249,115,22,.1)',  color: '#ea580c' },
+  'Free plan ✓':        { bg: 'rgba(13,148,136,.1)',  color: 'var(--a1)' },
+  'Most popular':       { bg: 'rgba(249,115,22,.12)', color: '#9A3412' },
+  'Best value':         { bg: 'rgba(16,185,129,.1)',  color: '#065F46' },
+  'Free trial ✓':       { bg: 'rgba(13,148,136,.1)',  color: 'var(--a1)' },
+  'SEO pick':           { bg: 'rgba(249,115,22,.1)',  color: '#9A3412' },
   'One-time price':     { bg: 'rgba(99,102,241,.1)',  color: '#4f46e5' },
-  'Best for beginners': { bg: 'rgba(13,148,136,.1)',  color: '#0D9488' },
+  'Best for beginners': { bg: 'rgba(13,148,136,.1)',  color: 'var(--a1)' },
 };
 
 // Keep in sync with pages/ToolPage.tsx AFFILIATE_SLUGS — every slug here has a live,
@@ -207,7 +207,7 @@ const ANIM_STYLE = `
 .cat-pill  { transition:all .15s ease }
 .cat-pill:hover { transform:none }
 .nav-btn   { transition:all .15s ease }
-.nav-btn:hover  { background:rgba(13,148,136,.08)!important; color:#0D9488!important }
+.nav-btn:hover  { background:rgba(13,148,136,.08)!important; color:var(--a1)!important }
 .blog-card { transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease }
 .blog-card:hover { transform:none; box-shadow:0 8px 20px rgba(13,148,136,.08)!important; border-color:rgba(13,148,136,.22)!important }
 .pick-card { transition:all .15s ease }
@@ -401,7 +401,7 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
         </div>
         <div style={{ fontSize:9, fontWeight:500, letterSpacing:'0.07em',
           textTransform:'uppercase' as const, lineHeight:1,
-          color: dark ? 'rgba(255,255,255,.4)' : C.mut2 }}>
+          color: dark ? 'rgba(255,255,255,.7)' : C.mut2 }}>
           Honest reviews
         </div>
       </div>
@@ -430,14 +430,14 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
           {/* Brand */}
           <div>
             <div style={{ marginBottom:14 }}><Logo dark/></div>
-            <p style={{ color:'rgba(255,255,255,.4)', fontSize:13, lineHeight:1.7,
+            <p style={{ color:'rgba(255,255,255,.7)', fontSize:13, lineHeight:1.7,
               marginBottom:16, maxWidth:320 }}>
               Calm, independent AI tool reviews for creators and freelancers. No sponsored rankings.
             </p>
             <div style={{ display:'flex', flexDirection:'column', gap:8 }}>
               <a href={`mailto:${SITE_CONFIG.email}`}
                 style={{ display:'inline-flex', alignItems:'center', gap:6,
-                  color:C.a1, fontSize:13, fontWeight:500, textDecoration:'none' }}>
+                  color:'#14B8A6', fontSize:13, fontWeight:500, textDecoration:'none' }}>
                 <Mail size={12}/> {SITE_CONFIG.email}
               </a>
               <a href="https://www.linkedin.com/in/navneetarya/" target="_blank" rel="noopener noreferrer"
@@ -460,11 +460,11 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
             ].map(({ label, fn }) => (
               <button key={label}
                 onClick={fn}
-                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.4)',
+                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.7)',
                   fontFamily:"'Inter', system-ui, sans-serif", background:'none', border:'none',
                   cursor:'pointer', padding:'3px 0', textAlign:'left' as const, transition:'color .15s' }}
-                onMouseEnter={e=>(e.currentTarget.style.color=C.a1)}
-                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.4)')}>
+                onMouseEnter={e=>(e.currentTarget.style.color='#14B8A6')}
+                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.7)')}>
                 {label}
               </button>
             ))}
@@ -475,11 +475,11 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
             ].map(({ label, path }) => (
               <a key={path} href={`${path}/`}
                 onClick={(e) => { e.preventDefault(); navigate(path); }}
-                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.4)',
+                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.7)',
                   fontFamily:"'Inter', system-ui, sans-serif", textDecoration:'none',
                   padding:'3px 0', transition:'color .15s' }}
-                onMouseEnter={e=>(e.currentTarget.style.color=C.a1)}
-                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.4)')}>
+                onMouseEnter={e=>(e.currentTarget.style.color='#14B8A6')}
+                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.7)')}>
                 {label}
               </a>
             ))}
@@ -496,12 +496,12 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
               { label:'Blog', fn: () => navigate('/blog') },
             ].map(({ label, fn }) => (
               <button key={label} onClick={fn}
-                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.4)',
+                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.7)',
                   fontFamily:"'Inter', system-ui, sans-serif", background:'none', border:'none',
                   cursor:'pointer', padding:'3px 0', textAlign:'left' as const,
                   transition:'color .15s', lineHeight:1.5 }}
-                onMouseEnter={e=>(e.currentTarget.style.color=C.a1)}
-                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.4)')}>
+                onMouseEnter={e=>(e.currentTarget.style.color='#14B8A6')}
+                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.7)')}>
                 {label}
               </button>
             ))}
@@ -518,11 +518,11 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
               { label:'Editorial Policy',        fn: () => navigate('/editorial-policy') },
             ].map(({ label, fn }) => (
               <button key={label} onClick={fn}
-                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.4)',
+                style={{ display:'block', fontSize:12.5, color:'rgba(255,255,255,.7)',
                   fontFamily:"'Inter', system-ui, sans-serif", background:'none', border:'none',
                   cursor:'pointer', padding:'3px 0', textAlign:'left' as const, transition:'color .15s' }}
-                onMouseEnter={e=>(e.currentTarget.style.color=C.a1)}
-                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.4)')}>
+                onMouseEnter={e=>(e.currentTarget.style.color='#14B8A6')}
+                onMouseLeave={e=>(e.currentTarget.style.color='rgba(255,255,255,.7)')}>
                 {label}
               </button>
             ))}
@@ -1314,7 +1314,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
 
         {/* "TOP PICK" ribbon */}
         <div style={{ position:'absolute', top:0, right:0, zIndex:4,
-          background:`linear-gradient(135deg,${C.a2},#ea580c)`,
+          background:`linear-gradient(135deg,${C.a2},#C2410C)`,
           color:'#fff', fontSize:9, fontWeight:800, letterSpacing:'0.08em',
           padding:'4px 11px', borderRadius:'0 15px 0 10px',
           boxShadow:`0 2px 8px ${C.a2}50` }}>
@@ -1423,7 +1423,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
                   Best for: {tool.bestFor}
                 </span>
                 {tool.lastVerifiedISO && (
-                  <div style={{ fontSize:10, fontWeight:700, color:'#0D9488',
+                  <div style={{ fontSize:10, fontWeight:700, color:'var(--a1)',
                     background:'rgba(13,148,136,.10)', border:'1px solid rgba(13,148,136,.22)',
                     padding:'2px 8px', borderRadius:5,
                     marginTop:5, display:'inline-flex', alignItems:'center', gap:3 }}>
@@ -1433,7 +1433,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
               </div>
               <div style={{ display:'flex', alignItems:'center', gap:5, fontSize:12.5,
                 fontWeight:700, color:'#fff',
-                background:'#E8580A',
+                background:'#C2410C',
                 padding:'7px 14px', borderRadius:9,
                 boxShadow:'0 3px 10px rgba(232,88,10,.44)' }}>
                 Try free <ExternalLink size={11}/>
@@ -1559,7 +1559,7 @@ function ToolCard({ tool, navigate, isAffiliatePick, idx }: {
           <div>
             <span style={{ fontSize:11.5, color:C.mut2 }}>Best for: {tool.bestFor}</span>
             {tool.lastVerifiedISO && (
-              <div style={{ fontSize:10, fontWeight:700, color:'#0D9488',
+              <div style={{ fontSize:10, fontWeight:700, color:'var(--a1)',
                 background:'rgba(13,148,136,.10)', border:'1px solid rgba(13,148,136,.22)',
                 padding:'2px 8px', borderRadius:5,
                 marginTop:5, display:'inline-flex', alignItems:'center', gap:3 }}>

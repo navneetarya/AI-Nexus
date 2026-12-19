@@ -187,7 +187,7 @@ function BlockView({ block, variant, ctx }: { block: Block; variant: string; ctx
               </caption>
             )}
             <thead>
-              <tr style={{ background: '#0D9488', color: '#fff' }}>
+              <tr style={{ background: 'var(--a1)', color: 'var(--a1-on)' }}>
                 {block.columns.map((c, i) => <th key={i} style={{ padding: '8px 10px', textAlign: 'left', fontWeight: 600 }}><Inline text={c} ctx={ctx} /></th>)}
               </tr>
             </thead>

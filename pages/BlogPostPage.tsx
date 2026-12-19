@@ -695,7 +695,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
               }
               style={{
                 display: 'inline-block',
-                background: 'linear-gradient(135deg,#0D9488,#0f766e)',
+                background: 'linear-gradient(135deg,#08766E,#0f766e)',
                 color: '#fff',
                 padding: '10px 16px',
                 borderRadius: 10,
@@ -810,13 +810,13 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
                 <div style={{
                   background: 'rgba(16,185,129,.05)',
                   border: '1px solid rgba(16,185,129,.22)',
-                  borderTop: '2px solid #10b981',
+                  borderTop: '2px solid var(--success-text)',
                   borderRadius: 12,
                   padding: '18px 20px',
                 }}>
                   <div style={{
                     fontSize: 12, fontWeight: 700,
-                    color: '#10b981',
+                    color: 'var(--success-text)',
                     letterSpacing: '0.07em', textTransform: 'uppercase' as const,
                     marginBottom: 14,
                   }}>
@@ -836,13 +836,13 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
                 <div style={{
                   background: 'rgba(239,68,68,.05)',
                   border: '1px solid rgba(239,68,68,.2)',
-                  borderTop: '2px solid #ef4444',
+                  borderTop: '2px solid var(--error-text)',
                   borderRadius: 12,
                   padding: '18px 20px',
                 }}>
                   <div style={{
                     fontSize: 12, fontWeight: 700,
-                    color: '#ef4444',
+                    color: 'var(--error-text)',
                     letterSpacing: '0.07em', textTransform: 'uppercase' as const,
                     marginBottom: 14,
                   }}>

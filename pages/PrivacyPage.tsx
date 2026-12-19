@@ -22,7 +22,7 @@ export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: 
         <div style={{ background: C.surf, borderRadius: 20, border: `1.5px solid ${C.a1brd}`, padding: '40px', marginBottom: 16, position: 'relative', overflow: 'hidden' }}>
           <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 6, background: `linear-gradient(180deg,${C.a1},${C.a2})` }} />
           <div style={{ position: 'relative', zIndex: 2 }}>
-            <span style={{ display: 'inline-block', background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: '#fff', fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', padding: '5px 14px', borderRadius: 100, marginBottom: 20 }}>LEGAL</span>
+            <span style={{ display: 'inline-block', background: `linear-gradient(135deg,${C.a1},${C.a2})`, color: 'var(--gradient-on)', fontFamily: "'Inter', sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', padding: '5px 14px', borderRadius: 100, marginBottom: 20 }}>LEGAL</span>
             <h1 style={{ fontFamily: "'Inter', sans-serif", fontWeight: 700, fontSize: 'clamp(24px,4vw,34px)', color: C.txt, margin: '0 0 8px', letterSpacing: '-0.025em' }}>Privacy Policy</h1>
             <p style={{ fontSize: 12, color: C.mut2, marginBottom: 0 }}>Last updated: {lastUpdated} &nbsp;·&nbsp; Site: {SITE_CONFIG.siteUrl}</p>
           </div>
@@ -32,7 +32,7 @@ export function PrivacyPage({ navigate, isDark, toggleTheme }: { navigate: (to: 
         {[
           {
             title: '1. What information we collect',
-            body: `AI Nexus does not require account registration. We collect the following:\n\n• Newsletter signup (optional): if you subscribe, the form collects your email address and, if you enter it, your name. These are sent to a small Cloudflare Worker that AI Nexus operates and stored in a private Notion database, used only to send the newsletter. Unsubscribe or ask for deletion any time by emailing ${SITE_CONFIG.email}.\n\n• Usage data via Google Analytics 4 (GA4), only if you accept the cookie banner: pages visited, time on page, device type, browser, approximate location (country/city level) and referring URL.\n\n• We do not collect payment information. If you email us, we keep your message and address to reply.`,
+            body: `AI Nexus does not require account registration. We collect the following:\n\n• Newsletter signup (optional): if you subscribe, the form collects your email address and, if you enter it, your name. These are sent to a small Cloudflare Worker that AI Nexus operates and stored in a private Notion database, used only to send the newsletter. Unsubscribe or ask for deletion any time by emailing ${SITE_CONFIG.email}.\n\n• Spam prevention: when you interact with a newsletter form, Cloudflare Turnstile may load to help identify automated submissions. The challenge token is verified by our Cloudflare Worker before a signup is stored. Cloudflare may process technical/browser information and your IP address for this verification; see https://www.cloudflare.com/privacypolicy/.\n\n• Usage data via Google Analytics 4 (GA4), only if you accept the cookie banner: pages visited, time on page, device type, browser, approximate location (country/city level) and referring URL.\n\n• We do not collect payment information. If you email us, we keep your message and address to reply.`,
           },
           {
             title: '2. How we use your information',

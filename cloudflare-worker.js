@@ -12,6 +12,7 @@
  * ENVIRONMENT VARIABLES (Cloudflare -> Worker -> Settings -> Variables):
  *   NOTION_TOKEN        — your Integration Token (secret_xxxx...)
  *   NOTION_DATABASE_ID  — 32-char database ID from Notion URL
+ *   TURNSTILE_SECRET    — Cloudflare Turnstile secret key (secret)
  */
 
 export default {
@@ -33,6 +34,9 @@ export default {
     if (!env.NOTION_DATABASE_ID) {
       return respond({ error: 'Missing env var: NOTION_DATABASE_ID' }, 500);
     }
+    if (!env.TURNSTILE_SECRET) {
+      return respond({ error: 'Missing env var: TURNSTILE_SECRET' }, 500);
+    }
 
     // Parse body
     let body;
@@ -44,6 +48,42 @@ export default {
 
     if (!email || !email.includes('@')) {
       return respond({ error: 'Valid email required.' }, 400);
+    }
+
+    const turnstileToken = typeof body.turnstileToken === 'string' ? body.turnstileToken : '';
+    if (!turnstileToken) {
+      return respond({ error: 'Human verification required.' }, 400);
+    }
+
+    const verificationBody = new URLSearchParams({
+      secret: env.TURNSTILE_SECRET,
+      response: turnstileToken
+    });
+    const clientIp = request.headers.get('CF-Connecting-IP');
+    if (clientIp) verificationBody.set('remoteip', clientIp);
+
+    let verificationResponse;
+    try {
+      verificationResponse = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: verificationBody
+      });
+    } catch (error) {
+      console.error('Turnstile verification request failed:', error);
+      return respond({ error: 'Human verification unavailable.' }, 503);
+    }
+
+    let verification;
+    try {
+      verification = await verificationResponse.json();
+    } catch (error) {
+      console.error('Turnstile verification returned an invalid response:', error);
+      return respond({ error: 'Human verification unavailable.' }, 503);
+    }
+
+    if (!verificationResponse.ok || verification?.success !== true) {
+      return respond({ error: 'Human verification failed. Please try again.' }, 403);
     }
 
     const headers = {
@@ -87,7 +127,7 @@ export default {
 
     const err = await res.json().catch(() => ({ raw: 'could not parse Notion response' }));
     console.error('Notion error:', JSON.stringify(err));
-    return respond({ error: 'Notion write failed', detail: err }, 500);
+    return respond({ error: 'Subscription service unavailable' }, 500);
   }
 };
 

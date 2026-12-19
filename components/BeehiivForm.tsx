@@ -6,19 +6,124 @@
  * ─── SETUP REQUIRED ────────────────────────────────────────────────────────
  * Replace WORKER_URL below with your deployed Cloudflare Worker URL.
  * Example: https://ai-nexus-leads.navneetarya1989.workers.dev
+ * Set VITE_TURNSTILE_SITE_KEY in the site build environment. Set the matching
+ * TURNSTILE_SECRET only as a Cloudflare Worker secret, never in the frontend.
  * ───────────────────────────────────────────────────────────────────────────
  */
 
-import React, { useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Mail, CheckCircle, Loader2 } from 'lucide-react';
 import { SITE_CONFIG } from '../site-config';
 
 // 👇 Replace this with your Cloudflare Worker URL after deploying it
 const WORKER_URL = 'https://ai-nexus-leads.navneetarya1989.workers.dev';
+const TURNSTILE_SITE_KEY = import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim() ?? '';
 
 // ─────────────────────────────────────────────────────────────────────────────
 
 type SubmitState = 'idle' | 'loading' | 'success' | 'error';
+
+interface TurnstileOptions {
+  sitekey: string;
+  callback: (token: string) => void;
+  'expired-callback': () => void;
+  'error-callback': () => void;
+  theme: 'auto';
+}
+
+interface TurnstileApi {
+  render: (container: HTMLElement, options: TurnstileOptions) => string;
+  reset: (widgetId: string) => void;
+  remove: (widgetId: string) => void;
+}
+
+declare global {
+  interface Window {
+    turnstile?: TurnstileApi;
+  }
+}
+
+let turnstileScriptPromise: Promise<void> | null = null;
+
+function loadTurnstileScript(): Promise<void> {
+  if (window.turnstile) return Promise.resolve();
+  if (!turnstileScriptPromise) {
+    turnstileScriptPromise = new Promise<void>((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      script.async = true;
+      script.defer = true;
+      script.addEventListener('load', () => {
+        if (window.turnstile) resolve();
+        else reject(new Error('Turnstile API was unavailable after loading.'));
+      }, { once: true });
+      script.addEventListener('error', () => reject(new Error('Turnstile script failed to load.')), { once: true });
+      document.head.appendChild(script);
+    }).catch((error: unknown) => {
+      turnstileScriptPromise = null;
+      throw error;
+    });
+  }
+  return turnstileScriptPromise;
+}
+
+function TurnstileWidget({
+  resetKey,
+  onToken,
+}: {
+  resetKey: number;
+  onToken: (token: string) => void;
+}) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const widgetIdRef = useRef<string | null>(null);
+  const [loadError, setLoadError] = useState('');
+
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY) {
+      setLoadError('Human verification is not configured. Please contact the site owner.');
+      return;
+    }
+
+    let active = true;
+    void loadTurnstileScript().then(() => {
+      if (!active || !containerRef.current || !window.turnstile) return;
+      widgetIdRef.current = window.turnstile.render(containerRef.current, {
+        sitekey: TURNSTILE_SITE_KEY,
+        callback: onToken,
+        'expired-callback': () => onToken(''),
+        'error-callback': () => {
+          onToken('');
+          setLoadError('Human verification failed to load. Please try again.');
+        },
+        theme: 'auto',
+      });
+    }).catch((error: unknown) => {
+      console.error('Unable to load Cloudflare Turnstile:', error);
+      if (active) setLoadError('Human verification could not load. Check your connection and try again.');
+    });
+
+    return () => {
+      active = false;
+      if (widgetIdRef.current && window.turnstile) {
+        window.turnstile.remove(widgetIdRef.current);
+        widgetIdRef.current = null;
+      }
+    };
+  }, [onToken]);
+
+  useEffect(() => {
+    if (widgetIdRef.current && window.turnstile) {
+      window.turnstile.reset(widgetIdRef.current);
+    }
+  }, [resetKey]);
+
+  return (
+    <div>
+      <div ref={containerRef} />
+      {loadError && <p role="alert" style={{ fontSize: 12, color: '#f87171', margin: 0 }}>{loadError}</p>}
+    </div>
+  );
+}
 
 interface NotionFormProps {
   variant?: 'hero' | 'article';
@@ -53,9 +158,14 @@ function useSubscribeForm(source: SignupSource) {
   const [email, setEmail] = useState('');
   const [state, setState] = useState<SubmitState>('idle');
   const [errorMsg, setErrorMsg] = useState('');
+  const [turnstileToken, setTurnstileToken] = useState('');
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
+  const [challengeEnabled, setChallengeEnabled] = useState(false);
   const started = useRef(false);
+  const handleTurnstileToken = useCallback((token: string) => setTurnstileToken(token), []);
 
   function handleStart(): void {
+    setChallengeEnabled(true);
     if (started.current) return;
     started.current = true;
     trackSignupFormEvent('form_start', source);
@@ -64,6 +174,12 @@ function useSubscribeForm(source: SignupSource) {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!email.trim()) return;
+    if (!turnstileToken) {
+      setChallengeEnabled(true);
+      setState('error');
+      setErrorMsg('Please complete the human verification.');
+      return;
+    }
 
     handleStart();
     trackSignupFormEvent('form_submit', source);
@@ -74,7 +190,7 @@ function useSubscribeForm(source: SignupSource) {
       const res = await fetch(WORKER_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: name.trim(), email: email.trim() }),
+        body: JSON.stringify({ name: name.trim(), email: email.trim(), turnstileToken }),
       });
 
       if (!res.ok) {
@@ -89,10 +205,16 @@ function useSubscribeForm(source: SignupSource) {
     } catch (err: any) {
       setState('error');
       setErrorMsg(err.message || 'Something went wrong. Please try again.');
+    } finally {
+      setTurnstileToken('');
+      setTurnstileResetKey(key => key + 1);
     }
   }
 
-  return { name, setName, email, setEmail, state, errorMsg, handleSubmit, handleStart };
+  return {
+    name, setName, email, setEmail, state, errorMsg, handleSubmit, handleStart,
+    turnstileToken, turnstileResetKey, challengeEnabled, handleTurnstileToken,
+  };
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -101,6 +223,7 @@ function useSubscribeForm(source: SignupSource) {
 
 function FormFields({
   name, setName, email, setEmail, state, errorMsg, handleSubmit, handleStart,
+  turnstileToken, turnstileResetKey, challengeEnabled, handleTurnstileToken,
 }: ReturnType<typeof useSubscribeForm>) {
 
   const inputStyle: React.CSSProperties = {
@@ -145,6 +268,10 @@ function FormFields({
 
   return (
     <form onSubmit={handleSubmit} onFocusCapture={handleStart} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      {challengeEnabled && (
+        <TurnstileWidget resetKey={turnstileResetKey} onToken={handleTurnstileToken} />
+      )}
+
       {/* Name row */}
       <div>
         <label style={labelStyle}>Name <span style={{ color: 'var(--mut2)', fontWeight: 400, textTransform: 'none', fontSize: 11 }}>(optional)</span></label>
@@ -177,18 +304,18 @@ function FormFields({
           />
           <button
             type="submit"
-            disabled={state === 'loading' || !email.trim()}
+            disabled={state === 'loading' || !email.trim() || !turnstileToken}
             style={{
               padding: '9px 18px',
               borderRadius: 8,
               border: 'none',
               background: 'var(--a1)',
-              color: '#fff',
+              color: 'var(--a1-on)',
               fontSize: 13.5,
               fontWeight: 700,
               fontFamily: "'Inter', sans-serif",
               cursor: state === 'loading' ? 'not-allowed' : 'pointer',
-              opacity: state === 'loading' || !email.trim() ? 0.7 : 1,
+              opacity: state === 'loading' || !email.trim() || !turnstileToken ? 0.7 : 1,
               transition: 'opacity 0.15s, transform 0.12s',
               display: 'flex',
               alignItems: 'center',
@@ -296,42 +423,50 @@ export function StickyNewsletterBar() {
           <form
             onSubmit={formState.handleSubmit}
             onFocusCapture={formState.handleStart}
-            style={{ display: 'flex', gap: 8 }}
+            style={{ display: 'flex', flexDirection: 'column', gap: 8 }}
           >
-            <input
-              type="email"
-              placeholder="your@email.com"
-              value={formState.email}
-              onChange={e => formState.setEmail(e.target.value)}
-              required
-              disabled={formState.state === 'loading'}
-              style={{
-                flex: 1,
-                padding: '9px 12px',
-                borderRadius: 8,
-                border: '1.5px solid var(--a1-brd)',
-                background: 'var(--bg)',
-                color: 'var(--txt)',
-                fontSize: 13,
-                outline: 'none',
-                boxSizing: 'border-box' as const,
-              }}
-            />
-            <button
-              type="submit"
-              disabled={formState.state === 'loading' || !formState.email.trim()}
-              style={{
-                padding: '9px 16px',
-                borderRadius: 8, border: 'none',
-                background: 'var(--a1)', color: '#fff',
-                fontSize: 13, fontWeight: 700,
-                fontFamily: "'Inter', sans-serif",
-                cursor: 'pointer', flexShrink: 0,
-                opacity: formState.state === 'loading' || !formState.email.trim() ? 0.7 : 1,
-              }}
-            >
-              {formState.state === 'loading' ? '…' : 'Join'}
-            </button>
+            {formState.challengeEnabled && (
+              <TurnstileWidget
+                resetKey={formState.turnstileResetKey}
+                onToken={formState.handleTurnstileToken}
+              />
+            )}
+            <div style={{ display: 'flex', gap: 8 }}>
+              <input
+                type="email"
+                placeholder="your@email.com"
+                value={formState.email}
+                onChange={e => formState.setEmail(e.target.value)}
+                required
+                disabled={formState.state === 'loading'}
+                style={{
+                  flex: 1,
+                  padding: '9px 12px',
+                  borderRadius: 8,
+                  border: '1.5px solid var(--a1-brd)',
+                  background: 'var(--bg)',
+                  color: 'var(--txt)',
+                  fontSize: 13,
+                  outline: 'none',
+                  boxSizing: 'border-box' as const,
+                }}
+              />
+              <button
+                type="submit"
+                disabled={formState.state === 'loading' || !formState.email.trim() || !formState.turnstileToken}
+                style={{
+                  padding: '9px 16px',
+                  borderRadius: 8, border: 'none',
+                  background: 'var(--a1)', color: 'var(--a1-on)',
+                  fontSize: 13, fontWeight: 700,
+                  fontFamily: "'Inter', sans-serif",
+                  cursor: 'pointer', flexShrink: 0,
+                  opacity: formState.state === 'loading' || !formState.email.trim() || !formState.turnstileToken ? 0.7 : 1,
+                }}
+              >
+                {formState.state === 'loading' ? '…' : 'Join'}
+              </button>
+            </div>
           </form>
         )}
 
@@ -584,46 +719,55 @@ export function ScrollNewsletterPopup() {
         ) : (
           <form
             onSubmit={formState.handleSubmit}
-            style={{ display: 'flex', gap: 8 }}
+            onFocusCapture={formState.handleStart}
+            style={{ display: 'flex', flexDirection: 'column', gap: 8 }}
           >
-            <input
-              type="email"
-              placeholder="your@email.com"
-              value={formState.email}
-              onChange={e => formState.setEmail(e.target.value)}
-              required
-              disabled={formState.state === 'loading'}
-              style={{
-                flex: 1,
-                padding: '9px 12px',
-                borderRadius: 8,
-                border: '1.5px solid var(--a1-brd)',
-                background: 'var(--bg)',
-                color: 'var(--txt)',
-                fontSize: 13,
-                outline: 'none',
-                boxSizing: 'border-box' as const,
-              }}
-            />
-            <button
-              type="submit"
-              disabled={formState.state === 'loading' || !formState.email.trim()}
-              style={{
-                padding: '9px 16px',
-                borderRadius: 8,
-                border: 'none',
-                background: 'var(--a1)',
-                color: '#fff',
-                fontSize: 13,
-                fontWeight: 700,
-                fontFamily: "'Inter', sans-serif",
-                cursor: formState.state === 'loading' ? 'not-allowed' : 'pointer',
-                flexShrink: 0,
-                opacity: formState.state === 'loading' || !formState.email.trim() ? 0.7 : 1,
-              }}
-            >
-              {formState.state === 'loading' ? '…' : 'Join'}
-            </button>
+            {formState.challengeEnabled && (
+              <TurnstileWidget
+                resetKey={formState.turnstileResetKey}
+                onToken={formState.handleTurnstileToken}
+              />
+            )}
+            <div style={{ display: 'flex', gap: 8 }}>
+              <input
+                type="email"
+                placeholder="your@email.com"
+                value={formState.email}
+                onChange={e => formState.setEmail(e.target.value)}
+                required
+                disabled={formState.state === 'loading'}
+                style={{
+                  flex: 1,
+                  padding: '9px 12px',
+                  borderRadius: 8,
+                  border: '1.5px solid var(--a1-brd)',
+                  background: 'var(--bg)',
+                  color: 'var(--txt)',
+                  fontSize: 13,
+                  outline: 'none',
+                  boxSizing: 'border-box' as const,
+                }}
+              />
+              <button
+                type="submit"
+                disabled={formState.state === 'loading' || !formState.email.trim() || !formState.turnstileToken}
+                style={{
+                  padding: '9px 16px',
+                  borderRadius: 8,
+                  border: 'none',
+                  background: 'var(--a1)',
+                  color: 'var(--a1-on)',
+                  fontSize: 13,
+                  fontWeight: 700,
+                  fontFamily: "'Inter', sans-serif",
+                  cursor: formState.state === 'loading' ? 'not-allowed' : 'pointer',
+                  flexShrink: 0,
+                  opacity: formState.state === 'loading' || !formState.email.trim() || !formState.turnstileToken ? 0.7 : 1,
+                }}
+              >
+                {formState.state === 'loading' ? '…' : 'Join'}
+              </button>
+            </div>
           </form>
         )}
 

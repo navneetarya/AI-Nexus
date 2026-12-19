@@ -111,7 +111,7 @@ function ToolLogo({ slug, size = 32, name, color }: { slug: string; size?: numbe
   }
   return (
     <span style={{
-      width: size, height: size, borderRadius: r, background: color ?? C.a1, color: '#fff',
+      width: size, height: size, borderRadius: r, background: color ?? C.a1, color: color ? '#fff' : 'var(--a1-on)',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       fontSize: size * 0.45, fontWeight: 700, fontFamily: "'Inter', sans-serif", flexShrink: 0,
     }}>
@@ -130,7 +130,7 @@ const LogoToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = (
   const isFree        = detail?.freePlan ?? false;
   const freeBoxBg     = isFree ? 'rgba(16,185,129,.06)'  : 'rgba(245,158,11,.06)';
   const freeBoxBorder = isFree ? '1px solid rgba(16,185,129,.18)' : '1px solid rgba(245,158,11,.22)';
-  const freeColor     = isFree ? '#10b981' : '#f59e0b';
+  const freeColor     = isFree ? 'var(--success-text)' : 'var(--warning-text)';
   const freeLabelText = isFree ? 'What you get free' : 'Free preview only';
 
   return (
@@ -163,7 +163,7 @@ const LogoToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = (
             {!isFree && (
               <span style={{
                 fontSize: 10, fontWeight: 700, padding: '2px 7px', borderRadius: 100,
-                background: 'rgba(245,158,11,.1)', color: '#f59e0b',
+                background: 'rgba(245,158,11,.1)', color: 'var(--warning-text)',
                 border: '1px solid rgba(245,158,11,.22)',
               }}>
                 Preview only
@@ -218,7 +218,7 @@ const LogoToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = (
           onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'logo_makers_card' })}
           style={{
             flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6,
-            background: C.a1, color: '#fff', borderRadius: 8,
+            background: C.a1, color: 'var(--a1-on)', borderRadius: 8,
             fontSize: 12.5, fontWeight: 700, padding: '8px 14px',
             textDecoration: 'none',
           }}
@@ -406,7 +406,7 @@ export function BestAILogoMakersPage({ navigate, isDark, toggleTheme }: Props) {
                       </button>
                     </td>
                     <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}` }}>
-                      <span style={{ color: detail?.freePlan ? '#10b981' : '#f59e0b', fontWeight: 700 }}>
+                      <span style={{ color: detail?.freePlan ? 'var(--success-text)' : 'var(--warning-text)', fontWeight: 700 }}>
                         {detail?.freePlan ? '✓ Yes' : '⚠ Preview only'}
                       </span>
                     </td>
@@ -414,12 +414,12 @@ export function BestAILogoMakersPage({ navigate, isDark, toggleTheme }: Props) {
                       {detail?.limit ?? '—'}
                     </td>
                     <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}` }}>
-                      <span style={{ color: canDownload ? '#10b981' : '#ef4444', fontWeight: 700 }}>
+                      <span style={{ color: canDownload ? 'var(--success-text)' : 'var(--error-text)', fontWeight: 700 }}>
                         {canDownload ? 'Yes' : 'No'}
                       </span>
                     </td>
                     <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}` }}>
-                      <span style={{ color: hasWatermark ? '#f97316' : '#10b981', fontWeight: 700 }}>
+                      <span style={{ color: hasWatermark ? 'var(--warning-text)' : 'var(--success-text)', fontWeight: 700 }}>
                         {hasWatermark ? 'Yes' : 'No'}
                       </span>
                     </td>
@@ -509,7 +509,7 @@ export function BestAILogoMakersPage({ navigate, isDark, toggleTheme }: Props) {
           <button
             onClick={() => navigate('/')}
             style={{
-              background: C.a1, color: '#fff', border: 'none', borderRadius: 10,
+              background: C.a1, color: 'var(--a1-on)', border: 'none', borderRadius: 10,
               padding: '12px 28px', fontSize: 14, fontWeight: 700, cursor: 'pointer',
               display: 'inline-flex', alignItems: 'center', gap: 8,
             }}

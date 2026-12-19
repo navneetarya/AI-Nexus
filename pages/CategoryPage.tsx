@@ -228,7 +228,7 @@ const ToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = ({ to
         onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'category_card' })}
         style={{
           flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6,
-          background: C.a1, color: '#fff', borderRadius: 8,
+          background: C.a1, color: 'var(--a1-on)', borderRadius: 8,
           fontSize: 12.5, fontWeight: 700, padding: '8px 14px',
           textDecoration: 'none',
         }}
@@ -363,7 +363,7 @@ export function CategoryPage({ category, navigate, isDark, toggleTheme }: Props)
           <div style={{
             display: 'inline-flex', alignItems: 'center', gap: 7,
             background: `${meta.color}18`, border: `1px solid ${meta.color}40`,
-            color: meta.color, fontSize: 11, fontWeight: 700, letterSpacing: '.1em',
+            color: 'var(--a1)', fontSize: 11, fontWeight: 700, letterSpacing: '.1em',
             padding: '5px 14px', borderRadius: 100, marginBottom: 20,
           }}>
             <Zap size={11} /> {filteredTools.length} TOOLS ANALYZED & RANKED
@@ -435,7 +435,7 @@ export function CategoryPage({ category, navigate, isDark, toggleTheme }: Props)
             fontFamily: "'Inter',sans-serif", fontSize: 20, fontWeight: 800, color: C.txt, marginBottom: 6,
             display: 'flex', alignItems: 'center', gap: 8,
           }}>
-            <BookOpen size={18} color={meta.color} /> From the blog
+            <BookOpen size={18} color="var(--a1)" /> From the blog
           </h2>
           <p style={{ fontSize: 13, color: C.mut, margin: '0 0 16px', lineHeight: 1.65 }}>
             In-depth guides covering {meta.title.replace('Best AI ', '').replace(' 2026', '').toLowerCase()} — researched from public sources by Navneet Arya.
@@ -451,7 +451,7 @@ export function CategoryPage({ category, navigate, isDark, toggleTheme }: Props)
                 <div style={{ fontSize: 14, fontWeight: 600, color: C.txt, marginBottom: 6, lineHeight: 1.4 }}>{p.title}</div>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                   <span style={{ fontSize: 12, color: C.mut }}>{p.readTime} · {p.datePublished}</span>
-                  <span style={{ fontSize: 12, fontWeight: 600, color: meta.color, whiteSpace: 'nowrap' as const }}>Read post →</span>
+                  <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--a1)', whiteSpace: 'nowrap' as const }}>Read post →</span>
                 </div>
               </div>
             ))}

@@ -89,7 +89,7 @@ export function DealBox({ deal, toolName }: DealBoxProps) {
           data-link-type="affiliate"
           onClick={(e) => trackAffiliateClick(e, { toolName, ctaPosition: 'deal_box' })}
           style={{
-            display: 'inline-block', background: 'linear-gradient(135deg,#0D9488,#0f766e)', color: '#fff',
+            display: 'inline-block', background: 'linear-gradient(135deg,#08766E,#0f766e)', color: '#fff',
             padding: '10px 16px', borderRadius: 10, fontWeight: 700, fontSize: 13, textDecoration: 'none',
           }}
         >

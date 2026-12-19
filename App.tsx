@@ -663,7 +663,7 @@ function NotFoundPage({ navigate, isDark, toggleTheme }: { navigate: (to: string
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: 'var(--bg)', padding: 32 }}>
       <h1 style={{ fontSize: 48, fontWeight: 800, color: 'var(--a1)', margin: '0 0 16px' }}>404</h1>
       <p style={{ fontSize: 18, color: 'var(--txt)', margin: '0 0 24px', textAlign: 'center' }}>This page doesn't exist on AI Nexus.</p>
-      <button onClick={() => navigate('/')} style={{ padding: '12px 24px', background: 'var(--a1)', color: '#fff', border: 'none', borderRadius: 8, fontSize: 16, fontWeight: 600, cursor: 'pointer' }}>
+      <button onClick={() => navigate('/')} style={{ padding: '12px 24px', background: 'var(--a1)', color: 'var(--a1-on)', border: 'none', borderRadius: 8, fontSize: 16, fontWeight: 600, cursor: 'pointer' }}>
         Back to Home
       </button>
     </div>

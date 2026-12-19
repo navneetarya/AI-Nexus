@@ -59,6 +59,7 @@ STATIC_ROUTES = {
     "/editorial-policy", "/how-we-analyze-ai-tools", "/contact", "/glossary",
     "/best-free-ai-tools", "/best-ai-tools-india", "/best-ai-logo-makers",
     "/best-ai-tools-for-freelancers", "/blog", "/compare",
+    "/calculators/voice-cost", "/find-ai-tool", "/pricing-tracker",
 }
 
 # Kept in sync with App.tsx's CATEGORY_ROUTES map. If you add/rename a

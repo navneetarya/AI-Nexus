@@ -133,7 +133,7 @@ function ToolLogo({ slug, size = 32, name, color }: { slug: string; size?: numbe
     );
   }
   return (
-    <span style={{ width: size, height: size, borderRadius: r, background: color ?? C.a1, color: '#fff',
+    <span style={{ width: size, height: size, borderRadius: r, background: color ?? C.a1, color: color ? '#fff' : 'var(--a1-on)',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       fontSize: size * 0.45, fontWeight: 700, fontFamily: "'Inter', sans-serif", flexShrink: 0 }}>
       {initial}
@@ -169,7 +169,7 @@ const ToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = ({ to
             {catMeta && (
               <span style={{
                 fontSize: 10, fontWeight: 700, padding: '2px 7px', borderRadius: 100,
-                background: `${catMeta.color}18`, color: catMeta.color,
+                background: `${catMeta.color}18`, color: 'var(--a1)',
                 border: `1px solid ${catMeta.color}30`,
               }}>
                 {catMeta.emoji} {catMeta.label}
@@ -186,11 +186,11 @@ const ToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = ({ to
           background: 'rgba(16,185,129,.06)', border: '1px solid rgba(16,185,129,.18)',
           borderRadius: 10, padding: '10px 14px',
         }}>
-          <div style={{ fontSize: 11, fontWeight: 700, color: '#10b981', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 5 }}>
+          <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--success-text)', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 5 }}>
             What you get free
           </div>
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: 7 }}>
-            <CheckCircle size={13} color="#10b981" style={{ marginTop: 2, flexShrink: 0 }} />
+            <CheckCircle size={13} color="var(--success-text)" style={{ marginTop: 2, flexShrink: 0 }} />
             <div>
               <div style={{ fontSize: 13, fontWeight: 600, color: C.txt }}>{detail.gets}</div>
               <div style={{ fontSize: 12, color: C.mut, marginTop: 2 }}>{detail.limit}</div>
@@ -220,7 +220,7 @@ const ToolCard: React.FC<{ tool: Tool; navigate: (to: string) => void }> = ({ to
           onClick={(e) => trackAffiliateClick(e, { toolName: tool.name, ctaPosition: 'free_tools_card' })}
           style={{
             flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6,
-            background: C.a1, color: '#fff', borderRadius: 8,
+            background: C.a1, color: 'var(--a1-on)', borderRadius: 8,
             fontSize: 12.5, fontWeight: 700, padding: '8px 14px',
             textDecoration: 'none',
           }}
@@ -382,7 +382,7 @@ export function BestFreeAIToolsPage({ navigate, isDark, toggleTheme }: Props) {
                   color: C.txt, marginBottom: 16, display: 'flex', alignItems: 'center', gap: 8,
                 }}>
                   <span>{meta.emoji}</span>
-                  <span style={{ color: meta.color }}>{meta.label}</span>
+                  <span style={{ color: 'var(--a1)' }}>{meta.label}</span>
                   <span style={{ fontSize: 12, fontWeight: 500, color: C.mut }}>
                     — {tools.length} free tool{tools.length !== 1 ? 's' : ''}
                   </span>
@@ -434,9 +434,9 @@ export function BestFreeAIToolsPage({ navigate, isDark, toggleTheme }: Props) {
                     </td>
                     <td style={{ padding: '11px 14px', fontSize: 12, color: C.mut, borderTop: `1px solid ${C.barBrd}` }}>{t.category}</td>
                     <td style={{ padding: '11px 14px', fontSize: 12, color: C.txt, borderTop: `1px solid ${C.barBrd}` }}>{detail?.limit ?? '—'}</td>
-                    <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}`, color: '#10b981', fontWeight: 700 }}>No</td>
+                    <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}`, color: 'var(--success-text)', fontWeight: 700 }}>No</td>
                     <td style={{ padding: '11px 14px', fontSize: 12, borderTop: `1px solid ${C.barBrd}` }}>
-                      <span style={{ color: ['invideo','photoroom','murf-ai'].includes(t.slug) ? '#f97316' : '#10b981', fontWeight: 700 }}>
+                      <span style={{ color: ['invideo','photoroom','murf-ai'].includes(t.slug) ? 'var(--warning-text)' : 'var(--success-text)', fontWeight: 700 }}>
                         {['invideo','photoroom','murf-ai'].includes(t.slug) ? 'Yes' : 'No'}
                       </span>
                     </td>
@@ -498,7 +498,7 @@ export function BestFreeAIToolsPage({ navigate, isDark, toggleTheme }: Props) {
           <button
             onClick={() => navigate('/')}
             style={{
-              background: C.a1, color: '#fff', border: 'none', borderRadius: 10,
+              background: C.a1, color: 'var(--a1-on)', border: 'none', borderRadius: 10,
               padding: '12px 28px', fontSize: 14, fontWeight: 700, cursor: 'pointer',
               display: 'inline-flex', alignItems: 'center', gap: 8,
             }}

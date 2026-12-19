@@ -157,6 +157,7 @@ window.trackAffiliate = function trackAffiliate(toolName, destinationUrl) {
 // of waiting for load+idle. dataLayer.push() calls made before this
 // <script> finishes downloading are still safely queued and flushed once
 // it's ready, so nothing is lost by loading it eagerly.
+// Versioned filename avoids stale consent logic being served by the edge cache.
 var GA_ID = 'G-9M7R4GGEEK';
 var CONSENT_KEY = 'ainexus-analytics-consent';
 
@@ -218,7 +219,7 @@ function showConsentBanner() {
     b.type = 'button';
     b.textContent = label;
     b.style.cssText = 'cursor:pointer;border-radius:8px;padding:8px 16px;font:600 13px Inter,system-ui,sans-serif;margin-right:8px;' +
-      (primary ? 'background:#0D9488;color:#fff;border:1px solid #0D9488' : 'background:transparent;color:#f3f4f6;border:1px solid #6b7280');
+      (primary ? 'background:#08766E;color:#fff;border:1px solid #08766E' : 'background:transparent;color:#f3f4f6;border:1px solid #6b7280');
     b.addEventListener('click', onClick);
     return b;
   }
