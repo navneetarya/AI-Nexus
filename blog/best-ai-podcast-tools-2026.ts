@@ -222,7 +222,7 @@ const post: BlogPost = {
 <p>Use the date and episode number.</p>
 <p>Keep backups too.</p>
   
-<p><strong>Related reading:</strong> <a href="/blog/best-ai-transcription-software-2026/">Best AI Transcription Software 2026</a>, <a href="/blog/best-podcastle-alternatives/">Best Podcastle Alternatives in 2026</a>, <a href="/blog/best-text-to-speech-software-2026/">Best Text-to-Speech Software 2026</a>.</p>
+<p><strong>Related reading:</strong> <a href="/blog/best-ai-transcription-software-2026/">Best AI Transcription Software 2026</a>, <a href="/blog/best-podcastle-alternatives/">Best Podcastle Alternatives in 2026</a>, <a href="/blog/best-text-to-speech-software-2026/">Best Text-to-Speech Software 2026</a>, <a href="/blog/best-ai-voice-cloning-for-podcasts-2026/">AI Voice Cloning for Podcasts: Should You Clone Your Voice?</a>.</p>
 
 <p><strong>Ready to start?</strong> The verdict above recommends starting with Podcastle for recording and Descript for editing.</p>
 <div style="margin:14px 0 24px;">

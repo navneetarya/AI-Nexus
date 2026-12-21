@@ -44,7 +44,7 @@ const post: BlogPost = {
 
 <p>How much editing time does one bad take really cost? Most podcasters don't need an AI voice tool to replace their voice. They need one for three smaller jobs. Fixing a mistake without a full re-record. Making a steady intro or ad read. And now and then, dubbing an episode into another language.</p>
 
-<p>This guide ranks the best AI voice generators for podcasts, so it covers voice generation specifically. For recording and editing tools more broadly, see our <a href="/blog/best-ai-podcast-tools-2026/">best AI podcast tools guide</a>. And if Podcastle itself isn't the right fit, our <a href="/blog/best-podcastle-alternatives/">Podcastle alternatives comparison</a> covers Descript and Riverside in depth.</p>
+<p>This guide ranks the best AI voice generators for podcasts, so it covers voice generation specifically. For recording and editing tools more broadly, see our <a href="/blog/best-ai-podcast-tools-2026/">best AI podcast tools guide</a>. And if Podcastle itself isn't the right fit, our <a href="/blog/best-podcastle-alternatives/">Podcastle alternatives comparison</a> covers Descript and Riverside in depth. This page is about which generator fits each podcast job; if you are deciding whether to clone your own voice at all, read <a href="/blog/best-ai-voice-cloning-for-podcasts-2026/">should you clone your voice for a podcast</a>, and for what cloning costs by tool, see <a href="/blog/ai-voice-cloning-pricing-comparison-2026/">AI voice cloning pricing compared</a>.</p>
 
 <p>Everything here is research-based. It draws on vendor pricing pages, published plan details and documented limits. We compare features, prices and fit, not audio quality, so listen to a sample before you commit.</p>
 

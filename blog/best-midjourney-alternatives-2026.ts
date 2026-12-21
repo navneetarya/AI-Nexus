@@ -227,7 +227,7 @@ const post: BlogPost = {
 </ol>
 
 <h2>Which Midjourney Alternative Should You Choose?</h2>
-<p>After generating hundreds of images across all four tools, here's the honest recommendation:</p>
+<p>This is desk research from vendor pricing pages and published user reports, not hands-on testing. Based on that research, here's the recommendation:</p>
 <ul style="margin:12px 0 12px 24px;line-height:2.2;">
   <li><strong>Best overall alternative:</strong> Leonardo.ai, closest to Midjourney quality with a better free plan and web interface</li>
   <li><strong>Best for power users:</strong> Stable Diffusion, unlimited, free, and the highest quality ceiling if you invest the setup time</li>
@@ -235,7 +235,7 @@ const post: BlogPost = {
   <li><strong>Best for commercial use:</strong> Adobe Firefly, IP indemnity and Adobe integration make it the safest choice for business</li>
 </ul>
 <p>A handy setup covers most use cases. Use Leonardo.ai for daily content, Stable Diffusion for projects needing full control, and DALL-E 3 for text or quick mockups. Together, these cost less than Midjourney alone.</p>
-<p>If you're deciding between Leonardo.ai and Midjourney directly rather than as a full replacement, see our head-to-head <a href="/blog/leonardo-vs-midjourney-2026/">Leonardo vs Midjourney 2026</a> comparison. For AI tools beyond static images, our <a href="/blog/best-ai-video-generators-2026/">Best AI Video Generators 2026</a> guide covers the video side of the same creative stack.</p>
+<p>If you're deciding between Leonardo.ai and Midjourney directly rather than as a full replacement, see our head-to-head <a href="/blog/leonardo-vs-midjourney-2026/">Leonardo vs Midjourney 2026</a> comparison. For AI tools beyond static images, our <a href="/blog/best-ai-video-generators-2026/">Best AI Video Generators 2026</a> guide covers the video side of the same creative stack. If you would rather have several open image models, such as Flux and Stable Diffusion XL, under one subscription, our <a href="/tools/basedlabs/">BasedLabs review</a> covers its free tier and paid plans from $9/month; confirm current limits on its pricing page.</p>
 
 <h2>Final Verdict</h2>
 <p>Midjourney is still the aesthetic king for artistic, dreamy, cinematic images. But for daily use, such as content, marketing, and product images, the alternatives have caught up or surpassed it.</p>

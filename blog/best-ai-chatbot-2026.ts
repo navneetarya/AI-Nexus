@@ -213,7 +213,7 @@ const post: BlogPost = {
 
 <h2>Related Reading</h2>
 <p>Want a closer look at three of these tools head-to-head? See our full <a href="/blog/perplexity-pro-vs-chatgpt-plus-vs-claude-pro-freelancers-2026/">Perplexity Pro vs ChatGPT Plus vs Claude Pro comparison for freelancers</a>. We also have a standalone <a href="/blog/perplexity-ai-review-2026/">Perplexity AI review</a> and a full <a href="/blog/google-gemini-ai-review-2026/">Google Gemini review</a>.</p>
-<p>If budget is the deciding factor, the <a href="/blog/chatgpt-alternatives-free-2026/">best free ChatGPT alternatives</a> guide covers zero-cost options. Content creators should also read <a href="/blog/grok-4-vs-chatgpt-vs-claude-content-creators-2026/">Grok 4 vs ChatGPT vs Claude for content creators</a> for a use-case-specific breakdown.</p>
+<p>If budget is the deciding factor, the <a href="/blog/chatgpt-alternatives-free-2026/">best free ChatGPT alternatives</a> guide covers zero-cost options. Content creators should also read <a href="/blog/grok-4-vs-chatgpt-vs-claude-content-creators-2026/">Grok 4 vs ChatGPT vs Claude for content creators</a> for a use-case-specific breakdown. For plan prices and payment caveats outside the US, see <a href="/blog/chatgpt-go-plus-pro-india-2026/">ChatGPT Go vs Plus vs Pro in India</a>, and our <a href="/tools/grok-ai/">Grok AI review</a> covers xAI's assistant and its plans on its own.</p>
 
 <p><strong>Related reading:</strong> <a href="/blog/ai-contract-analysis-tools-2026/">AI Contract Analysis Tools 2026</a>.</p>
 `,

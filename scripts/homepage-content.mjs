@@ -56,7 +56,7 @@ const PARA_STYLE = {
   smallEnd: 'font-size:.9rem;line-height:1.7;color:#444;margin-bottom:0',
   leadLoose: 'font-size:.95rem;line-height:1.5;color:#333;margin-bottom:14px',
   leadTight: 'font-size:.95rem;line-height:1.5;color:#333;margin-bottom:10px',
-  fineprint: 'font-size:.8rem;color:#888',
+  fineprint: 'font-size:.8rem;color:#595959',
   follow: 'font-size:.9rem;line-height:1.7;color:#444;margin-top:12px',
   followLg: 'font-size:.9rem;line-height:1.7;color:#444;margin-top:14px',
 };

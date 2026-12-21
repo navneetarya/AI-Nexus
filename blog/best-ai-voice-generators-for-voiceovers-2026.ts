@@ -47,7 +47,7 @@ const post: BlogPost = {
 
 <p>Commercial voiceover work has a different shape than most AI voice jobs. It's not one script generated once. It's dozens of ad reads, training modules, or explainer clips, each one needing to line up with a timeline someone else already built. That makes timing precision and re-recording flexibility more important than raw voice realism alone.</p>
 
-<p>This guide compares plan details from each vendor's published pricing. For the full voice generator comparison across every use case, see our <a href="/blog/best-ai-voice-generators-2026/">best AI voice generators guide</a>. This one focuses only on commercial and e-learning voiceover work.</p>
+<p>This guide compares plan details from each vendor's published pricing. For the full voice generator comparison across every use case, see our <a href="/blog/best-ai-voice-generators-2026/">best AI voice generators guide</a>. This one focuses only on commercial and e-learning voiceover work. For podcast-specific jobs see <a href="/blog/best-ai-voice-generators-for-podcasts-2026/">AI voice generators for podcasts</a>, and for what a plan lets you do with the audio commercially, see <a href="/blog/ai-voice-commercial-use-by-plan-2026/">AI voice commercial-use rights by plan</a>. To estimate cost per finished hour for your own scripts, use the <a href="/calculators/voice-cost/">voice cost calculator</a>.</p>
 
 <h2>TL;DR: Murf AI vs ElevenLabs for voiceover work</h2>
 

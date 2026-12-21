@@ -144,7 +144,7 @@ const post: BlogPost = {
     <li>Confirm current caps and prices on each vendor\u2019s own pricing page before subscribing.</li>
   </ol>
 </div>
-<p>For the full individual pricing tiers, pros/cons, and real-world use cases, see our <a href="/tools/pixverse/">PixVerse review</a>, <a href="/tools/invideo/">InVideo AI review</a>, and <a href="/tools/renderforest/">Renderforest review</a>, or our broader <a href="/blog/best-ai-video-generators-2026/">best AI video generators comparison</a>.</p>
+<p>For the full individual pricing tiers, pros/cons, and real-world use cases, see our <a href="/tools/pixverse/">PixVerse review</a>, <a href="/tools/invideo/">InVideo AI review</a>, and <a href="/tools/renderforest/">Renderforest review</a>, or our broader <a href="/blog/best-ai-video-generators-2026/">best AI video generators comparison</a>. Our <a href="/tools/basedlabs/">BasedLabs review</a> covers another option that lists both image and short-video generation.</p>
 `,
 };
 

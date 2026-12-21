@@ -218,7 +218,7 @@ const post: BlogPost = {
 
 <h3>Skip if</h3>
 <p>Your monthly call volume may be low enough that a shared inbox or basic voicemail transcription handles it. Or you may need INR billing and local payment support, which none of these platforms currently offer.</p>
-<p>If your actual need is chat-based customer support rather than phone calls, check our <a href="/blog/best-ai-agents-customer-service-2026/">AI agents for customer service comparison</a> instead. It covers that related, cheaper category.</p>
+<p>If your actual need is chat-based customer support rather than phone calls, check our <a href="/blog/best-ai-agents-customer-service-2026/">AI agents for customer service comparison</a> instead. It covers that related, cheaper category. If you are costing out a phone agent's voice layer, see <a href="/blog/gemini-4-live-vs-elevenlabs-vs-openai-realtime-2026/">Gemini 4 Live vs ElevenLabs vs OpenAI Realtime voice agent cost</a>.</p>
 <div style="margin:14px 0 24px;">
   <a href="https://www.retellai.com" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Retell AI Free →</a>
   <a href="https://vapi.ai" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Vapi Free →</a>

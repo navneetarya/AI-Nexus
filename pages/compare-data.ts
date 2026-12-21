@@ -2799,7 +2799,7 @@ Product names, plans, and included features can change independently. The older 
     metaDescription: 'Google Gemini vs Perplexity AI compared for research, daily use, and Google Workspace. Free plan breakdown and honest verdict on which AI tool wins in 2026.',
     keyword: 'gemini vs perplexity',
     publishDate: 'May 2026',
-    lastUpdated: '2026-05-26',
+    lastUpdated: '2026-12-21',
     quickAnswer: 'Perplexity AI is better for research — it cites sources, searches the web in real time, and gives direct answers with references. Google Gemini is better for Google Workspace users — it integrates with Gmail, Docs, Drive, and Sheets natively. Both have free plans. For research and fact-checking, choose Perplexity. For Google productivity workflows, choose Gemini.',
     intro: `This comparison is based on verified user reports from G2 and community discussions, cross-referenced with official documentation for both platforms. Gemini and Perplexity are among the fastest-growing AI tools of 2026, and the comparison matters because they compete directly for the same daily-use audience.
 
@@ -2819,9 +2819,9 @@ The overlap is real: both can answer questions, summarise articles, and help wit
 
 **Real-time web access** is not a premium feature on Perplexity — it's the foundation. The entire tool is built around searching the web and synthesising current information. Ask about pricing for a software tool, recent news about a company, or a study published last month — Perplexity retrieves current information rather than generating from training data with a knowledge cutoff.
 
-**The Pro Search mode** (available free with daily limits, unlimited on Pro) enables multi-step research — Perplexity breaks complex questions into sub-queries, searches multiple sources for each, and synthesises a comprehensive answer. For researching an industry, comparing multiple products, or understanding a technical topic in depth, this is a genuinely useful workflow.
+**The Pro Search mode** (available on the free plan with daily limits, with higher limits on Pro) enables multi-step research — Perplexity breaks complex questions into sub-queries, searches multiple sources for each, and synthesises a comprehensive answer. For researching an industry, comparing multiple products, or understanding a technical topic in depth, this is a genuinely useful workflow.
 
-**The free plan** is one of the most generous in the AI tool category: unlimited standard searches with daily Pro Search limits. Most casual users never need to upgrade. The Pro plan ($20/month) is for power users who need unlimited Pro Search, larger file uploads, and access to different AI models (current OpenAI, Anthropic and Google models as options; the list changes often).
+**The free plan** is one of the most generous in the AI tool category: standard searches with a small daily Pro Search allowance. Most casual users never need to upgrade. The Pro plan ($20/month) is for power users who need higher Pro Search limits, more file uploads, and access to different AI models (current OpenAI, Anthropic and Google models as options; the list changes often).
 
 **Focus modes** let you scope searches to specific sources: Academic (papers only), YouTube, Reddit, Wolfram Alpha, or News. For researchers and students who want to limit results to peer-reviewed sources or community discussions, this is a practical quality filter.
 
@@ -2831,7 +2831,7 @@ The overlap is real: both can answer questions, summarise articles, and help wit
       },
       {
         heading: 'Google Gemini — AI native to the Google ecosystem',
-        content: `Gemini's core advantage is deep native integration with Google's product suite. Google's paid AI plans (Google AI Pro, from $19.99/month at the time of writing) bring AI into the tools most Google Workspace users already spend their day in: Gmail, Google Docs, Google Sheets, Google Drive, Google Slides, and Google Meet.
+        content: `Gemini's core advantage is deep native integration with Google's product suite. Google's paid AI plans (Google AI Plus from $4.99/month adds Gemini in Gmail; Google AI Pro at $19.99/month adds Docs, Sheets, Drive and Slides, per Google's US plans page in December 2026) bring AI into the tools most Google Workspace users already spend their day in: Gmail, Google Docs, Google Sheets, Google Drive, Google Slides, and Google Meet.
 
 **Gmail integration** lets Gemini summarise long email threads, draft replies based on context, and help you compose emails from bullet points. For anyone who manages a high-volume inbox, AI-assisted email composing inside Gmail — without switching to another app — is a meaningful productivity gain.
 
@@ -2841,21 +2841,21 @@ The overlap is real: both can answer questions, summarise articles, and help wit
 
 **Multimodal capabilities** — analysing images, charts, PDFs, and video — are more advanced in Gemini than Perplexity. Gemini's top models handle complex visual reasoning tasks: analysing graphs in a PDF, reading charts in an image, or describing visual content in detail.
 
-**Deep Research** (paid Google AI plans) produces comprehensive research reports with multiple sources and a structured outline — similar to Perplexity Pro Search but with Gemini's reasoning capabilities and Google's search integration. The output is longer and more structured than Perplexity's synthesised answers.
+**Deep Research** (listed on Google's free plan too, with higher limits on paid Google AI plans) produces comprehensive research reports with multiple sources and a structured outline — similar to Perplexity Pro Search but with Gemini's reasoning capabilities and Google's search integration. The output is longer and more structured than Perplexity's synthesised answers.
 
 **Where Gemini falls short:** Citation practices are less consistent than Perplexity. Gemini cites sources in some contexts but not uniformly — you cannot assume every factual claim is linked to a verifiable source the way you can with Perplexity. For research that requires attribution, Perplexity's citation-first design is more reliable.
 
-**Pricing:** Free plan with limited features. Google AI Pro: from $19.99/month (more capable models, Workspace integration, bundled Drive storage). Check Google's plan page for the current price and what each tier includes.
+**Pricing:** Free plan with limited usage. Google AI Plus: $4.99/month. Google AI Pro: $19.99/month (more capable models, Workspace integration, bundled Google storage). Ultra starts at $99.99/month. Prices are from Google's US plans page (December 2026) and vary by region, so check the plan page for your country.
 
 **Who it is for:** Google Workspace users — professionals in Gmail, Docs, and Drive all day — and anyone who wants AI that is already inside their existing tools without switching apps.`,
       },
       {
         heading: 'Free plans compared: what you actually get for nothing',
-        content: `**Perplexity free:** Unlimited standard web searches with sources. Daily Pro Search limits (approximately 5 per day). Standard AI model. No file uploads. This is enough for most casual research needs — you can use Perplexity as your daily search engine without ever paying.
+        content: `**Perplexity free:** Standard web searches with sources, plus a small daily allowance of Pro Searches (Perplexity adjusts these limits, so check its pricing page). This is enough for most casual research needs — you can use Perplexity as your daily search engine without ever paying.
 
-**Gemini free:** Access to a lighter Gemini model. Google Docs and Gmail integration on free is limited. The most capable models, higher Deep Research limits and fuller Workspace integration require a paid Google AI plan, from $19.99/month.
+**Gemini free:** Google's plans page lists automatic model selection, image generation, Deep Research, Gemini Live and Canvas on the free plan, with usage limits. Gmail integration starts on the $4.99 Google AI Plus plan, and Docs, Sheets and Drive integration on Google AI Pro ($19.99/month). The most capable models and higher limits need a paid Google AI plan.
 
-**The practical comparison:** Perplexity's free plan is more immediately useful for research. You can do real source-cited research on the free tier without daily limits hitting. Gemini's free tier is useful for general questions but the features that differentiate Gemini (Workspace integration, Deep Research, full model capability) are all behind the paywall.
+**The practical comparison:** Perplexity's free plan is more immediately useful for research. You can do real source-cited research on the free tier without daily limits hitting. Gemini's free tier is useful for general questions, but the feature that differentiates Gemini (Workspace integration) sits behind a paid Google AI plan, along with higher limits and the most capable models.
 
 For anyone on a budget, Perplexity's free plan delivers more everyday utility. Gemini is worth paying for if you are already in the Google ecosystem and want AI inside your existing tools.`,
       },
@@ -2895,12 +2895,12 @@ The honest advice: start with Perplexity's free plan for research tasks. Add a p
     },
     faqs: [
       { q: 'Is Perplexity better than Google Gemini?', a: 'Perplexity is better for research tasks that require verified, cited information. It searches the web in real time and links every claim to a source. Google Gemini is better for users deeply embedded in the Google ecosystem — it integrates natively with Gmail, Google Docs, Drive, and Sheets through paid Google AI plans. Choose based on your primary workflow.' },
-      { q: 'Is Perplexity AI free?', a: 'Yes. Perplexity AI has a generous free plan — unlimited standard web searches with source citations, and daily Pro Search limits (approximately 5 per day). The free tier is enough for most casual research needs. The Pro plan ($20/month) adds unlimited Pro Search, file uploads, and access to multiple AI models.' },
+      { q: 'Is Perplexity AI free?', a: 'Yes. Perplexity AI has a generous free plan — standard web searches with source citations, plus a small daily Pro Search allowance that Perplexity adjusts over time. The free tier is enough for most casual research needs. The Pro plan ($20/month) adds higher Pro Search limits, more file uploads, and access to multiple AI models.' },
       { q: 'Does Google Gemini cite sources?', a: 'Gemini cites sources in some contexts — particularly in Deep Research mode and when directly searching the web — but not as consistently as Perplexity. Perplexity is citation-first by design; every factual claim is linked to a source. For research that requires reliable attribution, Perplexity\'s citation approach is more consistent.' },
-      { q: 'Is a paid Google AI plan worth $19.99 per month?', a: 'The Google AI Pro plan is worth $19.99/month for Google Workspace users — the Gmail integration, Google Docs writing assistance, Google Drive search, and Deep Research feature provide genuine workflow value if you spend your day in Google tools. The plan also includes 2TB of Google One storage, which reduces the effective AI premium if you already pay for Google storage.' },
+      { q: 'Is a paid Google AI plan worth $19.99 per month?', a: 'The Google AI Pro plan is worth $19.99/month for Google Workspace users — the Gmail integration, Google Docs writing assistance, Google Drive search, and Deep Research feature provide genuine workflow value if you spend your day in Google tools. The plan also bundles extra Google storage (the amount varies by plan and region, so check the Google plan page), which reduces the effective AI premium if you already pay for Google storage.' },
     ],
     featureRows: [
-      { feature: 'Free plan',          toolA: 'Yes (unlimited searches)',  toolB: 'Yes (limited model)',      winner: 'A' },
+      { feature: 'Free plan',          toolA: 'Yes (daily Pro Search cap)', toolB: 'Yes (usage limits)',      winner: 'A' },
       { feature: 'Paid pricing',        toolA: '$20/mo',                   toolB: '$19.99/mo',                winner: 'tie' },
       { feature: 'Source citations',    toolA: 'Yes (every answer)',       toolB: 'Partial',                  winner: 'A' },
       { feature: 'Real-time search',    toolA: 'Yes (core feature)',       toolB: 'Yes (paid)',               winner: 'A' },
@@ -2919,8 +2919,8 @@ The honest advice: start with Perplexity's free plan for research tasks. Add a p
     metaDescription: 'Claude vs Gemini for coding compared across debugging, code generation, and explanation. Which AI model is better for developers in 2026? Honest verdict.',
     keyword: 'claude vs gemini coding',
     publishDate: 'May 2026',
-    lastUpdated: '2026-05-26',
-    quickAnswer: 'Claude is generally the stronger choice for most developer workflows: reviewers describe cleaner code, more thorough debugging explanations and better handling of multi-file work. Gemini is strongest on Google ecosystem code (Apps Script, Firebase, Google Cloud), offers very large context windows and has a generous free tier. For serious development work Claude is our pick, but run your own code through both free plans before paying.',
+    lastUpdated: '2026-12-21',
+    quickAnswer: 'Claude is generally the stronger choice for most developer workflows: reviewers describe cleaner code, more thorough debugging explanations and better handling of multi-file work. Gemini is strongest on Google ecosystem code (Apps Script, Firebase, Google Cloud) and also offers very large context windows. For serious development work Claude is our pick, but run your own code through both free plans before paying.',
     intro: `This comparison is based on desk research: vendor documentation, published pricing and developer reports. We did not run our own coding benchmark, so no pass rates or task counts are quoted. We also compare the two model families rather than a single named model, because both vendors release new versions often and a version name goes stale quickly. Check each vendor's site for the models on offer today.
 
 The short answer: Claude is widely described as the stronger coding assistant for most development tasks, with cleaner code, more thorough explanations and fewer errors on complex multi-file work. Gemini is competitive for standard coding questions and genuinely strong on Google ecosystem code. The gap is real but not enormous, and both are capable tools.`,
@@ -2974,11 +2974,11 @@ The short answer: Claude is widely described as the stronger coding assistant fo
 **Both generate well-structured tests** in Jest, Pytest and other major frameworks.`,
       },
     ],
-    verdict: `For most developers doing serious coding work: Claude is the stronger choice. Its code quality, debugging depth and refactoring reliability are consistently praised across the task types that matter most for daily development. The $20/month Claude Pro plan is reasonable value for heavy coding use.
+    verdict: `For most developers doing serious coding work: Claude is the stronger choice. Its code quality, debugging depth and refactoring reliability are consistently praised across the task types that matter most for daily development. The Claude Pro plan ($20/month, or $17/month billed annually, per claude.com/pricing in December 2026) includes Claude Code and is reasonable value for heavy coding use; Max ($100) and Ultra ($200) add higher usage.
 
-For Google ecosystem development (Apps Script, Firebase, Google Cloud, Google Workspace API), or for developers who mainly need concise answers rather than thorough explanations: Gemini is competitive and has a cost advantage on certain plans.
+For Google ecosystem development (Apps Script, Firebase, Google Cloud, Google Workspace API), or for developers who mainly need concise answers rather than thorough explanations: Gemini is competitive, and Google AI Pro is $19.99/month in the US.
 
-For budget-conscious developers: Gemini's free tier is a genuine option for standard coding questions, and developers often report that it offers more headroom than Claude's free tier. Free limits change often, so test both.
+For budget-conscious developers: both vendors offer a free plan for standard coding questions. Neither publishes exact free-tier message limits and they change often, so test both on your own code.
 
 The practical recommendation: use Claude for your main development AI workflow, and use Gemini when working with Google ecosystem code or when a very large context window is genuinely needed.`,
     comparisonTable: [
@@ -2996,17 +2996,17 @@ The practical recommendation: use Claude for your main development AI workflow, 
       ],
     },
     faqs: [
-      { q: 'Is Claude better than Gemini for coding?', a: 'Claude is generally reported to outperform Gemini on most coding tasks — cleaner code generation, better debugging explanations, and more thorough test writing. Gemini is better for Google ecosystem code (Apps Script, Firebase) and has a larger free-tier context window. For general development, Claude wins. For Google-specific development, Gemini is competitive.' },
-      { q: 'Which AI model has the best free coding tier?', a: 'Gemini\'s free tier generally provides more daily coding assistance than Claude\'s free tier, which has more restrictive message limits. For budget-conscious developers who need AI help frequently, Gemini\'s free tier offers more headroom. Claude\'s output quality is higher, but hitting message limits is a real constraint on the free plan.' },
-      { q: 'Can Claude handle large codebases?', a: 'Claude\'s context window is large enough for most codebases. Gemini has been known for even larger windows, which can help with very large repositories. Limits vary by model and plan, so check current figures. For typical codebases, developers report that both models perform similarly.' },
+      { q: 'Is Claude better than Gemini for coding?', a: 'Claude is generally reported to outperform Gemini on most coding tasks — cleaner code generation, better debugging explanations, and more thorough test writing. Gemini is better for Google ecosystem code (Apps Script, Firebase) and is known for very large context windows. For general development, Claude wins. For Google-specific development, Gemini is competitive.' },
+      { q: 'Which AI model has the best free coding tier?', a: 'Both offer a free plan, and neither vendor publishes exact numeric message limits for it, so we cannot say which gives more headroom. Earlier versions of this page claimed Gemini was more generous; that was not verifiable from official pages and has been removed. Test both free plans on your own code.' },
+      { q: 'Can Claude handle large codebases?', a: 'Claude\'s pricing page lists context of up to 1M tokens, varying by model. Gemini has also been known for very large windows. Limits vary by model and plan, so check current figures. For typical codebases, developers report that both models perform similarly.' },
       { q: 'Is Claude better than Gemini for Python?', a: 'For Python in general, both models are strong. Claude produces slightly cleaner Python with better edge case handling. For Python used specifically with Google ecosystem tools (Google Cloud libraries, BigQuery, Google Sheets API), Gemini\'s training on Google-specific patterns gives it an advantage. For standard Python, data science, and Flask/FastAPI development, Claude is the stronger choice.' },
     ],
     featureRows: [
-      { feature: 'Free plan',          toolA: 'Yes (limited messages)',    toolB: 'Yes (generous quota)',     winner: 'B' },
-      { feature: 'Paid pricing',        toolA: '$20/mo',                   toolB: '$19.99/mo',                winner: 'tie' },
+      { feature: 'Free plan',          toolA: 'Yes (usage limits)',    toolB: 'Yes (usage limits)',       winner: 'tie' },
+      { feature: 'Paid pricing',        toolA: '$20/mo ($17 annual)',      toolB: '$19.99/mo (US)',           winner: 'tie' },
       { feature: 'Code quality',        toolA: 'Excellent',                toolB: 'Very good',                winner: 'A' },
       { feature: 'Debugging depth',     toolA: 'Root cause + explanation', toolB: 'Fix-focused',              winner: 'A' },
-      { feature: 'Context window',      toolA: '200K tokens',              toolB: '1M tokens',                winner: 'B' },
+      { feature: 'Context window',      toolA: 'Up to 1M (varies by model)', toolB: 'Very large (varies by model)', winner: 'tie' },
       { feature: 'Google ecosystem',    toolA: 'General',                  toolB: 'Native advantage',         winner: 'B' },
       { feature: 'Test writing',        toolA: 'Comprehensive',            toolB: 'Adequate',                 winner: 'A' },
       { feature: 'Best for',            toolA: 'Daily dev & debugging',    toolB: 'Google stack & large code', winner: 'tie' },
@@ -3024,7 +3024,7 @@ The practical recommendation: use Claude for your main development AI workflow, 
     metaDescription: 'Lovable vs Bolt vs v0 compared for non-developers and solopreneurs in 2026. Which vibe coding tool builds real apps faster? Honest research-based verdict.',
     keyword: 'lovable vs bolt vs v0',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-07',
+    lastUpdated: '2026-12-21',
     quickAnswer: 'Lovable is best for non-developers who need a full-stack app — it handles the database, authentication, and live deployment automatically. Bolt.new is better for JavaScript-native frontend projects with framework flexibility. v0 by Vercel is a React UI component generator for developers with existing codebases, not a complete app builder. For most people: Lovable wins.',
     intro: `This comparison is based on desk research into the three tools: vendor documentation, published pricing and user reports. We did not run the builds ourselves. It looks at three common build scenarios (a lead capture landing page, a task manager with login and database, and a data dashboard) and what Lovable, Bolt.new, and v0 by Vercel are designed to deliver for each. The results reveal tools that serve fundamentally different audiences, which most comparisons completely miss.
 
@@ -3036,9 +3036,9 @@ The short answer: Lovable is the strongest choice for non-developers who want a 
 
 **Lovable** is a full-stack application builder. You describe the app you want, and Lovable generates a React frontend, connects it to a Supabase backend (PostgreSQL database + authentication), and deploys the whole thing to a live URL — automatically, without any configuration. You get a working web application from a text description.
 
-**Bolt.new** is a JavaScript code environment (built on StackBlitz) that generates code across multiple frameworks — React, Next.js, Vue, Svelte, Remix. It is excellent at frontend code but does not automatically provision a backend. If you want a database or user authentication, you configure it yourself with Supabase, Firebase, or another service. This is genuinely easy for developers; it is a significant barrier for non-developers.
+**Bolt.new** is a JavaScript code environment (built on StackBlitz) that generates code across multiple frameworks — React, Next.js, Vue, Svelte, Remix. It is excellent at frontend code, and its backend story has been changing: Bolt's pricing page now mentions hosting and database features, so check current docs before assuming you must wire up a backend yourself. Historically, a database or user authentication meant configuring Supabase, Firebase, or another service. That is easy for developers; it can be a barrier for non-developers.
 
-**v0 by Vercel** is a UI component generator. It takes a text description or screenshot and produces a React/Tailwind component — not an application. There is no routing, no backend, no state management unless you add it. v0 is a tool for developers who want to skip the UI implementation step inside an existing project. It is not a tool for building a new application.
+**v0 by Vercel** is a UI component generator. It takes a text description or screenshot and produces a React/Tailwind component — not an application. There is no routing, backend or state management unless you add it, although v0 can deploy to Vercel and sync with GitHub. v0 is a tool for developers who want to skip the UI implementation step inside an existing project. It is not a tool for building a new application.
 
 **The practical implication:** If you want to ship a working app this week and you do not write code, use Lovable. If you write JavaScript and want flexibility on the stack, use Bolt. If you have a Next.js project and need a component built fast, use v0.`,
       },
@@ -3066,7 +3066,7 @@ The short answer: Lovable is the strongest choice for non-developers who want a 
 
 **Task manager example:** Bolt builds the frontend (task list, due dates, priority flags, mark-complete) and generates the login UI, but connecting it to a real authentication system needs manual setup. For a developer who knows how to wire Supabase Auth, that is modest extra work. For a non-developer, it is a dead end.
 
-**Free plan:** Token-limited (amount varies; enough for several small projects). **Paid:** $20/month (higher token limits). GitHub export is available on all plans.
+**Free plan:** Token-limited (300K tokens per day and 1M per month, up to 3 collaborators, Bolt branding, per bolt.new/pricing in December 2026). **Paid:** Pro is $25/month (no daily token limit, custom domain, no branding); Teams is $30 per seat per month. GitHub export is available on all plans.
 
 **Who Bolt is for:** JavaScript developers who want AI-assisted coding with full framework flexibility and the ability to inspect and edit generated code. Not for non-developers who need a working backend without manual setup.`,
       },
@@ -3076,11 +3076,11 @@ The short answer: Lovable is the strongest choice for non-developers who want a 
 
 **What v0 actually does:** You describe a component ("a pricing table with three tiers, monthly/annual toggle, and a highlighted recommended plan") and v0 generates a complete, styled React component with Shadcn UI and Tailwind. The quality of the generated UI is genuinely impressive — it handles layout, spacing, responsive behaviour, and interactive states. For developers who know what component they need, v0 eliminates 30–60 minutes of UI implementation.
 
-**What v0 does not do:** It does not build applications. There is no routing, no backend, no database, no deployment. The output is a component — you copy it into your codebase and connect the logic yourself. The free tier gives 200 credits (each generation costs 5–10 credits depending on complexity). At moderate usage, the free credits last a week or two.
+**What v0 does not do:** It is not a full-stack app builder. v0's pricing page lists deploying to Vercel, Design Mode and GitHub sync, but the output is still mainly a React/Tailwind front end that you connect to your own logic and data. The free plan is limited to 7 messages a day (per v0.app/pricing in December 2026).
 
 **Lead capture page example:** v0 generates a polished landing page component from a single prompt, with strong visual design, Tailwind styling and a responsive layout. But it is a static UI component, with no form action, data submission or backend. To make it functional, a developer adds the logic manually, which is exactly what v0 is designed for.
 
-**Paid plan:** $20/month for substantially higher credit limits and access to more advanced models.
+**Paid plan:** Plus is $30 per user per month (including $30 of monthly credits per user and access to all models), Business is $100 per user per month, and Enterprise is custom (v0.app/pricing, December 2026).
 
 Developers wiring v0's output up to live data — a CRM, an internal API, a database — increasingly do that through [Model Context Protocol](/blog/what-is-mcp-model-context-protocol-2026/) servers rather than a hand-rolled API client, since MCP standardises how an AI coding tool discovers and calls external data sources.
 
@@ -3120,36 +3120,36 @@ v0: Generates dashboard UI components with no data layer, so you wire it up your
         heading: 'Pricing and free plans compared — which gives the most for zero cost',
         content: `**Lovable free plan:** 5 build credits a day, capped at 30 a month, plus a daily chat allowance. Each build action spends credits based on task complexity. Enough to build a simple app over several days if you plan prompts carefully. Paid: Pro is $25/month ($21 billed yearly) for 100 credits, and scales in tiers up to 10,000 credits.
 
-**Bolt.new free plan:** Token-limited access. The token bucket resets daily. Enough for several small projects or one medium-sized application before hitting limits. Paid: $20/month for higher token allocations.
+**Bolt.new free plan:** Token-limited: 300K tokens a day and 1M a month. Paid: Pro is $25/month, the same price as Lovable Pro; Teams is $30 per seat.
 
-**v0 free plan:** 200 credits on sign-up. Each generation costs 5–10 credits. That is roughly 25–40 component generations from the initial credit — typically two to four weeks of moderate use. Paid: $20/month for substantially higher monthly credit allocations.
+**v0 free plan:** 7 messages a day, with deploy to Vercel, Design Mode and GitHub sync listed. Paid: Plus is $30 per user per month, with $30 of monthly credits per user.
 
-**Value comparison:** For non-developers trying to build something real at no cost, Lovable's free plan delivers the most functional output per credit — because it includes a database, authentication, and deployment that the other tools require manual work or additional services to replicate.
+**Value comparison:** For non-developers trying to build something real at no cost, Lovable's free plan is aimed at full-stack output (database, authentication and deployment), though its 30 credits a month go quickly.
 
-For developers who primarily need UI components, v0's 200 free credits provide significant runway before needing a paid plan.
+For developers who primarily need UI components, v0's daily free messages are a low-risk way to try it before paying.
 
 For JavaScript developers who want to explore framework-specific projects without paying, Bolt's free token allocation is a reasonable starting point.
 
-**Total cost for equivalent full-stack functionality:**
+**Total cost for equivalent paid functionality (list prices, December 2026):**
 
-Lovable paid: $25/month — includes everything.
+Lovable Pro: $25/month, with the database and deployment integrated.
 
-Bolt paid ($20/month) + Supabase Pro ($25/month) + deployment (Netlify/Vercel free–$19/month) = $20–$64/month — requires developer time to wire together.
+Bolt Pro: $25/month. Because Bolt's pricing page now mentions hosting and databases, an extra backend subscription may be unnecessary; compare the current feature lists.
 
-v0 paid ($20/month) + your existing Next.js project + backend of choice = v0 only covers UI; everything else is on you.`,
+v0 Plus: $30 per user per month, aimed at UI generation, with your own backend of choice on top.`,
       },
     ],
     verdict: `For non-developers, solopreneurs, and founders who want a working application without writing code: Lovable is the clear winner. The Supabase integration means you genuinely get a functional full-stack app — real database, real authentication, real deployment — from a text description. The $25/month paid plan is reasonable for what it delivers. Start with the free plan (5 daily build credits) to validate whether your app concept works, then upgrade if you are shipping it to real users.
 
-For JavaScript developers who want AI-assisted coding with full framework flexibility and transparent, editable generated code: Bolt.new is the better choice. The ability to see, edit, and export every file it generates makes it more useful for professional development workflows. At $20/month, it is the most affordable option for developers who are comfortable handling their own backend setup.
+For JavaScript developers who want AI-assisted coding with full framework flexibility and transparent, editable generated code: Bolt.new is the better choice. The ability to see, edit, and export every file it generates makes it more useful for professional development workflows. At $25/month, Bolt Pro now costs the same as Lovable Pro (bolt.new/pricing, December 2026), so its price advantage is gone; its remaining edge is code visibility and framework choice, and developers still need to check what backend setup they need.
 
 For front-end developers and Next.js developers who want to accelerate UI implementation inside an existing project: v0 is purpose-built for exactly that use case. It is the fastest path from a UI description to a polished React component. It is not a tool for building new applications — it is a tool for developers who already know what they are building and need the UI written faster.
 
 The bottom line: most "which one Should I use?" questions come down to one question — do you write code? If no, Lovable. If yes, Bolt or v0 depending on whether you need a full-app environment or component generation.`,
     comparisonTable: [
       { name: 'Lovable', price: 'Free + $25/mo', priceUSD: 'Free tier ✓', freeplan: true, aiContent: 'Full-stack: React + Supabase + Auth', platforms: 'Web (browser-based, auto-deploy)', bestFor: 'Non-devs building full-stack MVPs', ourPick: true },
-      { name: 'Bolt.new', price: 'Free + $20/mo', priceUSD: 'Free tier ✓', freeplan: true, aiContent: 'JS frontend — React, Next, Vue, Svelte', platforms: 'Web (StackBlitz-based)', bestFor: 'JS developers, frontend-first apps', ourPick: false },
-      { name: 'v0 by Vercel', price: 'Free + $20/mo', priceUSD: '200 free credits', freeplan: true, aiContent: 'React UI component generation', platforms: 'Web (Vercel ecosystem)', bestFor: 'Developers adding UI to existing apps', ourPick: false },
+      { name: 'Bolt.new', price: 'Free + $25/mo', priceUSD: 'Free tier ✓', freeplan: true, aiContent: 'JS frontend — React, Next, Vue, Svelte', platforms: 'Web (StackBlitz-based)', bestFor: 'JS developers, frontend-first apps', ourPick: false },
+      { name: 'v0 by Vercel', price: 'Free + $30/user/mo', priceUSD: 'Free: 7 msgs/day', freeplan: true, aiContent: 'React UI component generation', platforms: 'Web (Vercel ecosystem)', bestFor: 'Developers adding UI to existing apps', ourPick: false },
     ],
     winnerSlug: 'lovable',
     winnerName: 'Lovable',
@@ -3158,22 +3158,22 @@ The bottom line: most "which one Should I use?" questions come down to one quest
     pricing: {
       tools: [
         { name: 'Lovable', free: true, startingPrice: '$0', paidFrom: '$25/mo', bestPlanFor: 'Non-developers building full-stack MVPs with database + auth', affiliateLink: AFFILIATE_LINKS['lovable'] },
-        { name: 'Bolt.new', free: true, startingPrice: '$0', paidFrom: '$20/mo', bestPlanFor: 'JavaScript developers wanting framework flexibility', affiliateLink: 'https://bolt.new' },
-        { name: 'v0 by Vercel', free: true, startingPrice: '$0', paidFrom: '$20/mo', bestPlanFor: 'React/Next.js developers generating UI components', affiliateLink: 'https://v0.dev' },
+        { name: 'Bolt.new', free: true, startingPrice: '$0', paidFrom: '$25/mo', bestPlanFor: 'JavaScript developers wanting framework flexibility', affiliateLink: 'https://bolt.new' },
+        { name: 'v0 by Vercel', free: true, startingPrice: '$0', paidFrom: '$30/user/mo', bestPlanFor: 'React/Next.js developers generating UI components', affiliateLink: 'https://v0.dev' },
       ],
     },
     faqs: [
-      { q: 'Is Lovable better than Bolt.new for non-developers?', a: 'Yes — significantly. Lovable\'s automatic Supabase integration means non-developers get a working database, authentication, and deployment without any configuration. Bolt.new generates excellent frontend code but requires manual backend setup, which is a real barrier for anyone who does not write code. For building a functional app with zero coding knowledge, Lovable is the correct choice in 2026.' },
+      { q: 'Is Lovable better than Bolt.new for non-developers?', a: 'Yes — significantly. Lovable\'s automatic Supabase integration means non-developers get a working database, authentication, and deployment without any configuration. Bolt.new generates excellent frontend code, and historically needed manual backend setup, which is a barrier for anyone who does not write code (the Bolt pricing page now mentions hosting and databases, so check its current docs). For building a functional app with zero coding knowledge, Lovable is the correct choice in 2026.' },
       { q: 'What is v0 by Vercel and how is it different from Lovable?', a: 'v0 is a UI component generator — it turns text descriptions into styled React/Tailwind components for developers to use inside existing projects. Lovable is a full application builder that creates a working app with a database, authentication, and live URL. v0 produces a UI component you integrate yourself; Lovable produces a deployed application you can share immediately. They are not alternatives to each other — they serve different parts of the development workflow.' },
       { q: 'Can vibe coding tools build production-ready applications?', a: 'For apps with moderate complexity and traffic — yes. Lovable and Bolt.new can produce working, deployed applications that handle real users. Lovable\'s Supabase integration provides a real database and authentication out of the box. For high-traffic applications, apps handling sensitive financial or medical data, or products requiring complex business logic, generated code needs developer review, testing, and hardening before production deployment.' },
-      { q: 'Which vibe coding tool has the best free plan?', a: 'For non-developers: Lovable\'s free plan (5 daily build credits) delivers the most functional output — you get a real database, authentication, and deployment at no cost. For JavaScript developers: Bolt.new\'s token-based free tier provides broader framework access and code visibility. For developers who only need UI components: v0\'s 200 free credits cover roughly 25–40 component generations, which is genuinely useful runway before needing a paid plan.' },
+      { q: 'Which vibe coding tool has the best free plan?', a: 'For non-developers: Lovable\'s free plan (5 daily build credits) delivers the most functional output — you get a real database, authentication, and deployment at no cost. For JavaScript developers: Bolt.new\'s token-based free tier provides broader framework access and code visibility. For developers who only need UI components: v0\'s free plan (7 messages a day) is a low-risk way to try it before paying.' },
     ],
     featureRows: [
       { feature: 'Free plan',           toolA: 'Yes (5 credits/day)',             toolB: 'Yes (token-limited)',          winner: 'A' },
-      { feature: 'Paid pricing',         toolA: '$25/mo',                       toolB: '$20/mo',                       winner: 'B' },
-      { feature: 'Backend / database',   toolA: 'Auto (Supabase — zero config)', toolB: 'Manual setup required',       winner: 'A' },
-      { feature: 'Authentication',       toolA: 'Built-in (Supabase Auth)',      toolB: 'Manual setup required',       winner: 'A' },
-      { feature: 'Auto-deployment',      toolA: 'Yes (instant live URL)',        toolB: 'Manual (Netlify/Vercel)',      winner: 'A' },
+      { feature: 'Paid pricing',         toolA: '$25/mo',                       toolB: '$25/mo',                       winner: 'tie' },
+      { feature: 'Backend / database',   toolA: 'Auto (Supabase — zero config)', toolB: 'Check current docs (hosting/DB now listed)',       winner: 'A' },
+      { feature: 'Authentication',       toolA: 'Built-in (Supabase Auth)',      toolB: 'Check current docs',       winner: 'A' },
+      { feature: 'Auto-deployment',      toolA: 'Yes (instant live URL)',        toolB: 'Hosting listed on pricing page',      winner: 'tie' },
       { feature: 'Framework support',    toolA: 'React only',                    toolB: 'React, Next.js, Vue, Svelte', winner: 'B' },
       { feature: 'Code visibility',      toolA: 'GitHub export only',            toolB: 'Full file view + edit',       winner: 'B' },
       { feature: 'GitHub export',        toolA: 'Yes',                           toolB: 'Yes',                         winner: 'tie' },
@@ -3313,8 +3313,8 @@ Aragon: Upload photo → Configure style/setting → Generate variations → Rev
     metaDescription: 'Make vs Zapier compared for 2026 — no-code automation platforms compared. Pricing, app integrations, automation builder, and honest verdict on which is better.',
     keyword: 'make vs zapier',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-22',
-    quickAnswer: 'Make is usually cheaper for multi-step automations: its free plan gives 1,000 credits a month, and its pricing page shows the Make Plan at $9/month for 5,000 credits. Zapier is simpler and has more app integrations (9,000+ vs 3,500+); its free plan gives 100 tasks a month and Professional starts at $19.99/month billed annually ($29.99 monthly) for 750 tasks. For builders and power users: Make. For simplicity and breadth: Zapier.',
+    lastUpdated: '2026-12-21',
+    quickAnswer: 'Make is usually cheaper for multi-step automations: its free plan gives 1,000 credits a month, and its pricing page shows the Make Plan at $9/month for 5,000 credits. Zapier is simpler and has more app integrations (10,000+ vs 3,500+); its free plan gives 100 tasks a month and Professional starts at $19.99/month billed annually ($29.99 monthly) for 750 tasks. For builders and power users: Make. For simplicity and breadth: Zapier.',
     intro: `Make (formerly Integromat) and Zapier are the two most popular no-code automation platforms in 2026. Both connect your apps and automate repetitive workflows — but they take different approaches to pricing, flexibility, and ease of use. This comparison draws on official documentation, verified user reviews, and reported real-world workflow builds to show which one actually delivers.`,
     sections: [
       {
@@ -3337,7 +3337,7 @@ Winner: Make on value.`,
       },
       {
         heading: 'App integrations: Zapier has more built-in',
-        content: `Zapier: 9,000+ app integrations. Make: 3,500+ apps. Both figures are from each vendor's pricing page.
+        content: `Zapier: 10,000+ app integrations. Make: 3,500+ apps. Both figures are from each vendor's own site (Zapier's app directory, Make's pricing page).
 
 But Make has webhooks and API connectors, which means you can integrate almost any SaaS without a native integration. In practice, you can connect anything to Make that you can connect to Zapier.
 
@@ -3349,7 +3349,7 @@ Winner: Zapier for breadth, Make for flexibility.`,
     verdict: `Use Make if you are building automations for yourself or your business and want to maximize value. Use Zapier if you are non-technical or building automations for end users who need simplicity. For agencies and power users, Make's pricing advantage is hard to beat.`,
     comparisonTable: [
       { name: 'Make', price: '$9/mo', priceUSD: '$9 at 5,000 credits', freeplan: true, aiContent: 'Flexible workflow builder, webhooks, APIs', platforms: 'Web, mobile apps available', bestFor: 'Power users, agencies, complex workflows', ourPick: true },
-      { name: 'Zapier', price: '$19.99/mo', priceUSD: '$19.99 Professional (750 tasks, annual)', freeplan: true, aiContent: '9,000+ pre-built integrations, simple UI', platforms: 'Web, desktop, mobile', bestFor: 'Non-technical users, simple automations', ourPick: true },
+      { name: 'Zapier', price: '$19.99/mo', priceUSD: '$19.99 Professional (750 tasks, annual)', freeplan: true, aiContent: '10,000+ pre-built integrations, simple UI', platforms: 'Web, desktop, mobile', bestFor: 'Non-technical users, simple automations', ourPick: true },
     ],
     winnerSlug: 'make',
     winnerName: 'Make',
@@ -3364,13 +3364,13 @@ Winner: Zapier for breadth, Make for flexibility.`,
     faqs: [
       { q: 'Which is easier to learn?', a: 'Zapier. The interface is more straightforward — "if this, then that" thinking. Make\'s interface is more powerful but has a steeper learning curve. If you have never built an automation, start with Zapier. Once you understand the concepts, Make gives you more capability.' },
       { q: 'Can I build the same automations in both?', a: 'Most of the time, yes. Simple automations (email, Slack notifications, data transfer) work identically in both. Complex automations with branching logic, loops, and data transformation are easier to build in Make because Zapier has limitations on what you can do with conditionals.' },
-      { q: 'Which has better integrations?', a: 'Zapier has more pre-built integrations (9,000+ vs 3,500+). But Make has webhooks and API connectors that let you integrate anything with a public API. In practice, you can integrate the same apps in both tools — Zapier is just faster if a pre-built integration exists.' },
+      { q: 'Which has better integrations?', a: 'Zapier has more pre-built integrations (10,000+ vs 3,500+). But Make has webhooks and API connectors that let you integrate anything with a public API. In practice, you can integrate the same apps in both tools — Zapier is just faster if a pre-built integration exists.' },
       { q: 'Does pricing scale with usage?', a: 'Both platforms price by usage: Zapier by tasks, Make by credits. Zapier\'s free plan includes 100 tasks a month and Professional starts at 750 tasks; every action step uses a task, so multi-step Zaps fill the allowance faster. Make\'s free plan includes 1,000 credits a month. If you run several multi-step automations, Make usually works out cheaper.' },
     ],
     featureRows: [
       { feature: 'Free plan',              toolA: 'Yes (1,000 credits/mo)',        toolB: 'Yes (100 tasks/mo)',            winner: 'A' },
       { feature: 'Starter pricing',        toolA: '$9/mo (5,000 credits)',         toolB: '$19.99/mo (annual)',           winner: 'A' },
-      { feature: 'Pre-built integrations', toolA: '3,500+',                         toolB: '9,000+',                       winner: 'B' },
+      { feature: 'Pre-built integrations', toolA: '3,500+',                         toolB: '10,000+',                      winner: 'B' },
       { feature: 'Flexibility/customization', toolA: 'Advanced (webhooks, APIs)',    toolB: 'Limited',                      winner: 'A' },
       { feature: 'Learning curve',         toolA: 'Steeper',                       toolB: 'Gentle',                       winner: 'B' },
       { feature: 'Complex workflows',      toolA: 'Easy',                          toolB: 'Difficult',                    winner: 'A' },
@@ -3387,33 +3387,33 @@ Winner: Zapier for breadth, Make for flexibility.`,
     metaDescription: 'AI tools for Indian freelancers with free plans, affordable paid tiers (₹500–2000/month), and INR payment methods. ChatGPT, Perplexity, Grammarly, Canva compared for writers, designers, developers.',
     keyword: 'best ai tools for freelancers india',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-25',
-    quickAnswer: 'For Indian freelancers on a budget: ChatGPT Free for content + coding, Grammarly Free for editing, Canva Free for graphics, and Claude Free for long-form writing. Total cost: ₹0–₹500/month with free plans. Paid upgrade to ChatGPT Plus (₹1,500/month) + Grammarly Premium (₹900/month) = ₹2,400/month for a complete toolkit.',
+    lastUpdated: '2026-12-21',
+    quickAnswer: 'For Indian freelancers on a budget: ChatGPT Free for content + coding, Grammarly Free for editing, Canva Free for graphics, and Claude Free for long-form writing. Total cost: ₹0/month with free plans. If you upgrade, ChatGPT Plus is ₹1,999/month and Grammarly Plus is ₹392/month billed annually (₹1,000 if billed monthly), about ₹2,391/month in total (OpenAI and Grammarly India pages, December 2026).',
     intro: `Freelancing in India means maximizing value at every price point. Most AI tools marketed in the US cost $50–100/month — pricing that assumes USD income. But Indian freelancers often earn ₹20,000–80,000/month ($250–1,000 USD), making tool selection genuinely different. This guide focuses on AI tools that work within realistic Indian freelancer budgets: free-tier options that cover most needs, and paid tiers under ₹2,000/month ($25 USD).`,
     sections: [
       {
         heading: 'The best free tools for Indian freelancers (₹0/month)',
-        content: `**ChatGPT Free** — unlimited basic model access. No quota system, no credit limits. Perfect for freelancers who need daily AI assistance without paying monthly. Writing, coding help, research — all free. The only limitation is access to the most capable models and higher image-generation limits requires ChatGPT Plus.
+        content: `**ChatGPT Free** — unlimited text chats, per OpenAI's India pricing page (uploads, image creation, voice and deep research are limited). No credit limits on basic chat. Writing, coding help, research — all free. Higher limits and the most capable models require a paid plan: Go (₹399/month), Plus (₹1,999/month) or Pro (from ₹10,699/month).
 
-**Grammarly Free** — unlimited grammar checking across Gmail, Google Docs, LinkedIn. For any freelancer writing proposals, content, or client emails, this is essential. The free plan covers core spelling and grammar checks and works on any platform.
+**Grammarly Free** — limited writing assistance and limited AI chat (100 AI prompts a month on Grammarly's India plans page). Useful for freelancers writing proposals, content, or client emails.
 
-**Canva Free** — unlimited basic design creation. India-specific: supports ₹0 pricing forever. Create social graphics, thumbnails, presentations without monthly cost. Pro plan (₹400–500/month if needed).
+**Canva Free** — free basic design creation for social graphics, thumbnails and presentations. Canva Pro is reported at about ₹500/month or ₹4,000/year in India (third-party reports; Canva's own page was not accessible when we checked, so confirm on canva.com).
 
-**Claude Free** — daily usage cap, but the cap is generous. Better for long-form writing analysis and nuanced responses than ChatGPT Free. Good for writers and researchers.
+**Claude Free** — a free plan with usage limits. Often described as good for long-form writing analysis and nuanced responses. Good for writers and researchers.
 
-**Notion AI Free** — while Notion itself is free, the AI requires a monthly add-on. But the free Notion workspace itself covers project management, portfolio, and client communication.
+**Notion** — the free workspace covers project management, portfolio, and client communication. Notion AI is now bundled into the Business plan ($20/seat/month), with a limited number of free AI responses on Free and Plus (notion.com/pricing, December 2026).
 
 **Combined cost: ₹0/month** — all major needs covered with free tiers. This is genuinely sufficient for most freelancers to start.`,
       },
       {
-        heading: 'Budget tier: ₹500–₹1,000/month (ChatGPT Plus)',
-        content: `**ChatGPT Plus: ₹1,500/month** (₹20/month on OpenAI, but India pricing varies). Unlocks higher limits on OpenAI's most capable models, image generation, code interpreter (run Python scripts), and custom GPTs. For freelancers: this single subscription covers content writing, coding help, image generation, data analysis. It replaces what would cost ₹3,000–4,000 in separate tools.
+        heading: 'Paid tier: about ₹2,400/month (ChatGPT Plus + Grammarly Plus)',
+        content: `**ChatGPT Plus: ₹1,999/month** (OpenAI India pricing page; US price is $20). Unlocks higher limits and advanced reasoning models, image generation and more. A cheaper step exists: ChatGPT Go at ₹399/month. For freelancers, Plus covers content writing, coding help, image generation and data analysis in one subscription.
 
-**Grammarly Premium: ₹900/month** (₹12 annual in USD). Adds tone detection, advanced rewrites, plagiarism checking. For writers and copywriters, this is genuinely worth the cost — it catches nuance and brand voice issues.
+**Grammarly Plus: ₹392/member/month billed annually, or ₹1,000 billed monthly** (Grammarly India plans page; the page says this plan is India-exclusive). It adds plagiarism and AI-text detection and 2,000 AI prompts. Elsewhere the plan is called Pro (formerly Premium) at about $12/month billed annually.
 
-**Canva Pro: ₹400–500/month** (annual plan). Unlimited design creation, 100M+ premium assets, background removal, resize functionality. For any freelancer producing visual content.
+**Canva Pro: about ₹500/month or ₹4,000/year** (third-party reports; confirm on canva.com).
 
-**Combined: ₹2,400–2,800/month** — this is the professional-grade freelancer stack in India. This setup replaces ₹4,000–6,000 in separate tools.`,
+**Combined:** ChatGPT Plus + Grammarly Plus (annual) is about ₹2,391/month; add Canva Pro for about ₹2,900/month. If you pay Grammarly monthly, the first two come to about ₹2,999/month.`,
       },
       {
         heading: 'How to pay for AI tools as an Indian freelancer',
@@ -3423,27 +3423,27 @@ Winner: Zapier for breadth, Make for flexibility.`,
 3. **Wise (formerly TransferWise)** — Transfer USD to your Wise card, use it for international subscriptions. ₹0 markup, real exchange rates.
 4. **Razorpay / PayU** — An increasing number of AI tools accept these. Check the tool's payment settings.
 
-**The INR pricing reality:** Very few major AI tools price in INR directly. ChatGPT, Claude, Grammarly, Canva all bill in USD. Using Wise or your credit card's exchange rate is the standard approach. Budget an extra 2–4% for currency conversion fees.`,
+**The INR pricing reality:** Some tools now price in INR: ChatGPT shows ₹ prices on its India page and Grammarly's India plans page lists ₹ prices. Others, such as Claude, GitHub Copilot and many more, may bill in USD or show prices that vary by region, so check each checkout. If a tool bills in USD, using Wise or your credit card's exchange rate is the standard approach; budget an extra 2–4% for currency conversion fees.`,
       },
       {
         heading: 'Freelancer workflows: tools that work together',
-        content: `**Content writer workflow:** ChatGPT Free (ideas + drafts) → Grammarly Free (edit) → Claude Free (long-form analysis) = ₹0. Upgrade: ChatGPT Plus + Grammarly Premium = ₹2,400/month for much faster iteration.
+        content: `**Content writer workflow:** ChatGPT Free (ideas + drafts) → Grammarly Free (edit) → Claude Free (long-form analysis) = ₹0. Upgrade: ChatGPT Plus + Grammarly Plus ≈ ₹2,391/month (annual Grammarly billing) for much faster iteration.
 
-**Developer workflow:** ChatGPT Free (coding help + debugging) → Replit Free (run code) = ₹0. Upgrade: GitHub Copilot (₹750/month) + ChatGPT Plus (₹1,500) = ₹2,250/month.
+**Developer workflow:** ChatGPT Free (coding help + debugging) → Replit Free (run code) = ₹0. Upgrade: GitHub Copilot Pro ($10/month, GitHub's USD price) + ChatGPT Plus (₹1,999).
 
-**Designer workflow:** Canva Free (all design needs) + ChatGPT Free (copywriting) = ₹0. Upgrade: Canva Pro (₹400) + ChatGPT Plus (₹1,500) = ₹1,900/month.
+**Designer workflow:** Canva Free (all design needs) + ChatGPT Free (copywriting) = ₹0. Upgrade: Canva Pro (about ₹500, third-party figure) + ChatGPT Plus (₹1,999) ≈ ₹2,500/month.
 
 **All-rounder:** ChatGPT Free + Grammarly Free + Canva Free = ₹0. This covers writing, editing, design. Perfect starting point.`,
       },
     ],
     verdict: `For Indian freelancers starting out: use the free tier stack (ChatGPT, Grammarly, Canva all free = ₹0/month). This covers most common needs and has zero barrier to entry.
 
-For established freelancers with monthly income: invest ₹2,000–2,500/month in ChatGPT Plus + Grammarly Premium. This single upgrade multiplies your output quality and speed dramatically.
+For established freelancers with monthly income: invest roughly ₹2,400/month in ChatGPT Plus + Grammarly Plus (annual billing). This single upgrade multiplies your output quality and speed dramatically.
 
-The key insight: AI tool pricing in USD makes it harder for Indian freelancers, but free tiers are genuinely sufficient for most workflows. Don't overspend on tools when free alternatives solve 80% of the problem.`,
+The key insight: free tiers are genuinely sufficient for most workflows, and some tools now show INR prices. Don't overspend on tools when free alternatives solve 80% of the problem.`,
     comparisonTable: [
       { name: 'Free tier stack', price: '₹0/month', priceUSD: 'Free', freeplan: true, aiContent: 'ChatGPT, Grammarly, Canva Free', platforms: 'Web + Mobile', bestFor: 'Freelancers starting out', ourPick: true },
-      { name: 'Professional stack', price: '₹2,400/month', priceUSD: '$30', freeplan: false, aiContent: 'ChatGPT Plus, Grammarly Pro, Canva Pro', platforms: 'Web + Mobile', bestFor: 'Established freelancers', ourPick: false },
+      { name: 'Professional stack', price: '≈₹2,400/month', priceUSD: '≈$29', freeplan: false, aiContent: 'ChatGPT Plus, Grammarly Plus, (Canva Pro extra)', platforms: 'Web + Mobile', bestFor: 'Established freelancers', ourPick: false },
     ],
     winnerSlug: 'chatgpt',
     winnerName: 'ChatGPT (Free tier for budgets)',
@@ -3451,20 +3451,20 @@ The key insight: AI tool pricing in USD makes it harder for Indian freelancers, 
     winnerAffiliateText: 'Start with ChatGPT Free',
     pricing: {
       tools: [
-        { name: 'ChatGPT Free', free: true, startingPrice: '₹0', paidFrom: '₹1,500/mo', bestPlanFor: 'Indian freelancers starting with AI', affiliateLink: 'https://openai.com/chatgpt' },
-        { name: 'Grammarly Free', free: true, startingPrice: '₹0', paidFrom: '₹900/mo', bestPlanFor: 'Writers and content creators', affiliateLink: 'https://grammarly.com' },
-        { name: 'Canva Free', free: true, startingPrice: '₹0', paidFrom: '₹400/mo', bestPlanFor: 'Designers and visual creators', affiliateLink: 'https://canva.com' },
+        { name: 'ChatGPT Free', free: true, startingPrice: '₹0', paidFrom: '₹1,999/mo', bestPlanFor: 'Indian freelancers starting with AI', affiliateLink: 'https://openai.com/chatgpt' },
+        { name: 'Grammarly Free', free: true, startingPrice: '₹0', paidFrom: '₹392/mo (annual)', bestPlanFor: 'Writers and content creators', affiliateLink: 'https://grammarly.com' },
+        { name: 'Canva Free', free: true, startingPrice: '₹0', paidFrom: '~₹500/mo', bestPlanFor: 'Designers and visual creators', affiliateLink: 'https://canva.com' },
       ],
     },
     faqs: [
-      { q: 'What is the cheapest AI tool setup for Indian freelancers?', a: 'ChatGPT Free + Grammarly Free + Canva Free = ₹0/month. These three free tools cover writing, editing, and design — enough for most freelancers to start. If you need to upgrade: ChatGPT Plus (₹1,500) is the single best investment for freelancers.' },
-      { q: 'Can Indian freelancers use ChatGPT Plus?', a: 'Yes. ChatGPT Plus costs ₹20/month (₹1,500 Indian pricing via various payment methods). You can pay with an Indian credit card or use services like Wise to convert INR to USD. No restrictions for Indian users.' },
-      { q: 'How do I pay for AI tools in India if they don\'t accept INR?', a: 'Most major tools (ChatGPT, Claude, Grammarly) accept international credit cards and charge in USD. Use your Indian credit card directly, or open a Wise account to get a USD card at real exchange rates. Budget 2–4% extra for currency conversion.' },
+      { q: 'What is the cheapest AI tool setup for Indian freelancers?', a: 'ChatGPT Free + Grammarly Free + Canva Free = ₹0/month. These three free tools cover writing, editing, and design — enough for most freelancers to start. If you need to upgrade: ChatGPT Plus (₹1,999) is the single best investment for freelancers, and ChatGPT Go (₹399) is a cheaper step.' },
+      { q: 'Can Indian freelancers use ChatGPT Plus?', a: 'Yes. OpenAI\'s India pricing page lists ChatGPT Plus at ₹1,999/month (the US price is $20), with Go at ₹399/month and Pro from ₹10,699/month. Check checkout for accepted payment methods.' },
+      { q: 'How do I pay for AI tools in India if they don\'t accept INR?', a: 'Some tools (ChatGPT, Grammarly) show INR prices, but others charge in USD. For USD-billed tools, use your Indian credit card directly, or open a Wise account to get a USD card at real exchange rates. Budget 2–4% extra for currency conversion.' },
       { q: 'Is ChatGPT Free enough for freelancers?', a: 'ChatGPT Free is entirely sufficient for content writers, coders, and most freelancers who don\'t need image generation or the most capable model. For most use cases, it is actually all you need. Only upgrade to Plus if you specifically need higher image-generation limits or faster response times.' },
     ],
     featureRows: [
       { feature: 'Free tier cost',     toolA: '₹0/month',                toolB: '₹0/month',               winner: 'tie' },
-      { feature: 'Paid entry cost',    toolA: '₹1,500/mo',               toolB: '₹900/mo',                winner: 'B' },
+      { feature: 'Paid entry cost',    toolA: '₹1,999/mo (Plus)',          toolB: '₹392/mo annual (Plus)',  winner: 'B' },
       { feature: 'INR payment support', toolA: 'Via credit card',        toolB: 'Via credit card',        winner: 'tie' },
       { feature: 'Best for writers',   toolA: 'Good (Free + Plus)',      toolB: 'Excellent (Free)',       winner: 'tie' },
       { feature: 'Best for coders',    toolA: 'Excellent (Free + Plus)', toolB: 'Not applicable',        winner: 'A' },
@@ -3478,22 +3478,22 @@ The key insight: AI tool pricing in USD makes it harder for Indian freelancers, 
     slug: 'best-ai-tools-for-teachers-india-2026',
     title: 'Best AI Tools for Teachers in India 2026: Lesson Plans, Grading, Student Engagement',
     seoTitle: 'Best AI Tools for Teachers India 2026 — Free Tools',
-    metaDescription: 'AI tools for Indian teachers: ChatGPT (lesson planning), Grammarly (grading), Canva (visual aids). Works with CBSE, ICSE, state board curricula. Free + paid options for schools and individual teachers.',
+    metaDescription: 'AI tools for Indian teachers: ChatGPT (lesson planning), Grammarly (writing feedback), Canva (visual aids). Works with CBSE, ICSE, state board curricula. Free + paid options for schools and individual teachers.',
     keyword: 'best ai tools for teachers india',
     publishDate: 'June 2026',
-    lastUpdated: '2026-06-25',
-    quickAnswer: 'For Indian teachers: ChatGPT Free for lesson planning and explanations (no cost), Grammarly Free for student essay grading (no cost), Canva Free for educational visuals (no cost). Total: ₹0. For schools: bulk plans for ChatGPT Plus or Google Workspace integration with Duet AI.',
+    lastUpdated: '2026-12-21',
+    quickAnswer: 'For Indian teachers: ChatGPT Free for lesson planning and explanations (no cost), Grammarly Free for writing feedback (no cost), Canva Free for educational visuals (no cost). Total: ₹0. For schools: ask OpenAI about ChatGPT Business or Edu plans, and check Gemini in Google Workspace for Education if your school already uses Google.',
     intro: `Teaching in India presents unique challenges: curriculum diversity across CBSE, ICSE, state boards; varying classroom resources; and limited budgets for educational tools. AI is changing what is possible in the classroom — but most tools are designed for Western curricula and English-medium settings. This guide focuses on AI tools that work specifically for Indian classrooms: free options that work within state budget constraints, and how to integrate them with CBSE/ICSE lesson planning.`,
     sections: [
       {
         heading: 'The free AI tools Indian teachers need',
-        content: `**ChatGPT Free** — unlimited access. Use cases: generate lesson plans aligned to CBSE chapters, create question banks for exams, explain concepts in simple language, generate formative assessment questions. A class of 30 students: ChatGPT generates 30 unique practice papers from a single prompt in minutes.
+        content: `**ChatGPT Free** — unlimited text chats on OpenAI's India pricing page (uploads, image creation and deep research are limited). Use cases: generate lesson plans aligned to CBSE chapters, create question banks for exams, explain concepts in simple language, generate formative assessment questions. A class of 30 students: ChatGPT generates 30 unique practice papers from a single prompt in minutes.
 
-**Grammarly Free** — unlimited checking. Grade student essays, flag grammar and clarity issues, provide automated feedback on writing. For English teachers and across all subjects, this saves hours of manual grading per week.
+**Grammarly Free** — limited writing assistance and limited AI chat (100 AI prompts a month on Grammarly's India plans page). It can flag grammar and clarity issues in student writing; it is not a grading tool, so use your own judgement for marks.
 
-**Canva Free** — unlimited basic design. Create visual aids for CBSE Science chapters (diagrams, flowcharts), infographics for Social Studies, posters for classroom. Canva's templates are designed for education.
+**Canva Free** — free basic design. Canva offers education access for teachers (third-party reports; confirm eligibility on canva.com). Create visual aids for CBSE Science chapters (diagrams, flowcharts), infographics for Social Studies, posters for classroom.
 
-**Google Gemini Free** — unlimited. Similar to ChatGPT Free for lesson planning and explanation. Integrates with Google Classroom if your school uses it.
+**Google Gemini Free** — free with usage limits. Similar to ChatGPT Free for lesson planning and explanation. Schools on Google Workspace for Education can check Gemini in Google Workspace for Education (the product formerly marketed as Duet AI).
 
 **Combined cost: ₹0/month** — every Indian teacher should use all of these starting today. There is no cost barrier.`,
       },
@@ -3522,7 +3522,7 @@ Output: Assessment ready to print and use.
 
 **Mathematics teachers:** ChatGPT generates worked examples, step-by-step solutions, and problem banks. Example: "Create 10 word problems on Linear Equations (Class VIII) that use Indian contexts (shopping, travel, sports scores)."
 
-**English teachers:** Grammarly grades essays automatically, ChatGPT generates comprehension passages, Canva creates posters for literature. Example: "Create a comprehension passage (200 words) on Climate Change suitable for Class IX, with 5 questions testing literal and inferential understanding."
+**English teachers:** Grammarly flags grammar and clarity issues in drafts, ChatGPT generates comprehension passages, Canva creates posters for literature. Example: "Create a comprehension passage (200 words) on Climate Change suitable for Class IX, with 5 questions testing literal and inferential understanding."
 
 **Social Studies teachers:** ChatGPT generates timeline activities, map-based questions, conceptual frameworks. Example: "Design a timeline activity on Indian Independence Movement (1857–1947) with 8 key events and discussion questions."
 
@@ -3530,7 +3530,7 @@ Output: Assessment ready to print and use.
       },
       {
         heading: 'Student engagement: interactive tools',
-        content: `**Google Classroom + Gemini:** Assign homework, get AI-generated hints for struggling students, provide instant feedback at scale.
+        content: `**Gemini for Education:** If your school uses Google Classroom and Workspace for Education, ask your administrator about Gemini in Google Workspace for Education for hints and feedback drafting.
 
 **Canva for student projects:** Students create visual summaries of concepts instead of just writing. Class X Biology project on Ecosystems: students design ecosystem diagram posters with Canva.
 
@@ -3543,10 +3543,10 @@ Output: Assessment ready to print and use.
 
 Implement ChatGPT into your CBSE/ICSE lesson planning immediately — this is the highest-impact change. A single good prompt generates lesson plans that would take an hour to write manually.
 
-For schools: negotiate bulk education pricing from OpenAI or Google. A school of 200 teachers might get team plans at 50% discount. Ask vendors about school-specific plans.`,
+For schools: ask OpenAI and Google about education pricing. ChatGPT Business is priced per seat (2–200 seats) and Edu plans go through OpenAI sales, so we cannot quote a school price here.`,
     comparisonTable: [
       { name: 'Individual teacher (Free)', price: '₹0/month', priceUSD: 'Free', freeplan: true, aiContent: 'ChatGPT, Grammarly, Canva (all Free)', platforms: 'Web', bestFor: 'Any teacher in any school', ourPick: true },
-      { name: 'School (ChatGPT Teams)', price: '₹25,000/mo (estimated)', priceUSD: '~$300', freeplan: false, aiContent: 'ChatGPT Plus for all teachers', platforms: 'Web + Google Classroom', bestFor: 'Schools with 50+ teachers', ourPick: false },
+      { name: 'School (ChatGPT Business / Edu)', price: 'Per-seat or via sales', priceUSD: 'Quote required', freeplan: false, aiContent: 'ChatGPT for all teachers', platforms: 'Web', bestFor: 'Schools rolling out to many teachers', ourPick: false },
     ],
     winnerSlug: 'chatgpt',
     winnerName: 'ChatGPT Free (for teachers)',
@@ -3554,21 +3554,21 @@ For schools: negotiate bulk education pricing from OpenAI or Google. A school of
     winnerAffiliateText: 'Start with ChatGPT Free',
     pricing: {
       tools: [
-        { name: 'ChatGPT Free', free: true, startingPrice: '₹0', paidFrom: '₹1,500/mo', bestPlanFor: 'Lesson planning, question generation, explanations', affiliateLink: 'https://openai.com/chatgpt' },
-        { name: 'Grammarly Free', free: true, startingPrice: '₹0', paidFrom: '₹900/mo', bestPlanFor: 'Essay grading, student writing feedback', affiliateLink: 'https://grammarly.com' },
-        { name: 'Canva Free', free: true, startingPrice: '₹0', paidFrom: '₹400/mo', bestPlanFor: 'Educational visuals, student presentations', affiliateLink: 'https://canva.com' },
+        { name: 'ChatGPT Free', free: true, startingPrice: '₹0', paidFrom: '₹1,999/mo', bestPlanFor: 'Lesson planning, question generation, explanations', affiliateLink: 'https://openai.com/chatgpt' },
+        { name: 'Grammarly Free', free: true, startingPrice: '₹0', paidFrom: '₹392/mo (annual)', bestPlanFor: 'Student writing feedback', affiliateLink: 'https://grammarly.com' },
+        { name: 'Canva Free', free: true, startingPrice: '₹0', paidFrom: '~₹500/mo', bestPlanFor: 'Educational visuals, student presentations', affiliateLink: 'https://canva.com' },
       ],
     },
     faqs: [
-      { q: 'Is ChatGPT free for Indian teachers?', a: 'Yes. ChatGPT Free is unlimited and free for all users, including Indian teachers. Use it for lesson planning, generating questions, and explaining concepts. You can upgrade to ChatGPT Plus (₹1,500/month) for faster response times and image generation.' },
+      { q: 'Is ChatGPT free for Indian teachers?', a: 'Yes. ChatGPT Free is free for all users, including Indian teachers, with unlimited text chats. Use it for lesson planning, generating questions, and explaining concepts. Paid options include ChatGPT Go (₹399/month) and Plus (₹1,999/month) for higher limits and more features.' },
       { q: 'How does ChatGPT help with CBSE curriculum?', a: 'ChatGPT generates lesson plans aligned to CBSE chapters, question banks for board exams, explanations of concepts in simple language, and formative assessments. Tell it: "I teach Class X CBSE [subject], chapter [topic]. Generate a lesson plan for 45 minutes." It produces a ready-to-use plan.' },
-      { q: 'Can schools use AI tools for free?', a: 'Yes, individual teachers use free tiers at no cost. For schools wanting to provide ChatGPT Plus or Google\'s Duet AI to all teachers, contact the vendors for education/NGO pricing. Most offer 30–50% discounts to schools.' },
-      { q: 'Which AI tool is best for grading student essays?', a: 'Grammarly Free grades essays automatically, checking grammar, clarity, and tone. You can share your Grammarly workspace with students so they self-grade before submitting. For detailed feedback, ChatGPT can review essays and provide specific suggestions.' },
+      { q: 'Can schools use AI tools for free?', a: 'Yes, individual teachers use free tiers at no cost. For schools wanting a paid AI tool for all teachers, contact OpenAI (ChatGPT Business or Edu) or ask your Google Workspace for Education administrator about Gemini in Workspace for Education. Discounts vary and are not published, so ask for a quote.' },
+      { q: 'Which AI tool is best for checking student writing?', a: 'Grammarly Free flags grammar and clarity issues in student drafts, and students can use it to self-check before submitting. It does not assign marks. For more detailed feedback, ChatGPT can review writing and suggest improvements, but a teacher should make the final judgement.' },
     ],
     featureRows: [
       { feature: 'Free cost',              toolA: '₹0/month',                       toolB: '₹0/month',                    winner: 'tie' },
       { feature: 'Lesson planning',        toolA: 'Excellent (ChatGPT)',            toolB: 'Not applicable',              winner: 'A' },
-      { feature: 'Grading essays',         toolA: 'Good (Grammarly)',               toolB: 'Not applicable',              winner: 'A' },
+      { feature: 'Checking student writing', toolA: 'Good (Grammarly feedback)',      toolB: 'Not applicable',              winner: 'A' },
       { feature: 'Visual aids',            toolA: 'Good (Canva)',                   toolB: 'Not applicable',              winner: 'A' },
       { feature: 'CBSE/ICSE integration',  toolA: 'Works great',                    toolB: 'Not applicable',              winner: 'A' },
       { feature: 'Classroom deployment',   toolA: 'Via Google Classroom',           toolB: 'Not applicable',              winner: 'A' },

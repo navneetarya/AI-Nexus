@@ -217,7 +217,7 @@ const post: BlogPost = {
 
 <p>Our full <a href="/compare/murf-ai-vs-elevenlabs/">Murf AI vs ElevenLabs comparison</a> breaks down which tool actually fits which workflow. Our <a href="/blog/best-ai-voice-generators-2026/">best AI voice generators guide</a> covers the wider field if you haven't narrowed it to these two yet.</p>
 
-<p>To price your own monthly workload on both tools, use the <a href="/calculators/voice-cost/">voice cost calculator</a>.</p>
+<p>To price your own monthly workload on both tools, use the <a href="/calculators/voice-cost/">voice cost calculator</a>. If you need per-character API pricing instead of a subscription, see <a href="/blog/ai-voice-generator-api-pricing-compared-2026/">AI voice generator API pricing compared</a>.</p>
 
 <h2>Which plan should you actually pick</h2>
 <ol style="margin:12px 0 20px 24px;line-height:1.9;">

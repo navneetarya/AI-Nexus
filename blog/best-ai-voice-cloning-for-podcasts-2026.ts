@@ -46,7 +46,7 @@ const post: BlogPost = {
 
 <p>Should you clone your own voice for your podcast? For most shows, the honest answer is: not yet, and maybe never. Voice cloning for podcasters only earns its cost for three specific jobs: a consistent scripted read, fixing a flub without a re-record, or dubbing an episode into another language. Everything else, your real voice does better and cheaper.</p>
 
-<p>This guide is built from vendor pricing pages, platform policies, and published third-party reviews, not first-hand test recordings. It focuses on the podcast use case, not a general tool shootout. For the broader cloning comparison, see our <a href="/blog/best-ai-voice-cloning-tools-2026/">best AI voice cloning tools guide</a>. For voice generation jobs beyond cloning, see our <a href="/blog/best-ai-voice-generators-for-podcasts-2026/">AI voice generators for podcasts guide</a>.</p>
+<p>This guide is built from vendor pricing pages, platform policies, and published third-party reviews, not first-hand test recordings. It focuses on the podcast use case, not a general tool shootout. For the broader cloning comparison, see our <a href="/blog/best-ai-voice-cloning-tools-2026/">best AI voice cloning tools guide</a>. For voice generation jobs beyond cloning, see our <a href="/blog/best-ai-voice-generators-for-podcasts-2026/">AI voice generators for podcasts guide</a>. For plan-by-plan cloning costs, see <a href="/blog/ai-voice-cloning-pricing-comparison-2026/">AI voice cloning pricing compared</a>.</p>
 
 <h2>TL;DR: does your podcast need voice cloning?</h2>
 

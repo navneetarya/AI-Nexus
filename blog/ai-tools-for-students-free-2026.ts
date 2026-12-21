@@ -311,7 +311,7 @@ const post: BlogPost = {
 </div>
 
   
-<p><strong>Related reading:</strong> <a href="/blog/ai-tools-for-teachers-2026/">Best AI Tools for Teachers in 2026</a>, <a href="/blog/is-grammarly-premium-worth-it-2026/">Is Grammarly Premium Worth It in 2026?</a>.</p>
+<p><strong>Related reading:</strong> <a href="/blog/ai-tools-for-teachers-2026/">Best AI Tools for Teachers in 2026</a>, <a href="/blog/is-grammarly-premium-worth-it-2026/">Is Grammarly Premium Worth It in 2026?</a>, <a href="/blog/chatgpt-go-plus-pro-india-2026/">ChatGPT Go vs Plus vs Pro in India (INR prices)</a>.</p>
 
 `.trim(),
 };
