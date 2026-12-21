@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotISO": "2026-12-19",
+  "snapshotISO": "2026-12-21",
   "source": "lib/vendor-facts.data.json",
   "toolCount": 16,
   "tools": [
