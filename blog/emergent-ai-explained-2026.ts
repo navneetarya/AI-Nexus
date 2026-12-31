@@ -15,7 +15,7 @@ const post: BlogPost = {
   slug: 'emergent-ai-explained-2026',
   title: 'What Is Emergent AI? Emergent Abilities Explained (2026 Guide)',
   seoTitle: 'What Is Emergent AI? Emergent Abilities Explained 2026',
-  metaDescription: 'Emergent AI explained in plain English — real examples, the "mirage" research debate, and what emergent behavior in AI agents means for your workflow in 2026.',
+  metaDescription: 'Emergent AI explained in plain English: real examples, the "mirage" research debate, and what emergent behavior in AI agents means for you.',
   datePublished: '2026-07-23',
   dateModified: '2026-10-15',
   author: 'Navneet Arya',

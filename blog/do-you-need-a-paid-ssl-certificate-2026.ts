@@ -90,17 +90,18 @@ const post: BlogPost = {
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
   <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Most small sites don\u2019t need a paid SSL certificate \u2014 a free <strong>Let\u2019s Encrypt (DV)</strong> certificate gives identical encryption and the same padlock as a $500 certificate. Pay only if you need <strong>Organization or Extended Validation</strong> for a contract or regulator, a <strong>CA-backed warranty</strong>, or <strong>wildcard/multi-domain</strong> coverage without automating DNS-based renewal yourself.</p>
 </div>
-<blockquote style="border-left:3px solid #0D9488;padding:4px 0 4px 16px;margin:0 0 24px;font-style:italic;color:var(--text-secondary,#555);">
-  I\u2019d default every small site to a free, auto-renewing Let\u2019s Encrypt certificate unless someone outside the browser \u2014 a bank\u2019s integration team, a regulator, a partner\u2019s allowlist \u2014 specifically requires organization identity in the certificate. That\u2019s a contract requirement, not a security one; the padlock looks and works identically either way.
-  <footer style="margin-top:8px;font-size:13px;font-style:normal;color:var(--mut,#666);">\u2014 Navneet Arya, AI Nexus</footer>
-</blockquote>
 <div style="margin:0 0 24px;">
   <a href="${AFFILIATE_LINKS['ssls']}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-link-type="affiliate" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit SSLs.com \u2192</a>
 </div>
 
 <h2>The padlock looks the same either way</h2>
+<div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:14px 18px;border-radius:8px;margin:20px 0;">
+  <strong>Plain-English answer</strong>
+  <p style="margin:8px 0 0;">A free certificate secures the page. A paid certificate mainly proves more information about the organization. Most small sites need only the free option.</p>
+</div>
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A padlock icon overlaid on a laptop browser address bar, representing an HTTPS connection" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
-<p>Every publicly trusted SSL/TLS certificate encrypts the connection between a visitor\u2019s browser and your server the same way. This is true whether it's free or paid, Domain Validated or Extended Validated. Browsers have displayed DV, OV and EV certificates identically since around 2019. That's when Chrome and other major browsers removed the special green-bar/company-name UI that used to distinguish EV certificates. A $0 Let\u2019s Encrypt certificate and a $500 Extended Validation certificate produce the exact same padlock icon today.</p>
+<p>Every publicly trusted SSL/TLS certificate encrypts the connection between a visitor\u2019s browser and your server the same way. This is true whether it is free or paid, Domain Validated or Extended Validated. Browsers have displayed DV, OV and EV certificates identically since around 2019.</p>
+<p>Chrome and the other major browsers removed the special green bar and company-name UI that once distinguished EV certificates. A $0 Let\u2019s Encrypt certificate and a $500 Extended Validation certificate therefore produce the exact same padlock icon today.</p>
 <p>What actually differs between certificate types is what the Certificate Authority verified before issuing it, and what identity information (if any) is embedded inside the certificate itself \u2014 not how well your connection is encrypted.</p>
 
 <h2>DV vs OV vs EV: what you're actually paying for</h2>
@@ -122,6 +123,10 @@ const post: BlogPost = {
 </table>
 </div>
 <p style="font-size:12px;color:var(--text-muted,#888);">Warranty figures are the Certificate Authority\u2019s financial protection for a relying third party who trusted a wrongly issued certificate \u2014 not insurance for your own business. Sources: <a href="https://letsencrypt.org/docs/cert-lifetimes/">letsencrypt.org</a> and SSLs.com\u2019s published product pages (checked 18 Oct 2026).</p>
+<blockquote style="border-left:3px solid #0D9488;padding:4px 0 4px 16px;margin:0 0 24px;font-style:italic;color:var(--text-secondary,#555);">
+  I\u2019d default every small site to a free, auto-renewing Let\u2019s Encrypt certificate unless someone outside the browser \u2014 a bank\u2019s integration team, a regulator, a partner\u2019s allowlist \u2014 specifically requires organization identity in the certificate. That\u2019s a contract requirement, not a security one; the padlock looks and works identically either way.
+  <footer style="margin-top:8px;font-size:13px;font-style:normal;color:var(--mut,#666);">\u2014 Navneet Arya, AI Nexus</footer>
+</blockquote>
 
 <h2>The three real reasons to pay for a certificate</h2>
 <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A business owner signing a contract document, representing a compliance-driven certificate requirement" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />

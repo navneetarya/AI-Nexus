@@ -1,4 +1,4 @@
-﻿// blog/is-grammarly-premium-worth-it-2026.ts
+// blog/is-grammarly-premium-worth-it-2026.ts
 // Target keyword: "is grammarly premium worth it" / "grammarly premium worth it" — 3,600/mo, KD 22
 // Intent: upgrade-intent query — user already uses Grammarly free and is deciding whether to pay
 // T3.2: Grammarly Premium worth it — 3,600/mo, KD 22 — upgrade-intent query
@@ -43,7 +43,7 @@ const post: BlogPost = {
     },
     {
       q: 'Are there cheaper alternatives to Grammarly Premium?',
-      a: 'Yes. ProWritingAid ($10/month) offers deeper style analysis with 20+ writing reports and is particularly strong for fiction writers. QuillBot ($9.95/month) is better for paraphrasing. Rytr ($9/month) is better for generating new content. If your goal is specifically tone detection and rewriting for professional communication, Grammarly Premium has no direct equivalent at a lower price — but for grammar correction alone, the free plan already does that job.',
+      a: 'Yes. ProWritingAid offers deeper style analysis and QuillBot is useful for paraphrasing. For drafting new content, compare a writing-focused tool separately; Rytr is currently a relationship assistant, not a writing recommendation. Grammarly Premium remains relevant for tone detection and rewriting in professional communication.',
     },
     {
       q: 'Can I cancel Grammarly Premium easily if it turns out not to be worth it?',
@@ -178,13 +178,13 @@ const post: BlogPost = {
 <ul style="margin:8px 0 16px 24px;line-height:2.2;">
   <li><strong>Casual writers</strong>: If you write 2–3 emails a day and an occasional document, the free plan handles everything you need.</li>
   <li><strong>Students on a budget who only need error checking</strong>: The free plan catches the errors that affect grades. Premium coaching is a nice-to-have, not a necessity.</li>
-  <li><strong>Writers who primarily generate new content (rather than edit)</strong>. Is your bottleneck writing speed, not writing quality? Then $9/month on <a href="/tools/rytr/">Rytr</a>'s content generation is a better use of the same budget.</li>
-<p><a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Rytr Free →</a></p>
+  <li><strong>Writers who primarily generate new content (rather than edit)</strong>. Grammarly is an editing tool, not a drafting service. Rytr is a relationship assistant with Free ($0), Personal ($19/month), and Pro ($49/month) plans; verify live limits at rytr.me/pricing.</li>
+ <p><a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">View Rytr relationship plans</a></p>
 </ul>
 
 <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Close-up of text on a screen, representing writing tool comparisons and editing features" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 
-<h2>Cheaper Alternatives to Grammarly Premium</h2>
+<h2>Cheaper Editing Alternatives and a Separate Product Note</h2>
 <div style="overflow-x:auto;margin:24px 0;">
 <table style="width:100%;border-collapse:collapse;font-size:14px;">
   <thead>
@@ -216,10 +216,10 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">✅ Limited free</td>
     </tr>
     <tr style="border-bottom:1px solid rgba(13,148,136,.08);">
-      <td style="padding:10px 14px;font-weight:600;">Rytr</td>
-      <td style="padding:10px 14px;">$9/mo</td>
-      <td style="padding:10px 14px;">Generating new content from scratch</td>
-      <td style="padding:10px 14px;">✅ 10,000 chars/mo free</td>
+       <td style="padding:10px 14px;font-weight:600;">Rytr (relationship assistant)</td>
+      <td style="padding:10px 14px;">$0 / $19 / $49 per month</td>
+      <td style="padding:10px 14px;">Relationship / CRM assistance</td>
+      <td style="padding:10px 14px;">Verify live limits</td>
     </tr>
     <tr>
       <td style="padding:10px 14px;font-weight:600;">Hemingway Editor</td>

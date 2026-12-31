@@ -224,6 +224,7 @@ const post: BlogPost = {
 </ul>
 
 <h2>Live Translate: A Closer Price Race</h2>
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A team comparing voice-agent platform costs on a laptop" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <p>If your product is translation rather than conversation, Google’s model page gives Gemini 4 Live Translate an effective price of about $0.0368 per minute across 70+ languages. OpenAI lists GPT-Realtime-Translate at $0.034 per minute.</p>
 <p>Google says its model starts translating in under two seconds, nearly half the wait of its previous version. It also reports better accuracy on pairs with very different word order, such as English and Hindi. For Indian products with Hindi–English users, test that pair directly on both vendors rather than trusting either benchmark.</p>
 
@@ -241,8 +242,12 @@ const post: BlogPost = {
 </p>
 
 <h2>The Honest Verdict</h2>
+<img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A developer team deciding which realtime voice API to pilot" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <p>Gemini 4 Live moves the price floor for live voice agents, and on published rates it is the cheapest audio layer of the three by a wide margin. It is also the newest and the only one still labelled preview.</p>
 <p>A sensible plan for most teams: prototype on Gemini 4 Live to see the real cost and latency on your own call scripts. Keep ElevenLabs or OpenAI wired in as the fallback, and revisit when Google confirms general availability and final pricing. For the LLM side of the bill, see the <a href="/blog/llm-api-pricing-comparison-2026/" style="color:#6366f1;">LLM API pricing comparison</a>, and for other changes landing this month, the <a href="/blog/ai-plan-price-changes-december-2026/" style="color:#6366f1;">December 2026 AI plan and price changes</a>. For ElevenLabs’ consumer plans rather than its API, see the <a href="/blog/elevenlabs-pricing-character-credits-2026/" style="color:#6366f1;">ElevenLabs pricing and credits breakdown</a>.</p>
+<div style="margin:20px 0;text-align:center;">
+  <a href="/tools/elevenlabs/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 14px;border-radius:10px;background:#0D9488;color:#fff;font-weight:700;text-decoration:none;">Review ElevenLabs Voice Agent Plans →</a>
+</div>
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:16px;">How we researched “Gemini 4 Live vs ElevenLabs Realtime vs OpenAI Realtime”: prices and features come from Google’s model pages and launch post, ElevenLabs’ API pricing and documentation pages, and OpenAI’s model and pricing pages, all read on December 8, 2026 (see our <a href="/methodology/">editorial methodology</a>). We did not run hands-on call tests. Per-minute totals in the scenario table are this site’s arithmetic from published rates, and the ElevenLabs all-in figure is a third-party estimate, labelled as such.</p>
   `,
 };

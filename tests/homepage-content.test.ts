@@ -24,7 +24,7 @@ describe('homepage-content static renderer', () => {
     const html = renderHomeSectionHtml(content, 'key-takeaways', ctx);
     expect(html).toContain('<section id="key-takeaways"');
     expect(html).toContain('>Key Takeaways</h2>');
-    expect(html).toContain('All 81 tools verified');
+    expect(html).toContain('Research based on official docs');
     expect((html.match(/<li>/g) || []).length).toBe(5);
   });
 

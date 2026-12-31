@@ -15,8 +15,25 @@
  *   TURNSTILE_SECRET    — Cloudflare Turnstile secret key (secret)
  */
 
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const ALLOWED_ORIGINS = ['https://ainexustools.online', 'https://www.ainexustools.online'];
+const MAX_BODY_BYTES = 4096;
+
 export default {
   async fetch(request, env) {
+    const response = await handleRequest(request, env);
+    const origin = request.headers.get('Origin');
+    response.headers.set('Access-Control-Allow-Origin', ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0]);
+    response.headers.set('Vary', 'Origin');
+    return response;
+  }
+};
+
+async function handleRequest(request, env) {
+    const origin = request.headers.get('Origin');
+    if (origin && !ALLOWED_ORIGINS.includes(origin)) {
+      return respond({ error: 'Origin not allowed' }, 403);
+    }
 
     // CORS pre-flight
     if (request.method === 'OPTIONS') {
@@ -25,6 +42,11 @@ export default {
 
     if (request.method !== 'POST') {
       return respond({ error: 'Method not allowed' }, 405);
+    }
+
+    const declaredLength = Number(request.headers.get('Content-Length') || 0);
+    if (declaredLength > MAX_BODY_BYTES) {
+      return respond({ error: 'Request too large' }, 413);
     }
 
     // Env var guard
@@ -44,9 +66,9 @@ export default {
     catch { return respond({ error: 'Invalid JSON body' }, 400); }
 
     const email = (body.email || '').trim().toLowerCase();
-    const name  = (body.name  || '').trim();
+    const name  = (body.name  || '').trim().slice(0, 100);
 
-    if (!email || !email.includes('@')) {
+    if (!EMAIL_PATTERN.test(email) || email.length > 254) {
       return respond({ error: 'Valid email required.' }, 400);
     }
 
@@ -128,8 +150,7 @@ export default {
     const err = await res.json().catch(() => ({ raw: 'could not parse Notion response' }));
     console.error('Notion error:', JSON.stringify(err));
     return respond({ error: 'Subscription service unavailable' }, 500);
-  }
-};
+}
 
 function respond(data, status = 200) {
   return new Response(data ? JSON.stringify(data) : null, {

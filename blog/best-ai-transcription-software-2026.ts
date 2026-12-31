@@ -121,6 +121,13 @@ const post: BlogPost = {
 <p>This guide compares five tools, and each one owns a distinct job. They are Transkriptor (file and live-call transcription across 100+ languages), Otter.ai (live meeting notes), Descript (transcript-based audio/video editing), Fireflies.ai (CRM-connected meeting recording), and Rev (human-verified accuracy for compliance work). The right one depends on which job you actually have, not which tool has the highest star rating.</p>
 
 <h2>AI Transcription Tools 2026: At a Glance</h2>
+<h3>How to choose in four steps</h3>
+<ol style="margin:10px 0 20px 24px;line-height:2;">
+  <li>Choose the input: a live meeting, an existing file, or a recorded interview.</li>
+  <li>Check language and speaker coverage against one real sample.</li>
+  <li>Estimate monthly minutes, not just the headline starting price.</li>
+  <li>Confirm whether human review is required for legal, medical, or compliance use.</li>
+</ol>
 <p>Here's how the five tools compare on price, free plan, and the specific job each one is built for. The full breakdown for each follows below the table:</p>
 <div style="overflow-x:auto;margin:16px 0 24px;">
 <table style="width:100%;border-collapse:collapse;font-size:14px;">

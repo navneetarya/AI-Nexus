@@ -39,7 +39,7 @@ const FREE_PLAN_SLUGS = new Set([
 const FREE_DETAILS: Record<string, { gets: string; limit: string }> = {
   'grammarly':    { gets: 'Grammar, spelling & tone checks', limit: 'Unlimited — browser + apps' },
   'writesonic':   { gets: 'AI blog posts, ads & chatbot', limit: '25 credits/month' },
-  'rytr':         { gets: '40+ writing templates', limit: '10,000 characters/month' },
+  'rytr': { gets: 'Relationship-assistant free tier; writing-tool terms are historical', limit: 'Check live connected-source and action limits' },
   'quillbot':     { gets: 'Paraphrasing & summarisation', limit: '125 words per paraphrase' },
   'leonardo-ai':  { gets: 'AI image generation', limit: '150 credits/day (~1,500 images)' },
   'photoroom':    { gets: 'AI background removal', limit: '3 exports/day, watermark' },
@@ -78,11 +78,11 @@ function BreadcrumbSchema() {
 
 function FAQSchema() {
   const faqs = [
-    { q: 'Are there any truly free AI tools?', a: 'Yes — 13 of the tools we have independently analyzed offer a permanent free plan (not just a trial). The best completely free AI tools are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (10,000 characters per month for writing). All three are free forever with no credit card required.' },
-    { q: 'What is the best free AI writing tool?', a: 'Grammarly is the best free AI writing tool for editing and improving existing text. Rytr is the best free tool for generating new content, with 10,000 characters per month on its free plan and over 40 writing templates. Quillbot is the best free paraphrasing and summarisation tool.' },
+    { q: 'Are there any truly free AI tools?', a: 'Yes — 13 tools offer a permanent free plan. The clearest picks are Grammarly for editing, Leonardo.ai for images, and ChatGPT or QuillBot for limited writing help. Rytr now offers a relationship-assistant free tier; verify its live limits rather than treating old character allowances as current.' },
+    { q: 'What is the best free AI relationship assistant?', a: 'Grammarly is the best free tool for editing and improving existing text. ChatGPT is the better free pick for generating a first draft, and QuillBot is the best free paraphrasing and summarisation tool. Rytr is not listed as a writing pick because its current public role is relationship assistance.' },
     { q: 'What is the best free AI image generator?', a: 'Leonardo.ai is the best free AI image generator, offering 150 credits per day on its free plan — roughly 1,500 AI images per month. It requires no credit card and runs entirely in the browser. Photoroom is the best free AI tool for product photo editing and background removal.' },
-    { q: 'Which free AI tools have no watermark?', a: 'Tools with no watermark on their free plan include Grammarly, Rytr, Quillbot, Leonardo.ai (downloaded images), Gamma (shareable links), Replit (shared projects), and Taskade. Murf AI, InVideo and PhotoRoom do add watermarks on the free tier.' },
-    { q: 'Can I use free AI tools for commercial projects?', a: 'It depends on the tool. Grammarly, Rytr, and Quillbot allow commercial use on their free plans. Leonardo.ai free outputs can be used commercially. Always check the terms of service for each tool before using free-tier outputs in paid client work or products.' },
+    { q: 'Which free AI tools have no watermark?', a: 'Tools with no watermark on their free plan include Grammarly, Quillbot, Leonardo.ai (downloaded images), Gamma (shareable links), Replit (shared projects), and Taskade. Murf AI, InVideo and PhotoRoom do add watermarks on the free tier.' },
+    { q: 'Can I use free AI tools for commercial projects?', a: 'It depends on the tool and its current terms. Grammarly, Quillbot and Leonardo.ai have historically allowed commercial use of free-plan outputs. Always check the terms of service for each tool before using free-tier outputs in paid client work or products.' },
   ];
   const json = {
     '@context': 'https://schema.org',
@@ -456,11 +456,11 @@ export function BestFreeAIToolsPage({ navigate, isDark, toggleTheme }: Props) {
         {[
           {
             q: 'Are there any truly free AI tools (forever, no credit card)?',
-            a: 'Yes — 13 tools on this list are permanently free. The best no-credit-card options are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits/day), and Rytr (10,000 characters/month for writing). None require a payment method to start.',
+            a: 'Yes — 13 tools on this list are permanently free. The best no-credit-card options are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits/day), and Leonardo.ai (150 image credits/day). Rytr has a free relationship-assistant plan; check its live limits. None require a payment method to start.',
           },
           {
             q: 'What is the best free AI writing tool?',
-            a: 'Grammarly is the best free AI tool for editing. Rytr is the best for generating new content, with 40+ templates and 10,000 free characters per month. Quillbot is the top free paraphrasing tool. All three are complementary rather than competing — many writers use all three.',
+            a: 'Grammarly is the best free AI tool for editing. QuillBot is the top free paraphrasing tool. Rytr is not listed as a writing replacement because its current public role is relationship assistance.',
           },
           {
             q: 'What is the best free AI image generator?',
@@ -468,11 +468,11 @@ export function BestFreeAIToolsPage({ navigate, isDark, toggleTheme }: Props) {
           },
           {
             q: 'Which free AI tools work without a watermark?',
-            a: 'Grammarly, Rytr, Quillbot, Leonardo.ai (downloaded images), Gamma (shared links), Replit, and Taskade all have no watermark on their free tier. InVideo, PhotoRoom, and Murf AI do add watermarks on the free plan. Upgrade only if watermarks are a dealbreaker for your use case.',
+            a: 'Grammarly, Quillbot, Leonardo.ai (downloaded images), Gamma (shared links), Replit, and Taskade all have no watermark on their free tier. InVideo, PhotoRoom, and Murf AI do add watermarks on the free plan. Upgrade only if watermarks are a dealbreaker for your use case.',
           },
           {
             q: 'Can I use free AI tools for commercial work?',
-            a: 'Most allow commercial use — Grammarly, Rytr, Quillbot, and Leonardo.ai free outputs can be used commercially. Always verify in each tool\'s terms of service, especially for AI-generated images, before using free-tier outputs in paid client projects.',
+            a: 'Most allow commercial use — Grammarly, Quillbot, and Leonardo.ai free outputs can be used commercially. Always verify in each tool\'s terms of service, especially for AI-generated images, before using free-tier outputs in paid client projects.',
           },
         ].map(({ q, a }, i) => (
           <div key={i} style={{

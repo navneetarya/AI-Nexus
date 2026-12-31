@@ -300,12 +300,12 @@ if file_exists(llms_full):
           size_kb >= 20,
           "generate-llms-full.mjs should include full reviewBody for each tool")
 
-# AEO-08: ClaimReview schema on tool pages
+# AEO-08: ClaimReview is not appropriate for AI Nexus's own editorial ratings
 for slug in ["grammarly", "rytr"]:
     tool_html = read(DIST / "tools" / slug / "index.html")
-    check("AEO-08", f"/tools/{slug}/ has ClaimReview schema",
-          "ClaimReview" in tool_html,
-          f"Verify claimReviewSchema() is pushed to schemas[] for tool pages in prerender.mjs")
+    check("AEO-08", f"/tools/{slug}/ has no ClaimReview schema",
+          "ClaimReview" not in tool_html,
+          "Remove ClaimReview from schemas[] for tool pages in prerender.mjs")
 
 print()
 

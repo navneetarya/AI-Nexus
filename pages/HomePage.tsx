@@ -593,25 +593,6 @@ export function HomePage({ navigate, isDark, toggleTheme }: HomePageProps) {
             {COMPARE_ARTICLES_META.map((article, i) => (
               <BlogCompareCard key={article.slug} article={article} navigate={navigate} idx={i}/>
             ))}
-
-            {/* Coming soon placeholder */}
-            <div className="scroll-reveal"
-              style={{ borderRadius:18, border:`1.5px dashed rgba(13,148,136,.18)`,
-                background:'transparent', display:'flex', flexDirection:'column' as const,
-                justifyContent:'center', alignItems:'center', textAlign:'center' as const,
-                padding:'40px 28px', minHeight:280 }}>
-              <span style={{ fontSize:32, marginBottom:14 }}>🔜</span>
-              <div style={{ fontFamily:"'Inter',sans-serif", fontWeight:700,
-                fontSize:14, color:C.mut, marginBottom:10 }}>
-                More comparisons in progress
-              </div>
-              <div style={{ fontSize:12.5, color:C.mut2, lineHeight:1.8 }}>
-                Rytr vs Jasper<br/>
-                Podcastle vs Riverside<br/>
-                Taskade vs Notion<br/>
-                Grammarly vs ProWritingAid
-              </div>
-            </div>
           </div>
         </div>
 

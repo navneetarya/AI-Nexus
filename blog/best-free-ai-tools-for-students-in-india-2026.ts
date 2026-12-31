@@ -1,4 +1,4 @@
-﻿// blog/best-free-ai-tools-for-students-in-india-2026.ts
+// blog/best-free-ai-tools-for-students-in-india-2026.ts
 // W2-T2 — Target keyword: "best free ai tools for students in india 2026" — KD 4, 2,400/mo
 // Secondary:  "free ai tools for students india" (KD 3, 1,800/mo)
 //             "ai tools for indian students free" (KD 3, 900/mo)
@@ -24,20 +24,20 @@ const post: BlogPost = {
   readTime: '8 min read',
   ogImage: 'https://ainexustools.online/og/blog/best-free-ai-tools-for-students-in-india-2026.webp',
   excerpt: 'Every tool on this list has a permanent free plan that works from any Indian college campus — no VPN, no dollar card, no trial that expires before your next deadline. INR pricing included where it applies.',
-  quickAnswer: 'The best free AI tools for Indian students in 2026 are Grammarly for essays, Rytr for Hindi-language drafts, QuillBot for paraphrasing research, and Perplexity for cited research answers. All four work from any Indian campus with just an email address — no VPN or dollar card needed.',
+  quickAnswer: 'For Indian students, use Grammarly for English editing, QuillBot for paraphrasing, and Perplexity for cited research. Rytr is a relationship assistant, not a Hindi-writing recommendation; check its current plans separately.',
   myTake: 'Navneet Arya: The tool students skip that they shouldn\'t is QuillBot\'s Citation Generator — it\'s free, takes ten seconds per source, and quietly removes one of the most tedious parts of any research-based assignment.',
   faqs: [
     {
       q: 'What is the best free AI tool for students in India?',
-      a: 'Grammarly is the single most useful free AI tool for Indian students — it checks grammar, tone, and clarity in real time across Gmail, Google Docs, and every browser-based editor, with no character limit on the free plan and no credit card required. For generating essay drafts and outlines, Rytr\'s free plan (10,000 characters/month) is the best zero-cost option for content generation. Start with Grammarly on day one; add Rytr once you need to produce drafts faster.',
+      a: 'Grammarly is a useful free tool for checking grammar and clarity. It does not draft essays. For brainstorming or bounded drafting, use ChatGPT; use QuillBot to rework short passages, then review the result yourself.',
     },
     {
       q: 'Do I need a VPN or dollar card to use free AI tools in India?',
-      a: 'No. Every tool in this guide — Grammarly, Rytr, QuillBot, Perplexity, Gamma, and Taskade — is fully accessible from Indian IP addresses without a VPN. The free plans on all six tools can be activated with an Indian email address only, with no credit card or dollar payment required at the free tier. Some tools add a dollar payment option for paid plans, but the free plans are entirely unrestricted.',
+      a: 'No. The writing and study tools in the main comparison are accessible from Indian IP addresses without a VPN. Free-plan terms and signup requirements vary by product; check current vendor pages before creating an account.',
     },
     {
       q: 'Which free AI tool supports Hindi for Indian students?',
-      a: 'Rytr is the best free AI tool with Hindi language support — you select Hindi from the output language dropdown and it generates Hindi content directly. Canva AI (Magic Write) also produces usable Hindi for captions and short copy. Grammarly checks English only and will not correct Hindi text. Perplexity understands Hindi queries and can respond in Hindi when asked.',
+      a: 'Rytr is not recommended here for Hindi writing. Canva AI (Magic Write) is listed for short copy, and Perplexity can respond to Hindi queries; verify each tool against your assignment before relying on its output. Grammarly checks English, not Hindi.',
     },
     {
       q: 'Is using AI tools considered cheating in Indian universities?',
@@ -53,15 +53,15 @@ const post: BlogPost = {
     },
     {
       q: 'Can Indian students use these AI tools on a phone instead of a laptop?',
-      a: 'Yes — Grammarly, Perplexity, Gamma, and Taskade all have mobile apps or fully functional mobile websites. Rytr and QuillBot work through a mobile browser, though the experience is smoother on a laptop for longer writing sessions. For students without regular laptop access, Perplexity\'s mobile app and Grammarly\'s mobile keyboard are the two most usable free tools for phone-only workflows.',
+      a: 'Yes - Grammarly, Perplexity, Gamma, and Taskade have mobile apps or functional mobile websites. QuillBot works in a mobile browser; longer editing sessions are easier on a laptop.',
     },
     {
       q: 'Do these free AI tools work on a slow internet connection?',
-      a: 'Grammarly, Rytr, and QuillBot are text-based and work fine even on slow mobile data, since they send small amounts of text back and forth. Perplexity works well too, though image-heavy answers load slower. Gamma is the most data-heavy of the six, since it generates full visual slide decks, so it benefits most from a stable Wi-Fi connection rather than mobile data.',
+      a: 'Grammarly and QuillBot are text-based and can work on slow mobile data. Perplexity also works, though image-heavy answers may load more slowly. Gamma generates visual slide decks and benefits most from a stable connection.',
     },
     {
       q: 'Will my college know if I used an AI tool for an assignment?',
-      a: 'Grammar and clarity checks from Grammarly leave no detectable trace, since you are still writing the content yourself. Content partly or fully generated by Rytr, QuillBot\'s paraphraser, or similar tools can be flagged by AI-detection software some universities use, though these detectors are not fully reliable. The safest approach is to use these tools to improve your own drafts rather than to generate submitted text wholesale, and to always follow your institution\'s specific policy.',
+      a: 'Grammar and clarity checks from Grammarly help edit your own text. Any AI-assisted writing may be subject to your institution\'s rules; detectors are not fully reliable. Use tools to support your own work, follow university policy, and do not submit generated text as original analysis.',
     },
   ],
   proscons: {
@@ -84,7 +84,7 @@ const post: BlogPost = {
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <h2>What Are the Best Free AI Tools for Students in India in 2026?</h2>
-<p>The best free AI tools for students in India in 2026 are Grammarly, Rytr, QuillBot, and <a href="/tools/perplexity/">Perplexity</a>. Grammarly handles essays and assignments. Rytr writes with Hindi-language support. QuillBot paraphrases research papers. Perplexity gives cited research answers. Every one of them works from a normal Indian college campus without a VPN or a dollar card.</p>
+ <p>The most useful free tools for students in India include <a href="/tools/grammarly/">Grammarly</a> for English editing, QuillBot for paraphrasing, and <a href="/tools/perplexity/">Perplexity</a> for cited research. Rytr is a relationship assistant, not a Hindi-writing tool. Check each product's availability, signup requirements, and current plan terms before signing up.</p>
 <p>Most "best free AI tools for students" lists are written for US or UK audiences. They recommend tools that require a dollar card to activate the free plan. They suggest options blocked in India, or list prices only in USD without any note on GST or exchange-rate impact.</p>
 <p>This guide is written just for students in India. Every tool here works from an Indian IP with no VPN, every free plan needs only an email, and INR pricing is added where it applies.</p>
 <p>For a broader list of AI tools for Indian creators of all types, see the <a href="/blog/best-ai-tools-in-india-2026/" style="color:#0D9488;font-weight:600;">best AI tools in India 2026 guide</a>. For a non-India-specific student tool comparison, see <a href="/blog/ai-tools-for-students-free-2026/" style="color:#0D9488;font-weight:600;">best free AI tools for students 2026</a>. This post covers the intersection: free tools that work specifically well for students studying and writing from India.</p>
@@ -98,7 +98,7 @@ const post: BlogPost = {
 <ol style="margin:12px 0 24px 24px;line-height:2.2;font-size:14px;">
   <li><strong>Install Grammarly first.</strong> It takes under 2 minutes and improves every email, assignment, or form you fill in from that point on, at zero cost.</li>
   <li><strong>Swap Perplexity in for Google on your next research task.</strong> You'll get cited answers instead of a list of links to sort through yourself.</li>
-  <li><strong>Add one specialist tool for your actual workload.</strong> QuillBot for paraphrasing research, Rytr for Hindi drafts, or Taskade for exam planning — pick the one that matches what you're stuck on this week.</li>
+  <li><strong>Add one specialist tool for your actual workload.</strong> QuillBot for paraphrasing research, ChatGPT for brainstorming, or Taskade for exam planning - pick the one that matches what you're stuck on this week.</li>
 </ol>
 
 <h2>Free Plan Comparison: At a Glance</h2>
@@ -125,11 +125,11 @@ const post: BlogPost = {
       </tr>
       <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--bg);">
         <td style="padding:10px 14px;font-weight:600;color:var(--txt);"><a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer">Rytr</a></td>
-        <td style="padding:10px 14px;color:var(--txt);">Drafts &amp; Hindi content</td>
-        <td style="padding:10px 14px;color:var(--txt);">10,000 chars/month</td>
-        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">No</td>
-        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">Yes ✓</td>
-        <td style="padding:10px 14px;color:var(--txt);">~₹750/month</td>
+        <td style="padding:10px 14px;color:var(--txt);">Relationship / CRM assistance</td>
+        <td style="padding:10px 14px;color:var(--txt);">Verify live limits at rytr.me/pricing</td>
+        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">Not applicable</td>
+        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">Not a Hindi writing tool</td>
+        <td style="padding:10px 14px;color:var(--txt);">$0 / $19 / $49 per month</td>
       </tr>
       <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--surf);">
         <td style="padding:10px 14px;font-weight:600;color:var(--txt);"><a href="${AFFILIATE_LINKS['quillbot']}" target="_blank" rel="sponsored nofollow noopener noreferrer">QuillBot</a></td>
@@ -184,22 +184,8 @@ const post: BlogPost = {
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
   <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
 </p>
-<h2>2. Rytr: Best Free AI Writing Tool with Hindi Support</h2>
-<p><strong>Free plan: 10,000 characters/month · Hindi output supported · No credit card</strong></p>
-<p>Rytr is the only AI writing tool in this list that generates content directly in Hindi from the free plan. Select Hindi from the Language dropdown before generating, and Rytr produces Hindi output usable for drafts, social posts, and short assignments in Hindi medium.</p>
-<p>The quality reads like machine-translated English rather than natural Hindi, so check it closely for phrasing, but the draft skeleton is a solid starting point.</p>
-<p>For English-medium students, 10,000 free characters a month covers roughly two 600-word blog posts, one 800-word essay draft, or twenty Instagram captions.</p>
-<p>Rytr's 40+ use-case templates (Blog Idea, Essay Outline, Cold Email, LinkedIn Summary) act as structured prompts. They're useful for students who don't yet know how to write effective AI prompts, since the templates show you exactly what inputs produce good outputs.</p>
-<p><strong>Free plan reality check:</strong> 10,000 characters disappears fast in one heavy session if you're writing full essay sections. Use it for outlines and intros first, then write the body yourself: this makes for stronger academic work and stretches the free quota further.</p>
-<p><strong>INR pricing:</strong> The Saver plan is approximately ₹750/month (unlimited characters, all 40+ use cases). The free plan requires no card at all.</p>
-<p><a href="/tools/rytr/" style="color:#0D9488;font-weight:600;">→ Full Rytr review: free plan, Hindi support &amp; pricing</a></p>
-
-<div style="margin:14px 0 24px;">
-  <a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Rytr Free →</a>
-</div>
-<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
-  <a href="/disclosure/">Affiliate disclosure</a> — we may earn a commission at no extra cost to you.
-</p>
+ <h2>2. Rytr: Relationship Assistant, Not a Student Writing Tool</h2>
+ <p>Rytr now presents as a relationship assistant rather than a writing or Hindi-drafting tool. Its public plans are Free ($0), Personal ($19/month), and Pro ($49/month), with 20% off yearly. Verify live limits at <a href="https://rytr.me/pricing" target="_blank" rel="noopener">rytr.me/pricing</a> before deciding whether its relationship workflow fits your needs. For student writing, use Grammarly for editing and QuillBot or ChatGPT for bounded writing tasks. <a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">View Rytr plans</a></p>
 <h2>3. QuillBot: Best Free Tool for Paraphrasing Research</h2>
 <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="Illustrative workspace for 3. QuillBot: Best Free Tool for Paraphrasing Research" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <p><strong>Free plan: 125 words/paraphrase · Summariser up to 1,200 words · No credit card</strong></p>
@@ -269,7 +255,7 @@ const post: BlogPost = {
 <ul style="margin:12px 0 16px 24px;line-height:2.6;">
   <li><strong>Day 1: Install Grammarly free.</strong> Go to grammarly.com, sign up with your college email, install the Chrome extension. Every assignment you write from this point gets real-time grammar and clarity feedback at no cost.</li>
   <li><strong>Day 2: Sign up for Perplexity.</strong> Use it to replace Google for all research tasks. For your next assignment, start your research on Perplexity instead of Google. You will get cited answers rather than 10 blue links to sort through.</li>
-  <li><strong>Day 3: Sign up for Rytr free.</strong> Use the 10,000 monthly characters on your next essay outline or introduction draft. Test it on a real assignment before deciding whether the ₹750/month Saver plan is worth it for your workload.</li>
+  <li><strong>Day 3: Test a relationship assistant or writing helper.</strong> Verify the current free-tier limits directly. Do not rely on historical Rytr character limits or ₹750/month writing-plan claims.</li>
   <li><strong>Before your next presentation: Sign up for Gamma.</strong> Use the 400 free credits on your most important presentation of the semester. You will never make slides manually again.</li>
   <li><strong>Before exam season: Set up Taskade.</strong> Create a new project for each subject, use the AI generator to build a revision task list from your syllabus, and track progress in the kanban view.</li>
 </ul>

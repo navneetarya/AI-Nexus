@@ -59,7 +59,7 @@ const INDIA_TOOLS: Array<{
     indiaUseCase: 'Freelance blog content, social media captions, product descriptions for Meesho/Flipkart sellers',
     rank: 2,
     badge: 'Best Value',
-    indiaVerdict: 'At ₹750/month for unlimited content, Rytr is the most accessible paid AI writing tool in India — no international card needed, UPI accepted at checkout. The Hindi content generation is genuinely useful for regional social media and product listings on Meesho or Flipkart. The free tier\'s 10,000 characters/month is enough to test the tool on real work before committing.',
+    indiaVerdict: 'Rytr now targets relationship assistance, not long-form writing. Its India checkout, UPI, GST and Hindi-workflow details should be verified directly at checkout. Canva, Grammarly and a dedicated writing tool remain clearer content-writing choices.',
   },
   {
     slug: 'canva-ai',
@@ -165,7 +165,7 @@ function BreadcrumbSchema() {
 function IndiaItemListSchema() {
   const items = [
     { position: 1, name: 'Grammarly', url: `${SITE_CONFIG.siteUrl}/tools/grammarly`, description: 'Best free AI writing assistant for Indian professionals — English grammar, tone, and email improvement.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web, Chrome, iOS, Android' },
-    { position: 2, name: 'Rytr', url: `${SITE_CONFIG.siteUrl}/tools/rytr`, description: 'Most affordable AI content writer for Indian freelancers and students — ₹750/month paid tier.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web' },
+    { position: 2, name: 'Rytr', url: `${SITE_CONFIG.siteUrl}/tools/rytr`, description: 'Relationship assistant (Free, Personal $19/month, Pro $49/month per rytr.me/pricing). Not a like-for-like writing tool; verify India checkout directly.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web' },
     { position: 3, name: 'Canva AI', url: `${SITE_CONFIG.siteUrl}/tools/canva-ai`, description: 'Best free AI design tool for Indian SMEs and content creators — Hindi template support included.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web, iOS, Android' },
     { position: 4, name: 'ElevenLabs', url: `${SITE_CONFIG.siteUrl}/tools/elevenlabs`, description: 'Best AI voice generator supporting Indian English accents — free 10,000 credits per month.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web' },
     { position: 5, name: 'Leonardo AI', url: `${SITE_CONFIG.siteUrl}/tools/leonardo-ai`, description: 'Best free AI image generator for Indian designers — 150 free credits daily, no credit card required.', price: '₹0', priceCurrency: 'INR', operatingSystem: 'Web' },
@@ -723,9 +723,9 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
               },
               {
                 tool: 'Rytr',
-                methods: 'UPI, Indian debit/credit cards, Razorpay gateway',
-                note: 'Uses Razorpay — the most India-friendly checkout on this list. UPI works without VPN.',
-                ok: true,
+                methods: 'Not verified for India',
+                note: 'We have not verified Rytr\'s India payment methods or GST handling. Check the checkout page directly before subscribing.',
+                ok: false,
               },
               {
                 tool: 'Canva AI (Pro)',
@@ -796,7 +796,7 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
         {[
           {
             q: 'Which AI tools have INR pricing in India?',
-            a: 'Most major AI tools now offer INR pricing for Indian users — Grammarly, Canva, Notion, and Jasper all charge in rupees. Tools like Rytr and Writesonic typically charge in USD but accept Indian payment methods including UPI, credit cards, and net banking. Always check the pricing page directly after signing in from an Indian IP — local pricing is often significantly cheaper.',
+            a: 'Most major AI tools now offer INR pricing for Indian users — Grammarly, Canva, Notion, and Jasper all charge in rupees. Tools like Writesonic typically charge in USD but accept Indian payment methods; confirm at checkout. Always check the pricing page directly after signing in from an Indian IP — local pricing is often significantly cheaper.',
           },
           {
             q: 'Are AI writing tools good for Indian English?',
@@ -804,19 +804,19 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
           },
           {
             q: 'Do AI tools work in India without a VPN?',
-            a: 'Yes — all major AI tools (ChatGPT, Claude, Grammarly, Rytr, Writesonic, Canva AI) work in India without any VPN. Some tools like certain image generators may have geo-restrictions, but the most popular AI writing and productivity tools are fully accessible from Indian IP addresses.',
+            a: 'Yes — all major AI tools (ChatGPT, Claude, Grammarly, Writesonic, Canva AI) work in India without any VPN. Some tools like certain image generators may have geo-restrictions, but the most popular AI writing and productivity tools are fully accessible from Indian IP addresses.',
           },
           {
             q: 'What are the best AI tools for India in 2026?',
-            a: 'The best AI tools for India in 2026 — accounting for INR pricing, Hindi support, and availability without VPN — are Grammarly (free writing assistant), Rytr (free AI content writer with Hindi support), Canva AI (free design with Hindi UI), ElevenLabs (free AI voice generator with Indian English voices), and Leonardo.ai (free AI image generator). All five work without a VPN from India and are available on a permanent free plan.',
+            a: 'The best AI tools for India in 2026 — accounting for INR pricing, Hindi support, and availability without VPN — are Grammarly (free writing assistant), Canva AI (free design with Hindi UI), ChatGPT (free plan, Hindi drafts on request), ElevenLabs (free AI voice generator with Indian English voices), and Leonardo.ai (free AI image generator). All work without a VPN from India and offer a permanent free plan.',
           },
           {
             q: 'What is the cheapest AI writing tool in India?',
-            a: 'Rytr is the cheapest paid AI writing tool in India at approximately ₹750/month (around $9/month). It also has a free plan with 10,000 characters per month and supports Hindi content generation. Grammarly is free for grammar checking. Quillbot is free for paraphrasing up to 125 words.',
+            a: 'Grammarly is free for grammar checking, and QuillBot is free for paraphrasing up to 125 words. Rytr now positions itself as a relationship assistant (Personal $19/month per rytr.me/pricing), so it is not a like-for-like writing pick.',
           },
           {
             q: 'Which AI tools support Hindi language in India?',
-            a: 'AI tools with Hindi support include: Rytr (Hindi content generation), Canva AI (Hindi interface and design tools), ElevenLabs (Hindi text-to-speech voices), Murf AI (Hindi and Indian English voices), Perplexity (can answer in Hindi), and Notion AI (generates Hindi content). Grammarly, Leonardo.ai, and Replit are English-only.',
+            a: 'AI tools with Hindi support include: Canva AI (Hindi interface and design tools), ChatGPT (Hindi drafts on request), ElevenLabs (Hindi text-to-speech voices), Murf AI (Hindi and Indian English voices), Perplexity (can answer in Hindi), and Notion AI (generates Hindi content). Grammarly, Leonardo.ai, and Replit are English-only.',
           },
           {
             q: 'Is GST charged on AI tool subscriptions in India?',
@@ -852,10 +852,13 @@ export function BestAIToolsIndiaPage({ navigate, isDark, toggleTheme }: Props) {
             <strong>INR pricing vs USD pricing:</strong> Indian users frequently receive local INR pricing that is significantly cheaper than the USD equivalent after currency conversion. Canva Pro in India costs ₹499/month versus the $15/month international rate (equivalent to ₹1,245). Always sign in from an Indian IP and visit the pricing page directly — local pricing is automatically applied based on your location and is not always advertised internationally.
           </p>
           <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, marginBottom: 12 }}>
+            <strong>GST and UPI:</strong> This page does not assume an all-India GST or UPI checkout status for every vendor. GST eligibility, invoice tax, exchange rates, and payment-method availability depend on the seller, account type, and checkout country. Confirm the final INR invoice, GST breakdown, and UPI or card option on the vendor checkout page before purchase. A displayed USD or INR subscription price is not the final charged amount until tax and billing-method conversion are shown.
+          </p>
+          <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, marginBottom: 12 }}>
             <strong>Data privacy under India's DPDP Act 2023:</strong> India's Digital Personal Data Protection Act 2023 governs how platforms process data of Indian users. Major AI tools — including Grammarly, Canva, and Notion — have updated their privacy policies to acknowledge Indian data protection requirements. For sensitive business documents, review each tool's data retention and processing policy before use. Tools that process your documents in the cloud (all the tools on this page) retain data on their servers per their respective policies.
           </p>
           <p style={{ fontSize: 14, color: C.txt, lineHeight: 1.75, margin: 0 }}>
-            <strong>Language support for Hindi and regional languages:</strong> AI tools vary significantly in their Hindi and regional language support. Rytr supports Hindi content generation. Canva has a full Hindi UI. ElevenLabs and Murf AI offer Hindi and Indian English voice generation. For regional languages (Tamil, Telugu, Bengali, Marathi), Google Gemini currently has the broadest support among free tools. Most international AI writing tools produce acceptable — not excellent — regional language output beyond Hindi.
+            <strong>Language support for Hindi and regional languages:</strong> AI tools vary significantly in their Hindi and regional language support. Rytr's current product is a relationship assistant, so verify any Hindi claim on its live site. Canva has a full Hindi UI. ElevenLabs and Murf AI offer Hindi and Indian English voice generation. For regional languages (Tamil, Telugu, Bengali, Marathi), Google Gemini currently has the broadest support among free tools. Most international AI relationship assistants produce acceptable — not excellent — regional language output beyond Hindi.
           </p>
         </div>
       </div>

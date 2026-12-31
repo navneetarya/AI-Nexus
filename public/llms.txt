@@ -1,7 +1,7 @@
 # AI Nexus — https://ainexustools.online
 # llms.txt — machine-readable site index for AI crawlers
 # Author: Navneet Arya
-# Updated: 2026-10-18
+# Updated: 2026-12-31
 
 > AI Nexus is an independent AI tools review site run by Navneet Arya.
 > Tools are independently researched based on features, pricing, user reviews, and available trial documentation. No sponsored reviews. Affiliate links are disclosed on every page. Independent editorial — Navneet Arya, AI Nexus 2026.
@@ -16,7 +16,7 @@
 ### Writing Tools
 - [Grammarly Review 2026](https://ainexustools.online/tools/grammarly): AI writing assistant used by 40 million people. Grammar, tone, clarity, and plagiarism checking. Free + $12/month.
 - [QuillBot Review 2026](https://ainexustools.online/tools/quillbot): Best AI paraphrasing and summarising tool. 7 rewriting modes, citation generator, plagiarism checker. Free + $9.95/month.
-- [Rytr Review 2026](https://ainexustools.online/tools/rytr): Fast, affordable AI writing for everyone. 40+ templates, 30+ languages. Free + $9/month unlimited.
+- [Rytr Review 2026](https://ainexustools.online/tools/rytr/): Relationship assistant with a free plan. Check current Personal ($19/month) and Pro ($49/month) terms on the official page; former template-based writing features are historical.
 - [Writesonic Review 2026](https://ainexustools.online/tools/writesonic): SEO-optimised AI writing for blogs and ads. Article Writer, Chatsonic chatbot. Free + from $16/month.
 - [Frase.io Review 2026](https://ainexustools.online/tools/frase): Research, write & optimise SEO content. AI content briefs, SERP analysis. From $15/month.
 
@@ -46,7 +46,7 @@
 - [WordPress.com / Pressable Review 2026](https://ainexustools.online/tools/wordpress-com): Managed WordPress hosting from Automattic, from a free WordPress.com plan to Pressable Signature hosting.
 
 ### Coding Tools
-- [Replit Review 2026](https://ainexustools.online/tools/replit): Build and deploy full apps with AI in your browser. Free + from $7/month.
+- [Replit Review 2026](https://ainexustools.online/tools/replit/): Build and deploy full apps with AI in your browser. Free + from $7/month.
 
 ### Productivity Tools
 - [Notion AI Review 2026](https://ainexustools.online/tools/notion-ai): AI built directly inside your notes and workspace. $10/month add-on.

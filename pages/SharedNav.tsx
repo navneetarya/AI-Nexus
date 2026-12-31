@@ -398,7 +398,7 @@ export function SharedNav({
                     { label: 'Best AI Writing Tools',         path: '/best-ai-writing-tools' },
                     { label: 'Best AI Coding Tools',          path: '/best-ai-coding-tools' },
                     { label: 'Best AI Logo Makers',           path: '/best-ai-logo-makers' },
-                    { label: 'Best AI Tools for Freelancers', path: '/best-ai-tools-for-freelancers' },
+                    { label: 'Best AI Tools for Freelancers', path: '/blog/best-ai-tools-for-freelancers-2026/' },
                   ] as { label: string; path: string }[]).map(({ label, path }) => (
                     <button
                       key={path}
@@ -547,7 +547,7 @@ export function SharedNav({
               { label: 'Best AI Writing Tools',         fn: () => { closeMobile(); navigate('/best-ai-writing-tools'); } },
               { label: 'Best AI Coding Tools',          fn: () => { closeMobile(); navigate('/best-ai-coding-tools'); } },
               { label: 'Best AI Logo Makers',           fn: () => { closeMobile(); navigate('/best-ai-logo-makers'); } },
-              { label: 'Best AI Tools for Freelancers', fn: () => { closeMobile(); navigate('/best-ai-tools-for-freelancers'); } },
+              { label: 'Best AI Tools for Freelancers', fn: () => { closeMobile(); navigate('/blog/best-ai-tools-for-freelancers-2026/'); } },
               { label: 'Glossary',   fn: handleGlossary },
               { label: 'AI Tool Pricing', fn: handlePricing },
               { label: 'Find My AI Tool', fn: handleFindTool },

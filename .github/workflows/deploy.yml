@@ -56,6 +56,15 @@ jobs:
         # fails the build if a deal is missing its source or has already expired.
         run: python3 validate_deals.py
 
+      - name: Price and stale-claim consistency
+        # Flags retired model names and stale vendor claims (e.g. old Rytr writing-plan data)
+        # against data/pricing/shared-prices.json.
+        run: node scripts/check-price-consistency.mjs
+
+      - name: Blog quality gate
+        # Every post must score >= 95 (SEO, readability, E-E-A-T, AEO, CTAs, links).
+        run: python3 validate_blog_quality.py --min-score 95
+
       - name: Build + Pre-render all routes
         # vite build compiles the React app, then scripts/prerender.mjs
         # creates dist/<route>/index.html for every URL in the sitemap.

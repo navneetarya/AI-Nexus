@@ -35,12 +35,6 @@ const post: BlogPost = {
   ],
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Pricing checked November 26, 2026. OpenAI changes regional checkout prices and payment eligibility; verify the final amount in your account before subscribing. See our <a href="/disclosure/">disclosure policy</a> for how we cover vendors.</p>
-<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
-  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">If you claimed the free ChatGPT Go year</strong>
-  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">OpenAI gave India sign-ups a free 12-month ChatGPT Go year starting November 4, 2025 (new claims closed January 21, 2026). Per OpenAI's own Help Center, each free year ends on the date shown in your own subscription, and if renewal is turned on it continues as a <strong>paid monthly subscription at the standard ₹399/month</strong>.</p>
-  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">If you don't want to continue, cancel at least 24 hours before your renewal date through the same provider you subscribed with. The first of these free years started lapsing into paid renewals around November 4, 2026 \u2014 check your own account's renewal date rather than assuming it matches anyone else's.</p>
-</div>
-<p><a href="https://chatgpt.com/pricing" target="_blank" rel="nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit ChatGPT pricing →</a></p>
 <h2 id="quick-verdict">Quick verdict</h2>
 <table><thead><tr><th>Plan</th><th>India price referenced here</th><th>Best fit</th></tr></thead><tbody>
 <tr><td>Go</td><td>₹399/month</td><td>Budget users who need more than Free</td></tr>
@@ -48,6 +42,12 @@ const post: BlogPost = {
 <tr><td>Pro</td><td>Confirm in checkout</td><td>Heavy users who repeatedly hit Plus limits</td></tr>
 </tbody></table>
 <p>These are decision prices, not a promise that OpenAI will keep them unchanged. Your checkout is the source of truth for taxes, payment methods, eligibility and renewal.</p>
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">If you claimed the free ChatGPT Go year</strong>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">OpenAI gave India sign-ups a free 12-month ChatGPT Go year starting November 4, 2025 (new claims closed January 21, 2026). Per OpenAI's own Help Center, each free year ends on the date shown in your own subscription, and if renewal is turned on it continues as a <strong>paid monthly subscription at the standard ₹399/month</strong>.</p>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">If you don't want to continue, cancel at least 24 hours before your renewal date through the same provider you subscribed with. The first of these free years started lapsing into paid renewals around November 4, 2026 \u2014 check your own account's renewal date rather than assuming it matches anyone else's.</p>
+</div>
+<p><a href="https://chatgpt.com/pricing" target="_blank" rel="nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit ChatGPT pricing →</a></p>
 <h2 id="go">ChatGPT Go</h2>
 <p>Go is the lower-cost paid entry point. Choose it when Free limits are the problem but you do not need the broadest access tier. It is the sensible first paid step for students, occasional creators and Indian users who want a fixed local-currency ceiling.</p>
 <h2 id="plus">ChatGPT Plus</h2>

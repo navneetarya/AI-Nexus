@@ -74,7 +74,16 @@ function FeatureComparisonTable({ rows, toolA, toolB }: { rows: FeatureRow[]; to
 }
 
 // ── W4-T4: Pricing Table Component ────────────────────────────────────────
-function PricingTable({ pricing }: { pricing: ComparePricing }) {
+function toIsoDate(article: CompareArticle): { published: string; modified: string } {
+  const [month, year] = article.publishDate.split(' ');
+  const monthIndex = new Date(`${month} 1, ${year}`).getMonth() + 1;
+  const published = Number.isNaN(monthIndex) || !year
+    ? '2026-01-01'
+    : `${year}-${String(monthIndex).padStart(2, '0')}-01`;
+  return { published, modified: article.lastUpdated || published };
+}
+
+function PricingTable({ pricing, verifiedOn }: { pricing: ComparePricing; verifiedOn: string }) {
   return (
     <div style={{ marginBottom: '1.75rem' }}>
       <h2 style={{ fontSize: '1.05rem', fontWeight: 700, color: C.txt, margin: '0 0 0.75rem', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -113,7 +122,7 @@ function PricingTable({ pricing }: { pricing: ComparePricing }) {
         </table>
       </div>
       <p style={{ fontSize: 11, color: C.mut2, margin: '6px 0 0', fontStyle: 'italic' }}>
-        Prices verified as of {new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}. Affiliate links marked with ↗ — I earn a commission at no cost to you.
+        Prices last reviewed {new Date(`${verifiedOn}T00:00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}. Affiliate links marked with ↗ — I earn a commission at no cost to you.
       </p>
     </div>
   );
@@ -298,8 +307,8 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
       '@type': 'Article',
       'headline': article.title,
       'description': article.metaDescription,
-      'datePublished': '2026-01-01',
-      'dateModified': new Date().toISOString().split('T')[0],
+      'datePublished': toIsoDate(article).published,
+      'dateModified': toIsoDate(article).modified,
       'author': {
         '@type': 'Person',
         'name': SITE_CONFIG.authorName,
@@ -435,7 +444,7 @@ export function CompareArticlePage({ article, navigate, isDark, toggleTheme }: P
         )}
 
         {/* W4-T4: Pricing Comparison Table — answers buyer's #1 question immediately */}
-        {article.pricing && <PricingTable pricing={article.pricing} />}
+        {article.pricing && <PricingTable pricing={article.pricing} verifiedOn={toIsoDate(article).modified} />}
 
         {/* T3.1: Feature Comparison Table — MarketerMilk parity */}
         {article.featureRows && article.featureRows.length > 0 && (

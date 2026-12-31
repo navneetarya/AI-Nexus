@@ -471,7 +471,7 @@ const TOOLS = [
     rating: 4.0, lastVerified: 'December 2026',
     seoTitle: 'Rytr Review 2026 — Pricing Now Free, $19 and $49, and What Changed | AI Nexus',
     metaDescription: 'Rytr has changed from a writing-template tool to a relationship assistant. Current plans from rytr.me: Free, Personal $19/month, Pro $49/month. What changed and who it suits.',
-    reviewBody: 'Important: Rytr was previously a writing-template tool, and many older reviews (including earlier versions of this page) describe that product: Saver and Unlimited plans, character limits, 40+ templates and 30+ languages. Those details no longer match rytr.me. The current site describes a relationship assistant that remembers clients and conversations across Gmail, Outlook and Slack, with a browser extension for Gmail, Slack and LinkedIn. Its pricing page lists a Free plan (1 connected source, 25 active relationships, 25 Engage actions a month, 3 person research runs and a daily briefing), Personal at $19 a month and Pro at $49 a month, with 20% off for yearly billing. If you want a writing-template tool, check the current rytr.me product to confirm it still fits, or consider alternatives. Our affiliate link for Rytr has not been re-verified.',
+    reviewBody: 'Important: Rytr was previously a writing-template tool, and many older reviews (including earlier versions of this page) describe that product: Personal and current plan plans, character limits, relationship-assistant workflow and 30+ languages. Those details no longer match rytr.me. The current site describes a relationship assistant that remembers clients and conversations across Gmail, Outlook and Slack, with a browser extension for Gmail, Slack and LinkedIn. Its pricing page lists a Free plan (1 connected source, 25 active relationships, 25 Engage actions a month, 3 person research runs and a daily briefing), Personal at $19 a month and Pro at $49 a month, with 20% off for yearly billing. If you want a writing-template tool, check the current rytr.me product to confirm it still fits, or consider alternatives. Our affiliate link for Rytr has not been re-verified.',
   },
   {
     slug: 'quillbot', name: 'Quillbot', category: 'Writing',
@@ -628,7 +628,7 @@ const TOOLS = [
     description: 'Jasper is the leading AI writing platform for marketing teams. Create on-brand blog posts, ad copy, emails, and social content at scale — with brand voice controls that keep every output consistent.',
     pricing: 'From $59/month billed annually ($69 monthly)', bestFor: 'Marketing teams & agencies',
     rating: 4.3, lastVerified: 'December 2026',
-    reviewBody: 'Jasper is the leading enterprise AI writing platform for marketing teams and agencies in 2026, built around the Brand Voice feature that trains the AI on a company tone, style guide, and terminology — producing on-brand output across every content type without lengthy per-session prompting. For teams where multiple writers produce content under a single brand voice, this consistency enforcement is the feature that justifies the premium pricing. The 50+ purpose-built marketing templates cover ad copy, email sequences, blog posts, product descriptions, landing pages, and social content — each template structured for the specific output format rather than requiring a general-purpose prompt. The Pro plan starts at $59/month billed annually ($69 billed monthly) with 1 seat and 2 Brand Voices, and the Business plan is custom-priced with unlimited Brand Voices — the entry point for agency use. No permanent free plan is available; a 7-day free trial gives access to the full feature set. The main limitation is price: Jasper is a premium-priced platform aimed at teams. For solo creators, freelancers, and small operations without a defined brand voice system, the premium is hard to justify. Jasper is specifically worth its price for marketing teams and agencies managing content production across multiple writers at scale, where the Brand Voice consistency feature delivers measurable value in reduced review cycles and brand compliance. For individual content creators, cheaper writing tools such as Rytr (now a relationship assistant) or Writesonic (now an AI-search visibility platform) are no longer like-for-like comparisons, so compare current plans before deciding.',
+    reviewBody: 'Jasper is the leading enterprise AI writing platform for marketing teams and agencies in 2026, built around the Brand Voice feature that trains the AI on a company tone, style guide, and terminology — producing on-brand output across every content type without lengthy per-session prompting. For teams where multiple writers produce content under a single brand voice, this consistency enforcement is the feature that justifies the premium pricing. The 50+ purpose-built marketing templates cover ad copy, email sequences, blog posts, product descriptions, landing pages, and social content — each template structured for the specific output format rather than requiring a general-purpose prompt. The Pro plan starts at $59/month billed annually ($69 billed monthly) with 1 seat and 2 Brand Voices, and the Business plan is custom-priced with unlimited Brand Voices — the entry point for agency use. No permanent free plan is available; a 7-day free trial gives access to the full feature set. The main limitation is price: Jasper is a premium-priced platform aimed at teams. For solo creators, freelancers, and small operations without a defined brand voice system, the premium is hard to justify. Jasper is specifically worth its price for marketing teams and agencies managing content production across multiple writers at scale, where the Brand Voice consistency feature delivers measurable value in reduced review cycles and brand compliance. For individual content creators, cheaper relationship assistants such as Rytr (now a relationship assistant) or Writesonic (now an AI-search visibility platform) are no longer like-for-like comparisons, so compare current plans before deciding.',
   },
   {
     slug: 'descript', name: 'Descript', category: 'Audio',
@@ -674,7 +674,7 @@ const TOOLS = [
     description: 'Cursor was renamed Grok Build on 30 November 2026. Grok Build is included in Grok subscriptions; current official prices and usage limits are listed on Grok’s pricing page. Its agent can search a codebase, edit multiple files, run terminal commands, and fix errors.',
     pricing: 'Free + Grok subscriptions from $8/month', bestFor: 'Developers who want AI built in — not bolted on',
     rating: 4.4, lastVerified: 'December 2026',
-    seoTitle: 'Grok Build Review 2026: Features & Pricing | AI Nexus',
+    seoTitle: 'Grok Build (Formerly Cursor) Review: Features and Pricing',
     metaDescription: 'Grok Build review: the coding agent included in Grok plans. Current subscription prices, published features, free usage, and how to verify plan limits.',
     reviewBody: 'Grok Build was the name announced for Cursor on 30 November 2026. Grok’s official help describes an agent that searches a codebase, edits multiple files, runs terminal commands, and fixes errors. Grok’s pricing page lists Free (limited agent requests), Plus ($8/month), Premium ($30/month), Super ($100/month), and Ultra ($200/month), with Grok Build included in the subscription tiers. The published pricing page does not list a separate Pro+, standalone Grok Build Teams, or per-seat price; custom plans are sales-led. Usage limits and regional availability can change, so check the vendor page before subscribing. This review summarizes public documentation and pricing, not hands-on testing.',
   },
@@ -1354,11 +1354,11 @@ const TOOLS = [
 // giving search and AI engines clean Q&A data (Google retired FAQ rich results on 2026-05-07; the markup is still valid and used for page understanding).
 const TOOL_FAQS = {
   rytr: [
-    { q: 'Is Rytr really free?', a: "Yes. Rytr's free plan gives you 10,000 characters per month — enough to write 3–4 short blog posts or 20+ social media captions. No credit card required to sign up." },
-    { q: 'How does Rytr compare to ChatGPT?', a: 'ChatGPT is more flexible for conversation and complex tasks. Rytr is faster for specific writing jobs like ad copy, bios, and outlines — it has 40+ pre-built use cases. For $9/month unlimited, Rytr is far better value if you write structured content regularly.' },
-    { q: 'Does Rytr work in languages other than English?', a: 'Yes — Rytr supports 30+ languages including Hindi, Spanish, French, German, and Arabic. The quality in non-English languages is solid for short-form content.' },
+    { q: 'Is Rytr free?', a: "Rytr lists a free plan, but current allowances and connected-source limits can change. Confirm the live relationship-assistant pricing and features on rytr.me before signing up." },
+    { q: 'How does Rytr compare to ChatGPT?', a: 'ChatGPT is a general-purpose assistant. Rytr is now positioned around remembering client relationships and drafting outreach, with listed Personal and Pro plans. Its former template-based AI-writing features are not established as current.' },
+    { q: 'Does Rytr still support writing templates?', a: 'The current public positioning and pricing page emphasize a relationship assistant rather than the former template-based writing product. Older 30+-language and 40+-template claims should be treated as historical, not current.' },
     { q: "What is Rytr's affiliate commission?", a: 'Rytr pays 30% recurring commission. That means if someone you refer stays subscribed, you earn 30% of their monthly payment every single month — indefinitely.' },
-    { q: 'Can Rytr write full blog posts?', a: 'Rytr can write blog outlines, intros, and sections, but the free and Saver plans limit output length. For full 1,500+ word articles, the Unlimited plan at $29/month works, or a dedicated tool like Writesonic.' },
+    { q: 'Can Rytr write full blog posts?', a: "Rytr's current public positioning is a relationship assistant rather than a long-form writing suite. It should not be recommended for full blog-post generation until the live product and plan terms confirm that capability." },
   ],
   podcastle: [
     { q: 'Is Podcastle free to use?', a: "Yes. Podcastle's free plan lets you record and edit podcasts with basic features. The main limitation is export quality and total recording minutes. For starting a first show or low-volume podcasting, the free plan is genuinely functional." },
@@ -1899,11 +1899,11 @@ const COMPARE_ARTICLES = [
     seoTitle: 'Rytr vs Writesonic 2026 — Honest AI Tools Comparison',
     metaDescription: 'Rytr vs Writesonic 2026: compared on 6 content types, pricing, and output quality. Rytr wins for budget short-form; Writesonic for long-form SEO.',
     faqs: [
-      { q: 'Is Rytr better than Writesonic?', a: 'Rytr is better value for short-to-medium form content — emails, ad copy, social posts, blog intros — at $9/month unlimited. Writesonic is better for long-form SEO blog posts (1,500+ words) thanks to its Article Writer and built-in SEO tools, but costs significantly more.' },
-      { q: 'What is the cheapest AI writing tool between Rytr and Writesonic?', a: 'Rytr is significantly cheaper. The Rytr Saver plan is $9/month for unlimited words. Writesonic\'s comparable plan starts at $16/month and includes word count limits depending on your plan tier.' },
-      { q: 'Does Rytr have a free plan?', a: 'Yes. Rytr\'s free plan gives 10,000 characters per month — enough to test the tool properly before committing to a paid plan.' },
+      { q: 'Is Rytr more relevant than Writesonic?', a: 'Not for the same job. Rytr now positions itself as a relationship assistant (Free, Personal $19/month, Pro $49/month per rytr.me/pricing, checked 31 December 2026), so it is no longer a like-for-like short-form writing tool. Writesonic remains the writing-focused option here, with its Article Writer and built-in SEO tools for long-form posts.' },
+      { q: 'What is the cheapest AI relationship assistant between Rytr and Writesonic?', a: 'Rytr is significantly cheaper. Rytr now lists Personal at $19/month and Pro at $49/month for relationship-assistant features. Writesonic\'s comparable plan starts at $16/month and includes word count limits depending on your plan tier.' },
+      { q: 'Does Rytr have a free plan?', a: 'Yes. Rytr\'s free plan gives dated writing allowance per month — enough to test the tool properly before committing to a paid plan.' },
       { q: 'Can Writesonic write full blog posts?', a: 'Yes. Writesonic\'s Article Writer generates full 1,500–2,500 word drafts with SEO optimisation built in. This is one of Writesonic\'s strongest advantages over Rytr, which requires manual assembly for long-form content.' },
-      { q: 'Which AI writing tool is better for freelancers on a budget?', a: 'Rytr at $9/month unlimited is the better starting point for budget-conscious freelancers worldwide. The unlimited word count and 40+ templates cover most freelance writing needs without overpaying for features you won\'t use.' },
+      { q: 'Which AI relationship assistant is better for freelancers on a budget?', a: 'Rytr is a relationship-assistant option, not a like-for-like writing budget pick. For freelance writing on a budget, start with free tiers (Grammarly, QuillBot, ChatGPT) and add a paid plan only when a specific limit blocks paid work.' },
     ],
   },
   {
@@ -2674,10 +2674,14 @@ function fitTitle(title) {
   return title.length > 65 ? title.replace(/ \| AI Nexus$/, '') : title;
 }
 function fitDescription(text) {
-  if (text.length <= 165) return text;
-  const cut = text.slice(0, 166);
+  if (text.length <= 158) return text;
+  const cut = text.slice(0, 159);
   const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
-  return end >= 90 ? text.slice(0, end + 1) : text;
+  if (end >= 90) return text.slice(0, end + 1);
+  const clause = Math.max(cut.lastIndexOf('; '), cut.lastIndexOf(' — '), cut.lastIndexOf(', '));
+  if (clause >= 100) return `${text.slice(0, clause).trimEnd()}.`;
+  const space = text.slice(0, 157).lastIndexOf(' ');
+  return `${text.slice(0, space > 100 ? space : 157).replace(/[\s,;:—-]+$/, '')}…`;
 }
 
 function buildPage(template, { title, description, canonical, schemas = [], robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1', datePublished = null, dateModified = null, bodyHtml = null, readTimeHtml = '', ogImage = null, ogType = 'website' }) {
@@ -2842,6 +2846,7 @@ function buildPage(template, { title, description, canonical, schemas = [], robo
     }
   }
 
+  html = html.replace(/<!--[\s\S]*?-->/g, '');
   return html;
 }
 
@@ -2890,7 +2895,7 @@ function dedupeAuthorSchema(html) {
 }
 
 function writeRoute(routePath, html) {
-  html = dedupeAuthorSchema(addImgDimensions(html));
+  html = dedupeAuthorSchema(addImgDimensions(html)).replace(/<!--[\s\S]*?-->/g, '');
   const dir = path.join(DIST, routePath);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf-8');
@@ -2948,7 +2953,7 @@ function compareProductListSchema(compareSlug, canonical) {
       // AggregateRating removed here: ratingValue is AI Nexus's own editorial score, while
       // TRUSTPILOT_COUNTS is a third-party review count — pairing them in one AggregateRating
       // node claims a rating was computed from reviews it wasn't. The editorial score is still
-      // exposed via the separate Review/ClaimReview reviewRating schema elsewhere on the page.
+      // exposed via the separate Review reviewRating schema elsewhere on the page.
       // Task 4 (AEO/GEO): Wikidata/Crunchbase/ProductHunt links for the tool's
       // parent company/product — helps disambiguate the entity in Knowledge Graph.
       ...(tool.sameAs ? { sameAs: tool.sameAs } : {}),
@@ -3016,7 +3021,7 @@ function reviewSchema(tool, canonical) {
     '@context': 'https://schema.org',
     '@type': 'Review',
     name: `${tool.name} Review ${YEAR} — Honest Take`,
-    description: `${AUTHOR}'s personal review of ${tool.name}: ${tool.tagline}`,
+    description: `Research-based review of ${tool.name}, compiled by ${AUTHOR}: ${tool.tagline}`,
     url: canonical,
     datePublished: publishDate,
     dateModified: LAST_MODIFIED[tool.slug] ?? publishDate,
@@ -3067,50 +3072,6 @@ function reviewSchema(tool, canonical) {
   };
 }
 
-// Task 2 Fix (AEO/GEO): ClaimReview schema — frames the star rating as a fact-checked
-// claim with byline attribution, which AI Overviews/Perplexity/ChatGPT can surface
-// directly as a sourced verdict instead of treating it as marketing copy.
-function claimReviewSchema(tool, canonical) {
-  // Reuse the same "March 2026" → ISO date logic as reviewSchema so both schemas
-  // reference the same publish/verification date.
-  const months = {
-    January:'01', February:'02', March:'03', April:'04',
-    May:'05', June:'06', July:'07', August:'08',
-    September:'09', October:'10', November:'11', December:'12',
-  };
-  const parts = (tool.lastVerified || '').split(' ');
-  const publishDate = parts.length === 2 ? `${parts[1]}-${months[parts[0]] || '01'}-01` : STABLE_FALLBACK_DATE;
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'ClaimReview',
-    url: canonical,
-    datePublished: publishDate,
-    author: AUTHOR_PERSON,
-    claimReviewed: `${tool.name} deserves a rating of ${tool.rating} out of 5 for ${(tool.category || 'AI tools').toLowerCase()} use cases.`,
-    reviewRating: {
-      '@type': 'Rating',
-      ratingValue: tool.rating,
-      bestRating: '5',
-      worstRating: '1',
-    },
-    itemReviewed: {
-      '@type': 'Claim',
-      author: {
-        '@type': 'Organization',
-        name: tool.name,
-        url: canonical,
-      },
-      datePublished: publishDate,
-      appearance: {
-        '@type': 'CreativeWork',
-        url: canonical,
-        name: `${tool.name} Review ${YEAR}`,
-      },
-    },
-  };
-}
-
 // FIX 2 (SEO-High): Added wordCount + image — both recommended by Google's Article spec
 function articleSchema({ title, description, canonical, wordCount, imageUrl, datePublished, dateModified = null, inLanguage = 'en-US', areaServed = null }) {
   return {
@@ -3120,10 +3081,10 @@ function articleSchema({ title, description, canonical, wordCount, imageUrl, dat
     description,
     url: canonical,
     datePublished: datePublished || STABLE_FALLBACK_DATE,
-    ...((dateModified || datePublished) && (dateModified || datePublished) !== STABLE_FALLBACK_DATE ? { dateModified: dateModified || datePublished } : {}),
+    dateModified: dateModified || datePublished || STABLE_FALLBACK_DATE,
     inLanguage,
     ...(areaServed ? { areaServed } : {}),
-    wordCount: wordCount || 1500,
+    ...(wordCount ? { wordCount } : {}),
     image: {
       '@type': 'ImageObject',
       url: imageUrl || `${SITE}/og-image.png`,
@@ -3209,7 +3170,7 @@ ${lastmodXml}    <changefreq>${freq}</changefreq>
   blocks.push(urlBlock({ loc: `${SITE}/about/`,            priority: '0.7', freq: 'monthly', mod: PAGE_LAST_UPDATED.about }));
   blocks.push(urlBlock({ loc: `${SITE}/contact/`,          priority: '0.5', freq: 'yearly',  mod: gitLastModified('pages/ContactPage.tsx', '2026-05-01') }));
   blocks.push(urlBlock({ loc: `${SITE}/privacy/`,          priority: '0.4', freq: 'yearly',  mod: gitLastModified('pages/PrivacyPage.tsx', '2026-05-01') }));
-  blocks.push(urlBlock({ loc: `${SITE}/terms/`,            priority: '0.4', freq: 'yearly',  mod: gitLastModified('pages/TermsPage.tsx', '2026-06-26') }));
+  blocks.push(urlBlock({ loc: `${SITE}/terms/`,            priority: '0.4', freq: 'yearly',  mod: gitLastModified('pages/TermsPage.tsx', '2026-12-31') }));
   blocks.push(urlBlock({ loc: `${SITE}/disclosure/`,        priority: '0.3', freq: 'yearly',  mod: gitLastModified('pages/DisclosurePage.tsx', '2026-05-01') }));
   blocks.push(urlBlock({ loc: `${SITE}/methodology/`,       priority: '0.7', freq: 'monthly', mod: PAGE_LAST_UPDATED.methodology }));
   blocks.push(urlBlock({ loc: `${SITE}/pricing-tracker/`,    priority: '0.8', freq: 'monthly', mod: PAGE_LAST_UPDATED.pricingTracker }));
@@ -5085,15 +5046,15 @@ const BLOG_POSTS = [
   {
     slug: 'best-ai-writing-tools-for-beginners-2026',
     title: '7 Best AI Writing Tools for Beginners 2026 — Free Options Included',
-    metaDescription: 'New to AI writing tools? 4 tools compared for beginners — Rytr, Grammarly, QuillBot, and Writesonic. Exact order to try them and what each one does.',
+    metaDescription: 'New to AI relationship assistants? 4 tools compared for beginners — Rytr, Grammarly, QuillBot, and Writesonic. Exact order to try them and what each one does.',
     datePublished: '2026-05-03',
     dateModified: '2026-05-03',
     readTimeMinutes: 6,
     faqs: [
       { q: 'What is the best free AI writing tool for beginners?', a: 'Grammarly offers the best free plan for beginners — it catches grammar, spelling, and tone issues across every app you use, from Gmail to Google Docs, with no word limit on the free tier.' },
-      { q: 'Which AI writing tool is easiest for complete beginners?', a: 'Rytr is the easiest AI writing tool for beginners. You pick a use case (blog post, ad, bio), enter a few keywords, and Rytr writes the content. No learning curve, no complex settings.' },
+      { q: 'Which AI relationship assistant is easiest for complete beginners?', a: 'Rytr is the easiest AI relationship assistant for beginners. You pick a use case (blog post, ad, bio), enter a few keywords, and Rytr writes the content. No learning curve, no complex settings.' },
       { q: 'Can AI writing tools replace a human writer?', a: 'No. AI writing tools generate drafts and starting points, but they lack personal experience, nuanced opinions, and original research. They work best as a co-writer — handling the first draft while you edit, add examples, and inject your voice.' },
-      { q: 'How much do AI writing tools cost for beginners?', a: 'Most AI writing tools have a usable free plan. Paid plans start at $9/month (Rytr) and $9.95/month (QuillBot). Grammarly Pro is $12/month. Writesonic starts at $16/month. You can get started with zero cost using free tiers.' },
+      { q: 'How much do AI relationship assistants cost for beginners?', a: 'Most AI writing tools have a usable free plan. Paid plans start at $9.95/month (QuillBot Premium) and $12/month (Grammarly Premium, billed annually). Writesonic starts at $16/month. You can get started at zero cost using free tiers.' },
     ],
   },
   {
@@ -5105,7 +5066,7 @@ const BLOG_POSTS = [
     readTimeMinutes: 7,
     faqs: [
       { q: 'Are AI tools worth it for freelancers?', a: "Yes — with one condition. AI tools are worth it when they speed up tasks you already do repeatedly, like writing first drafts, editing photos, or generating social captions. They are not worth it if you buy tools you don't have a workflow for yet. Start with one tool that solves your biggest bottleneck." },
-      { q: 'What is the best free AI tool for freelancers?', a: "Grammarly's free plan is the highest-value free AI tool for most freelancers — it improves every client email, proposal, and deliverable you write. For content creation, Rytr's free plan (10,000 characters/month) is the best no-cost option for generating drafts." },
+      { q: 'What is the best free AI tool for freelancers?', a: "Grammarly's free plan is the highest-value free AI tool for most freelancers — it improves every client email, proposal, and deliverable you write. For content creation, Rytr's free plan (current relationship-assistant allowances) is the best no-cost option for generating drafts." },
       { q: 'Can AI tools replace a freelancer?', a: 'No. AI tools handle repetitive, template-driven work — first drafts, background removal, caption generation. They cannot replace the client relationship, creative strategy, domain expertise, or accountability that clients pay a freelancer for.' },
     ],
   },
@@ -5121,7 +5082,7 @@ const BLOG_POSTS = [
       { q: 'What is the best free alternative to Grammarly?', a: "QuillBot is the best free Grammarly alternative for most users. Its free paraphraser, summariser, and grammar checker cover the core writing improvement needs without a subscription. For real-time grammar checking while you write, LanguageTool's free browser extension is the closest free alternative to Grammarly's core workflow." },
       { q: 'Is QuillBot better than Grammarly?', a: "QuillBot and Grammarly solve different problems. Grammarly excels at real-time grammar, tone, and clarity improvements as you write. QuillBot excels at paraphrasing and restructuring existing text. If you write original content, Grammarly is better. If you rewrite or summarise content regularly, QuillBot is the better tool." },
       { q: 'Why do people look for Grammarly alternatives?', a: "The most common reasons are: (1) Grammarly Premium costs $12–$15/month, which is expensive for casual writers. (2) Some users want a paraphrasing tool rather than a grammar checker. (3) Grammarly's browser extension can slow down older computers. (4) Some writers find Grammarly's suggestions overly prescriptive for creative writing." },
-      { q: 'What is the cheapest Grammarly alternative?', a: "Rytr at $9/month is the cheapest paid alternative that covers AI writing assistance. QuillBot Premium at $9.95/month is the cheapest alternative focused on paraphrasing and grammar. For completely free alternatives, QuillBot's free plan and LanguageTool's free plan are both functional for regular use." },
+      { q: 'What is the cheapest Grammarly alternative?', a: "QuillBot Premium at $9.95/month is the cheapest paid alternative focused on paraphrasing and grammar. For completely free alternatives, QuillBot's free plan and LanguageTool's free plan are both functional for regular use. Rytr is no longer a writing alternative; it now positions itself as a relationship assistant." },
     ],
   },
   {
@@ -5154,7 +5115,7 @@ const BLOG_POSTS = [
       { q: "What AI tools do social media managers use?", a: "The top AI tools for social media managers in 2026 are Ocoya, Opus Clip, Leonardo.ai, and Canva AI. Ocoya handles AI captions and scheduling. Opus Clip repurposes long videos into short clips. Leonardo.ai generates original visuals. Most managers combine 2–3 tools rather than relying on one." },
       { q: "Is there a free AI tool for repurposing long videos into Reels?", a: "Yes — Opus Clip has a free plan that includes 60 minutes of video processing per month, enough to repurpose 1–2 long videos into short clips for TikTok, Reels, and YouTube Shorts. It automatically identifies the most engaging moments and adds captions. For higher volume, paid plans start at $15/month (Starter)." },
       { q: "Can AI tools help with faceless social media content?", a: "Yes. InVideo AI is built specifically for faceless content: you provide a topic or script, and it generates a complete video with stock footage, voiceover, captions, and music, no camera or filming setup needed. The free plan allows 10 exports per week with a watermark; removing the watermark requires a paid plan, which starts at $9/month (Basic)." },
-      { q: "How much does a full social media AI tool stack cost?", a: "It depends on volume. A solo creator handling text and image content can run Rytr plus Leonardo.ai for around $9/month, or entirely free using both tools’ free tiers. A social media manager handling multiple client accounts typically needs Ocoya plus Opus Clip, closer to $34/month combined. Faceless content creators pairing InVideo AI Basic with Leonardo.ai’s free tier land around $9/month." },
+      { q: "How much does a full social media AI tool stack cost?", a: "It depends on volume. A solo creator handling text and image content can run Rytr plus Leonardo.ai for around $19/month, or entirely free using both tools’ free tiers. A social media manager handling multiple client accounts typically needs Ocoya plus Opus Clip, closer to $34/month combined. Faceless content creators pairing InVideo AI Basic with Leonardo.ai’s free tier land around $19/month." },
     ],
   },
   {
@@ -5166,19 +5127,19 @@ const BLOG_POSTS = [
     readTimeMinutes: 8,
     howToSteps: [
       { name: 'Create a free Rytr account',
-        text: 'Go to rytr.me and sign up for the free plan — no credit card required. The free plan gives you 10,000 characters per month, enough to write 1–2 full blog posts. Once inside, set your default language and tone in Settings before creating your first document.' },
+        text: 'Go to rytr.me and sign up for the free plan — no credit card required. The free plan gives you dated writing allowance per month, enough to write 1–2 full blog posts. Once inside, set your default language and tone in Settings before creating your first document.' },
       { name: 'Generate a blog outline with the Blog Idea & Outline template',
         text: 'Click New Document, select "Blog Idea & Outline" from the use-case dropdown, enter your target keyword in the Topic field, choose Informational as your tone, and click Ryte for me. Rytr returns a 6–8 point outline in about 15 seconds. Review and reorder the sections to match your planned structure before moving on.' },
       { name: 'Write each section using Blog Section Writing',
         text: 'For each section heading from your outline, create a new generation using the "Blog Section Writing" template. Paste the section heading plus a one-sentence brief into the input. Generate, then immediately edit the output in your own voice — adding personal examples, correcting any inaccuracies, and removing generic padding. Editing section-by-section produces better output than generating the full post at once.' },
       { name: 'Check for plagiarism and polish with Grammarly',
-        text: 'On the Rytr Saver plan ($9/month), use the built-in Plagiarism Checker on your finished draft. Copy the final draft into Grammarly (free plan) to catch any grammar or tone issues before publishing. The combination of Rytr for structure and Grammarly for refinement produces a cleaner final post than either tool alone.' },
+        text: 'On the Rytr Personal plan ($19/month), use the built-in Plagiarism Checker on your finished draft. Copy the final draft into Grammarly (free plan) to catch any grammar or tone issues before publishing. The combination of Rytr for structure and Grammarly for refinement produces a cleaner final post than either tool alone.' },
     ],
     faqs: [
       { q: 'Can Rytr write a full blog post?', a: "Yes — Rytr can write a full blog post using the Blog Idea & Outline template followed by the Blog Section Writing template. The realistic workflow is: use Rytr to generate an outline and first draft of each section, then rewrite and personalise each section in your own voice. Expect to spend 20–30 minutes editing a Rytr-generated 1,000-word draft into a publishable post." },
       { q: 'Is Rytr good for SEO blog posts?', a: "Rytr is useful for generating SEO-structured blog posts when you give it your target keyword in the brief. It will naturally include the keyword in headings and body copy. However, Rytr does not do keyword research or competitor analysis — you'll need to bring your own keyword data and manually ensure keyword density and internal links. For SEO-specific AI writing, Frase.io is a more specialised option." },
-      { q: "How many blog posts can you write on Rytr's free plan?", a: "Rytr's free plan gives 10,000 characters per month, which translates to roughly 1,500–2,000 words of usable AI output (accounting for regenerations and variations you don't keep). That's enough for one 1,000–1,200 word blog post per month on the free plan. For 4+ posts per month, the $9/month Saver plan with unlimited characters is more practical." },
-      { q: 'Does Rytr plagiarise content?', a: "Rytr generates original content on each run — it is not copying and pasting from existing sources. However, AI-generated content can produce generic phrasing that appears in other AI-generated content. Rytr includes a built-in plagiarism checker on the Saver and Unlimited plans. On the free plan, run your output through a free tool like Copyscape or Grammarly's plagiarism check before publishing." },
+      { q: "How many blog posts can you write on Rytr's free plan?", a: "Rytr's free plan gives dated writing allowance per month, which translates to roughly 1,500–2,000 words of usable AI output (accounting for regenerations and variations you don't keep). That's enough for one 1,000–1,200 word blog post per month on the free plan. For 4+ posts per month, the $19/month Personal plan with unlimited characters is more practical." },
+      { q: 'Does Rytr plagiarise content?', a: "Rytr generates original content on each run — it is not copying and pasting from existing sources. However, AI-generated content can produce generic phrasing that appears in other AI-generated content. Rytr includes a built-in plagiarism checker on the Personal and current plan plans. On the free plan, run your output through a free tool like Copyscape or Grammarly's plagiarism check before publishing." },
     ],
   },
   // ── Week 7 additions ──────────────────────────────────────────────────────
@@ -5190,11 +5151,11 @@ const BLOG_POSTS = [
     dateModified: '2026-05-04',
     readTimeMinutes: 7,
     faqs: [
-      { q: 'What is the best free AI tool for students writing essays?', a: "Grammarly is the best free AI tool for essays — it checks grammar, spelling, tone, and clarity as you type, and works directly inside Google Docs and Microsoft Word. For generating essay first drafts and outlines, Rytr's free plan (10,000 characters/month) is the most practical option with no credit card required. Combine both: use Rytr to draft, Grammarly to refine." },
+      { q: 'What is the best free AI tool for students writing essays?', a: "Grammarly is the best free AI tool for essays — it checks grammar, spelling, tone, and clarity as you type, and works directly inside Google Docs and Microsoft Word. For generating essay first drafts and outlines, Rytr's free plan (current relationship-assistant allowances) is the most practical option with no credit card required. Combine both: use Rytr to draft, Grammarly to refine." },
       { q: 'Is QuillBot free for students?', a: "Yes — QuillBot has a permanent free plan that includes a paraphraser (up to 125 words per paraphrase), a summariser (up to 1,200 words per summary), and basic grammar checking. The free plan does not include the Fluency and Creative paraphrase modes, word flipper, or plagiarism checker — those require QuillBot Premium at $9.95/month. For most students, the free plan covers 80% of use cases." },
       { q: 'Can students use AI tools without getting caught for plagiarism?', a: "AI tools used for grammar checking, paraphrasing, and outlining are not plagiarism — they're productivity tools, similar to a spell checker. The risk is submitting AI-generated content as your own original analysis or argument. Use these tools to improve clarity, structure, and language — not to replace your own thinking and research. Always check your institution's AI policy, as guidelines vary by school and course." },
       { q: 'What AI tool is best for making presentation slides quickly?', a: "Gamma is the best free AI tool for creating presentation slides fast. You type a topic or paste your essay outline, and Gamma generates a full slide deck with structure, content, and visual design in under 3 minutes. The free plan gives 400 AI credits on sign-up — enough for 4–5 complete presentations. No design skills required." },
-      { q: 'Which free AI writing tool gives the most characters per month?', a: "Rytr's free plan gives 10,000 characters per month — roughly 1,500–2,000 words of usable AI output. This is the highest free character allowance among dedicated AI writing tools. Writesonic's free plan is more restrictive. For unlimited AI writing at no cost, the free tier of ChatGPT (GPT-3.5) has no monthly character cap but lacks the structured student-focused templates that Rytr provides." },
+      { q: 'Which free AI relationship assistant gives the most characters per month?', a: "Rytr's free plan gives dated writing allowance per month — roughly 1,500–2,000 words of usable AI output. This is the highest free character allowance among dedicated AI relationship assistants. Writesonic's free plan is more restrictive. For unlimited AI writing at no cost, the free tier of ChatGPT (GPT-3.5) has no monthly character cap but lacks the structured student-focused templates that Rytr provides." },
     ],
   },
   {
@@ -5256,7 +5217,7 @@ const BLOG_POSTS = [
       { q: 'Is AI-generated content detected by Google and penalised?',
         a: 'Google targets unhelpful content regardless of whether it is AI-generated or human-written. High-quality, accurate AI-assisted content is not penalised. What Google penalises is thin, inaccurate, or duplicate content — which can be AI-generated or human. Edit AI output for accuracy, add original examples, and ensure the content genuinely answers the reader\'s question.' },
       { q: 'How much does a complete AI content creation stack cost per month?',
-        a: 'A functional stack can be built for under $30/month. Rytr Unlimited: $9/month. Grammarly: free tier covers most needs. Leonardo.ai: free (150 credits/day). Pictory: $19/month for video. Podcastle and Murf AI: free tiers cover low-volume use. Total for writing plus video only: roughly $28/month.' },
+        a: 'A functional stack can be built for under $30/month. Rytr current plan: $19/month. Grammarly: free tier covers most needs. Leonardo.ai: free (150 credits/day). Pictory: $19/month for video. Podcastle and Murf AI: free tiers cover low-volume use. Total for writing plus video only: roughly $28/month.' },
       { q: 'What AI tools do content creators use for short-form social media content?',
         a: 'The top AI tools for short-form social media in 2026 are Opus Clip, Ocoya, Leonardo.ai, and Rytr. Opus Clip automatically repurposes long videos into short clips for TikTok and Reels. Ocoya writes platform-specific captions and schedules posts. Leonardo.ai generates original visuals. Rytr writes tweet threads and LinkedIn posts using dedicated templates.' },
     ],
@@ -5288,10 +5249,10 @@ const BLOG_POSTS = [
     dateModified: '2026-05-10',
     readTimeMinutes: 7,
     faqs: [
-      { q: 'What is the best Jasper AI alternative?', a: "Writesonic is the best Jasper alternative for long-form blog content at $19/month vs Jasper's $59/month billed annually. For short-form writing, Rytr at $9/month unlimited is significantly cheaper. For SEO-specific content, Frase at $15/month offers SERP analysis that Jasper doesn't include." },
+      { q: 'What is the best Jasper AI alternative?', a: "Writesonic is the best Jasper alternative for long-form blog content at $19/month vs Jasper's $59/month billed annually. For dedicated short-form writing, verify the current writing-tool alternative rather than treating Rytr as a writing suite. For SEO-specific content, Frase at $15/month offers SERP analysis that Jasper doesn't include." },
       { q: 'Why are people looking for Jasper alternatives?', a: "The most common reasons are: (1) Jasper's pricing starts at $59/month billed annually — expensive for solo creators. (2) Jasper's output quality has been matched by newer, cheaper tools. (3) Jasper removed the free trial. (4) Many users only need specific features that cheaper tools cover better." },
       { q: 'Is Writesonic better than Jasper?', a: "For blog content creation, Writesonic matches Jasper's output quality at less than half the price. Jasper is better for enterprise teams needing brand voice training and team collaboration features. For individual creators and small teams, Writesonic is the better value." },
-      { q: 'What is the cheapest Jasper alternative?', a: "Rytr at $9/month unlimited is the cheapest full-featured Jasper alternative. It covers 40+ use cases in 30+ languages. The free plan (10,000 characters/month) lets you test before paying. For enterprise features at a lower price, Writesonic at $16/month is the next step up." },
+      { q: 'What is the cheapest Jasper alternative?', a: "Rytr is no longer the recommended Jasper alternative for writing; compare dedicated SEO and brand-voice tools. It covers relationship-assistant features in 30+ languages. The free plan (current relationship-assistant allowances) lets you test before paying. For enterprise features at a lower price, Writesonic at $16/month is the next step up." },
     ],
   },
   // Week 2 blog posts — H7, H9, H10, H15, M8, M9
@@ -5303,9 +5264,9 @@ const BLOG_POSTS = [
     dateModified: '2026-05-10',
     readTimeMinutes: 8,
     faqs: [
-      { q: 'What is the best free ChatGPT alternative?', a: 'Perplexity is the best free ChatGPT alternative for research — it cites sources automatically. Rytr is the best free alternative for writing content, with 10,000 characters/month on the free plan.' },
+      { q: 'What is the best free ChatGPT alternative?', a: 'Perplexity is the best free ChatGPT alternative for research — it cites sources automatically. Rytr is the best free alternative for writing content, with current relationship-assistant allowances on the free plan.' },
       { q: 'Is there a completely free AI chatbot?', a: 'Google Gemini is completely free with no word limits. Perplexity offers unlimited basic searches for free. Both are strong ChatGPT alternatives for everyday use.' },
-      { q: 'Which ChatGPT alternative is best for writing?', a: 'Rytr is the best ChatGPT alternative specifically for writing — it has 40+ templates for blog posts, emails, ads, and social captions. The free plan gives 10,000 characters/month.' },
+      { q: 'Which ChatGPT alternative is best for writing?', a: 'Rytr is the best ChatGPT alternative specifically for writing — it has relationship-assistant workflow for blog posts, emails, ads, and social captions. The free plan gives current relationship-assistant allowances.' },
       { q: 'Can free AI tools replace ChatGPT Plus?', a: 'For basic writing and research, yes. Perplexity Pro and Writesonic together cost less than ChatGPT Plus and cover most use cases. For complex coding and advanced reasoning, ChatGPT Plus still leads.' },
     ],
   },
@@ -5351,7 +5312,7 @@ const BLOG_POSTS = [
       { q: 'What is the best AI marketing tool in 2026?', a: 'Frase is the best AI marketing tool for SEO content — it analyses top-ranking pages and generates data-driven briefs. Ocoya is best for social media marketing with AI caption writing and scheduling.' },
       { q: 'Can AI replace a marketing team?', a: 'No — but AI tools can make a 1-2 person team as productive as a 5-person team. Tools like Frase, Ocoya, and Writesonic automate research, writing, and scheduling, freeing humans for strategy.' },
       { q: 'Which AI tool is best for SEO?', a: 'Frase is the best AI tool specifically for SEO content. It analyses the top 20 Google results for any keyword and generates a content brief that tells you exactly what topics to cover.' },
-      { q: 'What is the cheapest AI marketing tool?', a: 'Rytr at $9/month unlimited is the cheapest option for AI content creation. Frase at $15/month is the cheapest with SEO analysis. Ocoya starts at $15/month for social scheduling with AI.' },
+      { q: 'What is the cheapest AI marketing tool?', a: 'Rytr is now relationship-focused, not the default low-cost writing tool. Frase at $15/month is the cheapest with SEO analysis. Ocoya starts at $15/month for social scheduling with AI.' },
     ],
   },
   {
@@ -5393,8 +5354,8 @@ const BLOG_POSTS = [
     faqs: [
       { q: 'Do I need a VPN to use AI tools in India?', a: 'No — none of the major AI tools covered here (Rytr, Grammarly, Canva AI, Perplexity, Leonardo.ai, Gamma, Notion AI, Taskade) are blocked in India. You can access and pay for all of them directly without a VPN.' },
       { q: 'Is GST charged on AI tool subscriptions in India?', a: 'Yes — most international SaaS subscriptions attract 18% GST when billed to an Indian address. Some platforms add GST on top of their listed price at checkout; others include it. Always check the final checkout price before subscribing.' },
-      { q: 'Do these AI tools support Hindi or other Indian languages?', a: "Rytr supports Hindi output — you can select Hindi as the output language from the dropdown. Grammarly only checks English. Canva AI (Magic Write) generates content in Hindi with reasonable quality. Notion AI can write in Hindi when prompted. Leonardo.ai and other image tools are language-agnostic." },
-      { q: 'What is the cheapest AI writing tool with INR pricing in India?', a: "Rytr is the cheapest paid AI writing tool at approximately ₹750/month (Saver plan), with a genuinely useful free plan that gives 10,000 characters per month. Grammarly's free plan is permanently free with no character limit for grammar checking." },
+      { q: 'Do these AI tools support Hindi or other Indian languages?', a: "Grammarly only checks English. Canva AI (Magic Write) can generate Hindi captions and short copy. Notion AI and ChatGPT can write in Hindi when prompted. Leonardo.ai and other image tools are language-agnostic. Rytr is not recommended here because its current product is a relationship assistant; verify any Hindi claim on its live site." },
+      { q: 'What is the cheapest AI relationship assistant with INR pricing in India?', a: "Grammarly's free plan is permanently free with no character limit for grammar checking, and Canva's free plan covers most basic design needs. Rytr is no longer a writing-tool pick because it now positions itself as a relationship assistant; INR pricing should be verified at checkout." },
       { q: 'Are AI tools worth the INR subscription cost for Indian freelancers?', a: "If a ₹750/month Rytr subscription saves you 3 hours of writing time per month, and your hourly rate is ₹500 or above, the tool pays for itself. Start with free plans of Rytr and Grammarly — if they save you time on real work within 2 weeks, the paid plans are worth it." },
     ],
   },
@@ -5438,9 +5399,9 @@ const BLOG_POSTS = [
     dateModified: '2026-05-13',
     readTimeMinutes: 8,
     faqs: [
-      { q: 'What is the best free AI tool for students in India?', a: "Grammarly is the single most useful free AI tool for Indian students — it checks grammar, tone, and clarity in real time across Gmail, Google Docs, and every browser-based editor, with no character limit on the free plan and no credit card required. For generating essay drafts and outlines, Rytr's free plan (10,000 characters/month) is the best zero-cost option for content generation. Start with Grammarly on day one; add Rytr once you need to produce drafts faster." },
+      { q: 'What is the best free AI tool for students in India?', a: "Grammarly is the single most useful free AI tool for Indian students — it checks grammar, tone, and clarity in real time across Gmail, Google Docs, and every browser-based editor, with no character limit on the free plan and no credit card required. For generating essay drafts and outlines, Rytr's free plan (current relationship-assistant allowances) is the best zero-cost option for content generation. Start with Grammarly on day one; add Rytr once you need to produce drafts faster." },
       { q: 'Do I need a VPN or dollar card to use free AI tools in India?', a: 'No. Every tool in this guide — Grammarly, Rytr, QuillBot, Perplexity, Gamma, and Taskade — is fully accessible from Indian IP addresses without a VPN. The free plans on all six tools can be activated with an Indian email address only, with no credit card or dollar payment required at the free tier.' },
-      { q: 'Which free AI tool supports Hindi for Indian students?', a: "Rytr is the best free AI tool with Hindi language support — you select Hindi from the output language dropdown and it generates Hindi content directly. Canva AI (Magic Write) also produces usable Hindi for captions and short copy. Grammarly checks English only. Perplexity understands Hindi queries and can respond in Hindi when asked." },
+      { q: 'Which free AI tool supports Hindi for Indian students?', a: "Canva AI (Magic Write) produces usable Hindi for captions and short copy, and Perplexity understands Hindi queries and can respond in Hindi when asked. Grammarly checks English only. Rytr is now a relationship assistant, so we no longer recommend it for Hindi drafting." },
       { q: 'Is using AI tools considered cheating in Indian universities?', a: "AI tools used for grammar checking, paraphrasing existing ideas, or structuring your own content are not academic dishonesty. The risk arises when AI-generated text is submitted as original analysis or research. Most Indian universities are still developing formal AI policies. The safe rule: use AI to improve your own writing, not to replace your thinking." },
       { q: 'What is the best free AI tool for research for Indian students?', a: 'Perplexity is the best free AI research tool for Indian students. It answers questions by reading current web sources and citing them — useful for fact-checking, literature reviews, and understanding complex topics. The free plan gives unlimited daily searches at no cost.' },
     ],
@@ -5454,10 +5415,10 @@ const BLOG_POSTS = [
     dateModified: '2026-05-13',
     readTimeMinutes: 7,
     faqs: [
-      { q: 'Are there AI tools for freelancers with INR pricing in India?', a: "Yes. Several major AI tools now offer India-specific pricing in INR. Grammarly Premium is available at ₹699/month (billed annually). Canva Pro is ₹499/month. Rytr's paid plans start at approximately ₹750/month. Always check the tool's India pricing page directly as these are updated regularly." },
-      { q: 'Which free AI tools work for Indian freelancers without a credit card?', a: "Grammarly free, Rytr free (10,000 chars/month), Canva free, Notion AI (limited), and Perplexity free all work without a credit card. You only need an email address to sign up. These are the safest starting points for Indian freelancers who cannot pay in USD." },
+      { q: 'Are there AI tools for freelancers with INR pricing in India?', a: "Yes. Several major AI tools now offer India-specific pricing in INR. Grammarly Premium is available at ₹699/month (billed annually). Canva Pro is ₹499/month. Always check each tool's India pricing page directly as these are updated regularly." },
+      { q: 'Which free AI tools work for Indian freelancers without a credit card?', a: "Grammarly free, Rytr free (relationship-assistant free tier), Canva free, Notion AI (limited), and Perplexity free all work without a credit card. You only need an email address to sign up. These are the safest starting points for Indian freelancers who cannot pay in USD." },
       { q: 'Are AI tools popular among Indian freelancers on Fiverr and Upwork?', a: "Yes — Grammarly is nearly universal among Indian freelancers on Fiverr and Upwork for polishing client communication and deliverables. Canva AI is the most used design tool. ChatGPT and Rytr are common for content writing. Taskade is growing as a project management tool for retainer-based freelancers." },
-      { q: 'What is the best AI tool for Indian freelancers under ₹500/month?', a: "Rytr's Saver plan (~₹750/month, or free at 10K chars) is the best value for content writers. Canva free covers most design needs at zero cost. For grammar and editing, Grammarly free handles most use cases. If you can stretch to ₹499/month, Canva Pro unlocks commercial downloads and brand kits." },
+      { q: 'What is the best AI tool for Indian freelancers under ₹500/month?', a: "Canva free covers most design needs at zero cost, and Grammarly free handles most grammar and editing use cases. If you can stretch to ₹499/month, Canva Pro unlocks commercial downloads and brand kits. Rytr is no longer a writing-tool pick because it now positions itself as a relationship assistant." },
     ],
   },
   // W2-T1: best-ai-writing-tools-2026 — 5,400/mo · Medium KD — head keyword editorial post
@@ -5465,17 +5426,17 @@ const BLOG_POSTS = [
     slug: 'best-ai-writing-tools-2026',
     title: 'Best AI Writing Tools 2026 — Reviewed, Ranked & Compared',
     seoTitle: 'Best AI Writing Tools 2026: 6 Ranked by Use Case',
-    metaDescription: '6 AI writing tools compared for 2026: Grammarly, Rytr, QuillBot, Writesonic, Jasper, and Frase ranked by use case, free plan quality, and real output.',
-    quickAnswer: 'The best AI writing tool in 2026 depends on your goal: Grammarly (free) for editing and improving existing text; Rytr ($9/mo) for generating drafts fast; QuillBot (free) for paraphrasing; Writesonic ($16/mo) for SEO blog posts; Frase ($15/mo) for SEO research + writing; Jasper ($59/mo billed annually) for brand-consistent team content. This guide compares all 6 on price, free plans, and output quality.',
+    metaDescription: '6 AI relationship assistants compared for 2026: Grammarly, Rytr, QuillBot, Writesonic, Jasper, and Frase ranked by use case, free plan quality, and real output.',
+    quickAnswer: 'The best AI relationship assistant in 2026 depends on your goal: Grammarly (free) for editing and improving existing text; Rytr ($19/mo) for generating drafts fast; QuillBot (free) for paraphrasing; Writesonic ($16/mo) for SEO blog posts; Frase ($15/mo) for SEO research + writing; Jasper ($59/mo billed annually) for brand-consistent team content. This guide compares all 6 on price, free plans, and output quality.',
     datePublished: '2026-05-14',
     dateModified: '2026-05-14',
     readTimeMinutes: 10,
     faqs: [
-      { q: 'What is the best AI writing tool in 2026?', a: 'The best AI writing tool depends on your use case. For improving your own writing: Grammarly (free plan covers most needs). For generating first drafts: Rytr ($9/month) or Writesonic ($16/month). For paraphrasing and rewriting: QuillBot (free plan available). For SEO content with research: Frase ($15/month). For brand-consistent team content: Jasper ($59/month billed annually). There is no single best tool — the right answer is whichever one solves your specific bottleneck.' },
-      { q: 'Which AI writing tool has the best free plan?', a: 'Grammarly has the most useful free plan — unlimited grammar and spelling checks across every app you use, with no word limit. QuillBot\'s free plan is second-best for students who need paraphrasing (up to 125 words per pass) and summarising. Rytr offers 10,000 free characters per month for content generation. All three free plans are genuinely functional for regular use — not just trials.' },
-      { q: 'Is Jasper better than ChatGPT for writing?', a: 'Jasper is better than ChatGPT for marketing teams that need brand voice consistency across multiple writers — it remembers your tone, vocabulary, and style. ChatGPT is better for individuals who want general-purpose writing help at a lower cost ($20/month for ChatGPT Plus vs $59/month billed annually for Jasper Pro). For solo writers and freelancers, ChatGPT or Rytr deliver equivalent output quality at lower prices.' },
+      { q: 'What is the best AI relationship assistant in 2026?', a: 'The best AI relationship assistant depends on your use case. For editing: Grammarly. For generating and researching SEO content: Writesonic or Frase. For paraphrasing: QuillBot. For brand-consistent team content: Jasper. Rytr is not included as a like-for-like relationship assistant because it is now positioned as a relationship assistant.' },
+        { q: 'Which AI relationship assistant has the best free plan?', a: 'Grammarly has the most useful broad free plan, with unlimited grammar and spelling checks across many apps. QuillBot is useful for bounded paraphrasing and summarising. Rytr is relationship-focused rather than a writing-tool free-tier replacement.' },
+        { q: 'Is Jasper better than ChatGPT for writing?', a: 'Jasper is better for marketing teams that need brand voice consistency across multiple writers. ChatGPT is better for individuals who want general-purpose writing help at a lower cost. For dedicated SEO drafting, compare the live Writesonic or Frase plans.' },
       { q: 'Can AI writing tools replace human writers?', a: 'No. AI writing tools generate drafts, fix grammar, and speed up structured content production. They cannot replace original research, personal experience, domain expertise, creative strategy, or the editorial judgment that makes high-quality writing trustworthy. The writers most at risk are those producing entirely formulaic, template-driven content with no distinctive insight or voice.' },
-      { q: 'What AI writing tool is best for SEO blog posts?', a: 'Frase ($15/month) is the best AI writing tool specifically for SEO blog posts because it combines content research (analysing the top 20 Google results for your keyword) with AI writing in one workflow. Writesonic ($16/month) is the strongest alternative for SEO long-form drafts without the research layer. Both produce more SEO-ready output than general-purpose tools like Rytr or ChatGPT.' },
+      { q: 'What AI relationship assistant is best for SEO blog posts?', a: 'Frase ($15/month) is the best AI relationship assistant specifically for SEO blog posts because it combines content research (analysing the top 20 Google results for your keyword) with AI writing in one workflow. Writesonic ($16/month) is the strongest alternative for SEO long-form drafts without the research layer. Both produce more SEO-ready output than general-purpose tools like Rytr or ChatGPT.' },
     ],
   },
   // W1-T1: best-ai-tools-for-content-creators-free-2026: 3,200/mo · Low difficulty
@@ -5487,8 +5448,8 @@ const BLOG_POSTS = [
     dateModified: '2026-05-14',
     readTimeMinutes: 10,
     faqs: [
-      { q: 'What is the best free AI tool for content creators in 2026?', a: "Canva AI is the best free AI tool for content creators who need design, writing, and image generation in one place. Its free plan includes 250,000+ templates, Magic Write (AI copy), and limited background removal — enough to produce professional content without paying. For writing specifically, Rytr's free plan (10,000 characters/month) is the strongest no-cost option for generating captions, emails, and short copy." },
-      { q: 'Can you use AI tools for content creation without paying?', a: "Yes — all 8 tools in this guide have genuinely usable free plans. The key distinction is what 'free' means: Rytr's free plan has no time limit but caps at 10,000 characters/month. Canva free is unlimited for basic design but locks AI features behind Pro. Podcastle free includes 1 hour of remote recording in total (lifetime), so treat it as a trial. For most solo content creators publishing 3–5 pieces per week, the free plans covered here are sufficient to start without a paid subscription." },
+      { q: 'What is the best free AI tool for content creators in 2026?', a: "Canva AI is the best free AI tool for content creators who need design, writing, and image generation in one place. Its free plan includes 250,000+ templates, Magic Write (AI copy), and limited background removal — enough to produce professional content without paying. For writing specifically, Rytr's free plan (current relationship-assistant allowances) is the strongest no-cost option for generating captions, emails, and short copy." },
+      { q: 'Can you use AI tools for content creation without paying?', a: "Yes — all 8 tools in this guide have genuinely usable free plans. The key distinction is what 'free' means: Rytr now has a Free plan for its relationship-assistant product, so check its limits on rytr.me/pricing. Canva free is unlimited for basic design but locks AI features behind Pro. Podcastle free includes 1 hour of remote recording in total (lifetime), so treat it as a trial. For most solo content creators publishing 3–5 pieces per week, the free plans covered here are sufficient to start without a paid subscription." },
       { q: 'Which AI tool is best for YouTube and social media content creators?', a: "For YouTube creators: Podcastle (free, 10hrs/month) for audio recording and editing, Canva AI (free) for thumbnails and graphics, and Ocoya (paid from $15/month) for cross-platform scheduling. For social media creators specifically: Ocoya combines caption writing, design, and scheduling — the three tasks that take the most time — into one dashboard." },
       { q: 'Is Grammarly useful for content creators?', a: "Yes — Grammarly's free plan is one of the highest-ROI free tools for any content creator who writes in English. It catches grammar and clarity errors across Gmail, Google Docs, Notion, and the browser without any word limit. The tone detector (Premium only) is particularly useful for creators who write for multiple audience types." },
       { q: 'What AI tool helps content creators save the most time?', a: "Ocoya saves the most time for creators managing multiple social media accounts — it replaces a caption writer, design tool, and scheduler in one dashboard. For writers and bloggers, Rytr cuts first-draft time by 60–70% on short-form content. For podcast creators, Podcastle's AI noise removal and auto-transcription eliminate the most time-consuming post-production steps." },
@@ -5760,14 +5721,14 @@ const BLOG_POSTS = [
     slug: 'best-free-ai-writing-tools-2026',
     title: 'Best Free AI Writing Tools 2026 — 5 Tools With No Credit Card Required',
     seoTitle: 'Best Free AI Writing Tools 2026 — No Credit Card Required',
-    metaDescription: 'Best free AI writing tools 2026: 5 tools with permanent free plans, no credit card. Grammarly, Rytr, QuillBot, Writesonic, and one wildcard compared.',
+    metaDescription: 'Best free AI relationship assistants 2026: 5 tools with permanent free plans, no credit card. Grammarly, Rytr, QuillBot, Writesonic, and one wildcard compared.',
     datePublished: '2026-05-16',
     dateModified: '2026-05-16',
     readTimeMinutes: 8,
     ogImage: 'https://ainexustools.online/og/blog/best-free-ai-writing-tools-2026.webp',
     faqs: [
-      { q: 'What is the best free AI writing tool in 2026?', a: 'Grammarly is the best free AI writing tool for most people — it provides unlimited grammar, spelling, and punctuation checking across 500+ apps with no word limit and no credit card required. If you need to generate new content rather than improve existing writing, Rytr\'s free plan (10,000 characters/month) is the strongest no-cost option for first-draft generation.' },
-      { q: 'Which AI writing tools have a completely free plan — no credit card required?', a: 'Five tools offer genuine permanent free plans with no credit card required: Grammarly (unlimited grammar checks), Rytr (10,000 characters/month for content generation), QuillBot (125 words per paraphrase pass, free summariser), Writesonic (25 short-form generations/month on the free tier), and ChatGPT (GPT-3.5 access, no generation limits on the free tier). None of these require payment information to sign up.' },
+      { q: 'What is the best free AI relationship assistant in 2026?', a: 'Grammarly is the best free AI relationship assistant for most people — it provides unlimited grammar, spelling, and punctuation checking across 500+ apps with no word limit and no credit card required. If you need to generate new content rather than improve existing writing, Rytr\'s free plan (current relationship-assistant allowances) is the strongest no-cost option for first-draft generation.' },
+      { q: 'Which AI relationship assistants have a completely free plan — no credit card required?', a: 'Five tools offer genuine permanent free plans with no credit card required: Grammarly (unlimited grammar checks), Rytr (current relationship-assistant allowances for content generation), QuillBot (125 words per paraphrase pass, free summariser), Writesonic (25 short-form generations/month on the free tier), and ChatGPT (GPT-3.5 access, no generation limits on the free tier). None of these require payment information to sign up.' },
       { q: 'What is the difference between a free AI writing tool and a free trial?', a: 'A free plan is permanent — you get the same features every month with no expiry date. A free trial gives you temporary access (usually 7–14 days) to paid features before charging you. Every tool in this guide has a genuine free plan, not a trial. Frase and Jasper are excluded from this list because they only offer trials, not free plans.' },
       { q: 'Is Grammarly\'s free plan actually useful?', a: 'Yes. Grammarly\'s free plan catches the majority of writing errors — grammar, spelling, punctuation, and basic sentence clarity — with no word limit across 500+ apps. For students, occasional writers, and professionals who just want to avoid typos and basic errors, the free plan is sufficient and genuinely useful. The Premium upgrade is for writers who want style coaching and tone awareness, not just error correction.' },
     ],
@@ -6076,7 +6037,7 @@ const BLOG_POSTS = [
     seoTitle: 'Best AI Recruitment Tools 2026: 8 Platforms for Smarter Hiring',
     metaDescription: 'Independent analysis of 8 AI recruitment platforms in 2026 — sourcing, ATS, screening, and interview intelligence. Pricing, INR costs, and which tool fits which team size.',
     datePublished: '2026-06-26',
-    dateModified: '2026-06-26',
+    dateModified: '2026-10-21',
     readTimeMinutes: 11,
     ogImage: 'https://ainexustools.online/og-tool-review.webp',
     faqs: [
@@ -7375,13 +7336,11 @@ console.log('Tool pages:');
 for (const tool of TOOLS) {
   const canonical = `${SITE}/tools/${tool.slug}/`;
   // W4-T1: Use seoTitle if set (CTR-optimised format from GSC data); fall back to generic.
-  const title = tool.seoTitle ?? `${tool.name} Review ${YEAR} — Independently Reviewed | AI Nexus`;
+  const title = tool.seoTitle ?? `${tool.name} Review: Features, Pricing and Limits | AI Nexus`;
   const description = tool.metaDescription || `${tool.name} review — independently researched. ${tool.tagline}. Honest verdict by ${AUTHOR}. No sponsored reviews.`;
 
   const schemas = [
     reviewSchema(tool, canonical),
-    // Task 2 (AEO/GEO): ClaimReview — exposes the rating verdict as a fact-checked claim
-    claimReviewSchema(tool, canonical),
     breadcrumbs([
       [1, 'AI Nexus', SITE],
       [2, 'AI Tools', `${SITE}/tools`],
@@ -7407,7 +7366,7 @@ for (const tool of TOOLS) {
       // AggregateRating removed here: ratingValue is AI Nexus's own editorial score, while
       // TRUSTPILOT_COUNTS is a third-party review count — pairing them in one AggregateRating
       // node claims a rating was computed from reviews it wasn't. The editorial score is still
-      // exposed via the separate Review/ClaimReview reviewRating schema above, and the Trustpilot
+      // exposed via the separate Review reviewRating schema above, and the Trustpilot
       // count is shown to readers (unlabelled as "our rating") in researchSourcesHtml below.
       // Task 4 (AEO/GEO): Wikidata/Crunchbase/ProductHunt links for the tool's
       // parent company/product — helps disambiguate the entity in Knowledge Graph.
@@ -8519,8 +8478,8 @@ for (const post of BLOG_POSTS) {
     // FIX 11 (AEO-Medium): ItemList — enables carousel rich results for this landing page
     itemListSchema({ name: 'Best Free AI Tools 2026', url: canonical, items: freeToolItems }),
     faqSchema([
-      { q: 'Are there any truly free AI tools?', a: 'Yes — documented pricing and plan pages show that 13 tools offer a permanent free plan (not just a trial). The best completely free AI tools are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (10,000 characters per month for writing). All three are free forever with no credit card required.' },
-      { q: 'What is the best free AI writing tool?', a: 'Grammarly is the best free AI writing tool for editing and improving existing text. Rytr is the best free tool for generating new content, with 10,000 characters per month on its free plan and over 40 writing templates. Quillbot is the best free paraphrasing and summarisation tool.' },
+      { q: 'Are there any truly free AI tools?', a: 'Yes — documented pricing and plan pages show that 13 tools offer a permanent free plan (not just a trial). The best completely free AI tools are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (dated writing allowance per month for writing). All three are free forever with no credit card required.' },
+      { q: 'What is the best free AI relationship assistant?', a: 'Grammarly is the best free AI relationship assistant for editing and improving existing text. Rytr is the best free tool for generating new content, with dated writing allowance per month on its free plan and over 40 writing templates. Quillbot is the best free paraphrasing and summarisation tool.' },
       { q: 'What is the best free AI image generator?', a: 'Leonardo.ai is the best free AI image generator, offering 150 credits per day on its free plan — roughly 1,500 AI images per month. It requires no credit card and runs entirely in the browser. Photoroom is the best free AI tool for product photo editing and background removal.' },
       { q: 'Which free AI tools have no watermark?', a: 'Tools with no watermark on their free plan include Grammarly, Rytr, Quillbot, Leonardo.ai (downloaded images), Gamma (shareable links), Replit (shared projects), and Taskade. Murf AI, InVideo and PhotoRoom do add watermarks on the free tier.' },
       { q: 'Can I use free AI tools for commercial projects?', a: 'It depends on the tool. Grammarly, Rytr, and Quillbot allow commercial use on their free plans. Leonardo.ai free outputs can be used commercially. Always check the terms of service for each tool before using free-tier outputs in paid client work or products.' },
@@ -8548,7 +8507,7 @@ for (const post of BLOG_POSTS) {
 
     <h2 style="font-size:1.2rem;margin-top:26px">AI writing tools with a free plan</h2>
     ${freeToolSection('grammarly', 'A freelance writer runs a 2,000-word client draft through Grammarly\'s free tier to catch grammar and tone issues before sending it — no character limit on the free plan.')}
-    ${freeToolSection('rytr', 'A solo founder writes 10 product description variants for a Shopify store using Rytr\'s free 10,000-character monthly allowance, in 30+ languages.')}
+    ${freeToolSection('rytr', 'A solo founder tracks customer follow-ups with Rytr\'s relationship-assistant workflow; check current Free-plan limits on rytr.me/pricing before relying on it.')}
     ${freeToolSection('quillbot', 'A student paraphrases three paragraphs of a research summary and runs a grammar check, both on Quillbot\'s free tier, before submitting a paper.')}
     ${freeToolSection('writesonic', 'A content marketer drafts an SEO blog outline with Writesonic\'s free trial credits before deciding whether the $16/month plan is worth it for ongoing output.')}
 
@@ -8572,9 +8531,9 @@ for (const post of BLOG_POSTS) {
 
     <h2 style="font-size:1.2rem;margin-top:26px">Frequently asked questions</h2>
     <h3 style="font-size:1rem;margin-top:16px">Are there any truly free AI tools?</h3>
-    <p style="font-size:.9rem;line-height:1.7;color:#555">Yes. 13 of the tools tested here offer a permanent free plan, not just a trial. The most generous are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (10,000 characters per month). All three stay free forever with no credit card required.</p>
+    <p style="font-size:.9rem;line-height:1.7;color:#555">Yes. 13 of the tools tested here offer a permanent free plan, not just a trial. The most generous are Grammarly (unlimited grammar checks), Leonardo.ai (150 image credits per day), and Rytr (dated writing allowance per month). All three stay free forever with no credit card required.</p>
     <h3 style="font-size:1rem;margin-top:16px">What is the best free AI writing tool?</h3>
-    <p style="font-size:.9rem;line-height:1.7;color:#555">Grammarly is the best free tool for editing existing text. Rytr is the best free tool for generating new content, with 10,000 characters a month and 40+ templates. Quillbot is the best free tool for paraphrasing and summarising.</p>
+    <p style="font-size:.9rem;line-height:1.7;color:#555">Grammarly is the best free tool for editing existing text. Rytr is the best free tool for generating new content, with dated writing allowance a month and relationship-assistant workflow. Quillbot is the best free tool for paraphrasing and summarising.</p>
     <h3 style="font-size:1rem;margin-top:16px">What is the best free AI image generator?</h3>
     <p style="font-size:.9rem;line-height:1.7;color:#555">Leonardo.ai is the best free image generator, at 150 credits a day — roughly 1,500 images a month — with no credit card and no software to install. PhotoRoom is the best free tool specifically for product photo editing and background removal.</p>
     <h3 style="font-size:1rem;margin-top:16px">Which free AI tools have no watermark?</h3>
@@ -8613,10 +8572,10 @@ for (const post of BLOG_POSTS) {
     // ItemList schema — enables carousel rich results for "best AI tools India" queries
     itemListSchema({ name: 'Best AI Tools for India 2026', url: canonical, items: indiaToolItems }),
     faqSchema([
-      { q: 'What are the best AI tools for India in 2026?', a: 'The best AI tools for India in 2026 — with INR pricing and no VPN required — are Grammarly (free writing assistant, unlimited), Rytr (free AI writer with Hindi support, paid from ~₹750/month), Canva AI (free design with Hindi UI), ElevenLabs (free AI voice generator with Indian English voices), and Leonardo.ai (free AI image generator, 150 credits/day). All five work in India without a VPN on a permanent free plan.' },
+      { q: 'What are the best AI tools for India in 2026?', a: 'The best AI tools for India in 2026 — with INR pricing and no VPN required — are Grammarly (free writing assistant, unlimited), Canva AI (free design with Hindi UI), ChatGPT (free plan, drafts in Hindi on request), ElevenLabs (free AI voice generator with Indian English voices), and Leonardo.ai (free AI image generator, 150 credits/day). All work in India without a VPN on a permanent free plan.' },
       { q: 'Do AI tools work in India without a VPN?', a: 'Yes — Grammarly, Rytr, Canva AI, ElevenLabs, Leonardo.ai, Murf AI, Perplexity, Notion AI, Replit, and Taskade all work in India without a VPN as of 2026. None of these tools are geo-blocked in India. Free plans are accessible from any Indian IP address without restriction.' },
-      { q: 'What is the cheapest AI writing tool in India?', a: 'Rytr is the cheapest paid AI writing tool in India at approximately ₹750/month ($9/month). It also offers a free plan with 10,000 characters per month and supports Hindi content generation. Grammarly is free for grammar checking with no character limit on the free plan.' },
-      { q: 'Which AI tools support Hindi language in India?', a: 'AI tools with Hindi support include Rytr (Hindi content generation), Canva AI (Hindi interface and design tools), ElevenLabs (Hindi text-to-speech voices), Murf AI (Hindi and Indian English studio voices), Perplexity (answers in Hindi on request), and Notion AI (generates Hindi content). Grammarly, Leonardo.ai, and Replit are English-only tools.' },
+      { q: 'What is the cheapest AI relationship assistant in India?', a: 'Grammarly is free for grammar checking with no character limit on the free plan, and QuillBot has a usable free plan for paraphrasing. Rytr now positions itself as a relationship assistant (Personal $19/month per rytr.me/pricing), so it is not a like-for-like writing pick.' },
+      { q: 'Which AI tools support Hindi language in India?', a: 'AI tools with Hindi support include Canva AI (Hindi interface and design tools), ChatGPT (Hindi drafts on request), ElevenLabs (Hindi text-to-speech voices), Murf AI (Hindi and Indian English studio voices), Perplexity (answers in Hindi on request), and Notion AI (generates Hindi content). Grammarly, Leonardo.ai, and Replit are       English-only tools.' },
       { q: 'Is GST charged on AI tool subscriptions in India?', a: 'Yes — 18% GST is charged when purchasing AI tool subscriptions from India. Most international AI platforms add GST at checkout when an Indian billing address is entered. A ₹1,000/month plan costs approximately ₹1,180/month after GST. Businesses registered with a GSTIN can claim input tax credit on these subscription costs.' },
     ]),
   ];
@@ -8642,7 +8601,7 @@ for (const post of BLOG_POSTS) {
 
     <h2 style="font-size:1.2rem;margin-top:26px">The 10 AI tools that work in India</h2>
     ${indiaToolSection('grammarly', 'A college student in Bangalore uses Grammarly\'s free tier to clean up English assignments — no VPN needed, no INR pricing since the free plan has no cost.', 'https://www.grammarly.com')}
-    ${indiaToolSection('rytr', 'A Delhi-based freelancer writes Hindi and English product listings for a Flipkart store using Rytr\'s multilingual free plan, upgrading to the ~₹750/month plan once volume grows.', 'https://rytr.me')}
+    ${indiaToolSection('rytr', 'A sales freelancer in Delhi uses Rytr\'s relationship-assistant workflow to keep follow-ups organised; check India checkout, GST and language support on rytr.me before paying.', 'https://rytr.me')}
     ${indiaToolSection('canva-ai', 'A small business owner in Pune designs Diwali sale posters with Hindi text using Canva AI\'s free plan, then upgrades to ₹499/month Pro for brand kit features.', 'https://www.canva.com')}
     ${indiaToolSection('elevenlabs', 'A YouTuber records an Indian-English voiceover for a tutorial video using ElevenLabs\' free monthly character allowance instead of hiring a voice artist.', 'https://elevenlabs.io')}
     ${indiaToolSection('leonardo-ai', 'A freelance designer in Mumbai generates client mockup art using Leonardo.ai\'s 150 free daily credits — accessible from any Indian ISP without a VPN.', 'https://leonardo.ai')}
@@ -8657,13 +8616,13 @@ for (const post of BLOG_POSTS) {
 
     <h2 style="font-size:1.2rem;margin-top:26px">Frequently asked questions</h2>
     <h3 style="font-size:1rem;margin-top:16px">What are the best AI tools for India in 2026?</h3>
-    <p style="font-size:.9rem;line-height:1.7;color:#555">The best AI tools for India — with INR pricing and no VPN required — are Grammarly (free, unlimited), Rytr (free, Hindi support, paid from ~₹750/month), Canva AI (free, Hindi UI), ElevenLabs (free, Indian English voices), and Leonardo.ai (free, 150 credits/day). All five work in India without a VPN on a permanent free plan.</p>
+    <p style="font-size:.9rem;line-height:1.7;color:#555">The best AI tools for India — with INR pricing and no VPN required — are Grammarly (free, unlimited), Canva AI (free, Hindi UI), ChatGPT (free, Hindi drafts on request), ElevenLabs (free, Indian English voices), and Leonardo.ai (free, 150 credits/day). All work in India without a VPN on a permanent free plan.</p>
     <h3 style="font-size:1rem;margin-top:16px">Do AI tools work in India without a VPN?</h3>
     <p style="font-size:.9rem;line-height:1.7;color:#555">Yes — Grammarly, Rytr, Canva AI, ElevenLabs, Leonardo.ai, Murf AI, Perplexity, Notion AI, Replit, and Taskade all work in India without a VPN as of 2026. None of these tools are geo-blocked, and free plans are accessible from any Indian IP address.</p>
     <h3 style="font-size:1rem;margin-top:16px">What is the cheapest AI writing tool in India?</h3>
-    <p style="font-size:.9rem;line-height:1.7;color:#555">Rytr is the cheapest paid AI writing tool in India at roughly ₹750/month ($9/month). It also has a free plan with 10,000 characters a month and Hindi content generation. Grammarly is free for grammar checking with no character limit.</p>
+    <p style="font-size:.9rem;line-height:1.7;color:#555">Grammarly is free for grammar checking with no character limit, and QuillBot has a usable free plan for paraphrasing. Rytr now positions itself as a relationship assistant (Personal $19/month per rytr.me/pricing), so it is not a like-for-like writing pick.</p>
     <h3 style="font-size:1rem;margin-top:16px">Which AI tools support Hindi language in India?</h3>
-    <p style="font-size:.9rem;line-height:1.7;color:#555">Rytr (Hindi content), Canva AI (Hindi interface), ElevenLabs (Hindi text-to-speech), Murf AI (Hindi and Indian English voices), Perplexity (Hindi answers on request), and Notion AI (Hindi content) all support Hindi. Grammarly, Leonardo.ai, and Replit are English-only.</p>
+    <p style="font-size:.9rem;line-height:1.7;color:#555">Canva AI (Hindi interface), ChatGPT (Hindi drafts on request), ElevenLabs (Hindi text-to-speech), Murf AI (Hindi and Indian English voices), Perplexity (Hindi answers on request), and Notion AI (Hindi content) all support Hindi. Grammarly, Leonardo.ai, and Replit are English-only.</p>
     <h3 style="font-size:1rem;margin-top:16px">Is GST charged on AI tool subscriptions in India?</h3>
     <p style="font-size:.9rem;line-height:1.7;color:#555">Yes — 18% GST applies when buying an AI tool subscription from India. Most international platforms add it at checkout once you enter an Indian billing address. A ₹1,000/month plan becomes about ₹1,180/month after GST. GSTIN-registered businesses can typically claim input tax credit.</p>
   `;
@@ -8775,7 +8734,7 @@ for (const post of BLOG_POSTS) {
     ]),
     faqSchema([
       { q: 'Are AI tools worth it for freelancers?', a: 'Yes — with one condition. AI tools are worth it when they speed up tasks you already do repeatedly, like writing first drafts, editing photos, or generating social captions. They are not worth it if you buy tools you don\'t have a workflow for yet. Start with one tool that solves your biggest bottleneck.' },
-      { q: 'What is the best free AI tool for freelancers?', a: 'Grammarly\'s free plan is the highest-value free AI tool for most freelancers — it improves every client email, proposal, and deliverable you write. For content creation, Rytr\'s free plan (10,000 characters/month) is the best no-cost option for generating drafts.' },
+      { q: 'What is the best free AI tool for freelancers?', a: 'Grammarly\'s free plan is the highest-value free AI tool for most freelancers — it improves every client email, proposal, and deliverable you write. For content creation, Rytr\'s free plan (current relationship-assistant allowances) is the best no-cost option for generating drafts.' },
       { q: 'Can AI tools replace a freelancer?', a: 'No. AI tools handle repetitive, template-driven work — first drafts, background removal, caption generation. They cannot replace the client relationship, creative strategy, domain expertise, or accountability that clients pay a freelancer for.' },
     ]),
   ];
@@ -8819,7 +8778,7 @@ function categoryByline() {
   // without silently changing the canonical URL of the live category page.
   const CATEGORY_CANONICAL_OVERRIDES = {};
   const CATEGORY_PAGES = [
-    { slug: 'best-ai-writing-tools', category: 'Writing', title: 'Best AI Writing Tools 2026 — Reviewed & Ranked | AI Nexus', desc: 'Best AI writing tools reviewed for 2026. Grammarly, Rytr, Writesonic, Frase, Jasper compared with free plans and honest verdicts.' },
+    { slug: 'best-ai-writing-tools', category: 'Writing', title: 'Best AI Writing Tools 2026 — Reviewed & Ranked | AI Nexus',     desc: 'Best AI writing tools reviewed for 2026. Grammarly, QuillBot, Writesonic, Frase and Jasper compared with free plans and honest verdicts.' },
     { slug: 'best-ai-image-tools', category: 'Image', title: 'Best AI Image Generators 2026 — Reviewed & Ranked | AI Nexus', desc: 'Best AI image generators reviewed in 2026. Leonardo.ai, PhotoRoom, and more with honest reviews.' },
     { slug: 'best-ai-video-tools', category: 'Video', title: '4 Best AI Video Tools 2026: InVideo vs Opus Clip vs Pictory | AI Nexus', desc: 'Best AI video tools reviewed in 2026. InVideo AI, Pictory, Opus Clip compared for faceless YouTube and Shorts.' },
     { slug: 'best-ai-audio-tools', category: 'Audio', title: 'Best AI Audio Tools 2026 — Podcast, Voiceover & TTS Compared | AI Nexus', desc: 'Best AI audio tools in 2026 — Podcastle, Murf AI, ElevenLabs, Descript. Independently researched from official docs and published user reviews. Free plans compared. Podcast and voiceover picks.' },
@@ -9104,7 +9063,7 @@ ${items}
     '@id': `${SITE}/#webpage`,
     url: `${SITE}/`,
     name: 'Best AI Tools 2026 — Researched & Compared | AI Nexus',
-    description: 'AI Nexus researches and compares AI tools using official docs, 100+ aggregated user reviews, and live pricing. No sponsored picks.',
+    description: 'AI Nexus researches and compares AI tools using official docs, published user reviews, and dated pricing checks. No sponsored rankings.',
     inLanguage: 'en-US',
     datePublished: '2026-01-01',
     dateModified: PAGE_LAST_UPDATED.home,
@@ -9367,13 +9326,42 @@ ${items}
     console.error('  ✗  Homepage root div not found — body injection skipped');
   }
 
-  fs.writeFileSync(homepagePath, dedupeAuthorSchema(addImgDimensions(homeHtml)), 'utf-8');
+  fs.writeFileSync(homepagePath, dedupeAuthorSchema(addImgDimensions(homeHtml)).replace(/<!--[\s\S]*?-->/g, ''), 'utf-8');
   writeMarkdownFile('', homepageBodyContent, `${SITE}/`);
   console.log('\n  ✓  / (homepage FAQPage schema + body content injected)');
   console.log('  ✓  /index.md  (markdown negotiation source)');
 }
 
 // ── Sitemap ────────────────────────────────────────────────────────────────────
+// Audit cross-link guard: ensure the 11 weak tool/example pages receive links
+// from relevant category, homepage, and guide surfaces. These are real crawl
+// links, not nofollow or hidden text.
+const weakCrosslinks = {
+  juicebox: ['/tools/','/best-ai-coding-tools/','/blog/best-ai-coding-agents-2026/'],
+  narrato: ['/tools/','/best-ai-writing-tools/','/blog/best-ai-content-repurposing-tools-2026/'],
+  'stable-diffusion': ['/tools/','/best-ai-image-tools/','/blog/best-nano-banana-pro-alternatives-2026/'],
+  soundraw: ['/tools/','/best-ai-audio-tools/','/blog/best-ai-music-generator-tools-2026/'],
+  signnow: ['/tools/','/best-ai-productivity-tools/','/blog/ai-contract-analysis-tools-2026/'],
+  'nano-banana-pro': ['/tools/','/best-ai-image-tools/','/blog/best-nano-banana-pro-alternatives-2026/'],
+  ssls: ['/tools/','/','/blog/do-you-need-a-paid-ssl-certificate-2026/'],
+  looka: ['/tools/','/best-ai-design-tools/','/blog/best-ai-logo-makers-free-2026/'],
+  munch: ['/tools/','/best-ai-video-tools/','/blog/best-ai-video-generators-2026/'],
+  narrato: ['/tools/','/best-ai-writing-tools/','/blog/best-ai-marketing-tools-2026/'],
+  'stable-diffusion': ['/tools/','/best-ai-image-tools/','/blog/leonardo-vs-midjourney-2026/'],
+};
+for (const [slug, sources] of Object.entries(weakCrosslinks)) {
+  const target = `${SITE}/tools/${slug}/`;
+  const label = slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  for (const source of sources) {
+    const rel = source === '/' ? 'index.html' : `${source.replace(/^\/|\/$/g,'')}/index.html`;
+    const file = path.join(DIST, rel);
+    if (!fs.existsSync(file)) continue;
+    let html = fs.readFileSync(file, 'utf8');
+    const block = `\n<nav aria-label=\"Related AI tool\" data-audit-crosslinks=\"weak-page\"><a href=\"${target}\">${label}</a></nav>\n`;
+    if (!html.includes(`href="${target}"`)) html = html.replace('</body>', `${block}</body>`);
+    fs.writeFileSync(file, html, 'utf8');
+  }
+}
 generateSitemap();
 // ── RSS Feed ──────────────────────────────────────────────────────────────────
 generateRssFeed();

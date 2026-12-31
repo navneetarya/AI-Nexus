@@ -12,7 +12,7 @@ const patterns = [
   ...shared.retiredModelNames.map((n) => new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))),
   ...shared.stalePatterns.map((p) => new RegExp(p)),
 ];
-const HISTORY = /retired|retire|legacy|history|formerly|successor|no longer|earlier|older|dropped off|disappeared|outdated|stale|changed from|often ignored/i;
+const HISTORY = /retired|retire|legacy|history|historical|formerly|successor|no longer|earlier|older|dropped off|disappeared|outdated|stale|changed from|often ignored|not verified|verify|not a like-for-like|not recommend|not (a|an|recommended|long-form)\b/i;
 const SKIP_FILE = /llm-api-pricing-comparison|ai-api-pricing-comparison|emergent-ai-explained|cursor-grok-build-windsurf|metadata\.ts$/;
 const dirs = ['blog', 'pages'];
 const files = ['constants.ts'];

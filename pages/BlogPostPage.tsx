@@ -208,7 +208,7 @@ function autoLinkToolMentions(html: string, accentColor: string): string {
 
       for (const [name, slug] of entries) {
         if (linked.has(name)) continue;
-        const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\$&');
         const m = new RegExp(`\\b${escaped}\\b`, 'i').exec(text);
         if (m) {
           matches.push({ start: m.index, end: m.index + m[0].length, name, slug, original: m[0] });
@@ -427,7 +427,7 @@ export function BlogPostPage({ post, navigate, isDark, toggleTheme }: BlogPostPa
       datePublished: post.datePublished,
       dateModified: post.dateModified,
       // FIX 2 (SEO-High): wordCount + image added — recommended by Google's Article rich result spec
-      wordCount: (post as any).wordCount || 1800,
+      wordCount: post.wordCount || post.content.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length,
       image: {
         '@type': 'ImageObject',
         url: `${SITE_CONFIG.siteUrl}/og-image.png`,

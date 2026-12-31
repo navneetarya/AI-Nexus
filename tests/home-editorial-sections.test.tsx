@@ -29,7 +29,7 @@ describe('HomeEditorialSections', () => {
 
   it('fills in variables (no raw {{...}} left, tool count shown)', () => {
     expect(html).not.toContain('{{');
-    expect(html).toContain('All 81 tools verified');
+    expect(html).toContain('Research based on official docs');
   });
 
   it('renders nothing until the tool list has loaded', () => {

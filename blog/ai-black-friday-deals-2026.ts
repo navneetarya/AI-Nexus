@@ -62,21 +62,23 @@ const post: BlogPost = {
   outboundCitations: [
     { url: 'https://elevenlabs.io/black-friday-promo', label: 'ElevenLabs — Black Friday promotion' },
     { url: 'https://elevenlabs.io/pricing', label: 'ElevenLabs — Official pricing' },
+    { url: 'https://elevenlabs.io/terms', label: 'ElevenLabs — Terms of Service and commercial use' },
   ],
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Checked November 26, 2026. Prices and eligibility can change; confirm the vendor page at checkout. Affiliate disclosure: AI Nexus may earn a commission if you subscribe through a marked link. <a href="/disclosure/">How we pick and get paid</a>.</p>
-<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
-  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Deal window closing</strong>
-  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">ElevenLabs' own promotion page states this offer runs <strong>through December 1, 2026</strong>. That date has now passed (this page was updated December 9, 2026).</p>
-  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">If the promotional price no longer shows at checkout, the deal has expired. The annual plans then return to their regular $220 (Creator) and $990 (Pro) prices. Do not rely on this page alone once the stated end date has passed.</p>
-</div>
-<p><a href="${AFFILIATE_LINKS['elevenlabs']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit ElevenLabs plans →</a></p>
+<img fetchpriority="high" src="https://images.unsplash.com/photo-1607083206325-caf1edba7a0f?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A shopper comparing a limited-time software deal before checkout" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
 <h2 id="confirmed-deal">Confirmed deal: ElevenLabs</h2>
 <p>ElevenLabs' own Black Friday promotion confirms up to <strong>55% off Creator and Pro annual plans through December 1, 2026</strong>. The offer covers the first year, not every renewal.</p>
 <table><thead><tr><th>Plan</th><th>Promotional price</th><th>Normal annual price</th><th>Terms</th></tr></thead><tbody>
 <tr><td>Creator annual</td><td>$99 first year</td><td>$220</td><td>55% off; regular renewal afterward</td></tr>
 <tr><td>Pro annual</td><td>$445.50 first year</td><td>$990</td><td>55% off for eligible new/upgrading subscribers</td></tr>
 </tbody></table>
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin-bottom:20px;">
+  <strong style="color:#b45309;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Deal window closing</strong>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">ElevenLabs' own promotion page states this offer runs <strong>through December 1, 2026</strong>. That date has now passed (this page was updated December 9, 2026).</p>
+  <p style="margin:8px 0 0;font-size:14px;line-height:1.6;">If the promotional price no longer shows at checkout, the deal has expired. The annual plans then return to their regular $220 (Creator) and $990 (Pro) prices. Do not rely on this page alone once the stated end date has passed.</p>
+</div>
+<p><a href="${AFFILIATE_LINKS['elevenlabs']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Visit ElevenLabs plans →</a></p>
 <p>The deal is worth considering only if you already need the annual credit allowance. Do not buy a year just because the percentage looks large, and check the renewal amount before confirming payment.</p>
 <p><a href="${AFFILIATE_LINKS['elevenlabs']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Get ElevenLabs pricing →</a></p>
 <h2 id="how-we-verify">How this page verifies deals</h2>

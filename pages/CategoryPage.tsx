@@ -46,7 +46,7 @@ const CATEGORY_META: Record<string, CategoryMeta> = {
   [Category.WRITING]: {
     title: 'Best AI Writing Tools 2026',
     seoTitle: 'Best AI Writing Tools 2026 — Reviewed & Ranked | AI Nexus',
-    metaDescription: 'The best AI writing tools in 2026, tested and ranked. Compare Grammarly, Rytr, Writesonic, Jasper, Quillbot and more — with real output examples and honest reviews.',
+    metaDescription: 'The best AI relationship assistants in 2026, tested and ranked. Compare Grammarly, Rytr, Writesonic, Jasper, Quillbot and more — with real output examples and honest reviews.',
     h1: 'Best AI Writing Tools 2026',
     slug: 'best-ai-writing-tools',
     emoji: '✍️',

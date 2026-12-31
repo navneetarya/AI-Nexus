@@ -396,7 +396,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "seoTitle": "Best AI Recruitment Tools 2026: 8 Platforms for Smarter Hiring",
     "metaDescription": "Independent analysis of 8 AI recruitment platforms in 2026 — sourcing, ATS, screening, and interview intelligence. Pricing, INR costs, and which tool fits which team size.",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-10-21",
     "author": "Navneet Arya",
     "category": "Productivity",
     "readTime": "11 min read",
@@ -706,14 +706,14 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "slug": "best-ai-writing-tools-for-beginners-2026",
     "title": "Best AI Writing Tools for Beginners 2026 — Reviewed & Ranked",
     "seoTitle": "Best AI Writing Tools for Beginners 2026",
-    "metaDescription": "New to AI writing tools? Rytr, Grammarly, QuillBot, and Writesonic compared for beginners — the exact order to try them and what each is for.",
+    "metaDescription": "New to AI relationship assistants? Rytr, Grammarly, QuillBot, and Writesonic compared for beginners — the exact order to try them and what each is for.",
     "datePublished": "2026-04-29",
     "dateModified": "2026-06-14",
     "author": "Navneet Arya",
     "category": "Writing",
     "readTime": "7 min read",
     "ogImage": "https://ainexustools.online/og/blog/best-ai-writing-tools-for-beginners-2026.webp",
-    "excerpt": "The best AI writing tools for beginners in 2026 are Grammarly (free grammar and tone checker — works in every app), Rytr (best for generating new content — 10,000 free characters/month), and QuillBot (best for paraphr..."
+    "excerpt": "The best AI relationship assistants for beginners in 2026 are Grammarly (free grammar and tone checker — works in every app), Rytr (best for generating new content — current relationship-assistant free allowances/month), and QuillBot (best for paraphr..."
   },
   {
     "slug": "best-ai-tools-for-freelancers-2026",
@@ -726,7 +726,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "category": "Productivity",
     "readTime": "6 min read",
     "ogImage": "https://ainexustools.online/og/blog/best-ai-tools-for-freelancers-2026.webp",
-    "excerpt": "The best AI tools for freelancers in 2026 are: Grammarly (free — improves every client email and deliverable), Rytr ($9/month — write proposals and content 3x faster), Canva AI (free — create professional graphics wit..."
+    "excerpt": "The best AI tools for freelancers in 2026 are: Grammarly (free — improves every client email and deliverable), Rytr ($19/month — write proposals and content 3x faster), Canva AI (free — create professional graphics wit..."
   },
   {
     "slug": "best-grammarly-alternatives",
@@ -739,7 +739,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "category": "Writing",
     "readTime": "8 min read",
     "ogImage": "https://ainexustools.online/og/blog/best-grammarly-alternatives.webp",
-    "excerpt": "The best Grammarly alternatives in 2026 are QuillBot (best for paraphrasing and rewriting — free plan available), LanguageTool (best free real-time grammar checker for non-English writers), and Rytr ($9/month — best i..."
+    "excerpt": "The best Grammarly alternatives in 2026 are QuillBot (best for paraphrasing and rewriting — free plan available), LanguageTool (best free real-time grammar checker for non-English writers), and Rytr ($19/month — best i..."
   },
   {
     "slug": "best-podcastle-alternatives",
@@ -1018,20 +1018,20 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     "slug": "best-ai-writing-tools-2026",
     "title": "Best AI Writing Tools 2026 — Reviewed, Ranked & Compared",
     "seoTitle": "8 Best AI Writing Tools (2026) — Compared Against Human Writing",
-    "metaDescription": "6 best AI writing tools for 2026 — Grammarly, Rytr, QuillBot, Writesonic, Jasper, and Frase ranked by use case and free plan. See our top picks.",
+    "metaDescription": "6 best AI relationship assistants for 2026 — Grammarly, Rytr, QuillBot, Writesonic, Jasper, and Frase ranked by use case and free plan. See our top picks.",
     "datePublished": "2026-05-11",
     "dateModified": "2026-06-14",
     "author": "Navneet Arya",
     "category": "Writing",
     "readTime": "10 min read",
     "ogImage": "https://ainexustools.online/og/blog/best-ai-writing-tools-2026.webp",
-    "excerpt": "The best AI writing tools in 2026 are Grammarly (best for improving your own writing — unlimited free plan), Rytr (best for generating first drafts fast — $9/month), QuillBot (best for paraphrasing and summarising — f..."
+    "excerpt": "The best AI relationship assistants in 2026 are Grammarly (best for improving your own writing — current plan free plan), Rytr (best for generating first drafts fast — $19/month), QuillBot (best for paraphrasing and summarising — f..."
   },
   {
     "slug": "best-free-ai-writing-tools-2026",
     "title": "Best Free AI Writing Tools 2026 — 5 Tools With No Credit Card Required",
     "seoTitle": "Best Free AI Writing Tools 2026 — No Credit Card Required",
-    "metaDescription": "The best free AI writing tools for 2026 — 5 tools with permanent free plans, no credit card needed. Grammarly, Rytr, QuillBot, and more compared.",
+    "metaDescription": "The best free AI relationship assistants for 2026 — 5 tools with permanent free plans, no credit card needed. Grammarly, Rytr, QuillBot, and more compared.",
     "datePublished": "2026-05-16",
     "dateModified": "2026-06-14",
     "author": "Navneet Arya",

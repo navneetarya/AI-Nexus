@@ -80,7 +80,7 @@
         },
         {
           "name": "Rytr",
-          "text": "Rytr is the clearest value pick in the category. The $9/month Saver plan gives unlimited characters and 40+ templates for cold emails, ad copy, and social captions. The free plan gives 10,000 characters/month with no card required. Pick a content type, add a brief, and Rytr generates 3 variants in under 10 seconds. Past 800 words it tends to repeat itself, so it fits short-to-medium content better than long-form."
+          "text": "Rytr is now positioned as a relationship assistant, not a like-for-like relationship assistant. Its former $19/month Personal plan and relationship-assistant workflow are no longer part of its current verified positioning; confirm the Personal ($19/month) or Pro ($49/month) plan's features on rytr.me before recommending it."
         },
         {
           "name": "Quillbot",
@@ -104,8 +104,8 @@
         },
         {
           "name": "Rytr",
-          "price": "Free + $9/mo",
-          "bestFor": "Budget short-form drafts"
+          "price": "Free / $19 / $49 per month",
+          "bestFor": "Relationship assistant, not a writing tool"
         },
         {
           "name": "Quillbot",
@@ -121,7 +121,7 @@
       "mistakes": [
         "Do not buy Jasper if you are a solo writer. Its brand-voice features are built for teams, not individuals.",
         "Do not expect any tool to fact-check itself. Always verify names, numbers, and claims before you publish.",
-        "Do not skip the free plan. Grammarly, Rytr, and Quillbot all let you test real work before you pay."
+        "Do not skip the free plan. Grammarly and Quillbot both let you test real work before you pay."
       ],
       "faqs": [
         {

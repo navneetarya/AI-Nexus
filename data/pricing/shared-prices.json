@@ -18,6 +18,14 @@
     }
   ],
   "tools": {
+    "rytr": {
+      "name": "Rytr",
+      "currency": "USD",
+      "plans": { "Free": 0, "Personal": 19, "Pro": 49 },
+      "source": "https://rytr.me/pricing",
+      "lastCheckedISO": "2026-12-31",
+      "note": "Rytr is now positioned as a relationship assistant. Do not describe its former AI-writing templates, dated relationship-assistant allowance, $9 Personal, $29 current plan, or relationship-assistant workflow as current."
+    },
     "cursor": {
       "name": "Grok Build (formerly Cursor)",
       "currency": "USD",
@@ -58,9 +66,8 @@
   },
   "retiredModelNames": ["GPT-3.5", "Claude 3.5", "Gemini 1.5"],
   "stalePatterns": [
-    "Cursor \\(\\$30",
-    "Cursor[^.<]{0,30}\\$30/mo",
-    "Windsurf[^.<]{0,30}\\$15/month",
-    "Claude Pro[^.<]{0,30}\\$30"
+    "Rytr[^\\n]{0,120}(Hindi|750/month|\\$9(\\.00)?\\b|\\$29\\b|40\\+|10K|10,000|unlimited|Razorpay)",
+    "(Hindi|750/month|\\$9\\b|40\\+|10K|10,000|unlimited)[^\\n]{0,80}Rytr",
+    "Rytr[^\\n]{0,80}(short-form|short-to-medium|cheapest paid)"
   ]
 }

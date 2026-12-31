@@ -69,10 +69,10 @@
         {
           "type": "list",
           "items": [
-            "Best free AI tools: [Grammarly](/tools/grammarly/) (writing), [Leonardo.ai](/tools/leonardo-ai/) (images, 150 credits/day), [Rytr](/tools/rytr/) (10K chars/month)",
-            "Best value paid tier: $8–$20/month covers Rytr Saver, Canva Pro, ChatGPT Plus, and Claude Pro",
+            "Best free AI tools: [Grammarly](/tools/grammarly/) (writing), [Leonardo.ai](/tools/leonardo-ai/) (images, 150 credits/day), [Rytr](/tools/rytr/) (relationship assistant with a free plan)",
+            "Best value paid tiers: $8–$20/month covers Grok Plus, Canva Pro, ChatGPT Plus, and Claude Pro",
             "Top coding AI: [Grok Build (formerly Cursor)](/tools/cursor/) leads on multi-file refactoring; [GitHub Copilot](/tools/github-copilot/) for inline autocomplete at $10/month",
-            "All {{toolCount}} tools verified against official docs, G2 & Trustpilot review data, and current live pricing",
+            "Research based on official docs, published G2 & Trustpilot data, and per-page verification dates",
             "Research methodology aligns with [Schema.org Review](https://schema.org/Review) standards and [Google's helpful content guidelines](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)"
           ]
         }
@@ -185,9 +185,9 @@
             ],
             [
               "[Rytr](/tools/rytr/)",
-              "Short-form Writing",
-              "Yes — 10K chars/mo",
-              "$9/mo"
+              "Relationship Assistant",
+              "Yes",
+              "$19/mo"
             ]
           ],
           "linkWeight": 500
@@ -255,7 +255,7 @@
             },
             {
               "term": "Best AI Podcast Tool",
-              "text": "[Podcastle](/tools/podcastle/) — local recording, one-click noise removal (Magic Dust), unlimited free recording with no credit card required.",
+              "text": "[Podcastle](/tools/podcastle/) — local recording, one-click noise removal (Magic Dust), and a free plan with a 1-hour lifetime remote-recording allowance.",
               "more": {
                 "label": "See all AI audio tool reviews →",
                 "href": "/best-ai-audio-tools/"
@@ -274,7 +274,7 @@
         {
           "type": "paragraph",
           "variant": "followLg",
-          "text": "Looking for another category? Browse our [AI marketing tool reviews](/best-ai-marketing-tools/) and [AI design tool reviews](/best-ai-design-tools/), or see the full list of [AI tools for freelancers](/best-ai-tools-for-freelancers/)."
+          "text": "Looking for another category? Browse our [AI marketing tool reviews](/best-ai-marketing-tools/) and [AI design tool reviews](/best-ai-design-tools/), or see the full list of [AI tools for freelancers](/blog/best-ai-tools-for-freelancers-2026/)."
         }
       ]
     },
@@ -406,7 +406,7 @@
         {
           "type": "paragraph",
           "variant": "smallWide",
-          "text": "According to feedback we've reviewed from creator communities on Reddit and product forums, most casual users get everything they need from free tiers alone. Grammarly's free plan has no word limit, Leonardo.ai gives 150 image credits a day, and Rytr offers 10,000 characters a month — enough for students, hobbyists, and anyone testing a workflow before committing budget. Some users argue paying immediately is premature until you've confirmed the tool actually fits your habits."
+          "text": "According to feedback we've reviewed from creator communities on Reddit and product forums, most casual users get everything they need from free tiers alone. Grammarly's free plan has no word limit, Leonardo.ai gives 150 image credits a day, and Rytr offers dated writing allowance a month — enough for students, hobbyists, and anyone testing a workflow before committing budget. Some users argue paying immediately is premature until you've confirmed the tool actually fits your habits."
         },
         {
           "type": "heading",
@@ -493,11 +493,11 @@
           "items": [
             {
               "q": "What are the best free AI tools in 2026?",
-              "a": "The best free AI tools in 2026 are Grammarly (writing, no word limit on free plan), Leonardo.ai (150 image credits per day, no watermark), Rytr (10,000 characters per month), Gamma (10 AI-generated presentations), and Perplexity (unlimited standard searches with citations). All require no credit card to start."
+              "a": "The best free AI tools in 2026 are Grammarly (writing, no word limit on free plan), Leonardo.ai (150 image credits per day, no watermark), Rytr (dated writing allowance per month), Gamma (10 AI-generated presentations), and Perplexity (current plan standard searches with citations). All require no credit card to start."
             },
             {
               "q": "Which AI writing tool is best for beginners?",
-              "a": "Rytr is the best AI writing tool for beginners in 2026. Its 40+ pre-built content templates make it easy to get started without content strategy knowledge. The free plan gives you 10,000 characters per month with no credit card. For longer articles, Writesonic at $16/month is the step-up pick."
+              "a": "Rytr's current relationship-assistant plans are not a like-for-like replacement for the template-based writing product formerly offered. Check the current Rytr plan and official feature page before choosing it for beginner writing; Grammarly and Writesonic have clearer writing-focused options."
             },
             {
               "q": "Is ChatGPT better than Claude AI for writing?",
@@ -540,7 +540,7 @@
         {
           "type": "paragraph",
           "variant": "noteLoose",
-          "text": "**Data points:** {{toolCount}} tools researched · Desk research from public sources, no hands-on testing · Published user reviews analysed where available · Pricing verified monthly against official pages · No sponsored rankings · Research ongoing since 2022 · [About the Reviewer](/about/) · [Full Methodology](/methodology/)"
+          "text": "**Data points:** {{toolCount}} tools researched · Desk research from public sources, no hands-on testing · Published user reviews analysed where available · Prices shown with page-level verification dates · No sponsored rankings · Research ongoing since 2022 · [About the Reviewer](/about/) · [Full Methodology](/methodology/)"
         }
       ]
     }

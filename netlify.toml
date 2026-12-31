@@ -1,4 +1,16 @@
 [[redirects]]
+  from = "/best-ai-tools-for-freelancers"
+  to = "/blog/best-ai-tools-for-freelancers-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/best-ai-tools-for-youtubers-2026/"
+  to = "/blog/best-ai-tools-for-youtube-creators-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "https://ainexustools.online/:splat"
   status = 301

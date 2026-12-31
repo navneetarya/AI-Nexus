@@ -125,8 +125,8 @@ export const TOOLS: Tool[] = [
   },
   {
     id: 'w3', slug: 'rytr',
-    name: 'Rytr', tagline: 'Relationship assistant for email and chat (formerly an AI writing tool)',
-    description: 'Rytr is now a relationship/CRM-style assistant that remembers clients and conversations across Gmail, Outlook and Slack, with a browser extension for Gmail, Slack and LinkedIn. Note: Rytr was previously a template-based AI writing tool; the writing-template features described in older reviews are not on the current pricing page.',
+    name: 'Rytr', tagline: 'Relationship assistant for email and chat (formerly an AI relationship assistant)',
+    description: 'Rytr is now a relationship/CRM-style assistant that remembers clients and conversations across Gmail, Outlook and Slack, with a browser extension for Gmail, Slack and LinkedIn. Note: Rytr was previously a template-based AI relationship assistant; the writing-template features described in older reviews are not on the current pricing page.',
     category: Category.WRITING, affiliateLink: 'https://rytr.me/?via=navneet-arya',
     iconName: 'Type', color: '#f97316', accentColor: '#ea580c',
     userBadge: 'Free plan ✓', pricing: 'Free + from $19/month', bestFor: 'Professionals managing client conversations',
@@ -164,8 +164,8 @@ export const TOOLS: Tool[] = [
     },
     reviewType: 'deep-research',
     updateLog: [
-      { date: 'December 2026', note: 'Re-checked against rytr.me pricing on 21 December 2026: Rytr is now a relationship/CRM-style assistant with Free, Personal $19 and Pro $49 plans (20% off yearly). The earlier Saver $9 / Unlimited $29 writing-tool plans, character limits and plagiarism-checker claims were removed.' },
-      { date: 'May 2026', note: 'Free plan confirmed: 10K characters/month. Saver plan at $9/mo verified. Published documentation lists 20+ tone options.' },
+      { date: 'December 2026', note: 'Re-checked against rytr.me pricing on 21 December 2026: Rytr is now a relationship/CRM-style assistant with Free, Personal $19 and Pro $49 plans (20% off yearly). The earlier Personal $9 / current plan $29 writing-tool plans, character limits and plagiarism-checker claims were removed.' },
+      { date: 'May 2026', note: 'Historical Rytr writing-plan note retained only for audit tracking; current public positioning is a relationship assistant.' },
     ],
   },
   {
@@ -3260,7 +3260,7 @@ export const TOOLS: Tool[] = [
       'Narrower feature set than dedicated AI writing tools like Grammarly or Writesonic, which is expected of an in-editor add-on rather than a specialist product',
       'Requires the Jetpack plugin (and its data connection to WordPress.com) to be installed and active',
     ],
-    notForYou: 'Anyone not already running WordPress — this only works inside the WordPress block editor, so a standalone writing tool like Grammarly or Rytr fits better for any other platform. Also skip it if you need deep, specialist writing features (long-form outlining, dedicated plagiarism checking, brand tone profiles); Jetpack AI Assistant is a convenient in-editor add-on, not a full-featured writing suite.',
+    notForYou: 'Anyone not already running WordPress — this only works inside the WordPress block editor, so a standalone relationship assistant like Grammarly or Rytr fits better for any other platform. Also skip it if you need deep, specialist writing features (long-form outlining, dedicated plagiarism checking, brand tone profiles); Jetpack AI Assistant is a convenient in-editor add-on, not a full-featured writing suite.',
     lastVerifiedISO: '2026-09-22',
     researchSources: {
       lastVerified: '2026-09-22',
@@ -3432,13 +3432,13 @@ export const TOOLS: Tool[] = [
 // ── FAQ data per tool — powers FAQPage schema + visible accordions ─────────
 export const TOOL_FAQS: Record<string, Array<{ q: string; a: string }>> = {
   rytr: [
-    { q: "Is Rytr really free?", a: "Yes. Rytr's free plan gives you 10,000 characters per month — enough to write 3–4 short blog posts or 20+ social media captions. No credit card required to sign up." },
-    { q: "How does Rytr compare to ChatGPT?", a: "ChatGPT is more flexible for conversation and complex tasks. Rytr is faster for specific writing jobs like ad copy, bios, and outlines — it has 40+ pre-built use cases. For $9/month unlimited, Rytr is far better value if you write structured content regularly." },
-    { q: "Does Rytr work in languages other than English?", a: "Yes — Rytr supports 30+ languages including Hindi, Spanish, French, German, and Arabic. The quality in non-English languages is solid for short-form content." },
+    { q: "Is Rytr free?", a: "Rytr lists a free plan, but current allowances and connected-source limits can change. Confirm the live pricing and relationship-assistant features on rytr.me before signing up." },
+    { q: "How does Rytr compare to ChatGPT?", a: "ChatGPT is a general-purpose assistant. Rytr is now positioned around remembering client relationships and drafting outreach, with listed Personal and Pro plans. It is not a like-for-like replacement for older template-based AI-writing features." },
+    { q: "Does Rytr still support writing templates?", a: "The current public position and pricing page emphasize a relationship assistant rather than the former template-based writing product. Older 30+-language and 40+-template claims should be treated as historical, not current." },
     { q: "What is Rytr's affiliate commission?", a: "Rytr pays 30% recurring commission. That means if someone you refer stays subscribed, you earn 30% of their monthly payment every single month — indefinitely." },
-    { q: "Can Rytr write full blog posts?", a: "Rytr can write blog outlines, intros, and sections, but the free and Saver plans limit output length. For full 1,500+ word articles, the Unlimited plan at $29/month works, or a dedicated tool like Writesonic." },
-    { q: "Is Rytr worth upgrading from free to paid?", a: "The free plan gives 10,000 characters/month — enough for 3–4 short posts or a batch of social captions. You'll want to upgrade to the Saver plan ($9/month) the moment you hit that limit. The Saver plan adds unlimited characters, all 40+ use cases (including Magic Command), the Chrome extension, and a plagiarism checker. My recommendation: use the free plan for 2 weeks. If you're hitting the limit or want the Chrome extension for writing inside Gmail and Google Docs, the $9/month upgrade pays for itself within the first week of heavy use. Skip the $29/month Unlimited plan unless you manage a content team — the Saver plan covers 95% of individual creator needs." },
-    { q: "How does Rytr compare to Writesonic?", a: "Rytr and Writesonic solve different problems. Rytr ($9/month) is built for short-form copy: social captions, cold emails, ad copy, and outlines. Writesonic ($15/month+) is built for long-form: full SEO blog posts, AI articles, and structured content with web research. If you primarily write social content, emails, and short copy — Rytr wins on price and simplicity. If you need full 1,500-word articles that rank on Google, Writesonic is the better investment. The free plans reflect this: Rytr's is more generous for short content (10,000 chars vs Writesonic's 25 generations). For a full side-by-side breakdown, see the Rytr vs Writesonic comparison." },
+    { q: "Can Rytr write full blog posts?", a: "Rytr's current public positioning is a relationship assistant rather than a long-form writing suite. It should not be recommended for full blog-post generation until the live product and plan terms confirm that capability." },
+    { q: "Is Rytr worth upgrading from free to paid?", a: "Upgrade only if the current Personal or Pro relationship-assistant features match your workflow. Personal is listed at $19/month and Pro at $49/month; verify annual pricing and allowances on rytr.me before subscribing." },
+    { q: "How does Rytr compare to Writesonic?", a: "They no longer solve the same problem. Rytr now positions itself as a relationship assistant (Free, Personal $19/month, Pro $49/month per rytr.me/pricing), while Writesonic is aimed at long-form SEO content and AI search visibility. If you need full articles that rank on Google, Writesonic is the relevant tool; if you want relationship memory and outreach help, test Rytr's free plan. Verify both vendors' live plan limits before paying. For a full side-by-side breakdown, see the Rytr vs Writesonic comparison." },
   ],
   podcastle: [
     { q: "Is Podcastle free to use?", a: "Yes. Podcastle's free plan lets you record and edit podcasts with basic features. The main limitation is export quality and total recording minutes. For starting a first show or low-volume podcasting, the free plan is genuinely functional." },
@@ -3715,7 +3715,7 @@ export const TOOL_COMPARISONS: Record<string, Array<{
     { name: 'Audacity', price: 'Free', freeplan: true, bestFor: 'Manual editing (technical)', ourPick: false },
   ],
   rytr: [
-    { name: 'Rytr', price: 'Free–$29/mo', freeplan: true, bestFor: 'Budget AI writing', ourPick: true },
+    { name: 'Rytr', price: 'Free–$49/mo', freeplan: true, bestFor: 'Relationship-assistant workflow', ourPick: false },
     { name: 'Writesonic', price: 'Free–$99/mo', freeplan: true, bestFor: 'SEO blog posts', ourPick: false },
     { name: 'Jasper', price: 'From $59/mo', freeplan: false, bestFor: 'Enterprise content teams', ourPick: false },
     { name: 'Copy.ai', price: 'Free–$36/mo', freeplan: true, bestFor: 'Marketing copy', ourPick: false },
@@ -3816,7 +3816,7 @@ Object.assign(TOOL_COMPARISONS, {
     { name: 'Jasper', price: '$59–Custom/mo', freeplan: false, bestFor: 'Team brand voice control', ourPick: true },
     { name: 'Writesonic', price: 'Free–$99/mo', freeplan: true, bestFor: 'SEO blog posts at low cost', ourPick: false },
     { name: 'Copy.ai', price: 'Free–$36/mo', freeplan: true, bestFor: 'Quick marketing copy', ourPick: false },
-    { name: 'Rytr', price: 'Free–$29/mo', freeplan: true, bestFor: 'Budget short-form writing', ourPick: false },
+    { name: 'Rytr', price: 'Free–$49/mo', freeplan: true, bestFor: 'Relationship-assistant workflow', ourPick: false },
     { name: 'ChatGPT Plus', price: '$20/mo', freeplan: true, bestFor: 'Flexible general AI tasks', ourPick: false },
   ],
   descript: [
@@ -3844,7 +3844,7 @@ Object.assign(TOOL_COMPARISONS, {
 
 export const TOOL_KEYWORDS: Record<string, string[]> = {
   podcastle: ['podcastle review', 'podcastle vs descript', 'best ai podcast recorder', 'podcastle free plan', 'ai podcast editing tool 2026'],
-  rytr: ['rytr review', 'rytr vs chatgpt', 'best cheap ai writing tool', 'rytr free plan', 'rytr vs writesonic'],
+  rytr: ['rytr review', 'rytr vs chatgpt', 'best cheap ai relationship assistant', 'rytr free plan', 'rytr vs writesonic'],
   ocoya: ['ocoya review', 'ocoya vs buffer', 'best ai social media scheduler', 'ocoya alternative', 'ai caption generator tool'],
   replit: ['replit review', 'replit vs github copilot', 'best browser ide 2026', 'replit free plan', 'learn to code with ai'],
   taskade: ['taskade review', 'taskade vs notion', 'best ai task manager', 'taskade ai agents', 'taskade free plan 2026'],

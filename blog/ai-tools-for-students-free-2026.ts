@@ -22,12 +22,12 @@ const post: BlogPost = {
   readTime: '9 min read',
   ogImage: 'https://ainexustools.online/og/blog/ai-tools-for-students-free-2026.webp',
   excerpt: 'The best free AI tools for students in 2026 are: Grammarly (free grammar and tone checker for essays — no credit card), QuillBot (free paraphrasing and summarisation tool), Perplexity (free AI search engine with cited sources for research), and Replit (free browser-based coding environment for CS assignments). All four have permanent free plans — not trials — that cover real student workloads without a subscription.',
-  quickAnswer: 'The best free AI tools for students in 2026 are QuillBot (paraphrasing and summarising, permanent free plan), Grammarly (grammar and tone checking, unlimited free), Rytr (essay drafts and outlines, 10,000 characters/month free), Gamma (presentation slides, 400 free credits), and Replit (coding assignments, unlimited free projects). None require a credit card. Combined, they cover essays, research, presentations, and coding without a single paid subscription for most coursework.',
+  quickAnswer: 'The best free AI tools for students include Grammarly for editing, QuillBot for paraphrasing, Perplexity for cited research, Gamma for presentations, and Replit for coding. Check each provider\'s current free-plan terms before relying on a limit.',
   myTake: 'The guide checks whether each "free plan" was actually permanent or just a disguised trial before including it here. That distinction matters more than any feature comparison — a tool that expires before your next deadline isn\'t free, it\'s a countdown.',
   faqs: [
     {
       q: 'What is the best free AI tool for students writing essays?',
-      a: 'Grammarly is the best free AI tool for essays — it checks grammar, spelling, tone, and clarity as you type, and works directly inside Google Docs and Microsoft Word. For generating essay first drafts and outlines, Rytr\'s free plan (10,000 characters/month) is the most practical option with no credit card required. Combine both: use Rytr to draft, Grammarly to refine.',
+      a: 'Grammarly helps review a student\'s own essay for grammar and clarity; QuillBot can paraphrase or summarise existing text within its current plan limits. Check both providers\' live terms before relying on a free allowance.',
     },
     {
       q: 'Is QuillBot free for students?',
@@ -51,7 +51,7 @@ const post: BlogPost = {
     },
     {
       q: 'What is the difference between QuillBot and Grammarly for students?',
-      a: 'QuillBot and Grammarly solve different problems and work well together. QuillBot paraphrases and summarises existing text — useful for rewording source material or condensing long readings. Grammarly checks and improves writing you\'ve already produced — grammar, tone, clarity, and passive voice. A common student workflow is drafting in Rytr, paraphrasing sources through QuillBot, then running the finished essay through Grammarly before submission.',
+      a: 'QuillBot paraphrases and summarises existing text, while Grammarly checks grammar, tone, and clarity in writing you have produced. Use each for its own task and follow your institution\'s policy on AI assistance.',
     },
     {
       q: 'Can I use these free AI tools on a phone or tablet, or do I need a laptop?',
@@ -59,7 +59,7 @@ const post: BlogPost = {
     },
     {
       q: 'Will these free plans still be free next semester, or do limits change often?',
-      a: 'Free plan limits for tools like this can and do change — companies periodically adjust character caps, credit allowances, and feature availability as their business models evolve. The tools recommended here (QuillBot, Grammarly, Rytr, Gamma, Replit) have maintained permanent free tiers for multiple years rather than phasing them out, which is a reasonable signal of stability, but always verify current limits on the tool\'s official pricing page before relying on it for a critical deadline.',
+      a: 'Free-plan terms can change. Check each provider\'s current pricing page before relying on an allowance for a deadline, and keep another option available if a limit changes.',
     },
   ],
   proscons: {
@@ -86,7 +86,7 @@ const post: BlogPost = {
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">The best free AI tools for students in 2026 are <strong>QuillBot</strong> (paraphrasing and summarising, permanent free plan), <strong>Grammarly</strong> (grammar and tone checking, unlimited free), and <strong>Rytr</strong> (essay drafts and outlines, 10,000 characters/month free). Also useful: <strong>Gamma</strong> (presentation slides, 400 free credits) and <strong>Replit</strong> (coding assignments, unlimited free projects). None require a credit card.</p>
+  <p>Grammarly can review a draft, while QuillBot supports paraphrasing and summarising within its current limits.</p>
   <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Combined, they cover essays, research, presentations, and coding without a single paid subscription for most coursework.</p>
 </div>
 <blockquote style="border-left:3px solid #0D9488;padding:4px 0 4px 16px;margin:0 0 24px;font-style:italic;color:var(--text-secondary,#555);">
@@ -109,11 +109,11 @@ const post: BlogPost = {
 <h2>How to Build Your Free Student AI Toolkit in 3 Steps</h2>
 <ol style="margin:12px 0 20px 24px;line-height:1.9;">
   <li><strong>Install Grammarly first.</strong> It's unlimited on the free plan and improves every piece of writing you do with zero workflow change.</li>
-  <li><strong>Add the tool for your heaviest task.</strong> QuillBot for reading-heavy courses, Rytr for essay-heavy ones, Replit for coding, Gamma for presentation-heavy modules.</li>
-  <li><strong>Upgrade only during peak workload.</strong> Dissertation season or exam crunch is when a $9–10/month upgrade on one tool pays for itself — not before.</li>
+  <li><strong>Add the tool for your heaviest task.</strong> QuillBot for paraphrasing, Replit for coding, or Gamma for presentations; check each current free-plan limit.</li>
+  <li><strong>Upgrade only during peak workload.</strong> Dissertation season or exam crunch is when a paid upgrade on one tool may be useful, not before.</li>
 </ol>
 
-<h2>Top 5 AI Tools for Students — By Task Type</h2>
+<h2>AI Tools for Students - By Task Type</h2>
 <div style="overflow-x:auto;margin:16px 0 28px;">
   <table style="width:100%;border-collapse:collapse;font-size:13px;">
     <thead>
@@ -126,13 +126,7 @@ const post: BlogPost = {
       </tr>
     </thead>
     <tbody>
-      <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--surf);">
-        <td style="padding:10px 14px;font-weight:600;color:var(--txt);">Essay writing &amp; drafts</td>
-        <td style="padding:10px 14px;color:var(--txt);"><a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer">Rytr</a></td>
-        <td style="padding:10px 14px;color:var(--txt);">10,000 characters/month</td>
-        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">No</td>
-        <td style="padding:10px 14px;color:var(--txt);">$9/month</td>
-      </tr>
+
       <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--bg);">
         <td style="padding:10px 14px;font-weight:600;color:var(--txt);">Grammar &amp; writing quality</td>
         <td style="padding:10px 14px;color:var(--txt);">Grammarly</td>
@@ -197,23 +191,7 @@ const post: BlogPost = {
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
   <a href="/disclosure/">Affiliate disclosure</a>: we may earn a commission at no extra cost to you.
 </p>
-<h2>3. Rytr — Best for Essay Drafts & Outlines</h2>
-<img src="https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A diverse group of students collaborating around a laptop" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
-<p><strong>Category: Writing · Free Plan: 10,000 characters/month · Paid: from $9/month · <a href="/tools/rytr/" style="color:var(--a1);font-weight:600;">Full Rytr Review →</a></strong></p>
-<p>Rytr is the most practical free AI writing tool for students who need to get a first draft started. The free plan gives 10,000 characters per month, roughly one complete essay draft, with no credit card required. There is no 7-day countdown. It renews monthly indefinitely.</p>
-<p>Three Rytr templates matter most for students. The <strong>Blog Idea & Outline</strong> template generates a structured 6–8 point essay plan from your topic and thesis.</p>
-<p>The <strong>Essay Intro</strong> template drafts a clean opening paragraph once you provide your thesis statement. The <strong>Content Improver</strong> template rewrites a weak paragraph in a more formal, clearer voice. For any student who stares at a blank page struggling to start, these three templates eliminate that problem entirely.</p>
-<p>Rytr also includes a <strong>Paraphrase</strong> use case that rewrites text in your chosen tone, useful for sections you have drafted manually but want to sound more academic. Output quality in Formal tone is consistently better than Standard tone for academic contexts.</p>
-<p><strong>Important caveat:</strong> Rytr generates first drafts, not finished essays. Every output needs your analysis, specific examples, and citations added.</p>
-<p>Using AI output without your own argument and evidence produces a generic, low-quality submission regardless of how polished it looks at first glance. Use Rytr to break writer's block and structure your ideas, not to replace the intellectual work your course is designed to teach.</p>
-
-<div style="margin:14px 0 24px;">
-  <a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Rytr Free →</a>
-</div>
-<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
-  <a href="/disclosure/">Affiliate disclosure</a>: we may earn a commission at no extra cost to you.
-</p>
-<h2>4. Gamma — Best for Presentation Slides (Zero Design Skill Required)</h2>
+<h2>3. Gamma - Best for Presentation Slides (Zero Design Skill Required)</h2>
 <img src="https://images.unsplash.com/photo-1758270705290-62b6294dd044?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A diverse group of students gathered around a laptop in a lecture hall" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <p><strong>Category: Presentations · Free Plan: 400 credits on sign-up · Paid: from $8/month · <a href="/tools/gamma/" style="color:var(--a1);font-weight:600;">Full Gamma Review →</a></strong></p>
 <p>Gamma lets you build a complete, professionally designed presentation from a text prompt or outline in under 3 minutes. Describe your topic, or paste your essay plan directly, choose a visual theme, and Gamma generates every slide with structure, content, and layout already handled. No PowerPoint wrestling. No Canva template hunting at 1am the night before your seminar.</p>
@@ -230,7 +208,7 @@ const post: BlogPost = {
 </p>
 <p><strong>If you'd rather skip the watermark entirely:</strong> <a href="${AFFILIATE_LINKS['presentation-intelligence']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="color:rgb(13,148,136);">Pi (Presentation Intelligence)</a> has a forever-free plan that exports with no watermark, unlike Gamma's free tier. It has fewer credits per month and a much smaller review base than Gamma, so it's a solid free backup for a submission-ready deck rather than a full swap.</p>
 <p><strong>Outline before you build slides:</strong> <a href="${AFFILIATE_LINKS['gitmind']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="color:rgb(13,148,136);">GitMind</a> turns lecture notes, a PDF or a link into an AI mind map that a project group can edit together. The free plan allows up to 10 mind maps and 20 AI attempts.</p>
-<h2>5. Replit — Best for Coding Assignments & Debugging</h2>
+<h2>4. Replit - Best for Coding Assignments and Debugging</h2>
 <img src="https://images.unsplash.com/photo-1758270705317-3ef6142d306f?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A student team discussing a project on a laptop" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <p><strong>Category: Coding · Free Plan: Unlimited projects + AI assist · Paid: from $20/month · <a href="/tools/replit/" style="color:var(--a1);font-weight:600;">Full Replit Review →</a></strong></p>
 <p>Replit is a browser-based code editor with a built-in AI assistant. No installation, no environment setup, no "it works on my machine" debugging. You open a browser, create a project, and start coding.</p>
@@ -270,11 +248,7 @@ const post: BlogPost = {
         <td style="padding:10px 14px;color:var(--a1);font-weight:600;">No</td>
       </tr>
       <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--surf);">
-        <td style="padding:10px 14px;font-weight:600;color:var(--txt);">Rytr</td>
-        <td style="padding:10px 14px;color:var(--txt);">Essay drafts &amp; outlines</td>
-        <td style="padding:10px 14px;color:var(--txt);">10,000 characters/month</td>
-        <td style="padding:10px 14px;color:var(--a1);font-weight:600;">No</td>
-      </tr>
+
       <tr style="border-bottom:1px solid rgba(128,128,128,0.15);background:var(--bg);">
         <td style="padding:10px 14px;font-weight:600;color:var(--txt);">Gamma</td>
         <td style="padding:10px 14px;color:var(--txt);">Slide decks in minutes</td>
@@ -292,13 +266,13 @@ const post: BlogPost = {
 </div>
 
 <h2>The Student AI Toolkit: Which Combination Works Best</h2>
-<p>You do not need all five tools simultaneously. Here is how to combine them by academic workload:</p>
+<p>You do not need every tool simultaneously. Combine tools by academic workload:</p>
 <ul style="margin:10px 0 16px 24px;line-height:2.2;">
-  <li><strong>Essay-heavy course (humanities, law, business):</strong> Grammarly (always active) + QuillBot (for paraphrasing sources) + Rytr (for outlines &amp; first drafts). Total cost: £0.</li>
-  <li><strong>Research-heavy course (sciences, social sciences):</strong> QuillBot (for summarising papers) + Grammarly (for lab reports and write-ups). Total cost: £0.</li>
-  <li><strong>Presentation-heavy course (any):</strong> Gamma (slide builder) + Leonardo.ai (custom visuals for slides). Total cost: £0 for moderate use.</li>
-  <li><strong>Computer science or engineering course:</strong> Replit (browser coding + AI debugging) + Grammarly (for written reports). Total cost: £0.</li>
-  <li><strong>Full toolkit for dissertation semester:</strong> All five tools. Upgrade QuillBot Premium ($9.95/month) for unlimited paraphrasing and plagiarism checking. Upgrade Rytr ($9/month) for unlimited draft generation. Total: approximately $19/month for the most demanding academic period of your degree.</li>
+  <li><strong>Essay-heavy course:</strong> Grammarly for editing and QuillBot for paraphrasing sources, within their current free-plan limits.</li>
+  <li><strong>Research-heavy course:</strong> Perplexity for cited research, QuillBot for summaries, and Grammarly for lab reports.</li>
+  <li><strong>Presentation-heavy course:</strong> Gamma for slides and Leonardo.ai for custom visuals, within available free credits.</li>
+  <li><strong>Computer science course:</strong> Replit for browser coding and Grammarly for written reports.</li>
+  <li><strong>Dissertation semester:</strong> use the free tools where they fit; consider QuillBot Premium only if its current limit blocks repeated work.</li>
 </ul>
 
 <h2>A Note on Academic Integrity</h2>
@@ -310,7 +284,7 @@ const post: BlogPost = {
   <a href="${AFFILIATE_LINKS['quillbot']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Quillbot →</a>
 </div>
 
-  
+
 <p><strong>Related reading:</strong> <a href="/blog/ai-tools-for-teachers-2026/">Best AI Tools for Teachers in 2026</a>, <a href="/blog/is-grammarly-premium-worth-it-2026/">Is Grammarly Premium Worth It in 2026?</a>, <a href="/blog/chatgpt-go-plus-pro-india-2026/">ChatGPT Go vs Plus vs Pro in India (INR prices)</a>.</p>
 
 `.trim(),

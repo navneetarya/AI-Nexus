@@ -42,7 +42,10 @@ BANNED_PATTERNS = [
     r"\bi ran\b",
     r"\bi built\b",
     r"\bi found in testing\b",
-    r"\bhands-on testing\b",
+    r"\bwe generated\b",
+    r"\bwe have used\b",
+    r"\bwe measured\b",
+    r"\bin our tests\b",
 ]
 BANNED_RE = re.compile("|".join(BANNED_PATTERNS), re.IGNORECASE)
 

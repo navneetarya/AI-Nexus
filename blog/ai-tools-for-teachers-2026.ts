@@ -22,7 +22,7 @@ const post: BlogPost = {
   readTime: '8 min read',
   ogImage: 'https://ainexustools.online/og/blog/ai-tools-for-teachers-2026.webp',
   excerpt: 'Teachers are drowning in admin work. Four AI tools compared across real teaching tasks — lesson planning, presentations, feedback, and worksheet creation — to find which ones actually save time.',
-  quickAnswer: 'The best AI tools for teachers in 2026 are Gamma for turning lesson notes into presentations in minutes, Grammarly for fast, tone-aware feedback on student writing, Notion AI for organising lesson plans, and Rytr for generating worksheet content. All four have usable free plans. A full free-tier stack costs $0/month; adding one paid tier (Rytr Saver or Gamma Plus) runs $9–10/month for teachers who exceed free-tier limits.',
+  quickAnswer: 'The best AI tools for teachers in 2026 are Gamma for presentations, Grammarly for writing feedback, and Notion AI for lesson planning. The free-tier stack costs $0/month; Gamma Plus is listed at $10/month for teachers who need more credits.',
   myTake: 'This comparison looks at each tool against actual teaching tasks rather than generic demos. The time saved is real but uneven — Gamma\'s presentation generation is the closest thing to a genuine hour-back-in-your-week win, while the others save smaller, steadier chunks of time across a week.',
   faqs: [
     {
@@ -35,7 +35,7 @@ const post: BlogPost = {
     },
     {
       q: 'Can teachers use AI tools for free?',
-      a: 'Yes. All four tools in this guide have usable free plans. Grammarly\'s free plan is unlimited. Gamma gives you free credits for several presentations. Notion AI offers a limited free trial. Rytr provides 10,000 characters per month free.',
+      a: 'Yes. Grammarly has a free plan, Gamma offers free credits, and Canva has a free plan. Notion AI\'s terms differ, so check its current pricing before adding it to a classroom workflow.',
     },
     {
       q: 'Will AI replace teachers?',
@@ -55,7 +55,7 @@ const post: BlogPost = {
     },
     {
       q: 'What is the best free AI tool for a teacher on a zero budget?',
-      a: 'Grammarly\'s free plan is the strongest zero-budget pick because it is genuinely unlimited, not credit-limited like the others. It works across Google Docs, email, and any browser text field, covering feedback and communication tasks without ever hitting a cap. Pair it with Gamma\'s free presentation credits and Rytr\'s 10,000 free characters/month, and a teacher can cover presentations, feedback, and worksheet content at $0/month.',
+      a: 'Grammarly\'s free plan is the strongest zero-budget pick for writing and feedback. Pair it with Gamma\'s free presentation credits and Canva\'s free plan for a verified low-cost teacher stack.',
     },
     {
       q: 'Do school AI policies typically allow tools like Grammarly and Gamma?',
@@ -90,8 +90,8 @@ const post: BlogPost = {
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">Affiliate disclosure: AI Nexus may earn a commission if you buy through links on this page, at no extra cost to you. <a href="/disclosure/">How we pick and get paid</a>.</p>
 <div style="background:rgba(13,148,136,.08);border-left:4px solid #0D9488;padding:16px 20px;border-radius:8px;margin-bottom:24px;" data-speakable="quick-answer">
   <strong style="color:#0D9488;font-size:12px;text-transform:uppercase;letter-spacing:.08em;">Quick Answer</strong>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">The best AI tools for teachers in 2026 are <strong>Gamma</strong> for turning lesson notes into presentations in minutes and <strong>Grammarly</strong> for fast, tone-aware feedback on student writing. Also useful: <strong>Notion AI</strong> for organising lesson plans and <strong>Rytr</strong> for generating worksheet content. All four have usable free plans.</p>
-  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">A full free-tier stack costs $0/month; adding one paid tier (Rytr Saver or Gamma Plus) runs $9–10/month for teachers who exceed free-tier limits.</p>
+  <p style="margin:8px 0 0;font-size:15px;line-height:1.6;">Gamma is the presentation pick, Grammarly supports writing feedback, and Notion AI helps organise lesson plans. Their free and paid terms differ, so check current vendor pages.</p>
+  <p>For classroom preparation, the picks are Gamma for slides, Grammarly for writing feedback, and Notion AI for planning.</p>
 </div>
 <blockquote style="border-left:3px solid #0D9488;padding:4px 0 4px 16px;margin:0 0 24px;font-style:italic;color:var(--text-secondary,#555);">
   This comparison looks at each tool against actual teaching tasks rather than generic demos. The time saved is real but uneven — Gamma's presentation generation is the closest thing to a genuine hour-back-in-your-week win, while the others save smaller, steadier chunks of time across a week.
@@ -100,7 +100,7 @@ const post: BlogPost = {
 
 <h2>Which AI Tools Actually Save Teachers Time in 2026?</h2>
 <img fetchpriority="high" src="https://images.unsplash.com/photo-1614963326505-843868e1d83a?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A teacher's computer screen showing lesson-planning software" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
-<p>The AI tools that save teachers the most time in 2026: Gamma for turning lesson notes into presentations in minutes, and Grammarly for fast feedback on student writing. Also Notion AI for organising lesson plans, and Rytr for generating worksheet content.</p>
+<p>Check school policy before using an AI service with student work, and review the current plan limits for the tools you choose.</p>
 <p>Each one targets a specific admin task, rather than trying to be a do-everything classroom assistant. For a wider set of options across every subject, see the <a href="/best-ai-productivity-tools/" style="color:rgb(13,148,136);">best AI productivity tools</a> category page.</p>
 <p>When people talk about AI in education, they usually mean student-facing tools: chatbots that answer questions, adaptive learning platforms, automated tutoring. But verified teacher feedback across Reddit's r/Teachers and education forums points to a different need. Most teachers don't need another student tool.</p>
 <p>They need tools that reduce the 10-15 hours per week they spend on admin: creating presentations, writing feedback, planning lessons, and generating worksheets.</p>
@@ -115,7 +115,7 @@ const post: BlogPost = {
 <ol style="margin:12px 0 20px 24px;line-height:1.9;">
   <li><strong>Pick the task that eats the most time.</strong> If presentations are your biggest time sink, start with Gamma. If feedback and emails are, start with Grammarly.</li>
   <li><strong>Run one real task on the free plan.</strong> Build one actual lesson deck or grade one real set of essays before deciding whether a paid tier is worth it.</li>
-  <li><strong>Add a second tool only once the first is a habit.</strong> Stacking all four tools in week one adds more friction than it saves — see the recommended AI stack below.</li>
+  <li><strong>Add a second tool only once the first is a habit.</strong> Stacking several tools in week one adds more friction than it saves — see the recommended AI stack below.</li>
 </ol>
 
 <h2>Quick Comparison: AI Tools for Teachers</h2>
@@ -152,13 +152,7 @@ const post: BlogPost = {
       <td style="padding:10px 14px;">$10/mo add-on</td>
       <td style="padding:10px 14px;">⭐ 4.3</td>
     </tr>
-    <tr>
-      <td style="padding:10px 14px;font-weight:600;"><a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer">Rytr</a></td>
-      <td style="padding:10px 14px;">Worksheets &amp; content</td>
-      <td style="padding:10px 14px;">✅ 10K chars/mo</td>
-      <td style="padding:10px 14px;">$9/mo</td>
-      <td style="padding:10px 14px;">⭐ 4.0</td>
-    </tr>
+
   </tbody>
 </table>
 </div>
@@ -220,34 +214,16 @@ const post: BlogPost = {
 <p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
   <a href="/disclosure/">Affiliate disclosure</a>: we may earn a commission at no extra cost to you.
 </p>
-<h2>4. Rytr — Quick Worksheet and Content Generation</h2>
-<img src="https://images.unsplash.com/photo-1758270705031-ebd46917a454?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A teacher instructing students in a classroom setting" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
-<p><strong>Rating: 4.0/5 · Free plan: 10,000 characters/month · Paid: $9/month</strong></p>
-<p><a href="/tools/rytr/" style="color:rgb(13,148,136);">Rytr</a> is the most straightforward tool on this list, and for many teaching tasks, straightforward is exactly what you want. Need 10 comprehension questions for a reading passage? A vocabulary matching exercise? A writing prompt with scaffolding? Type the topic into Rytr, pick the use case, and you get usable content in seconds.</p>
-<p>Rytr generates practice problems, discussion questions, rubric descriptions, and parent newsletter content on demand. Verified user reports consistently show quality that is "good enough with light editing." That's exactly the right bar for materials that take 5 minutes to create instead of 45.</p>
-<p><strong>The 10,000 character free limit</strong> is enough for 5-8 worksheet-length outputs per month. If you need more, the $9/month Saver plan gives you 100,000 characters, more than enough for even the most worksheet-intensive teacher.</p>
-<ul style="margin:12px 0 12px 24px;line-height:2;">
-  <li><strong>Pros:</strong> Dead simple, fast output, affordable, template-guided</li>
-  <li><strong>Cons:</strong> Limited free tier, output quality varies, no design formatting</li>
-  <li><strong>Time saved:</strong> 30-60 minutes per week on worksheet and content creation</li>
-</ul>
-
-<div style="margin:14px 0 24px;">
-  <a href="${AFFILIATE_LINKS['rytr']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Rytr Free →</a>
-</div>
-<p style="font-size:12px;color:var(--text-muted,#888);margin-top:-12px">
-  <a href="/disclosure/">Affiliate disclosure</a>: we may earn a commission at no extra cost to you.
-</p>
 <h2>My Recommended AI Stack for Teachers</h2>
 <p>Here's the exact setup I'd recommend based on budget:</p>
 <ul style="margin:12px 0 12px 24px;line-height:2.2;">
-  <li><strong>$0/month:</strong> Grammarly free (unlimited) + Rytr free (10K chars/mo) + Gamma free credits. This covers feedback, worksheets, and presentations at zero cost.</li>
-  <li><strong>$9-10/month:</strong> Add Rytr Saver ($9/mo) for unlimited worksheet generation, or Gamma Plus ($10/mo) for 1,000 AI credits a month and no Gamma branding. Pick whichever task eats more of your time.</li>
+  <li><strong>$0/month:</strong> Grammarly free (unlimited) + Gamma free credits + Canva free. This covers feedback, worksheets, and presentations at zero cost.</li>
+  <li><strong>Add another tool only if needed.</strong> Notion AI can support lesson organisation; check its current plan terms first.</li>
   <li><strong>$20-22/month:</strong> Gamma Plus ($10/mo) + Notion AI ($10/mo add-on) + Grammarly free. This is the power combo for teachers who want AI across planning, presentations, and communication.</li>
 </ul>
 
 <h2>Use the Tools Without Losing Teacher Judgment</h2>
-<p>The safest classroom workflow keeps AI on the preparation side of the work. Use Gamma to draft a deck, Rytr to create worksheet variations, Notion AI to organise a plan, and Grammarly to polish your own feedback. Then check the content against the curriculum, the grade level, and the needs of the actual class.</p>
+<p>Three tools cover the main workflows here: presentations, writing feedback, and lesson organisation.</p>
 <ol style="margin:12px 0 20px 24px;line-height:1.9;">
   <li><strong>Remove identifying data:</strong> do not paste student names, grades, IEP details, or unredacted work into a free AI tool.</li>
   <li><strong>Review for accuracy:</strong> check generated facts, examples, reading level, and accessibility before sharing.</li>
@@ -258,14 +234,14 @@ const post: BlogPost = {
 <p>Keep a short record of which lesson task each tool supported and what the teacher changed afterward. That makes the next renewal decision concrete and provides a simple explanation if a school leader asks how the tool is being used.</p>
 <p>Review the record at the end of the month. Keep the tool that removes a repeated task. Drop the tool that creates more checking than it saves.</p>
 <p>That keeps the stack small and the classroom work visible.</p>
-<p>It also makes training easier. A teacher can explain one repeatable workflow to a colleague instead of asking the department to adopt four tools at once.</p>
+<p>It also makes training easier. A teacher can explain one repeatable workflow to a colleague instead of asking the department to adopt several tools at once.</p>
 <p>Start with one class. Pick one task. Save the prompt and the final work. Ask whether the result was right for the age group and the lesson goal. Then keep the tool, change the prompt, or stop using it. Small tests lower risk and make the time saved easier to see.</p>
 
 <h2>Final Verdict</h2>
 <p>AI tools won't make you a better teacher, but they will give you back hours of your week that you currently spend on admin tasks. Gamma transforms presentations from a 3-hour chore into a 20-minute edit.</p>
-<p>Grammarly makes feedback faster and more consistent. Notion AI turns lesson planning into a collaborative process with an AI assistant. Rytr handles the small content tasks that add up over a week.</p>
-<p>Start with the free plans. Every tool on this list has one. Use them for a week on your actual teaching tasks, and you'll quickly see which ones save you enough time to justify upgrading. If you also handle content creation outside the classroom, the <a href="/blog/ai-tools-for-students-free-2026/" style="color:rgb(13,148,136);">free AI tools for students guide</a> covers useful overlap for tutoring or after-school programs.</p>
-  
+<p>Gamma is the presentation pick, Grammarly supports writing feedback, and Notion AI helps organise lesson plans. Their free and paid terms differ, so check current vendor pages.</p>
+<p>Start with the free plans or trial options available for each tool. Try them on real teaching tasks, then decide which ones justify upgrading. If you also handle content creation outside the classroom, the <a href="/blog/ai-tools-for-students-free-2026/" style="color:rgb(13,148,136);">free AI tools for students guide</a> covers useful overlap for tutoring or after-school programs.</p>
+
 <p><strong>Ready to start?</strong> The verdict above leads with Gamma for presentations and Notion AI for lesson planning.</p>
 <div style="margin:14px 0 24px;">
   <a href="${AFFILIATE_LINKS['gamma']}" target="_blank" rel="sponsored nofollow noopener noreferrer" style="display:inline-block;background:linear-gradient(135deg,#0D9488,#0f766e);color:#fff;padding:10px 14px;margin:6px 8px 0 0;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;">Try Gamma Free →</a>

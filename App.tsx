@@ -75,10 +75,14 @@ function fitTitle(title: string) {
   return title.length > 65 ? title.replace(/ \| AI Nexus$/, '') : title;
 }
 function fitDescription(text: string) {
-  if (text.length <= 165) return text;
-  const cut = text.slice(0, 166);
+  if (text.length <= 158) return text;
+  const cut = text.slice(0, 159);
   const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
-  return end >= 90 ? text.slice(0, end + 1) : text;
+  if (end >= 90) return text.slice(0, end + 1);
+  const clause = Math.max(cut.lastIndexOf('; '), cut.lastIndexOf(' — '), cut.lastIndexOf(', '));
+  if (clause >= 100) return `${text.slice(0, clause).trimEnd()}.`;
+  const space = text.slice(0, 157).lastIndexOf(' ');
+  return `${text.slice(0, space > 100 ? space : 157).replace(/[\s,;:—-]+$/, '')}…`;
 }
 
 function updateMeta(title: string, description: string, canonical: string, ogImage?: string) {
@@ -101,8 +105,19 @@ function updateMeta(title: string, description: string, canonical: string, ogIma
   if (canon) canon.setAttribute('href', canonical);
 }
 
+function readStoredTheme(): string | null {
+  try { return localStorage.getItem('ainexus-theme'); } catch { return null; }
+}
+
+function writeStoredTheme(value: string | null) {
+  try {
+    if (value === null) localStorage.removeItem('ainexus-theme');
+    else localStorage.setItem('ainexus-theme', value);
+  } catch { /* storage unavailable (private mode or blocked) */ }
+}
+
 function getInitialTheme(): 'light' | 'dark' | 'system' {
-  const saved = localStorage.getItem('ainexus-theme');
+  const saved = readStoredTheme();
   if (saved === 'dark' || saved === 'light') return saved;
   return 'light';
 }
@@ -258,10 +273,10 @@ function App() {
     const html = document.documentElement;
     if (theme === 'system') {
       html.removeAttribute('data-theme');
-      localStorage.removeItem('ainexus-theme');
+      writeStoredTheme(null);
     } else {
       html.setAttribute('data-theme', theme);
-      localStorage.setItem('ainexus-theme', theme);
+      writeStoredTheme(theme);
     }
   }, [theme]);
 
@@ -619,13 +634,13 @@ function App() {
 
   // ── Category landing pages ────────────────────────────────────────────────
   const CATEGORY_ROUTES: Record<string, { category: string; title: string; desc: string; canonicalOverride?: string }> = {
-    '/best-ai-writing-tools':      { category: 'Writing',      title: `Best AI Writing Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI writing tools independently researched for 2026. Grammarly, Rytr, Writesonic, Frase, Jasper reviewed with free plans and honest verdicts.', canonicalOverride: 'https://ainexustools.online/blog/best-ai-writing-tools-2026/' },
+    '/best-ai-writing-tools':      { category: 'Writing',      title: `Best AI Writing Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI writing tools reviewed for 2026. Grammarly, QuillBot, Writesonic, Frase and Jasper compared with free plans and honest verdicts.' },
     '/best-ai-image-tools':        { category: 'Image',        title: `Best AI Image Generators ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI image generators independently researched in 2026. Leonardo.ai, PhotoRoom, and more — free plans, quality comparisons, honest reviews.' },
     '/best-ai-video-tools':        { category: 'Video',        title: `Best AI Video Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI video tools independently researched in 2026. InVideo AI, Pictory, Opus Clip reviewed for faceless YouTube, Reels, and Shorts.' },
     '/best-ai-audio-tools':        { category: 'Audio',        title: `Best AI Audio & Voice Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI audio tools independently researched in 2026. Murf AI, Podcastle, ElevenLabs for voiceovers, podcasts, and voice cloning.' },
-    '/best-ai-marketing-tools':    { category: 'Marketing',    title: `Best AI Marketing Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI marketing tools independently researched in 2026. Ocoya, Frase, and Jasper for SEO, social media, and content marketing.', canonicalOverride: 'https://ainexustools.online/blog/best-ai-marketing-tools-2026/' },
+    '/best-ai-marketing-tools':    { category: 'Marketing',    title: `Best AI Marketing Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI marketing tools independently researched in 2026. Ocoya, Frase, and Jasper for SEO, social media, and content marketing.' },
     '/best-ai-design-tools':       { category: 'Design',       title: `Best AI Design Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI design tools independently researched in 2026. Gamma, Looka, Canva AI for presentations, logos, and visual content.' },
-    '/best-ai-coding-tools':       { category: 'Coding',       title: `Best AI Coding Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI coding tools independently researched in 2026. Replit, GitHub Copilot alternatives — code generation, debugging, and deployment.', canonicalOverride: 'https://ainexustools.online/blog/best-ai-coding-tools-2026/' },
+    '/best-ai-coding-tools':       { category: 'Coding',       title: `Best AI Coding Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI coding tools independently researched in 2026. Replit, GitHub Copilot alternatives — code generation, debugging, and deployment.' },
     '/best-ai-productivity-tools': { category: 'Productivity', title: `Best AI Productivity Tools ${CURRENT_YEAR} — Researched & Ranked | AI Nexus`, desc: 'Best AI productivity tools independently researched in 2026. Taskade, Notion AI, Perplexity Pro for tasks, research, and workflows.' },
   };
 

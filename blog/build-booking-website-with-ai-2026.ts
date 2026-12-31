@@ -68,6 +68,12 @@ const post: BlogPost = {
   content: `
 <p style="font-size:12px;opacity:.75;margin:0 0 20px;">This guide is research-based and does not claim first-hand testing. Plan prices come from each vendor's own pages, checked on 4 December 2026. WebTwizz gave AI Nexus a free Pro account, and some links are affiliate links, which means AI Nexus may earn a commission if you subscribe. See our <a href="/disclosure/">disclosure</a>.</p>
 
+<img fetchpriority="high" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A small business owner planning appointment bookings on a laptop" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" />
+<div style="background:rgba(245,158,11,.1);border-left:4px solid #f59e0b;padding:14px 18px;border-radius:8px;margin:20px 0;">
+  <strong>Pro tip: test a real booking before buying</strong>
+  <p style="margin:8px 0 0;">Use test mode for payments, confirm both customer and owner emails, and try the same time slot from two devices. This catches double-booking and notification failures before customers see them.</p>
+</div>
+
 <h2 id="what-a-booking-site-needs">What a booking website actually needs</h2>
 <p>A booking website is more than a page with a contact form. A customer should be able to choose a service, see free times, pay a deposit or the full price, and get a confirmation. You should be able to see and change the bookings afterwards.</p>
 <p>Before you compare builders, write down six requirements:</p>
@@ -117,6 +123,7 @@ const post: BlogPost = {
 <p>According to WebTwizz, arriving through our link applies code AINEXUS20 automatically at checkout, and you can also type it in. It gives 20% off the first three months of a monthly plan, or off the first payment of a yearly plan. Read the <a href="/tools/webtwizz/" style="color:var(--a1);font-weight:600;">full WebTwizz review</a> for the credit limits.</p>
 
 <h2 id="lovable">Lovable: chat-first, with more payment options</h2>
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&h=675&q=80&crop=entropy" alt="A booking payment workflow displayed on a mobile device" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:8px 0 24px;" loading="lazy" />
 <h3>What you get</h3>
 <p><a href="/tools/lovable/" style="color:var(--a1);font-weight:600;">Lovable</a> builds the same kind of app by chat. Its free plan gives 5 daily build credits, capped at 30 a month. Pro is $25 a month, or $21 billed yearly, with 100 credits, and adds custom domains, code editing and download, and credit rollovers. Git sync is listed on every plan.</p>
 <h3>Where it differs</h3>
@@ -171,6 +178,9 @@ const post: BlogPost = {
   <li><strong>Choose a classic builder such as Wix</strong> if you want a predictable monthly price and a mature booking system, and do not need custom app logic.</li>
 </ul>
 <p>If your bookings arrive by phone, an AI receptionist may help more than a website. See <a href="/blog/best-ai-receptionist-small-business-2026/" style="color:var(--a1);font-weight:600;">best AI receptionists for small business</a>.</p>
+<div style="margin:20px 0;text-align:center;">
+  <a href="/blog/launch-an-ai-built-website-2026/" style="display:inline-block;padding:10px 14px;border-radius:10px;background:#0D9488;color:#fff;font-weight:700;text-decoration:none;">Read the AI Website Launch Checklist →</a>
+</div>
 ${getLaunchKitHtml()}
 `,
 };
