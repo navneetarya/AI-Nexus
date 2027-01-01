@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:47:27.856Z",
+  "generated_at": "2027-01-01T14:17:35.835Z",
   "count": 258,
   "queries": [
     {
@@ -707,7 +707,7 @@
       "id": "q86",
       "cluster": "blog-best-ai-sales-tools-for-founders-2026",
       "category": "Marketing",
-      "query": "What are the Best AI Sales Tools for Founders 2026 (Apollo vs Clay vs Instantly vs Smartlead)?",
+      "query": "What are the Best AI Sales Tools for Founders?",
       "target_page_hint": "/blog/best-ai-sales-tools-for-founders-2026",
       "source": "blog-title-template"
     },
@@ -947,7 +947,7 @@
       "id": "q116",
       "cluster": "blog-cursor-ai-review-2026",
       "category": "Coding",
-      "query": "What is the Grok Build (formerly Cursor) AI Review?",
+      "query": "What is the Cursor AI Review?",
       "target_page_hint": "/blog/cursor-ai-review-2026",
       "source": "blog-title-template"
     },
@@ -1107,7 +1107,7 @@
       "id": "q136",
       "cluster": "blog-how-to-use-rytr-to-write-blog-posts",
       "category": "Writing",
-      "query": "What is the How to Use Rytr to Write Blog Posts (Step-by-Step, 2026)?",
+      "query": "What is the Rytr Writing Tutorial Update?",
       "target_page_hint": "/blog/how-to-use-rytr-to-write-blog-posts",
       "source": "blog-title-template"
     },
@@ -1147,7 +1147,7 @@
       "id": "q141",
       "cluster": "blog-jasper-ai-alternatives",
       "category": "Writing",
-      "query": "What are the Best Jasper AI Alternatives in 2026 — Cheaper & Reviewed?",
+      "query": "What are the Best Jasper AI Alternatives in 2026 - Cheaper & Reviewed?",
       "target_page_hint": "/blog/jasper-ai-alternatives",
       "source": "blog-title-template"
     },
@@ -1211,7 +1211,7 @@
       "id": "q149",
       "cluster": "blog-best-ai-tools-in-india-2026",
       "category": "Productivity",
-      "query": "What are the Best AI Tools in India 2026 — INR Pricing, Free Plans & Honest Reviews?",
+      "query": "What are the Best AI Tools in India 2026 — Categories, INR Pricing & Free Plans?",
       "target_page_hint": "/blog/best-ai-tools-in-india-2026",
       "source": "blog-title-template"
     },
@@ -1219,7 +1219,7 @@
       "id": "q150",
       "cluster": "blog-best-ai-tools-for-freelancers-india-2026",
       "category": "india",
-      "query": "What are the Best AI Tools for Freelancers in India 2026 — Free Plans, INR Pricing & What Actually Works?",
+      "query": "What are the Best AI Tools for Indian Freelancers 2026 — Writing, Design & Billing?",
       "target_page_hint": "/blog/best-ai-tools-for-freelancers-india-2026",
       "source": "blog-title-template"
     },
@@ -1267,7 +1267,7 @@
       "id": "q156",
       "cluster": "blog-best-free-ai-writing-tools-2026",
       "category": "Writing",
-      "query": "What are the Best Free AI Writing Tools 2026 — 5 Tools With No Credit Card Required?",
+      "query": "What are the Best Free AI Writing Tools 2026 - 4 Writing Tools, Rytr Plan Note?",
       "target_page_hint": "/blog/best-free-ai-writing-tools-2026",
       "source": "blog-title-template"
     },
@@ -1739,7 +1739,7 @@
       "id": "q215",
       "cluster": "cluster-audio",
       "category": "audio",
-      "query": "Is Podcastle worth it in 2026?",
+      "query": "Is Podcastle (now Async) worth it in 2026?",
       "target_page_hint": "/tools/podcastle",
       "source": "tool-template"
     },
@@ -1747,7 +1747,7 @@
       "id": "q216",
       "cluster": "cluster-audio",
       "category": "audio",
-      "query": "Podcastle pricing and features — is it good?",
+      "query": "Podcastle (now Async) pricing and features — is it good?",
       "target_page_hint": "/tools/podcastle",
       "source": "tool-template"
     },
@@ -1755,7 +1755,7 @@
       "id": "q217",
       "cluster": "cluster-audio",
       "category": "audio",
-      "query": "Murf AI vs Podcastle — which is better?",
+      "query": "Murf AI vs Podcastle (now Async) — which is better?",
       "target_page_hint": "/compare/murf-ai-vs-podcastle",
       "source": "comparison-template"
     },
@@ -1915,24 +1915,24 @@
       "id": "q237",
       "cluster": "cluster-coding",
       "category": "coding",
-      "query": "Is Lovable worth it in 2026?",
-      "target_page_hint": "/tools/lovable",
+      "query": "Is Grok Build (formerly Cursor) worth it in 2026?",
+      "target_page_hint": "/tools/cursor",
       "source": "tool-template"
     },
     {
       "id": "q238",
       "cluster": "cluster-coding",
       "category": "coding",
-      "query": "Lovable pricing and features — is it good?",
-      "target_page_hint": "/tools/lovable",
+      "query": "Grok Build (formerly Cursor) pricing and features — is it good?",
+      "target_page_hint": "/tools/cursor",
       "source": "tool-template"
     },
     {
       "id": "q239",
       "cluster": "cluster-coding",
       "category": "coding",
-      "query": "Replit vs Lovable — which is better?",
-      "target_page_hint": "/compare/replit-vs-lovable",
+      "query": "Replit vs Grok Build (formerly Cursor) — which is better?",
+      "target_page_hint": "/compare/replit-vs-cursor",
       "source": "comparison-template"
     },
     {
