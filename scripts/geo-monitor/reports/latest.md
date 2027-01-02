@@ -1,8 +1,8 @@
-# AI Nexus GEO Report — 2026-12-16
+# AI Nexus GEO Report — 2027-01-01
 
 ## Technical GEO score: 94/100
 
-- Site-wide (robots.txt / sitemap / llms.txt): **96/100**
+- Site-wide (robots.txt / sitemap / llms.txt): **92/100**
 - Sampled pages average (15 pages checked): **94/100**
 - Sitemap URL count: 264
 
@@ -11,6 +11,7 @@
 | Issue | Weight | Detail |
 |---|---|---|
 | Bytespider not blocked | 1 | Bytespider appears Disallow: / |
+| Content-Signal (AI usage preferences) declared | 1 | not present (optional but useful signal) |
 | Has meaningful H2/H3 hierarchy (≥3 combined) | 1 | 0 H2, 0 H3 |
 | Has at least one question-style heading (FAQ/AEO pattern) | 1 | 0 question heading(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
@@ -19,7 +20,6 @@
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
 | Has at least one comparison/data table | 1 | 0 table(s) |
-| Has meaningful H2/H3 hierarchy (≥3 combined) | 1 | 0 H2, 0 H3 |
 
 ## AI citation test results
 
